@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-11-28T14:22+03:00",
+ "guncelleme": "2026-11-29T14:30+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,70 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "d423b2e28202",
-   "baslik": "DevFest Antalya 2026",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Döşemealtı",
-   "mekan": "Antalya Bilim Üniversitesi, Konferans Salonu",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "GDG Antalya’nın düzenlediği DevFest’26 Antalya, 28 Kasım’da üniversitemizde. Katılım ücretsiz, kontenjan sınırlı; kayıt zorunlu.",
-   "kaynak_ad": "Antalya Bilim Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.antalya.edu.tr/tr/etkinlikler/devfest-antalya-2026",
-   "gorsel": null
-  },
-  {
-   "id": "5f65122b950e",
-   "baslik": "Fındıkkıran",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-antdob",
-   "gorsel": "veri/gorsel/dob-5-280.jpg"
-  },
-  {
-   "id": "0718ce88c16e",
-   "baslik": "Therese Raquin (Bir Cinayetin Anatomisi)",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/therese-raquin-bir-cinayetin-anatomisi",
-   "gorsel": "veri/gorsel/dt-therese-raquin-bir-cinayetin-anatomisi.jpg"
-  },
-  {
-   "id": "c524a6189749",
-   "baslik": "Therese Raquin (Bir Cinayetin Anatomisi)",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/therese-raquin-bir-cinayetin-anatomisi",
-   "gorsel": "veri/gorsel/dt-therese-raquin-bir-cinayetin-anatomisi.jpg"
-  },
   {
    "id": "8572c4f48b93",
    "baslik": "Kırmızı Cüce",
@@ -584,6 +520,22 @@
    "gorsel": "veri/gorsel/dt-taziye.webp"
   },
   {
+   "id": "a7b99634ccea",
+   "baslik": "Carmına Burana",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/carmina-burana-antalya-dob",
+   "gorsel": "veri/gorsel/dob-5-3389.webp"
+  },
+  {
    "id": "e7319befcdbb",
    "baslik": "Taziye",
    "tarih": "2026-12-12",
@@ -637,7 +589,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 23,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {
@@ -658,7 +610,7 @@
    "ad": "Antalya Bilim Üniversitesi",
    "tur": "universite",
    "url": "https://www.antalya.edu.tr/tr/etkinlik-takvimi",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

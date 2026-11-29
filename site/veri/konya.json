@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-11-28T14:35+03:00",
+ "guncelleme": "2026-11-29T14:42+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -35,41 +35,9 @@
  ],
  "etkinlikler": [
   {
-   "id": "6bdef9747955",
-   "baslik": "Yastık Adam",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yastik-adam",
-   "gorsel": "veri/gorsel/dt-yastik-adam.webp"
-  },
-  {
-   "id": "9f2338dbb479",
-   "baslik": "Yastık Adam",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yastik-adam",
-   "gorsel": "veri/gorsel/dt-yastik-adam.webp"
-  },
-  {
-   "id": "8a3c6fcd2230",
+   "id": "c55d417b84ee",
    "baslik": "Kafesten Bir Kuş Uçtu",
-   "tarih": "2026-11-28",
+   "tarih": "2026-11-29",
    "bitis": null,
    "saat": null,
    "ilce": "Selçuklu",
@@ -81,38 +49,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanatkonya.com/etkinlikler/kafesten-bir-kus-uctu/1215",
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/wcbyD2JrgJZ0D3-Xu8jC3m3JcLLf7HSU.jpeg"
-  },
-  {
-   "id": "5f2d92315213",
-   "baslik": "Konya Okulu - Ahmet Özkan",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-ahmet-ozkan/1214",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/rDq9Q0TPY6VfiNgCpIQW7D8nJ2a-fvLC.jpeg"
-  },
-  {
-   "id": "3675387f2b09",
-   "baslik": "Şehir Konferansları - Ereğli",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-eregli/1343",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/r5tAlGXgCG2D8zr5jjQsincVy_BiJ64a.jpeg"
   },
   {
    "id": "16c344a2a5d3",
@@ -147,22 +83,6 @@
    "gorsel": null
   },
   {
-   "id": "7ce656f9f605",
-   "baslik": "Şehir Konferansları - Çumra",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-cumra/1344",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/Ns5LXynt8NKx5OapoK3J30Xf46KTN-Rs.jpeg"
-  },
-  {
    "id": "72343dcb0a2b",
    "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
    "tarih": "2026-11-30",
@@ -177,6 +97,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ali-akpinar/1209",
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/yGQGIOJfI79AnIe5ZXoRLPI9Q5MHkGaB.jpeg"
+  },
+  {
+   "id": "7ce656f9f605",
+   "baslik": "Şehir Konferansları - Çumra",
+   "tarih": "2026-11-30",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-cumra/1344",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/Ns5LXynt8NKx5OapoK3J30Xf46KTN-Rs.jpeg"
   },
   {
    "id": "e81a3b294c68",
@@ -408,14 +344,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {
    "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
    "tur": "belediye",
    "url": "https://www.konya.bel.tr/etkinlik",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

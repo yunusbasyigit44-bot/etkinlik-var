@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-11-28T14:33+03:00",
+ "guncelleme": "2026-11-29T14:41+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -259,171 +259,27 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-05/4f798846-aac7-4db9-86ee-6bdf0c4ad256-3lnys3y5.jpeg"
   },
   {
-   "id": "7fe05b32f19f",
-   "baslik": "Bir Düş Gibi (Cahide Sonku)",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bir-dus-gibi-cahide-sonku",
-   "gorsel": "veri/gorsel/dt-bir-dus-gibi-cahide-sonku.jpg"
-  },
-  {
-   "id": "b589df4149b6",
-   "baslik": "Bağdat Rüzgarında Dokuz Kadın",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bagdat-ruzgarinda-dokuz-kadin",
-   "gorsel": "veri/gorsel/dt-bagdat-ruzgarinda-dokuz-kadin.webp"
-  },
-  {
-   "id": "3ea418a3f034",
-   "baslik": "Dario Moreno Anısına İnanç Menekşe Konseri",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": null,
-   "mekan": "Tarihi Asansör",
-   "kategori": "Konser",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-23/fd338939-313b-4098-8373-bcc6084bb545-qmklpaq0.jpg"
-  },
-  {
-   "id": "ff0007bcfa3e",
-   "baslik": "Trıo Vecando Konseri",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Ahmed Adnan Saygun Sanat Merkezi Küçük Salon",
-   "kategori": "Konser",
-   "ucretsiz": false,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-16/6b80071d-d362-49e9-84df-9dbcd64d9e14-neasovvl.jpg"
-  },
-  {
-   "id": "24428e8024c6",
-   "baslik": "Yenilmez",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "İzBBŞT İsmet İnönü Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-12/6bf0a2f1-8da1-4e1a-b1d5-88be2b247149-g0hfgjd3.jpeg"
-  },
-  {
-   "id": "bfd6e9fc6bf1",
-   "baslik": "İzmir Oda Orkestrası Konseri",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Ahmed Adnan Saygun Sanat Merkezi Büyük Salon",
-   "kategori": "Konser",
-   "ucretsiz": false,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-11/d03f7b6d-cf8f-4171-a237-16ab28fcc122-rcpflhdg.jpg"
-  },
-  {
-   "id": "9254925291ab",
-   "baslik": "Bir Düş Gibi (Cahide Sonku)",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bir-dus-gibi-cahide-sonku",
-   "gorsel": "veri/gorsel/dt-bir-dus-gibi-cahide-sonku.jpg"
-  },
-  {
-   "id": "000c8ed9c06c",
-   "baslik": "Bağdat Rüzgarında Dokuz Kadın",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bagdat-ruzgarinda-dokuz-kadin",
-   "gorsel": "veri/gorsel/dt-bagdat-ruzgarinda-dokuz-kadin.webp"
-  },
-  {
-   "id": "9d152006314b",
-   "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Devlet Tiyatroları Urla AKM Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
-   "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
-  },
-  {
-   "id": "d45a7591f4a0",
-   "baslik": "Gıselle",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/giselle-izmir-dob",
-   "gorsel": "veri/gorsel/dob-3-1140.webp"
-  },
-  {
    "id": "37db1f137bd2",
    "baslik": "Böcek Oteli",
    "tarih": "2026-11-29",
    "bitis": null,
    "saat": "11:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Fuaye",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bocek-oteli",
+   "gorsel": "veri/gorsel/dt-bocek-oteli.jpg"
+  },
+  {
+   "id": "93ee0d87569c",
+   "baslik": "Böcek Oteli",
+   "tarih": "2026-11-29",
+   "bitis": null,
+   "saat": "14:00",
    "ilce": "Karşıyaka",
    "mekan": "Karşıyaka Ragıp Haykır Fuaye",
    "kategori": "Çocuk",
@@ -449,22 +305,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gumus-patenler",
    "gorsel": "veri/gorsel/dt-gumus-patenler.jpg"
-  },
-  {
-   "id": "93ee0d87569c",
-   "baslik": "Böcek Oteli",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Fuaye",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bocek-oteli",
-   "gorsel": "veri/gorsel/dt-bocek-oteli.jpg"
   },
   {
    "id": "c8044c308226",
@@ -531,22 +371,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/8b6da7d9-4256-45f2-9b5b-3e1724b7f1e3-gquzxz34.jpg"
   },
   {
-   "id": "d306b6d3d791",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
    "id": "b4cf25b86a27",
    "baslik": "Yalancının Resmi",
    "tarih": "2026-12-01",
@@ -561,6 +385,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
    "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
+  },
+  {
+   "id": "d306b6d3d791",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-01",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "f4a3ccdac37a",
@@ -595,22 +435,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-23/9c97bac5-b3b3-41af-abc6-dfe72f8dd229-qc5ne5kn.jpg"
   },
   {
-   "id": "b5bd0257c221",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
    "id": "7c40bba20d52",
    "baslik": "Yalancının Resmi",
    "tarih": "2026-12-02",
@@ -625,6 +449,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
    "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
+  },
+  {
+   "id": "b5bd0257c221",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-02",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "5f6c64e5c93a",
@@ -659,22 +499,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-12/6bf0a2f1-8da1-4e1a-b1d5-88be2b247149-g0hfgjd3.jpeg"
   },
   {
-   "id": "e19f11c76c57",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
    "id": "2eccd2ae965b",
    "baslik": "Yalancının Resmi",
    "tarih": "2026-12-03",
@@ -689,6 +513,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
    "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
+  },
+  {
+   "id": "e19f11c76c57",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "2727348852a4",
@@ -723,22 +563,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-12/6bf0a2f1-8da1-4e1a-b1d5-88be2b247149-g0hfgjd3.jpeg"
   },
   {
-   "id": "80b3735cddde",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
    "id": "74cd702153ef",
    "baslik": "Yalancının Resmi",
    "tarih": "2026-12-04",
@@ -755,11 +579,11 @@
    "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
   },
   {
-   "id": "6ae1a7e4db8a",
+   "id": "80b3735cddde",
    "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-05",
+   "tarih": "2026-12-04",
    "bitis": null,
-   "saat": "15:00",
+   "saat": "20:00",
    "ilce": "Karşıyaka",
    "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
    "kategori": "Tiyatro",
@@ -785,6 +609,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
    "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
+  },
+  {
+   "id": "6ae1a7e4db8a",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-05",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "1ae5be46ef7f",
@@ -835,22 +675,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-12/6bf0a2f1-8da1-4e1a-b1d5-88be2b247149-g0hfgjd3.jpeg"
   },
   {
-   "id": "33e8bca14562",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
    "id": "fb157b6da30f",
    "baslik": "Yalancının Resmi",
    "tarih": "2026-12-05",
@@ -865,6 +689,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
    "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
+  },
+  {
+   "id": "33e8bca14562",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-05",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "329b7906d999",
@@ -963,22 +803,6 @@
    "gorsel": "veri/gorsel/dob-3-3424.webp"
   },
   {
-   "id": "4dc3ee363f7e",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
    "id": "4e1f0df154bb",
    "baslik": "Radyo-yu Hümayun",
    "tarih": "2026-12-08",
@@ -993,6 +817,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
    "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
+  },
+  {
+   "id": "4dc3ee363f7e",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "f8edea1c6ae7",
@@ -1011,22 +851,6 @@
    "gorsel": "veri/gorsel/dob-3-1140.webp"
   },
   {
-   "id": "ce8df8fdf12d",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
    "id": "c67bc36a1fa7",
    "baslik": "Radyo-yu Hümayun",
    "tarih": "2026-12-09",
@@ -1041,6 +865,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
    "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
+  },
+  {
+   "id": "ce8df8fdf12d",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "255c0c0df14c",
@@ -1091,22 +931,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/b513ced6-9795-415e-84e9-126f99e018d1-o2kgbufz.jpg"
   },
   {
-   "id": "67bf43619f80",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
    "id": "e59107d4fd18",
    "baslik": "Radyo-yu Hümayun",
    "tarih": "2026-12-10",
@@ -1121,6 +945,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
    "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
+  },
+  {
+   "id": "67bf43619f80",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "184851767b8d",
@@ -1139,6 +979,22 @@
    "gorsel": "veri/gorsel/dob-3-88.webp"
   },
   {
+   "id": "163a94bfafb0",
+   "baslik": "Pamira ve Ağustos Böceği",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/tr-tr/opera-bale/pamira-ve-agustos-bocegi-izmir-dob",
+   "gorsel": "veri/gorsel/dob-3-3349.webp"
+  },
+  {
    "id": "c892535a3b29",
    "baslik": "Bir Şehnaz Oyun- Ordu Büyükşehir Belediyesi Karadeniz Tiyatrosu",
    "tarih": "2026-12-11",
@@ -1153,22 +1009,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/b513ced6-9795-415e-84e9-126f99e018d1-o2kgbufz.jpg"
-  },
-  {
-   "id": "4d15e392135f",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "098e71dcd0e0",
@@ -1187,6 +1027,22 @@
    "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
   },
   {
+   "id": "4d15e392135f",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
+  },
+  {
    "id": "caa70c3c2142",
    "baslik": "Bir Düş Gibi (Cahide Sonku)",
    "tarih": "2026-12-11",
@@ -1201,22 +1057,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bir-dus-gibi-cahide-sonku",
    "gorsel": "veri/gorsel/dt-bir-dus-gibi-cahide-sonku.jpg"
-  },
-  {
-   "id": "6bd3fd545ba7",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "0997e8c13787",
@@ -1235,6 +1075,22 @@
    "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
   },
   {
+   "id": "6bd3fd545ba7",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
+  },
+  {
    "id": "c71dbbfec265",
    "baslik": "Bir Şehnaz Oyun- Ordu Büyükşehir Belediyesi Karadeniz Tiyatrosu",
    "tarih": "2026-12-12",
@@ -1251,22 +1107,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/b513ced6-9795-415e-84e9-126f99e018d1-o2kgbufz.jpg"
   },
   {
-   "id": "937223fa1dd0",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
    "id": "5984ee285e3d",
    "baslik": "Radyo-yu Hümayun",
    "tarih": "2026-12-12",
@@ -1281,6 +1121,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
    "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
+  },
+  {
+   "id": "937223fa1dd0",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "fc4fd19d8d94",
@@ -1379,22 +1235,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-23/34d077f2-657b-46e9-9ea4-34f89bd43c77-vuu5ldxq.jpg"
   },
   {
-   "id": "f6353f69dd0d",
-   "baslik": "Nizamülmülk",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
-   "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
-  },
-  {
    "id": "e708cbe0c4f7",
    "baslik": "Hayâl-i Temsil",
    "tarih": "2026-12-15",
@@ -1409,6 +1249,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/hayal-i-temsil",
    "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
+  },
+  {
+   "id": "f6353f69dd0d",
+   "baslik": "Nizamülmülk",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
+   "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
   },
   {
    "id": "1532b401d58d",
@@ -1427,22 +1283,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/b073939e-7d9e-4b28-a8a6-ebe6f4bd9e10-uoasd2z4.jpg"
   },
   {
-   "id": "bb95ad17bdf8",
-   "baslik": "Nizamülmülk",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
-   "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
-  },
-  {
    "id": "7e9898bae8e5",
    "baslik": "Hayâl-i Temsil",
    "tarih": "2026-12-16",
@@ -1457,6 +1297,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/hayal-i-temsil",
    "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
+  },
+  {
+   "id": "bb95ad17bdf8",
+   "baslik": "Nizamülmülk",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
+   "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
   },
   {
    "id": "caf827309b45",
@@ -1475,22 +1331,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-25/dd8f9631-60b4-4d6c-9ecd-de467482eb7a-fric5kmh.jpg"
   },
   {
-   "id": "376c6504f76c",
-   "baslik": "Nizamülmülk",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
-   "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
-  },
-  {
    "id": "ad3fef1f87c4",
    "baslik": "Hayâl-i Temsil",
    "tarih": "2026-12-17",
@@ -1507,9 +1347,9 @@
    "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
   },
   {
-   "id": "dac55c333197",
+   "id": "376c6504f76c",
    "baslik": "Nizamülmülk",
-   "tarih": "2026-12-18",
+   "tarih": "2026-12-17",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Karşıyaka",
@@ -1539,11 +1379,11 @@
    "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
   },
   {
-   "id": "fe63c056e755",
+   "id": "dac55c333197",
    "baslik": "Nizamülmülk",
-   "tarih": "2026-12-19",
+   "tarih": "2026-12-18",
    "bitis": null,
-   "saat": "15:00",
+   "saat": "20:00",
    "ilce": "Karşıyaka",
    "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
    "kategori": "Tiyatro",
@@ -1571,11 +1411,11 @@
    "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
   },
   {
-   "id": "6eb4ff2b1faf",
+   "id": "fe63c056e755",
    "baslik": "Nizamülmülk",
    "tarih": "2026-12-19",
    "bitis": null,
-   "saat": "20:00",
+   "saat": "15:00",
    "ilce": "Karşıyaka",
    "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
    "kategori": "Tiyatro",
@@ -1603,20 +1443,20 @@
    "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
   },
   {
-   "id": "b52d5f4a2fc2",
-   "baslik": "Yuko",
-   "tarih": "2026-12-20",
+   "id": "6eb4ff2b1faf",
+   "baslik": "Nizamülmülk",
+   "tarih": "2026-12-19",
    "bitis": null,
-   "saat": "14:00",
+   "saat": "20:00",
    "ilce": "Karşıyaka",
    "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Çocuk",
+   "kategori": "Tiyatro",
    "ucretsiz": false,
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yuko",
-   "gorsel": "veri/gorsel/dt-yuko.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
+   "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
   },
   {
    "id": "520c055bfb59",
@@ -1633,6 +1473,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
    "gorsel": "veri/gorsel/dt-otobus-duraginda-uc-bencil.jpg"
+  },
+  {
+   "id": "b52d5f4a2fc2",
+   "baslik": "Yuko",
+   "tarih": "2026-12-20",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yuko",
+   "gorsel": "veri/gorsel/dt-yuko.jpg"
   },
   {
    "id": "5b38a5aa6108",
@@ -1667,22 +1523,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-10-15/1dab1e95-46c9-4d4a-8899-5b5f496ac464-mmhmsrnk.jpg"
   },
   {
-   "id": "d34d1011d985",
-   "baslik": "İlerleme",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/ilerleme",
-   "gorsel": "veri/gorsel/dt-ilerleme.jpg"
-  },
-  {
    "id": "aef149d2044d",
    "baslik": "Sessizlik",
    "tarih": "2026-12-22",
@@ -1699,9 +1539,9 @@
    "gorsel": "veri/gorsel/dt-sessizlik.jpg"
   },
   {
-   "id": "896ff8a8658a",
+   "id": "d34d1011d985",
    "baslik": "İlerleme",
-   "tarih": "2026-12-23",
+   "tarih": "2026-12-22",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Karşıyaka",
@@ -1731,9 +1571,9 @@
    "gorsel": "veri/gorsel/dt-sessizlik.jpg"
   },
   {
-   "id": "a9b33d653e10",
+   "id": "896ff8a8658a",
    "baslik": "İlerleme",
-   "tarih": "2026-12-24",
+   "tarih": "2026-12-23",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Karşıyaka",
@@ -1763,9 +1603,9 @@
    "gorsel": "veri/gorsel/dt-sessizlik.jpg"
   },
   {
-   "id": "770dce81a738",
+   "id": "a9b33d653e10",
    "baslik": "İlerleme",
-   "tarih": "2026-12-25",
+   "tarih": "2026-12-24",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Karşıyaka",
@@ -1795,6 +1635,22 @@
    "gorsel": "veri/gorsel/dt-sessizlik.jpg"
   },
   {
+   "id": "770dce81a738",
+   "baslik": "İlerleme",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/ilerleme",
+   "gorsel": "veri/gorsel/dt-ilerleme.jpg"
+  },
+  {
    "id": "43081a056884",
    "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
    "tarih": "2026-12-25",
@@ -1809,22 +1665,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
-  },
-  {
-   "id": "0ee8985bc6fc",
-   "baslik": "İlerleme",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/ilerleme",
-   "gorsel": "veri/gorsel/dt-ilerleme.jpg"
   },
   {
    "id": "a7c4be18aaca",
@@ -1843,11 +1683,11 @@
    "gorsel": "veri/gorsel/dt-sessizlik.jpg"
   },
   {
-   "id": "d4f63de3992d",
+   "id": "0ee8985bc6fc",
    "baslik": "İlerleme",
    "tarih": "2026-12-26",
    "bitis": null,
-   "saat": "20:00",
+   "saat": "15:00",
    "ilce": "Karşıyaka",
    "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
    "kategori": "Tiyatro",
@@ -1875,6 +1715,22 @@
    "gorsel": "veri/gorsel/dt-sessizlik.jpg"
   },
   {
+   "id": "d4f63de3992d",
+   "baslik": "İlerleme",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/ilerleme",
+   "gorsel": "veri/gorsel/dt-ilerleme.jpg"
+  },
+  {
    "id": "533671c50e83",
    "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
    "tarih": "2026-12-26",
@@ -1889,22 +1745,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
-  },
-  {
-   "id": "b9f6417ff5a6",
-   "baslik": "Otobüs Durağında Üç Bencil",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
-   "gorsel": "veri/gorsel/dt-otobus-duraginda-uc-bencil.jpg"
   },
   {
    "id": "d1ebabdab504",
@@ -1923,6 +1763,22 @@
    "gorsel": "veri/gorsel/dt-gumus-patenler.jpg"
   },
   {
+   "id": "b9f6417ff5a6",
+   "baslik": "Otobüs Durağında Üç Bencil",
+   "tarih": "2026-12-27",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
+   "gorsel": "veri/gorsel/dt-otobus-duraginda-uc-bencil.jpg"
+  },
+  {
    "id": "bc9482e9edf0",
    "baslik": "Aziz Vukolos'ta Akustik Günler",
    "tarih": "2026-12-28",
@@ -1937,22 +1793,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-23/31f44ebe-0c90-4661-8f48-b303f7e18683-gel23rdq.jpg"
-  },
-  {
-   "id": "080accaa7a7d",
-   "baslik": "Kanlı Nigar",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
-   "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
   },
   {
    "id": "715f7632de69",
@@ -1971,9 +1811,9 @@
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
   },
   {
-   "id": "9f8ca515264f",
+   "id": "080accaa7a7d",
    "baslik": "Kanlı Nigar",
-   "tarih": "2026-12-30",
+   "tarih": "2026-12-29",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Karşıyaka",
@@ -2003,6 +1843,22 @@
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
   },
   {
+   "id": "9f8ca515264f",
+   "baslik": "Kanlı Nigar",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
+   "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
+  },
+  {
    "id": "1c25905d582b",
    "baslik": "2027 İzmir Uluslararası Çoksesli Korolar Festivali",
    "tarih": "2027-01-17",
@@ -2024,14 +1880,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 75,
+   "etkinlik_sayisi": 70,
    "durum": "çalışıyor"
   },
   {
    "ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "tur": "belediye",
    "url": "https://kultursanat.izmir.bel.tr/",
-   "etkinlik_sayisi": 41,
+   "etkinlik_sayisi": 37,
    "durum": "çalışıyor"
   },
   {

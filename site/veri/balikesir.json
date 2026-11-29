@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-11-28T14:22+03:00",
+ "guncelleme": "2026-11-29T14:30+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,22 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "d1262f8d7c79",
-   "baslik": "BUBFA ESPORTS 1v1 ARAM Turnuvası",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Altıeylül",
-   "mekan": "Online",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_espor_etkinli%C4%9Fi_1795175846.jpeg"
-  },
   {
    "id": "59e8ec7af849",
    "baslik": "Ünilig Voleybol Türkiye Şampiyonası Müsabakaları",
@@ -254,7 +238,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 14,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {

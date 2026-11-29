@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-11-28T14:38+03:00",
+ "guncelleme": "2026-11-29T14:45+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -17,22 +17,6 @@
   "Yatağan"
  ],
  "etkinlikler": [
-  {
-   "id": "6886e9814707",
-   "baslik": "TVF Arabica Coffee Kadınlar Voleybol 1. Ligi B.B.Bodrumspor – Ateş Wind Power Bergama Belediyespor",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Bodrum",
-   "mekan": "B.B Binnaz Karakaya Spor Salonu",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2752/Mac-TVF_Arabica_Coffee_Kadinlar_Voleybol_1_Ligi_BBBodrumspor_%E2%80%93_Ates_Wind_Power_Bergama_Belediyespor",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
   {
    "id": "d58cf48337ac",
    "baslik": "Girelbelen Köyü – Bodrum Belediyesi Kültür ve Doğa Yürüyüşü",
@@ -398,7 +382,7 @@
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

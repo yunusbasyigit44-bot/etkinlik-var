@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-11-28T14:30+03:00",
+ "guncelleme": "2026-11-29T14:38+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "f2432065466d",
-   "baslik": "NOKTA Ulusal Çevre Çalıştayı",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Süleyman Demirel Üniversitesi, Mühendislik Fakültesi, E-8 Konferans Salonu önündeki çalışma alanı",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Çalıştay",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=556DCBF6-A2EF-319C-A599-3A25051554C9"
-  },
   {
    "id": "f061e75c2e22",
    "baslik": "Koşu Etkinliği",
@@ -66,6 +50,54 @@
    "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=78EFE3A5-9F30-D826-173A-3A252F6199A6"
   },
   {
+   "id": "970597099596",
+   "baslik": "Quiz Night",
+   "tarih": "2026-11-29",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Marje Caffee",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": "Yarışma",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=DBB9F661-E2C5-DB8B-1542-3A2524251BE9"
+  },
+  {
+   "id": "0b5ad9ef0313",
+   "baslik": "Ünilig Voleybol Türkiye Şampiyonası Eleme Grupları Müsabakası",
+   "tarih": "2026-11-30",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Eskişehir Teknik Üniversitesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": "Sportif Faaliyet",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=98E77D7D-1DC7-4673-D47E-3A2523A73FB8"
+  },
+  {
+   "id": "87a370a638bd",
+   "baslik": "Mühendisler Günü",
+   "tarih": "2026-11-30",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "E-8 Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferans",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=C4603DBE-2EE8-2DFF-C2FB-3A252017138B"
+  },
+  {
    "id": "a94538a92da9",
    "baslik": "Rotamız Mavi Vatan: İnsansız Deniz Araçları",
    "tarih": "2026-12-11",
@@ -87,7 +119,7 @@
    "ad": "Süleyman Demirel Üniversitesi",
    "tur": "universite",
    "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-11-28",
+ "guncelleme": "2026-11-29",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,48 +9,52 @@
    "elle": true
   },
   {
-   "id": "5f65122b950e",
-   "not": "Antalya'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "619099a39ba0",
+   "id": "d11d14d7b2f5",
    "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "4d73987418b0",
+   "id": "72618153e277",
+   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
+  },
+  {
+   "id": "f47fe87f05c8",
    "not": "Ankara'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "53991260d2da",
+   "id": "6805af8636de",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "649d50d46504",
-   "not": "Burdur'da canlı müzik keyfi."
+   "id": "a31824431944",
+   "not": "Kayseri'de canlı müzik keyfi."
   },
   {
-   "id": "3ea418a3f034",
-   "not": "İzmir'de canlı müzik keyfi."
+   "id": "38306df67bb6",
+   "not": "Sivas'ta canlı müzik keyfi."
   },
   {
-   "id": "4d1fa340e6fa",
-   "not": "Manisa'da perde açılıyor."
-  },
-  {
-   "id": "eb0f2656d711",
-   "not": "İstanbul'da ritim ve dans dolu bir gösteri."
-  },
-  {
-   "id": "b5a02e05b3fc",
-   "not": "Kocaeli'de perde açılıyor."
-  },
-  {
-   "id": "8a3c6fcd2230",
+   "id": "c55d417b84ee",
    "not": "Konya'da perde açılıyor."
+  },
+  {
+   "id": "173535118315",
+   "not": "Muş'ta perde açılıyor."
   },
   {
    "id": "1acc853d68c4",
    "not": "Muğla'da festival havası."
+  },
+  {
+   "id": "7738ceff0093",
+   "not": "Kocaeli'de geleneksel ezgiler."
+  },
+  {
+   "id": "c8044c308226",
+   "not": "İzmir'de perde açılıyor."
+  },
+  {
+   "id": "c502d4b5116e",
+   "not": "Muş'ta kahkaha garantili bir akşam."
   },
   {
    "id": "a00303c71871",
@@ -63,10 +67,6 @@
   {
    "id": "430ea86ad1f5",
    "not": "Afyonkarahisar'da gezip görülecek bir sergi."
-  },
-  {
-   "id": "f8198db801e0",
-   "not": "Erzurum'da çocuklarla gidilecek bir etkinlik."
   }
  ]
 }

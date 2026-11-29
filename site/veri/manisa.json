@@ -1,6 +1,6 @@
 {
  "il": "manisa",
- "guncelleme": "2026-11-28T14:36+03:00",
+ "guncelleme": "2026-11-29T14:43+03:00",
  "ilceler": [
   "Ahmetli",
   "Akhisar",
@@ -21,22 +21,6 @@
   "Yunusemre"
  ],
  "etkinlikler": [
-  {
-   "id": "4d1fa340e6fa",
-   "baslik": "Çizmeli Kedi",
-   "tarih": "2026-11-07",
-   "bitis": "2026-11-28",
-   "saat": "14:00",
-   "ilce": "Şehzadeler",
-   "mekan": "Şehir Tiyatrosu Uğur Mumcu Sahnesi - Şehzadeler / Manisa",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Manisa Büyükşehir Belediyesi Kültür (Şehir Tiyatrosu, konser, sergi)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultur.manisa.bel.tr/etkinlik-detay/1295",
-   "gorsel": "https://kultur.manisa.bel.tr/uploads/events/61f67eb8-2961-4170-b9d7-1eaa95d68845_C%CC%A7I%CC%87ZMELI%CC%87-KEDI%CC%87-KASIM-AYI-TAKVI%CC%87MI%CC%87-HABER.jpg"
-  },
   {
    "id": "c3be8835128b",
    "baslik": "Aile Akademisi",
@@ -127,13 +111,6 @@
    "durum": "çalışıyor"
   },
   {
-   "ad": "Manisa Büyükşehir Belediyesi Kültür (Şehir Tiyatrosu, konser, sergi)",
-   "tur": "belediye",
-   "url": "https://kultur.manisa.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
-  {
    "ad": "Akhisar, Turgutlu, Salihli, Soma belediyeleri",
    "tur": "belediye",
    "url": null,
@@ -146,6 +123,13 @@
    "url": "https://manisa.gsb.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "okunabilir etkinlik takvimi yok"
+  },
+  {
+   "ad": "Manisa Büyükşehir Belediyesi Kültür (Şehir Tiyatrosu, konser, sergi)",
+   "tur": "belediye",
+   "url": "https://kultur.manisa.bel.tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "hata: <urlopen error timed out>"
   },
   {
    "ad": "Manisa Mesir Macunu Festivali (Mart), Uluslararası Spil Festivali…",

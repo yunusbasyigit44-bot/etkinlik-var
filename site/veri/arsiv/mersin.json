@@ -1,5 +1,21 @@
 [
  {
+  "id": "b24162c3c420",
+  "baslik": "Kıss Me Kate",
+  "tarih": "2026-11-28",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Yenişehir",
+  "mekan": "Mersin Opera Büyük Sahne",
+  "kategori": "Opera & Bale",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/kiss-me-kate-mersin-dob",
+  "gorsel": null
+ },
+ {
   "id": "5986ecdecb52",
   "baslik": "Uluslararası Öğrencilere Yönelik Bilgilendirme Toplantısı",
   "tarih": "2026-11-27",
@@ -14,6 +30,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/uluslararasi-ogrencilere-yonelik-bilgilendirme-toplantisi-n-10002080",
   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/2463ad80-38c8-4f6a-9f16-cbcfcf340ba5/a2e5787b-e5b7-4909-9c85-a1aac1a5d872/1ce25c36-e48c-46a7-b1b0-e14a681dc990/1280-59869849f642a8f654ee11d2efc250487f75a4a6e717a5cd51d1bf322a1657ef.webp"
+ },
+ {
+  "id": "c5effdc57d56",
+  "baslik": "Batı Akdeniz Bölgesel Kariyer Fuarı",
+  "tarih": "2026-11-27",
+  "bitis": "2026-11-28",
+  "saat": "00:00",
+  "ilce": "Yenişehir",
+  "mekan": "Mersin Üniversitesi Akdeniz Kültür Merkezi",
+  "kategori": "Kariyer",
+  "ucretsiz": true,
+  "ozet": "Kariyer",
+  "kaynak_ad": "Mersin Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/bati-akdeniz-bolgesel-kariyer-fuari-n-10001658",
+  "gorsel": "https://cdn.mersin.edu.tr/public/renditions/9bb7ed23-c24b-422b-bf08-62812bd01e9d/cf19ccbf-1748-4a05-a554-986db4922342/35aba79d-eec0-48ac-ac3a-9e5ba10427e5/1280-39764eae0e1e6b93313cd7dfe0bc21b967bfaca6f131f497fd854b900e9e28ee.webp"
  },
  {
   "id": "cf999ef75e0d",

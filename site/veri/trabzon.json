@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-11-28T14:41+03:00",
+ "guncelleme": "2026-11-29T14:48+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,54 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "1c68f5a1145d",
-   "baslik": "Trabzonlu İbrahim Cûdî Efendi Bilgi Şöleni",
-   "tarih": "2026-11-27",
-   "bitis": "2026-11-28",
-   "saat": "08:45",
-   "ilce": "Ortahisar",
-   "mekan": "Trabzon Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Trabzon Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3466",
-   "gorsel": "https://www.trabzon.edu.tr/storage/2026/11/23/00b9cbf4-3362-4d65-b8c1-3bb56cf4a4c6.jpeg"
-  },
-  {
-   "id": "4d0526e68e10",
-   "baslik": "Töre",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
-   "gorsel": "veri/gorsel/dt-tore.webp"
-  },
-  {
-   "id": "f007ebf0b237",
-   "baslik": "Töre",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
-   "gorsel": "veri/gorsel/dt-tore.webp"
-  },
   {
    "id": "46e3602e2c4c",
    "baslik": "Sıradan Kasabası",
@@ -585,13 +537,6 @@
  ],
  "kaynaklar": [
   {
-   "ad": "Devlet Tiyatroları",
-   "tur": "kultur",
-   "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 17,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
@@ -599,10 +544,10 @@
    "durum": "çalışıyor"
   },
   {
-   "ad": "Trabzon Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.trabzon.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 2,
+   "ad": "Devlet Tiyatroları",
+   "tur": "kultur",
+   "url": "https://devtiyatro.gov.tr",
+   "etkinlik_sayisi": 15,
    "durum": "çalışıyor"
   },
   {
@@ -646,6 +591,13 @@
    "url": "https://www.trabzon.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
+  },
+  {
+   "ad": "Trabzon Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.trabzon.edu.tr/etkinlik/",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Trabzon İl Kültür ve Turizm Müdürlüğü",

@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-11-28T14:29+03:00",
+ "guncelleme": "2026-11-29T14:37+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -65,38 +65,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/kisisel-gelisim-zirvesi-1781681697",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe8e136b3d3.jpg"
-  },
-  {
-   "id": "53991260d2da",
-   "baslik": "Emel Asuman Önen Ezgi Nihan Uzunonat, \"Vİyolonsel Sınıf Konseri",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/emel-asuman-onen-ezgi-nihan-uzunonat-viyolonsel-sinif-konseri-1792482563",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b07d50ba14c7.jpg"
-  },
-  {
-   "id": "2a109ae99af2",
-   "baslik": "Verimsizler",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Tepebaşı",
-   "mekan": "B.B.Sanat ve Kültür Merkezi Tiyatro Sahnesi ( Opera )",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Eskişehir Büyükşehir Belediyesi Şehir Tiyatroları",
-   "kaynak_ad": "Eskişehir Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.biletinial.com/eskisehir-sehir-tiyatrolari",
-   "gorsel": null
   },
   {
    "id": "c6bdbd23d1d1",
@@ -753,6 +721,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/burcin-barut-dikicigiller-flut-sinif-konseri-1795163423",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0049355bc23.jpg"
+  },
+  {
+   "id": "ab44b294c1bf",
+   "baslik": "Com.Week'11",
+   "tarih": "2026-12-12",
+   "bitis": "2026-12-13",
+   "saat": "10:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminerler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/comweek11-1781008112",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee74f9d348.jpg"
   }
  ],
  "kaynaklar": [
@@ -767,7 +751,7 @@
    "ad": "Eskişehir Şehir Tiyatroları",
    "tur": "belediye",
    "url": "https://tiyatro.eskisehir.bel.tr/oyuntakvimi.php",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {

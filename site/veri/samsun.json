@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-11-28T14:40+03:00",
+ "guncelleme": "2026-11-29T14:47+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,22 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "25fcba7e0381",
-   "baslik": "2. Uluslararası Katılımlı Riskli Bebeklerde Güncel Gelişmeler Kongresi",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Kongre",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/kongre/2-uluslararasi-katilimli-riskli-bebeklerde-guncel-gelismeler",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/etkinlik_gorseli_3.jpeg"
-  },
   {
    "id": "478871f6c721",
    "baslik": "1. Basamak Sağlık Kurumlarında Diyetisyenin Rolü: Halk Sağlığı Diyetisyenliği",
@@ -347,7 +331,7 @@
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 11,
    "durum": "çalışıyor"
   },
   {

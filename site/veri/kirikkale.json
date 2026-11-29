@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-11-28T14:43+03:00",
+ "guncelleme": "2026-11-29T14:50+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -132,7 +132,7 @@
    "tur": "universite",
    "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
    "etkinlik_sayisi": 7,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Belediye Şehir Tiyatrosu",

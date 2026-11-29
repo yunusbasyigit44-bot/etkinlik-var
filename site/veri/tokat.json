@@ -1,6 +1,6 @@
 {
  "il": "tokat",
- "guncelleme": "2026-11-28T14:41+03:00",
+ "guncelleme": "2026-11-29T14:48+03:00",
  "ilceler": [
   "Merkez",
   "Almus",
@@ -16,22 +16,6 @@
   "Zile"
  ],
  "etkinlikler": [
-  {
-   "id": "4bdf1ba8bc0a",
-   "baslik": "Kasım Ayı Doğum Günü Etkinliği",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Tokat Belediyesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tokat Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.tokat.bel.tr/etkinlikler/kasim-ayi-dogum-gunu-etkinligi",
-   "gorsel": "https://assets.tokat.bel.tr/tokatbld/events/1794394956065-a5efbbb82ff80fd3.webp"
-  },
   {
    "id": "516e98478d1f",
    "baslik": "Çocuk Tiyatrosu",
@@ -54,7 +38,7 @@
    "ad": "Tokat Belediyesi",
    "tur": "belediye",
    "url": "https://www.tokat.bel.tr/",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

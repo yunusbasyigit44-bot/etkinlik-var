@@ -1,5 +1,21 @@
 [
  {
+  "id": "649d50d46504",
+  "baslik": "Rock Gecesi \"Anadolu\"",
+  "tarih": "2026-11-28",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Merkez",
+  "mekan": "Burdur Mehmet Akif Ersoy Üniversitesi Konferans ve Sergi Salonu",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13681/1/rock-gecesi-anadolu",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13681/4_13681_2026-11-23-06-18-09-996575_thumb.webp"
+ },
+ {
   "id": "8784c805c189",
   "baslik": "Temiz Bir Kampüs 2",
   "tarih": "2026-11-27",

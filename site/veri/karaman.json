@@ -1,6 +1,6 @@
 {
  "il": "karaman",
- "guncelleme": "2026-11-28T14:42+03:00",
+ "guncelleme": "2026-11-29T14:49+03:00",
  "ilceler": [
   "Merkez",
   "Ayrancı",
@@ -10,22 +10,6 @@
   "Sarıveliler"
  ],
  "etkinlikler": [
-  {
-   "id": "cfa6056f2a7c",
-   "baslik": "Tip Ögrencileri Birligi 3. Bölge Toplantisi",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "08:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4179",
-   "gorsel": null
-  },
   {
    "id": "1243d23b4633",
    "baslik": "Organ Bagisi",
@@ -64,7 +48,7 @@
    "ad": "Karamanoğlu Mehmetbey Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.kmu.edu.tr/index.aspx",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

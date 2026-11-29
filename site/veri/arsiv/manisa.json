@@ -144,6 +144,22 @@
   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261109085042088-3XST7.jpg"
  },
  {
+  "id": "4d1fa340e6fa",
+  "baslik": "Çizmeli Kedi",
+  "tarih": "2026-11-07",
+  "bitis": "2026-11-28",
+  "saat": "14:00",
+  "ilce": "Şehzadeler",
+  "mekan": "Şehir Tiyatrosu Uğur Mumcu Sahnesi - Şehzadeler / Manisa",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Manisa Büyükşehir Belediyesi Kültür (Şehir Tiyatrosu, konser, sergi)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultur.manisa.bel.tr/etkinlik-detay/1295",
+  "gorsel": "https://kultur.manisa.bel.tr/uploads/events/61f67eb8-2961-4170-b9d7-1eaa95d68845_C%CC%A7I%CC%87ZMELI%CC%87-KEDI%CC%87-KASIM-AYI-TAKVI%CC%87MI%CC%87-HABER.jpg"
+ },
+ {
   "id": "2aa3be155b8a",
   "baslik": "SkyTech Proje Yarışması Lansman Töreni",
   "tarih": "2026-11-06",

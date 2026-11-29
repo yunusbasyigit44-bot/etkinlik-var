@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-11-28T14:40+03:00",
+ "guncelleme": "2026-11-29T14:47+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -28,22 +28,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/ases-iii-uluslararasi-balkan-bilimsel-arastirmalar-kongresi/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/09/AsesIIIafis.webp"
-  },
-  {
-   "id": "39d7502040bd",
-   "baslik": "TÜBİTAK-3501 Kariyer Geliştirme Programı Doktora Sonrası Araştırmacı Aranıyor",
-   "tarih": "2026-11-26",
-   "bitis": "2026-11-28",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Bilgilendirme",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/tubitak-3501-kariyer-gelistirme-programi-doktora-sonrasi-arastirmaci-araniyor/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/11/doktorasonrasiarastirmaci.webp"
   },
   {
    "id": "821c454b2894",
@@ -131,7 +115,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

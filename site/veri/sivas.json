@@ -1,6 +1,6 @@
 {
  "il": "sivas",
- "guncelleme": "2026-11-28T14:40+03:00",
+ "guncelleme": "2026-11-29T14:47+03:00",
  "ilceler": [
   "Merkez",
   "Akıncılar",
@@ -21,54 +21,6 @@
   "Zara"
  ],
  "etkinlikler": [
-  {
-   "id": "b8ef3918ab7c",
-   "baslik": "Karacaoğlan",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Atatürk Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karacaoglan",
-   "gorsel": "veri/gorsel/dt-karacaoglan.jpg"
-  },
-  {
-   "id": "03a8da1bfa12",
-   "baslik": "Karacaoğlan",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Merkez",
-   "mekan": "Atatürk Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karacaoglan",
-   "gorsel": "veri/gorsel/dt-karacaoglan.jpg"
-  },
-  {
-   "id": "7596e4fa127f",
-   "baslik": "4. Cumhuriyet Pediatri Günleri",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": "4. Cumhuriyet Pediatri Günleri",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19422-4-cumhuriyet-pediatri-gunleri",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/194/4-Cumhuriyet-Pediatri-Gunleri-27276.jpg"
-  },
   {
    "id": "38306df67bb6",
    "baslik": "Bağlama Resitali",
@@ -100,6 +52,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kral-olmak-istemeyen-aslan",
    "gorsel": "veri/gorsel/dt-kral-olmak-istemeyen-aslan.jpg"
+  },
+  {
+   "id": "56b3221d7bc2",
+   "baslik": "Sağlıklı Yaşam ve Güvenli İlişkiler Eğitimi",
+   "tarih": "2026-12-01",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": "Sağlıklı Yaşam ve Güvenli İlişkiler Eğitimi",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19560-saglikli-yasam-ve-guvenli-iliskiler-egitimi",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/195/Saglikli-Yasam-ve-Guvenli-iliskiler-Egitimi-19979.jpg"
   },
   {
    "id": "df5c3222fca8",
@@ -562,7 +530,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 14,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {

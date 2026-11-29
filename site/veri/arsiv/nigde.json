@@ -1,5 +1,21 @@
 [
  {
+  "id": "1cb909d2d144",
+  "baslik": "Kadın Sığınağı",
+  "tarih": "2026-11-28",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Merkez",
+  "mekan": "Niğde Belediyesi Kültür Merkezi",
+  "kategori": "Diğer",
+  "ucretsiz": false,
+  "ozet": null,
+  "kaynak_ad": "Niğde Belediyesi Kültür Online (tiyatro, gösteri)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kulturonline.nigde.bel.tr/etkinlikdetay.php?s=kadin-siinai&q=189",
+  "gorsel": "https://kulturonline.nigde.bel.tr/upload/1794836195_433.jpg"
+ },
+ {
   "id": "17ac8b9ca9a2",
   "baslik": "Diş Hekimliği Fakültesi Beyaz Önlük Giyme Töreni",
   "tarih": "2026-11-20",

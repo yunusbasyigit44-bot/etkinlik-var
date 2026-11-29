@@ -1,5 +1,21 @@
 [
  {
+  "id": "f2432065466d",
+  "baslik": "NOKTA Ulusal Çevre Çalıştayı",
+  "tarih": "2026-11-28",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Süleyman Demirel Üniversitesi, Mühendislik Fakültesi, E-8 Konferans Salonu önündeki çalışma alanı",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": "Çalıştay",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=556DCBF6-A2EF-319C-A599-3A25051554C9"
+ },
+ {
   "id": "22dfe190a845",
   "baslik": "Linux ve Özgür Yazılıma Giriş Eğitimi",
   "tarih": "2026-11-27",

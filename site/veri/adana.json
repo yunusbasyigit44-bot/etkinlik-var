@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-11-28T14:18+03:00",
+ "guncelleme": "2026-11-29T14:26+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -19,54 +19,6 @@
   "Yüreğir"
  ],
  "etkinlikler": [
-  {
-   "id": "1ffad2016331",
-   "baslik": "Batı Akdeniz Bölgesel Kariyer Fuarı",
-   "tarih": "2026-11-27",
-   "bitis": "2026-11-28",
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "MEÜ",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Etkinlik",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/11/231120261638_K_1_c705b625-a31b-4f7a-9fa5-9f4e26e56c87.png"
-  },
-  {
-   "id": "c5a829134a6e",
-   "baslik": "Devlet Ana",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Seyhan",
-   "mekan": "Ramazanoğlu Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları Adana",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
-   "gorsel": "veri/gorsel/dt-devlet-ana.jpg"
-  },
-  {
-   "id": "2779eaf23f2a",
-   "baslik": "Devlet Ana",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Ramazanoğlu Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları Adana",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
-   "gorsel": "veri/gorsel/dt-devlet-ana.jpg"
-  },
   {
    "id": "2a9a0dec042e",
    "baslik": "Parola Yönetimi, Veri Yedekleme ve Cihaz Güvenliği",
@@ -672,14 +624,14 @@
    "ad": "Adana Alparslan Türkeş BTÜ",
    "tur": "universite",
    "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 11,
    "durum": "çalışıyor"
   },
   {
    "ad": "Devlet Tiyatroları Adana",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {

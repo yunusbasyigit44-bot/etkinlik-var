@@ -1,6 +1,6 @@
 {
  "il": "osmaniye",
- "guncelleme": "2026-11-28T14:44+03:00",
+ "guncelleme": "2026-11-29T14:51+03:00",
  "ilceler": [
   "Merkez",
   "Bahçe",
@@ -76,7 +76,7 @@
    "tur": "kultur",
    "url": "https://osmaniye.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error [Errno -3] Temporary failure in name resolution>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

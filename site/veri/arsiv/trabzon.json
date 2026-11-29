@@ -1,5 +1,37 @@
 [
  {
+  "id": "4d0526e68e10",
+  "baslik": "Töre",
+  "tarih": "2026-11-28",
+  "bitis": null,
+  "saat": "15:00",
+  "ilce": "Ortahisar",
+  "mekan": "Haluk Ongan Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
+  "gorsel": null
+ },
+ {
+  "id": "f007ebf0b237",
+  "baslik": "Töre",
+  "tarih": "2026-11-28",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Ortahisar",
+  "mekan": "Haluk Ongan Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
+  "gorsel": null
+ },
+ {
   "id": "9d346b4cfb2a",
   "baslik": "Muallim İbrâhim Cûdî Efendi",
   "tarih": "2026-11-27",
@@ -30,6 +62,22 @@
   "kaynak_tur": "kultur",
   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
   "gorsel": null
+ },
+ {
+  "id": "1c68f5a1145d",
+  "baslik": "Trabzonlu İbrahim Cûdî Efendi Bilgi Şöleni",
+  "tarih": "2026-11-27",
+  "bitis": "2026-11-28",
+  "saat": "08:45",
+  "ilce": "Ortahisar",
+  "mekan": "Trabzon Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Trabzon Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3466",
+  "gorsel": "https://www.trabzon.edu.tr/storage/2026/11/23/00b9cbf4-3362-4d65-b8c1-3bb56cf4a4c6.jpeg"
  },
  {
   "id": "05170f31b263",

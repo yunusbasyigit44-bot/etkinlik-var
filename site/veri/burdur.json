@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-11-28T14:23+03:00",
+ "guncelleme": "2026-11-29T14:31+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,22 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "649d50d46504",
-   "baslik": "Rock Gecesi \"Anadolu\"",
-   "tarih": "2026-11-28",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Merkez",
-   "mekan": "Burdur Mehmet Akif Ersoy Üniversitesi Konferans ve Sergi Salonu",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13681/1/rock-gecesi-anadolu",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13681/4_13681_2026-11-23-06-18-09-996575_thumb.webp"
-  },
   {
    "id": "1aac30a00e79",
    "baslik": "Taşlara Dokunan Renkler: Taş Boyama ve Sosyal Katılım Etkinliği",
@@ -110,6 +94,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13685/1/ilgili-sinema-incendies",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13685/4_13685_2026-11-23-06-25-55-133311_thumb.webp"
+  },
+  {
+   "id": "7a4be335f646",
+   "baslik": "Denemeye Değer: Deneme Tahlilleri",
+   "tarih": "2026-12-02",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Merkez",
+   "mekan": "Hocabali Hamam Kafe (Şeyh Sinan Camii Karşısı)",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13683/1/denemeye-deger-deneme-tahlilleri",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13683/4_13683_2026-11-23-06-22-40-692625_thumb.webp"
   }
  ],
  "kaynaklar": [

@@ -1,5 +1,21 @@
 [
  {
+  "id": "b5a02e05b3fc",
+  "baslik": "Cicim Ayıları",
+  "tarih": "2026-11-28",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Gebze",
+  "mekan": "Gebze Kültür Merkezi",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": "Yetişkin Tiyatrosu",
+  "kaynak_ad": "Gebze Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.gebze.bel.tr/etkinlik/cicim-ayilari_1054.html",
+  "gorsel": "https://www.gebze.bel.tr/etkinlik/20261030110500.jpg"
+ },
+ {
   "id": "e40da24750d3",
   "baslik": "Kadına Merhamet, Aileye Huzur - Psikolog Yazar Tuba Kılıç",
   "tarih": "2026-11-25",
