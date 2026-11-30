@@ -1,5 +1,21 @@
 [
  {
+  "id": "9606cfb72d3b",
+  "baslik": "Şarkıcı Balina",
+  "tarih": "2026-11-29",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Gebze",
+  "mekan": "Gebze Kültür Merkezi",
+  "kategori": "Çocuk",
+  "ucretsiz": true,
+  "ozet": "Çocuk Sineması",
+  "kaynak_ad": "Gebze Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.gebze.bel.tr/etkinlik/sarkici-balina_1055.html",
+  "gorsel": "https://www.gebze.bel.tr/etkinlik/20261030110552.jpg"
+ },
+ {
   "id": "b5a02e05b3fc",
   "baslik": "Cicim Ayıları",
   "tarih": "2026-11-28",

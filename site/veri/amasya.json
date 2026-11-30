@@ -1,6 +1,6 @@
 {
  "il": "amasya",
- "guncelleme": "2026-11-29T14:27+03:00",
+ "guncelleme": "2026-11-30T15:54+03:00",
  "ilceler": [
   "Merkez",
   "Göynücek",
@@ -59,7 +59,7 @@
    "tur": "kultur",
    "url": "https://amasya.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: Remote end closed connection without response"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",

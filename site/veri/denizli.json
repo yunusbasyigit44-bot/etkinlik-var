@@ -1,6 +1,6 @@
 {
  "il": "denizli",
- "guncelleme": "2026-11-29T14:32+03:00",
+ "guncelleme": "2026-11-30T16:00+03:00",
  "ilceler": [
   "Pamukkale",
   "Merkezefendi",
@@ -23,6 +23,22 @@
   "Tavas"
  ],
  "etkinlikler": [
+  {
+   "id": "b3bf9d620885",
+   "baslik": "Miryokefalon Zaferi Sempozyumu",
+   "tarih": "2026-11-30",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Pamukkale",
+   "mekan": "İnsan ve Toplum Bilimleri Fakültesi Prof. Dr. İsmail Çetişli Konferans Salonu",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Pamukkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.pau.edu.tr/pau/tr/etkinlik/miryokefalon-zaferi-sempozyumu",
+   "gorsel": "https://bukalemun.pusula.pau.edu.tr/upload/BIYS/siteler/pau/editor/202612/miryokefelon-Aralik-2026.jpg"
+  },
   {
    "id": "0ec4b2fa2dd1",
    "baslik": "Uygulamalı Bilimler Fakültesinde Kariyer Günü Etkinliği",
@@ -58,16 +74,16 @@
  ],
  "kaynaklar": [
   {
-   "ad": "Merkezefendi Belediyesi Kültür-Sanat",
-   "tur": "belediye",
-   "url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlikler.aspx",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Pamukkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.pau.edu.tr/pau/tr/etkinlikler",
+   "etkinlik_sayisi": 2,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Merkezefendi Belediyesi Kültür-Sanat",
+   "tur": "belediye",
+   "url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlikler.aspx",
    "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },

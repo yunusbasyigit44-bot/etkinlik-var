@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-11-29T14:45+03:00",
+ "guncelleme": "2026-11-30T16:13+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -41,6 +41,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/lady-macbeth-adli-tiyatro-oyunu-9753",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1795677515.jpg"
+  },
+  {
+   "id": "722f01aa66a4",
+   "baslik": "Contents",
+   "tarih": "2026-12-01",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/contents-9769",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796041278.jpg"
   },
   {
    "id": "b7355b653167",
@@ -112,7 +128,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

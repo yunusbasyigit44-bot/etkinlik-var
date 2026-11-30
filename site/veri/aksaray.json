@@ -1,6 +1,6 @@
 {
  "il": "aksaray",
- "guncelleme": "2026-11-29T14:49+03:00",
+ "guncelleme": "2026-11-30T16:18+03:00",
  "ilceler": [
   "Merkez",
   "Ağaçören",
@@ -43,6 +43,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.aksaray.edu.tr/ozel-yetenekli-ogrencilerimizin-dikkatine",
    "gorsel": null
+  },
+  {
+   "id": "c51698cf29fe",
+   "baslik": "Türkiye'nin Rüzgar Enerjisi Hikayesi",
+   "tarih": "2026-12-01",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "ASÜ Mühendislik Fakültesi Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Aksaray Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.aksaray.edu.tr/turkiye-nin-ruzgar-enerjisi-hikayesi",
+   "gorsel": null
+  },
+  {
+   "id": "d2dcf05d9a82",
+   "baslik": "ASÜ Sahnede Müzik Yetenek Yarışması Eleme Sonuçları",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "17:00",
+   "ilce": "Merkez",
+   "mekan": "Aksaray Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Aksaray Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.aksaray.edu.tr/asu-sahnede-muzik-yetenek-yarismasi-eleme-sonuclari",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -50,7 +82,7 @@
    "ad": "Aksaray Üniversitesi",
    "tur": "universite",
    "url": "https://www.aksaray.edu.tr/Etkinlik-takvimi",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

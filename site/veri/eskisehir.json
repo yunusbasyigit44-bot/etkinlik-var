@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-11-29T14:37+03:00",
+ "guncelleme": "2026-11-30T16:04+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -51,38 +51,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6af41909d021f.jpg"
   },
   {
-   "id": "2cc193965f8f",
-   "baslik": "Kişisel Gelişim Zirvesi",
-   "tarih": "2026-11-28",
-   "bitis": "2026-11-29",
-   "saat": "08:30",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminerler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/kisisel-gelisim-zirvesi-1781681697",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe8e136b3d3.jpg"
-  },
-  {
-   "id": "c6bdbd23d1d1",
-   "baslik": "Verimsizler",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Tepebaşı",
-   "mekan": "B.B.Sanat ve Kültür Merkezi Tiyatro Sahnesi ( Opera )",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Eskişehir Büyükşehir Belediyesi Şehir Tiyatroları",
-   "kaynak_ad": "Eskişehir Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.biletinial.com/eskisehir-sehir-tiyatrolari",
-   "gorsel": null
-  },
-  {
    "id": "d6433eb7824e",
    "baslik": "Marketing Anadolu Kulüp Tanıtım Standı",
    "tarih": "2026-11-30",
@@ -99,22 +67,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe9ee559f29.jpg"
   },
   {
-   "id": "6df8f541cfc1",
-   "baslik": "Sushi Workshop",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/sushi-workshop-1794564964",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe9f0283322.jpg"
-  },
-  {
    "id": "75d9e650ac98",
    "baslik": "8. Turizm Fakültesi Kariyer Günü Etkinliği",
    "tarih": "2026-11-30",
@@ -129,38 +81,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/8-turizm-fakultesi-kariyer-gunu-etkinligi-1794566022",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe9e99e7e6e.jpg"
-  },
-  {
-   "id": "7d9224bc250b",
-   "baslik": "Sessiz Ejderhalar Dragon Bot Takımı",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminerler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/sessiz-ejderhalar-dragon-bot-takimi-1795159223",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0022cd568a6.jpg"
-  },
-  {
-   "id": "cf6dee984959",
-   "baslik": "Açıköğretim Fakültesi Güz Dönemi Ara Sınav Toplantısı",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Toplantılar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/acikogretim-fakultesi-guz-donemi-ara-sinav-toplantisi-1790344068",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe9ec356607.jpg"
   },
   {
    "id": "6805af8636de",
@@ -273,6 +193,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/kalite-ve-kurumsal-gelisim-koordinatorlugu-toplantisi-1794565513",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee4e450e26.jpg"
+  },
+  {
+   "id": "b3a599ce3b58",
+   "baslik": "AFAD Eğitimi",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/afad-egitimi-1796026372",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0d2fc7edb89.jpg"
   },
   {
    "id": "c13c0e07ee0e",
@@ -547,6 +483,22 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004a60ddfa3.jpg"
   },
   {
+   "id": "5f1313d6e215",
+   "baslik": "Fundamentals of Audit'26",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferanslar",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/fundamentals-of-audit26-1796026447",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0d3022e3d81.jpg"
+  },
+  {
    "id": "f95404982ef9",
    "baslik": "Lilian Tonella Tüzün ''Piyano Sınıf Konseri''",
    "tarih": "2026-12-08",
@@ -611,6 +563,22 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee6383c154.jpg"
   },
   {
+   "id": "d604fc5c54c5",
+   "baslik": "Dijital Kültürde Romantik Birliktelik Pratiklerin Değişimi",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": "Seminerler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/dijital-kulturde-romantik-birliktelik-pratiklerin-degisimi-1796023252",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0d23bd7d066.jpg"
+  },
+  {
    "id": "6cb8979d125d",
    "baslik": "Şeniz Serter ''Öğrenci Konseri",
    "tarih": "2026-12-09",
@@ -641,6 +609,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/resmi-burslu-ogrencilere-yonelik-uyum-programi-1794565592",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee65755855.jpg"
+  },
+  {
+   "id": "bcbd19315cbf",
+   "baslik": "Vergi, Vergi Bilinci, Servetlerin Vergilendirmesi ve Mali Müşavirlik Mesleği",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Paneller",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/vergi-vergi-bilinci-servetlerin-vergilendirmesi-ve-mali-musavirlik-meslegi-1796026268",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0d2f6e61377.jpg"
   },
   {
    "id": "4a6d724534db",
@@ -748,13 +732,6 @@
    "durum": "çalışıyor"
   },
   {
-   "ad": "Eskişehir Şehir Tiyatroları",
-   "tur": "belediye",
-   "url": "https://tiyatro.eskisehir.bel.tr/oyuntakvimi.php",
-   "etkinlik_sayisi": 1,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
-  {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
@@ -793,6 +770,13 @@
    "ad": "Eskişehir İl Kültür ve Turizm Müdürlüğü",
    "tur": "kultur",
    "url": "https://eskisehir.ktb.gov.tr",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+  },
+  {
+   "ad": "Eskişehir Şehir Tiyatroları",
+   "tur": "belediye",
+   "url": "https://tiyatro.eskisehir.bel.tr/oyuntakvimi.php",
    "etkinlik_sayisi": 0,
    "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },

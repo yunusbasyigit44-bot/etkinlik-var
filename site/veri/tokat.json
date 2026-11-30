@@ -1,6 +1,6 @@
 {
  "il": "tokat",
- "guncelleme": "2026-11-29T14:48+03:00",
+ "guncelleme": "2026-11-30T16:16+03:00",
  "ilceler": [
   "Merkez",
   "Almus",
@@ -15,32 +15,8 @@
   "Yeşilyurt",
   "Zile"
  ],
- "etkinlikler": [
-  {
-   "id": "516e98478d1f",
-   "baslik": "Çocuk Tiyatrosu",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Tokat Belediyesi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tokat Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.tokat.bel.tr/etkinlikler/cocuk-tiyatrosu",
-   "gorsel": "https://assets.tokat.bel.tr/tokatbld/events/1795455452260-0c085a867b950622.webp"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Tokat Belediyesi",
-   "tur": "belediye",
-   "url": "https://www.tokat.bel.tr/",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -68,6 +44,13 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "çoğu sadece Instagram'da duyuruyor — 'Etkinliğini ekle' formu ile toplanacak"
+  },
+  {
+   "ad": "Tokat Belediyesi",
+   "tur": "belediye",
+   "url": "https://www.tokat.bel.tr/",
+   "etkinlik_sayisi": 0,
+   "durum": "hata: IncompleteRead(162178 bytes read, 506011 more expected)"
   },
   {
    "ad": "Tokat Gaziosmanpaşa Üniversitesi",

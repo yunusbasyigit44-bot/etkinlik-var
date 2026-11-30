@@ -1,5 +1,21 @@
 [
  {
+  "id": "1709b53174b2",
+  "baslik": "Afrodisias'ı Geziyorum",
+  "tarih": "2026-11-29",
+  "bitis": null,
+  "saat": "09:00",
+  "ilce": "Efeler",
+  "mekan": "Afrodisias",
+  "kategori": "Doğa & Gezi",
+  "ucretsiz": true,
+  "ozet": "Gezi",
+  "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://haber.adu.edu.tr/etkinlik/afrodisias-i-geziyorum-2000148830",
+  "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261126135236-EO7MSMZQIMVEEHU20222-000025903634678657175209.jpeg"
+ },
+ {
   "id": "cc0f822a28d6",
   "baslik": "Para Yönetimi ve Temel Borsa Eğitimi",
   "tarih": "2026-11-28",

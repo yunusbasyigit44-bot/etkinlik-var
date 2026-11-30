@@ -48,6 +48,22 @@
   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/11/doktorasonrasiarastirmaci.webp"
  },
  {
+  "id": "1535d2924366",
+  "baslik": "ASES III. Uluslararası Balkan Bilimsel Araştırmalar Kongresi",
+  "tarih": "2026-11-26",
+  "bitis": "2026-11-29",
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": "Sempozyum",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/ases-iii-uluslararasi-balkan-bilimsel-arastirmalar-kongresi/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/09/AsesIIIafis.webp"
+ },
+ {
   "id": "8678d3cbc1c8",
   "baslik": "SSCI/SCI Yayın Stratejileri Serisi-16 \"Dergiler İçin Araştırma Konusu Nasıl Bulunur\"",
   "tarih": "2026-11-18",

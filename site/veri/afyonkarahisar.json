@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-11-29T14:26+03:00",
+ "guncelleme": "2026-11-30T15:54+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -103,6 +103,22 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261104153646_kariyer_gunleri_soylesileri.jpeg"
   },
   {
+   "id": "80a84ea29af2",
+   "baslik": "Hizmet İçi Eğitim (İç Kontrol işlemleri)",
+   "tarih": "2026-11-30",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Merkez",
+   "mekan": "ZOOM",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim Programı · Personel Dai̇re Başkanliği",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": null
+  },
+  {
    "id": "705f0e8daf72",
    "baslik": "Mesleğin İçinden",
    "tarih": "2026-11-30",
@@ -117,6 +133,70 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261123145240_whatsapp_image_2026-11-23_at_14..jpg"
+  },
+  {
+   "id": "ce0d8d1829b9",
+   "baslik": "Film Gösterimi/Görsel Etkinlik",
+   "tarih": "2026-11-30",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Bolvadin",
+   "mekan": "Bolvadin Meslek Yüksekokulu Sinema Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": "Bolvadi̇n Meslek Yüksekokulu",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261127144159_a1.jpg"
+  },
+  {
+   "id": "bf4d239615e6",
+   "baslik": "Şehitlik ve Şehit Aileleri Ziyaret",
+   "tarih": "2026-11-30",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Dinar",
+   "mekan": "Türkiye Harp Malulü Gaziler -Şehit Dul ve Yetimleri Dinar Temsilciliği",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Di̇nar Uygulamali Bi̇li̇mler Yüksekokulu",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261130105202_adsiz_tasarim_1.jpg"
+  },
+  {
+   "id": "6f82d30c38c5",
+   "baslik": "Katılım Finansında Risk Yönetimi",
+   "tarih": "2026-11-30",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Merkez",
+   "mekan": "Z16",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim Programı · İslam İkti̇sadi Ve Fi̇nansi Uygulama Ve Araştirma Me",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261130080921_kariyer_okulu_1.jpg"
+  },
+  {
+   "id": "f402d80802dd",
+   "baslik": "Katılım Finans: Dönüşüm İnovasyon ve Kariyer Eğitim Programı- Katılım Finansında Risk Yönetimi",
+   "tarih": "2026-11-30",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Merkez",
+   "mekan": "İİBF Z-16 Nolu Derslik",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Seminer · İkti̇sadi̇ Ve İdari̇ Bi̇li̇mler Fakültesi̇",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261130100835_whatsapp_image_2026-11-30_at_09._1.jpg"
   },
   {
    "id": "eb29a7c576d2",
@@ -151,6 +231,22 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261125173224_whatsapp_image_2026-11-25_at_17.00.25_1.jpeg"
   },
   {
+   "id": "3ce2d6b82959",
+   "baslik": "Film Gösterimi/Görsel Etkinlik",
+   "tarih": "2026-12-01",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Bolvadin",
+   "mekan": "Bolvadin Meslek Yüksekokulu Sinema Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": "Bolvadi̇n Meslek Yüksekokulu",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261127143809_a1.jpg"
+  },
+  {
    "id": "0861511d7ad9",
    "baslik": "Mendeley ile Kaynak Yönetimi ve Atıf Eğitimi",
    "tarih": "2026-12-02",
@@ -167,6 +263,22 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261111110804_mendeley_ile_kaynak_yonetimi_ve_atif_egitimi.jpeg"
   },
   {
+   "id": "908644ffbf33",
+   "baslik": "Geleceğin Meslekleri, Bugünden Başlar",
+   "tarih": "2026-12-02",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "Taşoluk Çok Programlı Anadolu Lisesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Tanıtım Programı · Sandikli Meslek Yüksekokulu",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261126191341_whatsapp_image_2026-11-26_at_19.12.47.jpeg"
+  },
+  {
    "id": "e70acf65ec85",
    "baslik": "Ödül ve Akademik Yükseltme Töreni",
    "tarih": "2026-12-02",
@@ -181,6 +293,54 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261125101422_whatsapp_image_2026-11-25_at_09.12.47.jpeg"
+  },
+  {
+   "id": "9b8b221a917d",
+   "baslik": "GSF öğrencilerine yönelik kariyer planlama dersi kapsamında kamu sektörü tanıtımı",
+   "tarih": "2026-12-02",
+   "bitis": null,
+   "saat": "14:15",
+   "ilce": "Merkez",
+   "mekan": "Güzel Sanatlar Fakültesi Film Eleştiri Atölyesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Kariyer Günleri · Personel Dai̇re Başkanliği",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": null
+  },
+  {
+   "id": "aceca306fd2c",
+   "baslik": "Sosyal Medya Okuryazarlığı",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Bayat",
+   "mekan": "Bayat MYO Konferans Salonu",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim Programı · Bayat Meslek Yüksekokulu",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": null
+  },
+  {
+   "id": "a6af4c256e58",
+   "baslik": "Sokratik Seminer Yöntemiyle Kitap Tahlili Etkinliği",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "12:00",
+   "ilce": "Bolvadin",
+   "mekan": "Bolvadin Meslek Yüksekokulu C Blok 107",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": "Seminer · Bolvadi̇n Meslek Yüksekokulu",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261127142856_a1.jpg"
   },
   {
    "id": "dd9d6a1b4efc",
@@ -300,7 +460,7 @@
    "ad": "Afyon Kocatepe Üniversitesi",
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 17,
+   "etkinlik_sayisi": 27,
    "durum": "çalışıyor"
   },
   {
@@ -336,7 +496,7 @@
    "tur": "kultur",
    "url": "https://afyon.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: Remote end closed connection without response"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Belediye Şehir Tiyatrosu",

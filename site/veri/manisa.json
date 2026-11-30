@@ -1,6 +1,6 @@
 {
  "il": "manisa",
- "guncelleme": "2026-11-29T14:43+03:00",
+ "guncelleme": "2026-11-30T16:11+03:00",
  "ilceler": [
   "Ahmetli",
   "Akhisar",
@@ -36,22 +36,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aileakademisi.mcbu.edu.tr/",
    "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261120103026906-C8JGT.jpg"
-  },
-  {
-   "id": "fe2ecc988218",
-   "baslik": "Bireysel Yurtdışı Gönderilerde Lojistik",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Kırkağaç",
-   "mekan": "Kırkağaç Belediyesi Kültür Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/bireysel-yurtdisi-gonderilerde-lojistik#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261110155708668-YKNPX.jpg"
   },
   {
    "id": "53a3414fa94a",
@@ -107,7 +91,7 @@
    "ad": "Manisa Celal Bayar Üniversitesi",
    "tur": "universite",
    "url": "https://www.mcbu.edu.tr",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

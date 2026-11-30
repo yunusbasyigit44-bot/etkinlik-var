@@ -1,6 +1,6 @@
 {
  "il": "kahramanmaras",
- "guncelleme": "2026-11-29T14:43+03:00",
+ "guncelleme": "2026-11-30T16:11+03:00",
  "ilceler": [
   "Afşin",
   "Andırın",
@@ -25,11 +25,11 @@
    "mekan": "KSÜ Atatürk Spor Merkezi",
    "kategori": "Spor",
    "ucretsiz": true,
-   "ozet": "Spor Toto, Türkiye Üniversite Sporları Federasyonu, Unilig, KSÜ",
+   "ozet": "Spor Toto, Türkiye Üniversite Sporları Federasyonu, Ünilig, KSÜ",
    "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=148",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611261535068508.jpg"
+   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=153",
+   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611301123192911.jpg"
   },
   {
    "id": "719d3384661c",
@@ -46,6 +46,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=144",
    "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611201213113841.jpg"
+  },
+  {
+   "id": "650d5f6ebc52",
+   "baslik": "Sınai Mülkiyet Farkındalık Programı",
+   "tarih": "2026-12-04",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Onikişubat",
+   "mekan": "Yunus Emre Kongre ve Kültür Merkezi Nizami-i Gencevi Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "T.C. Sanayi ve Teknoloji Bakanlığı, Milli Teknoloji Hamlesi, Türk Patent, KSÜ Rektörlüğü",
+   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=154",
+   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611301610132297.jpg"
   },
   {
    "id": "8416221181bb",
@@ -94,22 +110,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=147",
    "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611251514085707.jpeg"
-  },
-  {
-   "id": "fa79491c9b80",
-   "baslik": "Üniversite Tanıtım Günleri",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Onikişubat",
-   "mekan": "Yunus Emre Kongre ve Kültür Merkezi Sezai Karakoç Konferans Salonu",
-   "kategori": "Gençlik",
-   "ucretsiz": true,
-   "ozet": "KSÜ",
-   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=152",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611271000576801.jpg"
   }
  ],
  "kaynaklar": [

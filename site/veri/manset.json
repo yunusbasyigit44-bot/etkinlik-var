@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-11-29",
+ "guncelleme": "2026-11-30",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,16 +9,16 @@
    "elle": true
   },
   {
-   "id": "d11d14d7b2f5",
-   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "72618153e277",
-   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
-  },
-  {
    "id": "f47fe87f05c8",
    "not": "Ankara'da opera ve bale sahnesinden bir akşam."
+  },
+  {
+   "id": "db600400f8f2",
+   "not": "Erzurum'da opera ve bale sahnesinden bir akşam."
+  },
+  {
+   "id": "913ca10718ae",
+   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "6805af8636de",
@@ -33,8 +33,12 @@
    "not": "Sivas'ta canlı müzik keyfi."
   },
   {
-   "id": "c55d417b84ee",
-   "not": "Konya'da perde açılıyor."
+   "id": "7bc36da8f272",
+   "not": "Konya'da geleneksel ezgiler."
+  },
+  {
+   "id": "ce0d8d1829b9",
+   "not": "Afyonkarahisar'da perde açılıyor."
   },
   {
    "id": "173535118315",
@@ -49,8 +53,12 @@
    "not": "Kocaeli'de geleneksel ezgiler."
   },
   {
-   "id": "c8044c308226",
-   "not": "İzmir'de perde açılıyor."
+   "id": "216cb9890f8f",
+   "not": "İstanbul'da perde açılıyor."
+  },
+  {
+   "id": "ca9da6bfde5b",
+   "not": "İzmir'de geleneksel ezgiler."
   },
   {
    "id": "c502d4b5116e",
@@ -59,14 +67,6 @@
   {
    "id": "a00303c71871",
    "not": "Gaziantep'te gezip görülecek bir sergi."
-  },
-  {
-   "id": "6f85dac51929",
-   "not": "Eskişehir'de gezip görülecek bir sergi."
-  },
-  {
-   "id": "430ea86ad1f5",
-   "not": "Afyonkarahisar'da gezip görülecek bir sergi."
   }
  ]
 }

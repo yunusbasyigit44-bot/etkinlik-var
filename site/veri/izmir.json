@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-11-29T14:41+03:00",
+ "guncelleme": "2026-11-30T16:08+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -163,22 +163,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-05/6fdd8156-439d-4268-91a9-dab9b9640c37-0e5jkozs.jpeg"
   },
   {
-   "id": "0ed6bbac9068",
-   "baslik": "SHIFT+VCD’26 İzmir Ekonomi Üniversitesi Öğrenci Projeleri Sergisi",
-   "tarih": "2026-11-17",
-   "bitis": "2026-11-29",
-   "saat": null,
-   "ilce": "Konak",
-   "mekan": "Ahmed Adnan Saygun Sanat Merkezi Alt Kat Galeri",
-   "kategori": "Sergi",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-05/22e73358-9733-4d82-872c-f7041a1c314f-tne1yvyq.jpeg"
-  },
-  {
    "id": "93b3863129de",
    "baslik": "Artmeet 2026 Görünmez Bağlar Sergisi",
    "tarih": "2026-11-20",
@@ -259,86 +243,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-05/4f798846-aac7-4db9-86ee-6bdf0c4ad256-3lnys3y5.jpeg"
   },
   {
-   "id": "37db1f137bd2",
-   "baslik": "Böcek Oteli",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Fuaye",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bocek-oteli",
-   "gorsel": "veri/gorsel/dt-bocek-oteli.jpg"
-  },
-  {
-   "id": "93ee0d87569c",
-   "baslik": "Böcek Oteli",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Fuaye",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bocek-oteli",
-   "gorsel": "veri/gorsel/dt-bocek-oteli.jpg"
-  },
-  {
-   "id": "9f9a82428067",
-   "baslik": "Gümüş Patenler",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gumus-patenler",
-   "gorsel": "veri/gorsel/dt-gumus-patenler.jpg"
-  },
-  {
-   "id": "c8044c308226",
-   "baslik": "Don Kişot",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Konak",
-   "mekan": "İzBBŞT İsmet İnönü Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/25-12-05/804b89fc-c4c4-4bb9-9bdd-dc9887379b17-42dhrg32.jpg"
-  },
-  {
-   "id": "0c5f6a3f8a96",
-   "baslik": "Alternatif Park Konserleri",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Bostanlı Yasemin Kafe Önü",
-   "kategori": "Konser",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-10-20/a125908b-f8db-4544-b210-a0ed36cde5e9-nul2ecii.jpg"
-  },
-  {
    "id": "1d50151b66de",
    "baslik": "Aziz Vukolos'ta Akustik Günler",
    "tarih": "2026-11-30",
@@ -371,22 +275,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/8b6da7d9-4256-45f2-9b5b-3e1724b7f1e3-gquzxz34.jpg"
   },
   {
-   "id": "b4cf25b86a27",
-   "baslik": "Yalancının Resmi",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
-   "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
-  },
-  {
    "id": "d306b6d3d791",
    "baslik": "Kurtlar Sofrası",
    "tarih": "2026-12-01",
@@ -401,6 +289,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
    "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
+  },
+  {
+   "id": "b4cf25b86a27",
+   "baslik": "Yalancının Resmi",
+   "tarih": "2026-12-01",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
+   "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
   },
   {
    "id": "f4a3ccdac37a",
@@ -435,22 +339,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-23/9c97bac5-b3b3-41af-abc6-dfe72f8dd229-qc5ne5kn.jpg"
   },
   {
-   "id": "7c40bba20d52",
-   "baslik": "Yalancının Resmi",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
-   "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
-  },
-  {
    "id": "b5bd0257c221",
    "baslik": "Kurtlar Sofrası",
    "tarih": "2026-12-02",
@@ -465,6 +353,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
    "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
+  },
+  {
+   "id": "7c40bba20d52",
+   "baslik": "Yalancının Resmi",
+   "tarih": "2026-12-02",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
+   "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
   },
   {
    "id": "5f6c64e5c93a",
@@ -483,6 +387,38 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-24/5f787e4f-c93d-4172-96b3-f31732979b04-wyeaqqrc.jpeg"
   },
   {
+   "id": "46b2d8ec60d9",
+   "baslik": "''Tiyatrodan sinemaya, mektuptan romana...'' Hayatın ve sanatın büyük ustası: NAZIM HİKMET",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Konak",
+   "mekan": "Kültürpark Atlas Pavyonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/0c74af10-51bb-4d39-9bac-319b86b085af-3rlqaxdk.jpeg"
+  },
+  {
+   "id": "c737ae2d4e3b",
+   "baslik": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / Caz Muganisi - The Jazz Singer",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Konak",
+   "mekan": "Elhamra Sahnesi",
+   "kategori": "Konser",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/eb45336b-35ae-4fb5-bc6d-9ffc7da6d5c8-eu30ifj4.jpeg"
+  },
+  {
    "id": "2b516743041e",
    "baslik": "Yenilmez",
    "tarih": "2026-12-03",
@@ -499,22 +435,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-12/6bf0a2f1-8da1-4e1a-b1d5-88be2b247149-g0hfgjd3.jpeg"
   },
   {
-   "id": "2eccd2ae965b",
-   "baslik": "Yalancının Resmi",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
-   "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
-  },
-  {
    "id": "e19f11c76c57",
    "baslik": "Kurtlar Sofrası",
    "tarih": "2026-12-03",
@@ -529,6 +449,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
    "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
+  },
+  {
+   "id": "2eccd2ae965b",
+   "baslik": "Yalancının Resmi",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
+   "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
   },
   {
    "id": "2727348852a4",
@@ -563,6 +499,22 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-12/6bf0a2f1-8da1-4e1a-b1d5-88be2b247149-g0hfgjd3.jpeg"
   },
   {
+   "id": "80b3735cddde",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-04",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
+  },
+  {
    "id": "74cd702153ef",
    "baslik": "Yalancının Resmi",
    "tarih": "2026-12-04",
@@ -579,11 +531,27 @@
    "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
   },
   {
-   "id": "80b3735cddde",
-   "baslik": "Kurtlar Sofrası",
+   "id": "7cecc6b65b29",
+   "baslik": "3. Uluslararası Seramiğin Genç İzleri Seramik Yarışması Sergisi",
    "tarih": "2026-12-04",
+   "bitis": "2026-12-28",
+   "saat": null,
+   "ilce": "Konak",
+   "mekan": "Ahmed Adnan Saygun Sanat Merkezi Üst Kat Doğu Galeri",
+   "kategori": "Sergi",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/0a6ede05-be1f-4f07-a6d5-1d79ba31a3fd-tqfkgpxz.jpeg"
+  },
+  {
+   "id": "6ae1a7e4db8a",
+   "baslik": "Kurtlar Sofrası",
+   "tarih": "2026-12-05",
    "bitis": null,
-   "saat": "20:00",
+   "saat": "15:00",
    "ilce": "Karşıyaka",
    "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
    "kategori": "Tiyatro",
@@ -609,22 +577,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
    "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
-  },
-  {
-   "id": "6ae1a7e4db8a",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
    "id": "1ae5be46ef7f",
@@ -675,22 +627,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-12/6bf0a2f1-8da1-4e1a-b1d5-88be2b247149-g0hfgjd3.jpeg"
   },
   {
-   "id": "fb157b6da30f",
-   "baslik": "Yalancının Resmi",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
-   "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
-  },
-  {
    "id": "33e8bca14562",
    "baslik": "Kurtlar Sofrası",
    "tarih": "2026-12-05",
@@ -705,6 +641,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
    "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
+  },
+  {
+   "id": "fb157b6da30f",
+   "baslik": "Yalancının Resmi",
+   "tarih": "2026-12-05",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
+   "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
   },
   {
    "id": "329b7906d999",
@@ -787,6 +739,22 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-23/4696c996-0d2b-4226-9a8b-970f5d0839ef-b3vnovxz.jpg"
   },
   {
+   "id": "9d32d5609263",
+   "baslik": "İzmir Oda Orkestrası Konseri",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Konak",
+   "mekan": "Ahmed Adnan Saygun Sanat Merkezi Küçük Salon",
+   "kategori": "Konser",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/7b54967c-de6b-4d30-9a1f-f62be332a26d-ow0plqls.jpg"
+  },
+  {
    "id": "18d5c4d2881e",
    "baslik": "İtalyan Gecesi & Genç Yetenekler",
    "tarih": "2026-12-07",
@@ -801,22 +769,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/italyan-gecesi-genc-yetenekler-izmir-dob",
    "gorsel": "veri/gorsel/dob-3-3424.webp"
-  },
-  {
-   "id": "4e1f0df154bb",
-   "baslik": "Radyo-yu Hümayun",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
-   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
   },
   {
    "id": "4dc3ee363f7e",
@@ -835,6 +787,22 @@
    "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
+   "id": "4e1f0df154bb",
+   "baslik": "Radyo-yu Hümayun",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
+   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
+  },
+  {
    "id": "f8edea1c6ae7",
    "baslik": "Gıselle",
    "tarih": "2026-12-08",
@@ -849,22 +817,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/giselle-izmir-dob",
    "gorsel": "veri/gorsel/dob-3-1140.webp"
-  },
-  {
-   "id": "c67bc36a1fa7",
-   "baslik": "Radyo-yu Hümayun",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
-   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
   },
   {
    "id": "ce8df8fdf12d",
@@ -883,6 +835,22 @@
    "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
+   "id": "c67bc36a1fa7",
+   "baslik": "Radyo-yu Hümayun",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
+   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
+  },
+  {
    "id": "255c0c0df14c",
    "baslik": "İtalyan Gecesi & Genç Yetenekler",
    "tarih": "2026-12-09",
@@ -897,6 +865,54 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/italyan-gecesi-genc-yetenekler-izmir-dob",
    "gorsel": "veri/gorsel/dob-3-3424.webp"
+  },
+  {
+   "id": "f340c8fad41c",
+   "baslik": "Yeniden Sinematek / Panel - Elhamra: Bir Asırlık Seyir Kültürü",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Konak",
+   "mekan": "Elhamra Sahnesi",
+   "kategori": "Sinema",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/cafdbe68-8658-4f23-a672-0843b3ade2f9-nwdlhbv1.jpeg"
+  },
+  {
+   "id": "ca5614ca35b6",
+   "baslik": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / Konser",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Konak",
+   "mekan": "Elhamra Sahnesi",
+   "kategori": "Konser",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/f2ce4d26-c61f-4311-9d92-bd96a577cc10-i4b5yvkg.jpeg"
+  },
+  {
+   "id": "248dab2aab45",
+   "baslik": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / Aşk Resmi Geçidi - The Love Parade",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Konak",
+   "mekan": "Elhamra Sahnesi",
+   "kategori": "Sinema",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/3e1d86f5-c0d6-47d0-b655-f3028fd5b78e-w0jmicqx.jpeg"
   },
   {
    "id": "3ae2a1f5ec82",
@@ -931,22 +947,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/b513ced6-9795-415e-84e9-126f99e018d1-o2kgbufz.jpg"
   },
   {
-   "id": "e59107d4fd18",
-   "baslik": "Radyo-yu Hümayun",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
-   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
-  },
-  {
    "id": "67bf43619f80",
    "baslik": "Kurtlar Sofrası",
    "tarih": "2026-12-10",
@@ -963,6 +963,22 @@
    "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
   },
   {
+   "id": "e59107d4fd18",
+   "baslik": "Radyo-yu Hümayun",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
+   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
+  },
+  {
    "id": "184851767b8d",
    "baslik": "Tosca",
    "tarih": "2026-12-10",
@@ -977,6 +993,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/tosca-izmir-dob",
    "gorsel": "veri/gorsel/dob-3-88.webp"
+  },
+  {
+   "id": "6c02d6a8e260",
+   "baslik": "Yeniden Sinematek / Sergi: Elhamra 100 Yaşında 1926 – 2026",
+   "tarih": "2026-12-10",
+   "bitis": "2027-12-31",
+   "saat": null,
+   "ilce": "Konak",
+   "mekan": "Elhamra Sahnesi",
+   "kategori": "Sinema",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/b410c82f-7c58-43f7-ab64-e970313bdf8a-2s24on2x.jpeg"
   },
   {
    "id": "163a94bfafb0",
@@ -1011,22 +1043,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/b513ced6-9795-415e-84e9-126f99e018d1-o2kgbufz.jpg"
   },
   {
-   "id": "098e71dcd0e0",
-   "baslik": "Radyo-yu Hümayun",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
-   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
-  },
-  {
    "id": "4d15e392135f",
    "baslik": "Kurtlar Sofrası",
    "tarih": "2026-12-11",
@@ -1041,6 +1057,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
    "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
+  },
+  {
+   "id": "098e71dcd0e0",
+   "baslik": "Radyo-yu Hümayun",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
+   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
   },
   {
    "id": "caa70c3c2142",
@@ -1059,22 +1091,6 @@
    "gorsel": "veri/gorsel/dt-bir-dus-gibi-cahide-sonku.jpg"
   },
   {
-   "id": "0997e8c13787",
-   "baslik": "Radyo-yu Hümayun",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
-   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
-  },
-  {
    "id": "6bd3fd545ba7",
    "baslik": "Kurtlar Sofrası",
    "tarih": "2026-12-12",
@@ -1089,6 +1105,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
    "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
+  },
+  {
+   "id": "0997e8c13787",
+   "baslik": "Radyo-yu Hümayun",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
+   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
   },
   {
    "id": "c71dbbfec265",
@@ -1107,22 +1139,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/b513ced6-9795-415e-84e9-126f99e018d1-o2kgbufz.jpg"
   },
   {
-   "id": "5984ee285e3d",
-   "baslik": "Radyo-yu Hümayun",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
-   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
-  },
-  {
    "id": "937223fa1dd0",
    "baslik": "Kurtlar Sofrası",
    "tarih": "2026-12-12",
@@ -1137,6 +1153,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
    "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
+  },
+  {
+   "id": "5984ee285e3d",
+   "baslik": "Radyo-yu Hümayun",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
+   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
   },
   {
    "id": "fc4fd19d8d94",
@@ -1155,22 +1187,6 @@
    "gorsel": "veri/gorsel/dt-bir-dus-gibi-cahide-sonku.jpg"
   },
   {
-   "id": "2700170a0ed9",
-   "baslik": "Böcek Oteli",
-   "tarih": "2026-12-13",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Fuaye",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bocek-oteli",
-   "gorsel": "veri/gorsel/dt-bocek-oteli.jpg"
-  },
-  {
    "id": "e7fd22c00af7",
    "baslik": "Kırmızı Kanatlı Baykuş",
    "tarih": "2026-12-13",
@@ -1187,11 +1203,11 @@
    "gorsel": "veri/gorsel/dt-kirmizi-kanatli-baykus.jpg"
   },
   {
-   "id": "a30b4d71b1d0",
+   "id": "2700170a0ed9",
    "baslik": "Böcek Oteli",
    "tarih": "2026-12-13",
    "bitis": null,
-   "saat": "14:00",
+   "saat": "11:00",
    "ilce": "Karşıyaka",
    "mekan": "Karşıyaka Ragıp Haykır Fuaye",
    "kategori": "Çocuk",
@@ -1219,6 +1235,38 @@
    "gorsel": "veri/gorsel/dt-kirmizi-kanatli-baykus.jpg"
   },
   {
+   "id": "a30b4d71b1d0",
+   "baslik": "Böcek Oteli",
+   "tarih": "2026-12-13",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Fuaye",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bocek-oteli",
+   "gorsel": "veri/gorsel/dt-bocek-oteli.jpg"
+  },
+  {
+   "id": "2c17f09ba504",
+   "baslik": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / Çöl Aslanı - The Searchers",
+   "tarih": "2026-12-13",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Konak",
+   "mekan": "Elhamra Sahnesi",
+   "kategori": "Sinema",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/9f1b3639-a929-4a35-beb7-d4373babad42-v12xxky4.jpeg"
+  },
+  {
    "id": "50ad092c3825",
    "baslik": "Aziz Vukolos'ta Akustik Günler",
    "tarih": "2026-12-14",
@@ -1233,22 +1281,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-23/34d077f2-657b-46e9-9ea4-34f89bd43c77-vuu5ldxq.jpg"
-  },
-  {
-   "id": "e708cbe0c4f7",
-   "baslik": "Hayâl-i Temsil",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/hayal-i-temsil",
-   "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
   },
   {
    "id": "f6353f69dd0d",
@@ -1267,6 +1299,22 @@
    "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
   },
   {
+   "id": "e708cbe0c4f7",
+   "baslik": "Hayâl-i Temsil",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/hayal-i-temsil",
+   "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
+  },
+  {
    "id": "1532b401d58d",
    "baslik": "Yedi İklim Yedi Dans İzBB Türk Müziği Korosu",
    "tarih": "2026-12-16",
@@ -1281,22 +1329,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/b073939e-7d9e-4b28-a8a6-ebe6f4bd9e10-uoasd2z4.jpg"
-  },
-  {
-   "id": "7e9898bae8e5",
-   "baslik": "Hayâl-i Temsil",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/hayal-i-temsil",
-   "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
   },
   {
    "id": "bb95ad17bdf8",
@@ -1315,6 +1347,38 @@
    "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
   },
   {
+   "id": "7e9898bae8e5",
+   "baslik": "Hayâl-i Temsil",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/hayal-i-temsil",
+   "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
+  },
+  {
+   "id": "6212130f8d4d",
+   "baslik": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / Mavi Bar - The Blue Gardenia",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Konak",
+   "mekan": "Elhamra Sahnesi",
+   "kategori": "Sinema",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/877e9dbb-4669-4ce3-a4df-a74e5ccf9c8a-khyd3ssm.jpeg"
+  },
+  {
    "id": "caf827309b45",
    "baslik": "“Mazowsze” Polonya Devlet Halk Şarkıları ve Dansları Topluluğu",
    "tarih": "2026-12-17",
@@ -1329,22 +1393,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-25/dd8f9631-60b4-4d6c-9ecd-de467482eb7a-fric5kmh.jpg"
-  },
-  {
-   "id": "ad3fef1f87c4",
-   "baslik": "Hayâl-i Temsil",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/hayal-i-temsil",
-   "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
   },
   {
    "id": "376c6504f76c",
@@ -1363,9 +1411,9 @@
    "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
   },
   {
-   "id": "2671ad1f8912",
+   "id": "ad3fef1f87c4",
    "baslik": "Hayâl-i Temsil",
-   "tarih": "2026-12-18",
+   "tarih": "2026-12-17",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Bornova",
@@ -1395,11 +1443,11 @@
    "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
   },
   {
-   "id": "c93f5871e41e",
+   "id": "2671ad1f8912",
    "baslik": "Hayâl-i Temsil",
-   "tarih": "2026-12-19",
+   "tarih": "2026-12-18",
    "bitis": null,
-   "saat": "15:00",
+   "saat": "20:00",
    "ilce": "Bornova",
    "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
    "kategori": "Tiyatro",
@@ -1427,11 +1475,11 @@
    "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
   },
   {
-   "id": "244cb25d5ba7",
+   "id": "c93f5871e41e",
    "baslik": "Hayâl-i Temsil",
    "tarih": "2026-12-19",
    "bitis": null,
-   "saat": "20:00",
+   "saat": "15:00",
    "ilce": "Bornova",
    "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
    "kategori": "Tiyatro",
@@ -1459,20 +1507,20 @@
    "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
   },
   {
-   "id": "520c055bfb59",
-   "baslik": "Otobüs Durağında Üç Bencil",
-   "tarih": "2026-12-20",
+   "id": "244cb25d5ba7",
+   "baslik": "Hayâl-i Temsil",
+   "tarih": "2026-12-19",
    "bitis": null,
-   "saat": "14:00",
+   "saat": "20:00",
    "ilce": "Bornova",
    "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Çocuk",
+   "kategori": "Tiyatro",
    "ucretsiz": false,
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
-   "gorsel": "veri/gorsel/dt-otobus-duraginda-uc-bencil.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/hayal-i-temsil",
+   "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
   },
   {
    "id": "b52d5f4a2fc2",
@@ -1489,6 +1537,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yuko",
    "gorsel": "veri/gorsel/dt-yuko.jpg"
+  },
+  {
+   "id": "520c055bfb59",
+   "baslik": "Otobüs Durağında Üç Bencil",
+   "tarih": "2026-12-20",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
+   "gorsel": "veri/gorsel/dt-otobus-duraginda-uc-bencil.jpg"
   },
   {
    "id": "5b38a5aa6108",
@@ -1523,22 +1587,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-10-15/1dab1e95-46c9-4d4a-8899-5b5f496ac464-mmhmsrnk.jpg"
   },
   {
-   "id": "aef149d2044d",
-   "baslik": "Sessizlik",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik",
-   "gorsel": "veri/gorsel/dt-sessizlik.jpg"
-  },
-  {
    "id": "d34d1011d985",
    "baslik": "İlerleme",
    "tarih": "2026-12-22",
@@ -1555,9 +1603,9 @@
    "gorsel": "veri/gorsel/dt-ilerleme.jpg"
   },
   {
-   "id": "1e96dc2618d2",
+   "id": "aef149d2044d",
    "baslik": "Sessizlik",
-   "tarih": "2026-12-23",
+   "tarih": "2026-12-22",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Bornova",
@@ -1587,9 +1635,9 @@
    "gorsel": "veri/gorsel/dt-ilerleme.jpg"
   },
   {
-   "id": "bc1a9ebb33c6",
+   "id": "1e96dc2618d2",
    "baslik": "Sessizlik",
-   "tarih": "2026-12-24",
+   "tarih": "2026-12-23",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Bornova",
@@ -1601,6 +1649,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik",
    "gorsel": "veri/gorsel/dt-sessizlik.jpg"
+  },
+  {
+   "id": "c7042e3a2dae",
+   "baslik": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / 27 Numaralı Casus - Dishonored",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Konak",
+   "mekan": "Elhamra Sahnesi",
+   "kategori": "Sinema",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/16ba1bd1-38c2-411e-8ed4-2a09e06c455c-aommzfws.jpeg"
   },
   {
    "id": "a9b33d653e10",
@@ -1619,9 +1683,9 @@
    "gorsel": "veri/gorsel/dt-ilerleme.jpg"
   },
   {
-   "id": "9220d7a8fe02",
+   "id": "bc1a9ebb33c6",
    "baslik": "Sessizlik",
-   "tarih": "2026-12-25",
+   "tarih": "2026-12-24",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Bornova",
@@ -1651,6 +1715,22 @@
    "gorsel": "veri/gorsel/dt-ilerleme.jpg"
   },
   {
+   "id": "9220d7a8fe02",
+   "baslik": "Sessizlik",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik",
+   "gorsel": "veri/gorsel/dt-sessizlik.jpg"
+  },
+  {
    "id": "43081a056884",
    "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
    "tarih": "2026-12-25",
@@ -1665,22 +1745,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
-  },
-  {
-   "id": "a7c4be18aaca",
-   "baslik": "Sessizlik",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik",
-   "gorsel": "veri/gorsel/dt-sessizlik.jpg"
   },
   {
    "id": "0ee8985bc6fc",
@@ -1699,11 +1763,11 @@
    "gorsel": "veri/gorsel/dt-ilerleme.jpg"
   },
   {
-   "id": "c804005d528a",
+   "id": "a7c4be18aaca",
    "baslik": "Sessizlik",
    "tarih": "2026-12-26",
    "bitis": null,
-   "saat": "20:00",
+   "saat": "15:00",
    "ilce": "Bornova",
    "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
    "kategori": "Tiyatro",
@@ -1731,6 +1795,22 @@
    "gorsel": "veri/gorsel/dt-ilerleme.jpg"
   },
   {
+   "id": "c804005d528a",
+   "baslik": "Sessizlik",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik",
+   "gorsel": "veri/gorsel/dt-sessizlik.jpg"
+  },
+  {
    "id": "533671c50e83",
    "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
    "tarih": "2026-12-26",
@@ -1745,22 +1825,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
-  },
-  {
-   "id": "d1ebabdab504",
-   "baslik": "Gümüş Patenler",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gumus-patenler",
-   "gorsel": "veri/gorsel/dt-gumus-patenler.jpg"
   },
   {
    "id": "b9f6417ff5a6",
@@ -1779,6 +1843,22 @@
    "gorsel": "veri/gorsel/dt-otobus-duraginda-uc-bencil.jpg"
   },
   {
+   "id": "d1ebabdab504",
+   "baslik": "Gümüş Patenler",
+   "tarih": "2026-12-27",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gumus-patenler",
+   "gorsel": "veri/gorsel/dt-gumus-patenler.jpg"
+  },
+  {
    "id": "bc9482e9edf0",
    "baslik": "Aziz Vukolos'ta Akustik Günler",
    "tarih": "2026-12-28",
@@ -1793,22 +1873,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-23/31f44ebe-0c90-4661-8f48-b303f7e18683-gel23rdq.jpg"
-  },
-  {
-   "id": "715f7632de69",
-   "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
-   "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
   },
   {
    "id": "080accaa7a7d",
@@ -1827,9 +1891,9 @@
    "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
   },
   {
-   "id": "b2259c351ec1",
+   "id": "715f7632de69",
    "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
-   "tarih": "2026-12-30",
+   "tarih": "2026-12-29",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Bornova",
@@ -1859,6 +1923,22 @@
    "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
   },
   {
+   "id": "b2259c351ec1",
+   "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
+   "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
+  },
+  {
    "id": "1c25905d582b",
    "baslik": "2027 İzmir Uluslararası Çoksesli Korolar Festivali",
    "tarih": "2027-01-17",
@@ -1880,14 +1960,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 70,
+   "etkinlik_sayisi": 67,
    "durum": "çalışıyor"
   },
   {
    "ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "tur": "belediye",
    "url": "https://kultursanat.izmir.bel.tr/",
-   "etkinlik_sayisi": 37,
+   "etkinlik_sayisi": 45,
    "durum": "çalışıyor"
   },
   {

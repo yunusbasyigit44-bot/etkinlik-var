@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-11-29T14:37+03:00",
+ "guncelleme": "2026-11-30T16:04+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -24,6 +24,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/557/iklim-krizi-su-iliskisi-anlamak-anlatmak-ve-anlami-ile-yasamak-ve-ulusal-ve-uluslararasi-proje-firsatlari-semineri",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/557/cover/thumb/5c440fea276e428c9eb3345be4cffa38.webp"
+  },
+  {
+   "id": "dc7af671cec5",
+   "baslik": "Köy Okulları Etkinliği",
+   "tarih": "2026-12-04",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Çukurca",
+   "mekan": "Üzümlü Köyü Kaymakam Avni Kula Ortaokulu Çukurca / HAKKARİ",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Topluluk",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/559/koy-okullari-etkinligi",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/559/cover/thumb/9db5b51f24a94823b55ad78e4a1c48ff.webp"
   }
  ],
  "kaynaklar": [
@@ -31,7 +47,7 @@
    "ad": "Hakkari Üniversitesi",
    "tur": "universite",
    "url": "https://www.hakkari.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

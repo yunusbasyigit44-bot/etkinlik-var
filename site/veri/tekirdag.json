@@ -1,6 +1,6 @@
 {
  "il": "tekirdag",
- "guncelleme": "2026-11-29T14:47+03:00",
+ "guncelleme": "2026-11-30T16:16+03:00",
  "ilceler": [
   "Süleymanpaşa",
   "Çerkezköy",
@@ -15,22 +15,6 @@
   "Şarköy"
  ],
  "etkinlikler": [
-  {
-   "id": "ee7df03f5f0f",
-   "baslik": "MUN Etkinliği",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Rektörlük Konf. Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/mun-etkinligi/s/71031",
-   "gorsel": null
-  },
   {
    "id": "77e3d55983dc",
    "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
@@ -416,6 +400,22 @@
    "gorsel": null
   },
   {
+   "id": "660f492fea19",
+   "baslik": "Türk Müziği Devlet Konservatuvarı \"Türk Müziğinde Tangolar Konseri\"",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Rektörlük Konf. Salonu",
+   "kategori": "Dans",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-turk-muziginde-tangolar-konseri/s/71902",
+   "gorsel": null
+  },
+  {
    "id": "d65ca7ba0ff6",
    "baslik": "Genç Hukukçular Topluluğu “Yerel Yönetimler ve Hukuk: Süleymanpaşa Belediye Meclisi”",
    "tarih": "2026-12-03",
@@ -640,9 +640,41 @@
    "gorsel": null
   },
   {
-   "id": "0e3035ce7c7f",
-   "baslik": "İşletme ve Girişimcilik Topluluğu \"Asyaport Limanı Teknik Gezi\"",
+   "id": "0c3982890d7a",
+   "baslik": "Cumhurbaşkanlığı İletişim Başkanlığı Program",
    "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Rektörlük Konf. Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/cumhurbaskanligi-iletisim-baskanligi-program/s/72607",
+   "gorsel": null
+  },
+  {
+   "id": "9060b98ab607",
+   "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Ziraat Konferans Salonu",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-ders/s/69411",
+   "gorsel": null
+  },
+  {
+   "id": "bcba97a3fa7a",
+   "baslik": "İşletme ve Girişimcilik Topluluğu \"Asyaport Limanı Teknik Gezi\"",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "09:00",
    "ilce": "Süleymanpaşa",
@@ -656,25 +688,9 @@
    "gorsel": null
   },
   {
-   "id": "a814505458f2",
-   "baslik": "Türk Müziği Devlet Konservatuvarı \"Türk Müziğinde Tangolar Konseri\"",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Rektörlük Konf. Salonu",
-   "kategori": "Dans",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-turk-muziginde-tangolar-konseri/s/71902",
-   "gorsel": null
-  },
-  {
-   "id": "c35974570e39",
+   "id": "70a2eacdd4f7",
    "baslik": "Tıp Fakültesi \"Türkiye Psikiyatri Derneği Mesleğe İlk Adım Programı\"",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "09:00",
    "ilce": "Süleymanpaşa",
@@ -688,9 +704,9 @@
    "gorsel": null
   },
   {
-   "id": "1133ca902a13",
+   "id": "a046a020c3ee",
    "baslik": "Can Sağlığı Topluluğu “Sağlıklı Beslenme ve Hijyen Eğitimi” Ticaret Borsası İlköğretim Okulu",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "09:00",
    "ilce": "Süleymanpaşa",
@@ -704,9 +720,9 @@
    "gorsel": null
   },
   {
-   "id": "b8d3c564fad6",
+   "id": "41038305b3d0",
    "baslik": "Genç Hukukçular Topluluğu \"Tekirdağ Adliyesinde Hukuk ve Hukukçular\"",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "10:00",
    "ilce": "Süleymanpaşa",
@@ -720,9 +736,9 @@
    "gorsel": null
   },
   {
-   "id": "737c7d5d7c92",
+   "id": "b44b2c9ce663",
    "baslik": "Baskı Resim Topluluğu \"Yılbaşı Gravür Sergisi 6\"",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "10:00",
    "ilce": "Süleymanpaşa",
@@ -736,9 +752,9 @@
    "gorsel": null
   },
   {
-   "id": "9020d14f65f0",
+   "id": "f942a27a8c02",
    "baslik": "Toprak Bilimi ve Bitki Besleme Bölümü \"Toprak Sağlığı ve Geleceğimiz\" Konferansı",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "13:00",
    "ilce": "Süleymanpaşa",
@@ -752,9 +768,9 @@
    "gorsel": null
   },
   {
-   "id": "8974e39f302f",
+   "id": "86c911326bc8",
    "baslik": "Toprak Sağlığı Topluluğu \"Toprak Sağlığı ve Geleceğimiz Uluslararası Katılımlı Konferans\"",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "13:30",
    "ilce": "Süleymanpaşa",
@@ -768,9 +784,9 @@
    "gorsel": null
   },
   {
-   "id": "b9c62df46caa",
+   "id": "b41feb9be249",
    "baslik": "Yabancı Diller Yüksekokulu \"Quiz Show\"",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "13:30",
    "ilce": "Süleymanpaşa",
@@ -784,9 +800,9 @@
    "gorsel": null
   },
   {
-   "id": "c7b0a0ff670b",
+   "id": "d10d7d9f3779",
    "baslik": "İşletme ve Girişimcilik Topluluğu \"Kadın Girişimciler Paneli\"",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "13:30",
    "ilce": "Süleymanpaşa",
@@ -800,9 +816,9 @@
    "gorsel": null
   },
   {
-   "id": "88e91c8b8d95",
+   "id": "759919b7845f",
    "baslik": "Maliye Topluluğu \"Sektör Buluşması\"",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "14:00",
    "ilce": "Süleymanpaşa",
@@ -816,9 +832,9 @@
    "gorsel": null
   },
   {
-   "id": "ef3ab1f1d1f0",
+   "id": "0b5c87726033",
    "baslik": "Siyaset Bilimi ve Kamu Yönetimi Topluluğu \"Terörsüz Türkiye Sürecinde Siyasal Yaklaşımlar\"",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "14:00",
    "ilce": "Süleymanpaşa",
@@ -832,9 +848,9 @@
    "gorsel": null
   },
   {
-   "id": "287f339ff640",
+   "id": "9a58fe6dba64",
    "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "14:30",
    "ilce": "Süleymanpaşa",
@@ -848,9 +864,9 @@
    "gorsel": null
   },
   {
-   "id": "7fdf603d79ce",
+   "id": "9616bcfe7fb0",
    "baslik": "Fitness ve Sağlıklı Yaşam Topluluğu \"Okulumuzdan Çıkan Şampiyonlar: IFBB Pro Söyleşisi\"",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "14:30",
    "ilce": "Süleymanpaşa",
@@ -864,9 +880,25 @@
    "gorsel": null
   },
   {
-   "id": "3cc20a5aa709",
+   "id": "ee3325a134c3",
+   "baslik": "Fotoğraf Topluluğu \"Temel Fotoğrafçılık Etkinliği\"",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "17:30",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Fen Edebiyat Konferans Salonu",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/fotograf-toplulugu-temel-fotografcilik-etkinligi/s/72574",
+   "gorsel": null
+  },
+  {
+   "id": "b55b225bf99b",
    "baslik": "Hukuk Topluluğu, Rapido Tasarım Topluluğu \"Mum Boyama Etkinliği\" Yer: GZ 17",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "17:30",
    "ilce": "Süleymanpaşa",
@@ -880,9 +912,9 @@
    "gorsel": null
   },
   {
-   "id": "20383e26d75f",
+   "id": "b99662179e58",
    "baslik": "Kültür, Sahne ve Sanat Topluluğu \"Mektup Atölyesi\"",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "18:00",
    "ilce": "Süleymanpaşa",
@@ -896,9 +928,9 @@
    "gorsel": null
   },
   {
-   "id": "12df49398df7",
+   "id": "9cfa3aaa2105",
    "baslik": "Kültür, Sahne ve Sanat Topluluğu \"Tiyatro Çalışmaları\"",
-   "tarih": "2026-12-08",
+   "tarih": "2026-12-09",
    "bitis": null,
    "saat": "18:00",
    "ilce": "Süleymanpaşa",
@@ -917,7 +949,7 @@
    "ad": "Tekirdağ Namık Kemal Üniversitesi",
    "tur": "universite",
    "url": "https://bhi.nku.edu.tr/etkinlik",
-   "etkinlik_sayisi": 79,
+   "etkinlik_sayisi": 81,
    "durum": "çalışıyor"
   },
   {

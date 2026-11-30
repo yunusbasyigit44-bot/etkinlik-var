@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-11-29T14:30+03:00",
+ "guncelleme": "2026-11-30T15:58+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -21,22 +21,6 @@
   "Yenipazar"
  ],
  "etkinlikler": [
-  {
-   "id": "1709b53174b2",
-   "baslik": "Afrodisias'ı Geziyorum",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Efeler",
-   "mekan": "Afrodisias",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Gezi",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/afrodisias-i-geziyorum-2000148830",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261126135236-EO7MSMZQIMVEEHU20222-000025903634678657175209.jpeg"
-  },
   {
    "id": "7bc5d67f4a86",
    "baslik": "ISO 9001:2006 Kalite Yönetim Sistemi Standardı: Yeni Gereklilikler, ISO 9001:2015 ile Karşılaştırma ve Geçiş Süreci",
@@ -299,8 +283,8 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 17,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 16,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Aydın Büyükşehir Belediyesi",

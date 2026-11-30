@@ -1,6 +1,6 @@
 {
  "il": "kocaeli",
- "guncelleme": "2026-11-29T14:42+03:00",
+ "guncelleme": "2026-11-30T16:10+03:00",
  "ilceler": [
   "Başiskele",
   "Çayırova",
@@ -16,22 +16,6 @@
   "Körfez"
  ],
  "etkinlikler": [
-  {
-   "id": "9606cfb72d3b",
-   "baslik": "Şarkıcı Balina",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Gebze",
-   "mekan": "Gebze Kültür Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Çocuk Sineması",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/sarkici-balina_1055.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261030110552.jpg"
-  },
   {
    "id": "99bfcae03c4f",
    "baslik": "Akıl Ormanı",
@@ -294,7 +278,7 @@
    "ad": "Gebze Belediyesi",
    "tur": "belediye",
    "url": "https://www.gebze.bel.tr/json/etkinlik.json",
-   "etkinlik_sayisi": 17,
+   "etkinlik_sayisi": 16,
    "durum": "çalışıyor"
   },
   {

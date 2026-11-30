@@ -1,5 +1,21 @@
 [
  {
+  "id": "3ce9a8e73b05",
+  "baslik": "Barış Adası",
+  "tarih": "2026-11-29",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Osmangazi",
+  "mekan": "Ahmet Vefik Paşa Sahnesi",
+  "kategori": "Çocuk",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/baris-adasi",
+  "gorsel": null
+ },
+ {
   "id": "7280a8cd7613",
   "baslik": "Başöğretmen Squash Turnuvası",
   "tarih": "2026-11-28",

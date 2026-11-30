@@ -1,5 +1,21 @@
 [
  {
+  "id": "7cfab8b3ea44",
+  "baslik": "Sefiller",
+  "tarih": "2026-11-29",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Çankaya",
+  "mekan": "Büyük Tiyatro",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+  "gorsel": null
+ },
+ {
   "id": "91008e517394",
   "baslik": "Kan Kardeşler",
   "tarih": "2026-11-28",

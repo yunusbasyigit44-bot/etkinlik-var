@@ -1,5 +1,21 @@
 [
  {
+  "id": "c6bdbd23d1d1",
+  "baslik": "Verimsizler",
+  "tarih": "2026-11-29",
+  "bitis": null,
+  "saat": "18:00",
+  "ilce": "Tepebaşı",
+  "mekan": "B.B.Sanat ve Kültür Merkezi Tiyatro Sahnesi ( Opera )",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Eskişehir Büyükşehir Belediyesi Şehir Tiyatroları",
+  "kaynak_ad": "Eskişehir Şehir Tiyatroları",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.biletinial.com/eskisehir-sehir-tiyatrolari",
+  "gorsel": null
+ },
+ {
   "id": "53991260d2da",
   "baslik": "Emel Asuman Önen Ezgi Nihan Uzunonat, \"Vİyolonsel Sınıf Konseri",
   "tarih": "2026-11-28",
@@ -30,6 +46,22 @@
   "kaynak_tur": "belediye",
   "kaynak_url": "https://www.biletinial.com/eskisehir-sehir-tiyatrolari",
   "gorsel": null
+ },
+ {
+  "id": "2cc193965f8f",
+  "baslik": "Kişisel Gelişim Zirvesi",
+  "tarih": "2026-11-28",
+  "bitis": "2026-11-29",
+  "saat": "08:30",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Seminerler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/kisisel-gelisim-zirvesi-1781681697",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe8e136b3d3.jpg"
  },
  {
   "id": "7063d04cc4d8",

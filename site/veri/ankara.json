@@ -1,6 +1,6 @@
 {
  "il": "ankara",
- "guncelleme": "2026-11-29T14:29+03:00",
+ "guncelleme": "2026-11-30T15:56+03:00",
  "ilceler": [
   "Akyurt",
   "Altındağ",
@@ -30,22 +30,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "7cfab8b3ea44",
-   "baslik": "Sefiller",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Büyük Tiyatro",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-   "gorsel": "veri/gorsel/dt-sefiller.jpg"
-  },
-  {
    "id": "0b3a0cad452e",
    "baslik": "Parla",
    "tarih": "2026-11-30",
@@ -60,22 +44,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/parla",
    "gorsel": "veri/gorsel/dt-parla.jpg"
-  },
-  {
-   "id": "86f62a0ffa5f",
-   "baslik": "Girişimcilik: Kendi Yolunu Çizmek",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Çankaya",
-   "mekan": "Hacettepe Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Hacettepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlikler.hacettepe.edu.tr/tr/girisimcilik_kendi_yolunu_cizm-3414",
-   "gorsel": "https://fs.hacettepe.edu.tr/etkinlik/2026/11-kasim/YBS3_vitrin.png"
   },
   {
    "id": "03e428859b53",
@@ -108,6 +76,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://www.operabale.gov.tr/directorates/ankara-opera-ve-balesi-1",
    "gorsel": "veri/gorsel/dob-1-3373.webp"
+  },
+  {
+   "id": "bcb87651b8f3",
+   "baslik": "Çizgilerde Ankara Bitkileri Bilimsel Bitki İllüstrasyonu Sergisi",
+   "tarih": "2026-12-01",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Çankaya",
+   "mekan": "Hacettepe Üniversitesi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Hacettepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlikler.hacettepe.edu.tr/tr/cizgilerde_ankara_bitkileri_bi-3514",
+   "gorsel": "https://fs.hacettepe.edu.tr/etkinlik/2026/12-aralik/SAM_6221.JPG"
   },
   {
    "id": "09177a81b965",
@@ -398,6 +382,22 @@
    "gorsel": "https://fs.hacettepe.edu.tr/etkinlik/2026/12-aralik/nbe1_vitrin.jpg"
   },
   {
+   "id": "ee2c8fb9281b",
+   "baslik": "“Suç”un Psikolojisi: Adli Psikoloji - İnsan Neden Suç İşler?",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Çankaya",
+   "mekan": "Hacettepe Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Hacettepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlikler.hacettepe.edu.tr/tr/sucun_psikolojisi_adli_psikolo-3518",
+   "gorsel": "https://fs.hacettepe.edu.tr/etkinlik/2026/12-aralik/Su%C3%A7un%20Psikolojisi%20vitrin%20g%C3%B6rseli.png"
+  },
+  {
    "id": "fd568329f564",
    "baslik": "Cephede Piknik",
    "tarih": "2026-12-03",
@@ -558,22 +558,6 @@
    "gorsel": "veri/gorsel/dob-1-3419.webp"
   },
   {
-   "id": "7370ed9e2cc6",
-   "baslik": "Sefiller",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Büyük Tiyatro",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-   "gorsel": "veri/gorsel/dt-sefiller.jpg"
-  },
-  {
    "id": "c1719cd41466",
    "baslik": "Medea Materıal",
    "tarih": "2026-12-04",
@@ -636,6 +620,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
    "gorsel": "veri/gorsel/dt-kan-kardesler.jpg"
+  },
+  {
+   "id": "7370ed9e2cc6",
+   "baslik": "Sefiller",
+   "tarih": "2026-12-04",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Büyük Tiyatro",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+   "gorsel": "veri/gorsel/dt-sefiller.jpg"
   },
   {
    "id": "e9459e186fce",
@@ -1550,22 +1550,6 @@
    "gorsel": "veri/gorsel/dt-iki-kisilik-hirgur.jpg"
   },
   {
-   "id": "133a50fb6a26",
-   "baslik": "Sefiller",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Büyük Tiyatro",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-   "gorsel": "veri/gorsel/dt-sefiller.jpg"
-  },
-  {
    "id": "82f30b30cfed",
    "baslik": "Dosya: Kelebek",
    "tarih": "2026-12-15",
@@ -1660,6 +1644,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
    "gorsel": "veri/gorsel/dt-komsu-koyun-delisi.jpg"
+  },
+  {
+   "id": "133a50fb6a26",
+   "baslik": "Sefiller",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Büyük Tiyatro",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+   "gorsel": "veri/gorsel/dt-sefiller.jpg"
   },
   {
    "id": "0d56ebe1b18a",
@@ -1934,22 +1934,6 @@
    "gorsel": "veri/gorsel/dt-iki-kisilik-hirgur.jpg"
   },
   {
-   "id": "02618ec3980d",
-   "baslik": "Sefiller",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Büyük Tiyatro",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-   "gorsel": "veri/gorsel/dt-sefiller.jpg"
-  },
-  {
    "id": "d3926a36719e",
    "baslik": "Dosya: Kelebek",
    "tarih": "2026-12-18",
@@ -2012,6 +1996,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
    "gorsel": "veri/gorsel/dt-esaretin-bedeli.jpg"
+  },
+  {
+   "id": "02618ec3980d",
+   "baslik": "Sefiller",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Büyük Tiyatro",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+   "gorsel": "veri/gorsel/dt-sefiller.jpg"
   },
   {
    "id": "1dcc2b1806e1",
@@ -2254,22 +2254,6 @@
    "gorsel": "veri/gorsel/dt-cephede-piknik.jpg"
   },
   {
-   "id": "d04de9023636",
-   "baslik": "Siyahlı Kadın (Bir Hayalet Oyunu)",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Büyük Tiyatro",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-   "gorsel": "veri/gorsel/dt-siyahli-kadin-bir-hayalet-oyunu.jpg"
-  },
-  {
    "id": "a3f968904db1",
    "baslik": "Devlet Ana",
    "tarih": "2026-12-22",
@@ -2348,6 +2332,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
    "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
+  },
+  {
+   "id": "d04de9023636",
+   "baslik": "Siyahlı Kadın (Bir Hayalet Oyunu)",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Büyük Tiyatro",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+   "gorsel": "veri/gorsel/dt-siyahli-kadin-bir-hayalet-oyunu.jpg"
   },
   {
    "id": "0f746d6b3b27",
@@ -2622,22 +2622,6 @@
    "gorsel": "veri/gorsel/dt-cephede-piknik.jpg"
   },
   {
-   "id": "a3bbebc9b3e7",
-   "baslik": "Siyahlı Kadın (Bir Hayalet Oyunu)",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Büyük Tiyatro",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-   "gorsel": "veri/gorsel/dt-siyahli-kadin-bir-hayalet-oyunu.jpg"
-  },
-  {
    "id": "a83128553c97",
    "baslik": "Devlet Ana",
    "tarih": "2026-12-25",
@@ -2684,6 +2668,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
    "gorsel": "veri/gorsel/dt-kan-kardesler.jpg"
+  },
+  {
+   "id": "a3bbebc9b3e7",
+   "baslik": "Siyahlı Kadın (Bir Hayalet Oyunu)",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Büyük Tiyatro",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+   "gorsel": "veri/gorsel/dt-siyahli-kadin-bir-hayalet-oyunu.jpg"
   },
   {
    "id": "56d835d9c34f",
@@ -2910,22 +2910,6 @@
    "gorsel": "veri/gorsel/dt-gise.jpg"
   },
   {
-   "id": "41577000d12d",
-   "baslik": "Aşık Veysel",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Büyük Tiyatro",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
-   "gorsel": "veri/gorsel/dt-asik-veysel.jpg"
-  },
-  {
    "id": "6e387a1c6286",
    "baslik": "Dosya: Kelebek",
    "tarih": "2026-12-29",
@@ -3004,6 +2988,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
    "gorsel": "veri/gorsel/dt-eyvah-nadir.jpg"
+  },
+  {
+   "id": "41577000d12d",
+   "baslik": "Aşık Veysel",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Büyük Tiyatro",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
+   "gorsel": "veri/gorsel/dt-asik-veysel.jpg"
   },
   {
    "id": "9cb0506e2e83",
@@ -3251,7 +3251,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 193,
+   "etkinlik_sayisi": 192,
    "durum": "çalışıyor"
   },
   {
@@ -3265,7 +3265,7 @@
    "ad": "Hacettepe Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlikler.hacettepe.edu.tr/",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {
@@ -3308,7 +3308,7 @@
    "tur": "kultur",
    "url": "https://ankara.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: Remote end closed connection without response"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "ee7df03f5f0f",
+  "baslik": "MUN Etkinliği",
+  "tarih": "2026-11-29",
+  "bitis": null,
+  "saat": "09:00",
+  "ilce": "Süleymanpaşa",
+  "mekan": "Rektörlük Konf. Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://bhi.nku.edu.tr/haberler/mun-etkinligi/s/71031",
+  "gorsel": null
+ },
+ {
   "id": "ebe494eb1350",
   "baslik": "Genç Hukukçular Topluluğu “Geleneksel Tanışma Kahvaltısı-11” Kağıthane/İstanbul Yeni Kültür Merkezi",
   "tarih": "2026-11-28",

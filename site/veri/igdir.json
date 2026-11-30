@@ -1,6 +1,6 @@
 {
  "il": "igdir",
- "guncelleme": "2026-11-29T14:50+03:00",
+ "guncelleme": "2026-11-30T16:19+03:00",
  "ilceler": [
   "Merkez",
   "Aralık",
@@ -23,6 +23,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/kitap-tahlili-etkinligi-47/register",
    "gorsel": "https://www.igdir.edu.tr/web/image/57594-c5a7e0f2/1.jfif"
+  },
+  {
+   "id": "35af8108402c",
+   "baslik": "''25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü'' Etkinliği",
+   "tarih": "2026-12-02",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Iğdır Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Iğdır Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/25-kasm-kadna-yonelik-siddete-kars-uluslararas-mucadele-gunu-etkinligi-49/register",
+   "gorsel": "https://www.igdir.edu.tr/web/image/57722-919f3624/1.jfif"
   }
  ],
  "kaynaklar": [
@@ -30,7 +46,7 @@
    "ad": "Iğdır Üniversitesi",
    "tur": "universite",
    "url": "https://www.igdir.edu.tr/events/",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

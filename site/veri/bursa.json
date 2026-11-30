@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-11-29T14:32+03:00",
+ "guncelleme": "2026-11-30T16:00+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -132,22 +132,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bursa.bel.tr/etkinlik/kasim-ayi-etkinlik-takvimi-2",
    "gorsel": null
-  },
-  {
-   "id": "3ce9a8e73b05",
-   "baslik": "Barış Adası",
-   "tarih": "2026-11-29",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/baris-adasi",
-   "gorsel": "veri/gorsel/dt-baris-adasi.jpg"
   },
   {
    "id": "5d0d0f787814",
@@ -438,6 +422,22 @@
    "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5207.jpg"
   },
   {
+   "id": "e6173213b3c7",
+   "baslik": "Özel Sektör Etkinliği",
+   "tarih": "2026-12-05",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Yıldırım",
+   "mekan": "Mimar Sinan Yerleşkesi Ali Sürmen Salon (G Blok Zemin Kat)",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bursa Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/12984/%C3%B6zel-sekt%C3%B6r-etkinli%C4%9Fi",
+   "gorsel": null
+  },
+  {
    "id": "3286af73b321",
    "baslik": "Kahvaltı Dahil",
    "tarih": "2026-12-05",
@@ -547,22 +547,6 @@
    "kaynak_ad": "Bursa Teknik Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/12864/yang%C4%B1n-e%C4%9Fitimi-ve-tatbikat%C4%B1",
-   "gorsel": null
-  },
-  {
-   "id": "574d459bc5b2",
-   "baslik": "5. Geleneksel O Ses BTÜ Karaoke Yarışması",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Yıldırım",
-   "mekan": "Mimar Sinan Yerleşkesi Turkuaz Salon (B Blok 1. Kat)",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bursa Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/12793/5-geleneksel-o-ses-bt%C3%BC-karaoke-yar%C4%B1%C5%9Fmas%C4%B1",
    "gorsel": null
   },
   {
@@ -1131,7 +1115,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 48,
+   "etkinlik_sayisi": 47,
    "durum": "çalışıyor"
   },
   {

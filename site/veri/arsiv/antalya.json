@@ -1,5 +1,37 @@
 [
  {
+  "id": "8572c4f48b93",
+  "baslik": "Kırmızı Cüce",
+  "tarih": "2026-11-29",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Muratpaşa",
+  "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+  "kategori": "Çocuk",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-cuce",
+  "gorsel": null
+ },
+ {
+  "id": "95e026d135aa",
+  "baslik": "Üç Kedi Bir Dilek",
+  "tarih": "2026-11-29",
+  "bitis": null,
+  "saat": "16:00",
+  "ilce": "Muratpaşa",
+  "mekan": "H.i.k.m. Sanat Galerisi",
+  "kategori": "Çocuk",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+  "gorsel": null
+ },
+ {
   "id": "d423b2e28202",
   "baslik": "DevFest Antalya 2026",
   "tarih": "2026-11-28",

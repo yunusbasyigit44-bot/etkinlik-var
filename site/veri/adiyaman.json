@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-11-29T14:26+03:00",
+ "guncelleme": "2026-11-30T15:54+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -28,6 +28,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/11/30/topluluk-tanitim-ve-uye-kaydi",
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/11/30/topluluk-tanitim-ve-uye-kaydi/thumb/whatsapp%20%C4%B1mage%202026-11-26%20at%2018.05.54%20%284%29.jpeg"
+  },
+  {
+   "id": "0ada8c7aaf69",
+   "baslik": "Kariyer Söyleşileri 1",
+   "tarih": "2026-11-30",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "ADYÜ Aziz Sancar Amfisi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/11/30/kariyer-soylesileri-1",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/11/30/kariyer-soylesileri-1/thumb/%C4%B1mg-20261129-wa0067.jpg"
   },
   {
    "id": "b6a1d6dd942b",
@@ -131,7 +147,7 @@
    "ad": "Adıyaman Üniversitesi",
    "tur": "universite",
    "url": "https://adiyaman.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

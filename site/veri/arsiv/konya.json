@@ -1,5 +1,37 @@
 [
  {
+  "id": "c55d417b84ee",
+  "baslik": "Kafesten Bir Kuş Uçtu",
+  "tarih": "2026-11-29",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Selçuklu",
+  "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanatkonya.com/etkinlikler/kafesten-bir-kus-uctu/1215",
+  "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/wcbyD2JrgJZ0D3-Xu8jC3m3JcLLf7HSU.jpeg"
+ },
+ {
+  "id": "16c344a2a5d3",
+  "baslik": "Şehir Konferansları - Karapınar",
+  "tarih": "2026-11-29",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Selçuklu",
+  "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-karapinar/1340",
+  "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/uOtcOLuRYY084F64dMuCz5_saa7kEnu-.jpeg"
+ },
+ {
   "id": "6bdef9747955",
   "baslik": "Yastık Adam",
   "tarih": "2026-11-28",

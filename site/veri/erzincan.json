@@ -1,6 +1,6 @@
 {
  "il": "erzincan",
- "guncelleme": "2026-11-29T14:33+03:00",
+ "guncelleme": "2026-11-30T16:02+03:00",
  "ilceler": [
   "Merkez",
   "Çayırlı",
@@ -14,13 +14,45 @@
  ],
  "etkinlikler": [
   {
+   "id": "94e51875fdc9",
+   "baslik": "Üniversitelerarası Voleybol Turnuvası",
+   "tarih": "2026-11-30",
+   "bitis": null,
+   "saat": "08:00",
+   "ilce": "Merkez",
+   "mekan": "Yanlızbağ Yerleşkesi Kapalı Spor Salonu",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": "Fiziksel Etkinlik",
+   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://ebyu.edu.tr/etkinlik/universitelerarasi-voleybol-turnuvasi/",
+   "gorsel": null
+  },
+  {
+   "id": "117785576eab",
+   "baslik": "Sinema Günü Özel Film Gösterimi",
+   "tarih": "2026-12-01",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Tercan",
+   "mekan": "Tercan Meslek Yüksekokulu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": "Gösteri",
+   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://ebyu.edu.tr/etkinlik/sinema-gunu-ozel-film-gosterimi/",
+   "gorsel": null
+  },
+  {
    "id": "a6a81e6244ee",
    "baslik": "Ahıska Türküleri \" İki Asırlık Oratoryo\"",
    "tarih": "2026-12-01",
    "bitis": null,
    "saat": "18:00",
    "ilce": "Merkez",
-   "mekan": "Müftülük Konferans Salonu",
+   "mekan": "Prof. Dr. Erdoğan Büyükkasap Kongre ve Kültür Merkezi",
    "kategori": "Geleneksel Müzik",
    "ucretsiz": true,
    "ozet": "Gösteri",
@@ -43,6 +75,22 @@
    "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://ebyu.edu.tr/etkinlik/erteleme-dongusunu-kiriyorum-atolye-calismasi/",
+   "gorsel": null
+  },
+  {
+   "id": "e7fcd4ceedb4",
+   "baslik": "3 Aralık Dünya Engelliler Günü Festivali",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Merkez",
+   "mekan": "yalnızbağ yerleşkesi Kapalı spor salonu",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": "Fiziksel Etkinlik",
+   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://ebyu.edu.tr/etkinlik/3-aralik-dunya-engelliler-gunu-festivali/",
    "gorsel": null
   },
   {
@@ -83,7 +131,7 @@
    "ad": "Erzincan Binali Yıldırım Üniversitesi",
    "tur": "universite",
    "url": "https://ebyu.edu.tr/etkinlik/?ical=1",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {
