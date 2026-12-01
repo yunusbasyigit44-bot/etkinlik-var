@@ -1,5 +1,21 @@
 [
  {
+  "id": "05010acfbc56",
+  "baslik": "Keman Masterclass",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Altınordu",
+  "mekan": "Müzik ve Sahne Sanatları Ceren Özdemir Konser ve Konferans Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Ordu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://odu.edu.tr/Etkinlikler/412/keman-masterclass",
+  "gorsel": null
+ },
+ {
   "id": "cfb89445bbe2",
   "baslik": "Kampüs Konserleri - I",
   "tarih": "2026-11-23",

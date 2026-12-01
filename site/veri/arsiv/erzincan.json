@@ -1,5 +1,21 @@
 [
  {
+  "id": "94e51875fdc9",
+  "baslik": "Üniversitelerarası Voleybol Turnuvası",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "08:00",
+  "ilce": "Merkez",
+  "mekan": "Yanlızbağ Yerleşkesi Kapalı Spor Salonu",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": "Fiziksel Etkinlik",
+  "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://ebyu.edu.tr/etkinlik/universitelerarasi-voleybol-turnuvasi/",
+  "gorsel": null
+ },
+ {
   "id": "9b36a12bf626",
   "baslik": "Tanıtım ve Bilgilendirme Toplantısı",
   "tarih": "2026-11-25",

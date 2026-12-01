@@ -1,6 +1,6 @@
 {
  "il": "tokat",
- "guncelleme": "2026-11-30T16:16+03:00",
+ "guncelleme": "2026-12-01T23:43+03:00",
  "ilceler": [
   "Merkez",
   "Almus",
@@ -50,7 +50,7 @@
    "tur": "belediye",
    "url": "https://www.tokat.bel.tr/",
    "etkinlik_sayisi": 0,
-   "durum": "hata: IncompleteRead(162178 bytes read, 506011 more expected)"
+   "durum": "hata: IncompleteRead(129410 bytes read, 524497 more expected)"
   },
   {
    "ad": "Tokat Gaziosmanpaşa Üniversitesi",

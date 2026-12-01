@@ -1,6 +1,6 @@
 {
  "il": "kastamonu",
- "guncelleme": "2026-11-30T16:08+03:00",
+ "guncelleme": "2026-12-01T23:36+03:00",
  "ilceler": [
   "Merkez",
   "Abana",
@@ -25,38 +25,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "af2738376d58",
-   "baslik": "Dijital Haklar Kişisel Veriler ve Mahremiyet Konferansı",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "KÜ Merkezi Kütüphane - Sezai Karakoç Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kastamonu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://kastamonu.edu.tr/tr/etkinlikler/dijital-haklar-kisisel-veriler-ve-mahremiyet-konferansi-179",
-   "gorsel": "https://files.kastamonu.edu.tr/Ortam/2026/Kas%C4%B1m/Etkinlik/fbd1410e-ef21-406e-99f6-a31b8b65f2eb.jpg"
-  },
-  {
-   "id": "9753e2525a72",
-   "baslik": "Diş Hekimliği Fakültesi Beyaz Önlük Giyme Töreni",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Hoca Ahmet Yesevi Kültür Merkezi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kastamonu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://kastamonu.edu.tr/tr/etkinlikler/dis-hekimligi-fakultesi-beyaz-onluk-giyme-toreni-180",
-   "gorsel": "https://files.kastamonu.edu.tr/Ortam/2026/Kas%C4%B1m/Etkinlik/ab23a51b-3d75-47e0-a7d8-8dcacd1911ad.jpg"
-  },
-  {
    "id": "c1ee1bb401b4",
    "baslik": "Engelsiz Yaşam: Erişilebilirlik ve Fark Yaratan İyi Uygulamalar",
    "tarih": "2026-12-03",
@@ -71,6 +39,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://kastamonu.edu.tr/tr/etkinlikler/engelsiz-yasam-erisilebilirlik-ve-fark-yaratan-iyi-uygulamalar-181",
    "gorsel": "https://files.kastamonu.edu.tr/Ortam/2026/Kas%C4%B1m/Etkinlik/405b9f00-7486-456c-bf1f-1070fd91f165.jpg"
+  },
+  {
+   "id": "649f3f775e2b",
+   "baslik": "Engelsiz Kariyer Buluşması",
+   "tarih": "2026-12-04",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Rektörlük Binası Giriş Kat",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kastamonu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://kastamonu.edu.tr/tr/etkinlikler/engelsiz-kariyer-bulusmasi-182",
+   "gorsel": "https://files.kastamonu.edu.tr/Ortam/2026/Aral%C4%B1k/Etkinlik/7c9e7b2c-eb66-4ae9-af1f-349936dd7e86.jpg"
   }
  ],
  "kaynaklar": [
@@ -78,7 +62,7 @@
    "ad": "Kastamonu Üniversitesi",
    "tur": "universite",
    "url": "https://kastamonu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

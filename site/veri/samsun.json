@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-11-30T16:15+03:00",
+ "guncelleme": "2026-12-01T23:42+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,38 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "478871f6c721",
-   "baslik": "1. Basamak Sağlık Kurumlarında Diyetisyenin Rolü: Halk Sağlığı Diyetisyenliği",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "14:30",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/1-basamak-saglik-kurumlarinda-diyetisyenin-rolu-halk-sagligi",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/halk_sagligi_diyetisyeni.jpeg"
-  },
-  {
-   "id": "380de6dd0aab",
-   "baslik": "Okulumuz Orman",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "İlkadım",
-   "mekan": "Samsun Devlet Opera ve Balesi · Zehra Yıldız Salonu",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/okulumuz-orman-samsun-dob",
-   "gorsel": "veri/gorsel/dob-samsun-2835.webp"
-  },
   {
    "id": "f7a4a1af7b28",
    "baslik": "Özel Gereksinimli Çocuklara Sahip Ailelerde Psikolojik Esneklik: Zihnimden Çık, Hayatıma Gir Semineri",
@@ -100,6 +68,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/egitim/bagimlilikla-mucadelede-ilk-kale-genclik",
    "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/afis_10.png"
+  },
+  {
+   "id": "8971907bef46",
+   "baslik": "Perdeden Kampüse/5",
+   "tarih": "2026-12-02",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": "Söyleşi",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/perdeden-kampuse5",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/perdeden_kampuse_5.jpeg"
   },
   {
    "id": "0f0632b3d14e",
@@ -297,6 +281,22 @@
    "id": "782db73b614e",
    "baslik": "Fındıkkıran",
    "tarih": "2026-12-19",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "İlkadım",
+   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-samsun-dob",
+   "gorsel": null
+  },
+  {
+   "id": "9789aa01a9e7",
+   "baslik": "Fındıkkıran",
+   "tarih": "2026-12-21",
    "bitis": null,
    "saat": "20:00",
    "ilce": "İlkadım",

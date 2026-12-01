@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-11-30T16:10+03:00",
+ "guncelleme": "2026-12-01T23:37+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -35,38 +35,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "72343dcb0a2b",
-   "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ali-akpinar/1209",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/yGQGIOJfI79AnIe5ZXoRLPI9Q5MHkGaB.jpeg"
-  },
-  {
-   "id": "7ce656f9f605",
-   "baslik": "Şehir Konferansları - Çumra",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-cumra/1344",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/Ns5LXynt8NKx5OapoK3J30Xf46KTN-Rs.jpeg"
-  },
-  {
    "id": "e81a3b294c68",
    "baslik": "Eğlence Dünyası",
    "tarih": "2026-12-01",
@@ -97,38 +65,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eglence-dunyasi",
    "gorsel": "veri/gorsel/dt-eglence-dunyasi.webp"
-  },
-  {
-   "id": "5e92c61c5866",
-   "baslik": "Hiçu'da Yolculuk",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/hicuda-yolculuk/831",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/xvHGUPW18WakKy4UlO5hPdKajgpC1Cn3.jpeg"
-  },
-  {
-   "id": "7bc36da8f272",
-   "baslik": "Bando ve Mehteran Takımı",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/bando-ve-mehteran-takimi/1023",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/eAyBilmjccQ296naROtXR3SHNgU-hwjQ.jpeg"
   },
   {
    "id": "7cdc85373dad",
@@ -195,6 +131,22 @@
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/K8nMMKXeFONI784oSgYVXphYL02Olrrl.jpeg"
   },
   {
+   "id": "12c81b6a520d",
+   "baslik": "Hz. Mevlana ve Tasavvuf Söyleşi Dr. H.C. Esin Çelebi Bayru",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Meram",
+   "mekan": "Necmettin Erbakan Üniversitesi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": "Sosyo-Kültürel",
+   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/hz-mevlana-ve-tasavvuf-soylesi-dr-h-c-esin-celebi-bayru-2588",
+   "gorsel": null
+  },
+  {
    "id": "29eba571db95",
    "baslik": "Woyzeck",
    "tarih": "2026-12-03",
@@ -209,6 +161,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/woyzeck",
    "gorsel": "veri/gorsel/dt-woyzeck.webp"
+  },
+  {
+   "id": "0966781e1967",
+   "baslik": "Bando ve Mehteran Takımı",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/bando-ve-mehteran-takimi/1023",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/eAyBilmjccQ296naROtXR3SHNgU-hwjQ.jpeg"
   },
   {
    "id": "d6d4a5d535e7",
@@ -339,6 +307,38 @@
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/rDq9Q0TPY6VfiNgCpIQW7D8nJ2a-fvLC.jpeg"
   },
   {
+   "id": "8eb8f5fab5da",
+   "baslik": "Mesnevi'den Tuvale Yansıyanlar",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Meram",
+   "mekan": "Necmettin Erbakan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sosyo-Kültürel",
+   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/mesnevi-den-tuvale-yansiyanlar-2592",
+   "gorsel": null
+  },
+  {
+   "id": "72911a7538d2",
+   "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ali-akpinar/1209",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/yGQGIOJfI79AnIe5ZXoRLPI9Q5MHkGaB.jpeg"
+  },
+  {
    "id": "4a2378e588e3",
    "baslik": "Yangından Korunma, Önleme ve Tahliye Eğitimi",
    "tarih": "2026-12-08",
@@ -355,6 +355,70 @@
    "gorsel": null
   },
   {
+   "id": "c48d26614ac7",
+   "baslik": "Hz. Mevlana'nın Yaşam Felsefesinin Özel Eğitime Öncülüğü ve Etkileri Söyleşisi",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Meram",
+   "mekan": "Necmettin Erbakan Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Sosyo-Kültürel",
+   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/hz-mevlana-nin-yasam-felsefesinin-ozel-egitime-onculugu-ve-etkileri-soylesisi-2599",
+   "gorsel": null
+  },
+  {
+   "id": "b38c5d013d96",
+   "baslik": "Tarihin Kadrajından Tv Programı",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "21:30",
+   "ilce": "Meram",
+   "mekan": "Necmettin Erbakan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sosyo-Kültürel",
+   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/tarihin-kadrajindan-tv-programi-2597",
+   "gorsel": null
+  },
+  {
+   "id": "1951713e307f",
+   "baslik": "Mevlevilikte Mutfak Geleneği Söyleşisi",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Meram",
+   "mekan": "Necmettin Erbakan Üniversitesi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": "Sosyo-Kültürel",
+   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/mevlevilikte-mutfak-gelenegi-soylesisi-2596",
+   "gorsel": null
+  },
+  {
+   "id": "413668d41558",
+   "baslik": "Hz. Mevlâna ve Mesajları-Azra Çelebi Kumcuoğlu",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Meram",
+   "mekan": "Necmettin Erbakan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sosyo-Kültürel",
+   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/hz-mevlana-ve-mesajlari-azra-celebi-kumcuoglu-2593",
+   "gorsel": null
+  },
+  {
    "id": "77c189a991ed",
    "baslik": "Hû Konseri",
    "tarih": "2026-12-09",
@@ -368,6 +432,22 @@
    "kaynak_ad": "Necmettin Erbakan Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/hu-konseri-2569",
+   "gorsel": null
+  },
+  {
+   "id": "32d22f8a6cdd",
+   "baslik": "Mevlâna'nın Düşüncesinde İnsan Paneli",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Meram",
+   "mekan": "Necmettin Erbakan Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Sosyo-Kültürel",
+   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/mevlana-nin-dusuncesinde-insan-paneli-2594",
    "gorsel": null
   },
   {
@@ -419,6 +499,22 @@
    "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
   },
   {
+   "id": "b067a69d6c16",
+   "baslik": "Yunus Benem (Kumdan Şehir)",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Selçuklu",
+   "mekan": "Konya DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yunus-benem-kumdan-sehir",
+   "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
+  },
+  {
    "id": "3ebe07f9fc53",
    "baslik": "Boğaç Han",
    "tarih": "2026-12-15",
@@ -433,6 +529,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
    "gorsel": "veri/gorsel/dt-bogac-han.jpg"
+  },
+  {
+   "id": "ba190f8b56e8",
+   "baslik": "Mevlana Düşüncesinde İnsan ve İnsan-ı Kamil-Prof. Dr. Bilal Kuşpınar",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Meram",
+   "mekan": "Necmettin Erbakan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sosyo-Kültürel",
+   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/mevlana-dusuncesinde-insan-ve-insan-i-kamil-prof-dr-bilal-kuspinar-2590",
+   "gorsel": null
   },
   {
    "id": "9de725350ed3",
@@ -451,6 +563,22 @@
    "gorsel": "veri/gorsel/dt-bogac-han.jpg"
   },
   {
+   "id": "ae10bd5a7223",
+   "baslik": "Tarihin Kadrajından Tv Programı",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "21:30",
+   "ilce": "Meram",
+   "mekan": "Necmettin Erbakan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sosyo-Kültürel",
+   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/tarihin-kadrajindan-tv-programi-2598",
+   "gorsel": null
+  },
+  {
    "id": "8205b8321673",
    "baslik": "Boğaç Han",
    "tarih": "2026-12-16",
@@ -465,6 +593,38 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
    "gorsel": "veri/gorsel/dt-bogac-han.jpg"
+  },
+  {
+   "id": "ed2dba541693",
+   "baslik": "Sevakıb-ı Menakıp'tan Minyatür Örnekleri Sergisi",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Meram",
+   "mekan": "Necmettin Erbakan Üniversitesi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "Sosyo-Kültürel",
+   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/sevakib-i-menakip-tan-minyatur-ornekleri-sergisi-2595",
+   "gorsel": null
+  },
+  {
+   "id": "e61e6f80fa97",
+   "baslik": "Mesnevî ve Mesnevî Okumalarının Önemi-Hasan Yaşar",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Meram",
+   "mekan": "Necmettin Erbakan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sosyo-Kültürel",
+   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/mesnevi-ve-mesnevi-okumalarinin-onemi-hasan-yasar-2591",
+   "gorsel": null
   },
   {
    "id": "fd02dcd35708",
@@ -696,21 +856,21 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 27,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "tur": "belediye",
-   "url": "https://www.konya.bel.tr/etkinlik",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 28,
    "durum": "çalışıyor"
   },
   {
    "ad": "Necmettin Erbakan Üniversitesi",
    "tur": "universite",
    "url": "https://erbakan.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 15,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "tur": "belediye",
+   "url": "https://www.konya.bel.tr/etkinlik",
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-11-30T16:05+03:00",
+ "guncelleme": "2026-12-01T23:33+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -18,22 +18,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "913ca10718ae",
-   "baslik": "Çöplük Kralı ve İcatçı",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "Yenişehir",
-   "mekan": "Mersin Opera Büyük Sahne",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/copluk-krali-ve-icatci-mersin-dob",
-   "gorsel": "veri/gorsel/dob-4-3269.webp"
-  },
-  {
    "id": "3bb81a28ce29",
    "baslik": "Pan’ın Son Dansı",
    "tarih": "2026-12-02",
@@ -48,6 +32,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/panin-son-dansi-mersin-dob",
    "gorsel": "veri/gorsel/dob-4-3246.webp"
+  },
+  {
+   "id": "9898add435d5",
+   "baslik": "Mersin’de Denizcilik İşletmeciliği: Dijitalleşme, Sürdürülebilirlik ve Rekabetçilik Uluslararası Paneli",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Akdeniz",
+   "mekan": "Prof. Dr. Uğur Oral Kültür Merkezi C Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Uluslararası",
+   "kaynak_ad": "Mersin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/mersinde-denizcilik-isletmeciligi-dijitallesme-surdurulebilirlik-ve-rekabetcilik-uluslararasi-paneli-n-10002170",
+   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/5bfd17e6-27eb-4a99-80a2-63657fb35397/d23071da-1bb5-4d20-9d14-fba7185df0f8/49c9003d-27cd-494e-b582-4591372792cc/1280-cc1af0197ab0883b949e79a05efdc209f1b544d108f74f0dd5758ed7228504eb.webp"
   },
   {
    "id": "b344457e9e72",
@@ -144,6 +144,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/copluk-krali-ve-icatci-mersin-dob",
    "gorsel": "veri/gorsel/dob-4-3269.webp"
+  },
+  {
+   "id": "782db73b614e",
+   "baslik": "Fındıkkıran",
+   "tarih": "2026-12-19",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Yenişehir",
+   "mekan": "Mersin Opera Büyük Sahne",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-mersin-dob",
+   "gorsel": "veri/gorsel/dob-4-1409.webp"
   }
  ],
  "kaynaklar": [
@@ -152,6 +168,13 @@
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Mersin Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.mersin.edu.tr/etkinlikler",
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -195,13 +218,6 @@
    "url": "https://www.mersin.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
-  },
-  {
-   "ad": "Mersin Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.mersin.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Mersin İl Kültür ve Turizm Müdürlüğü",

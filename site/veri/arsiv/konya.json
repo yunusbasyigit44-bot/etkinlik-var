@@ -1,5 +1,37 @@
 [
  {
+  "id": "72343dcb0a2b",
+  "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Selçuklu",
+  "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ali-akpinar/1209",
+  "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/yGQGIOJfI79AnIe5ZXoRLPI9Q5MHkGaB.jpeg"
+ },
+ {
+  "id": "7ce656f9f605",
+  "baslik": "Şehir Konferansları - Çumra",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Selçuklu",
+  "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-cumra/1344",
+  "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/Ns5LXynt8NKx5OapoK3J30Xf46KTN-Rs.jpeg"
+ },
+ {
   "id": "c55d417b84ee",
   "baslik": "Kafesten Bir Kuş Uçtu",
   "tarih": "2026-11-29",

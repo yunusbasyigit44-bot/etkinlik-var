@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-11-30T15:54+03:00",
+ "guncelleme": "2026-12-01T23:22+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -14,36 +14,36 @@
  ],
  "etkinlikler": [
   {
-   "id": "2c06bfc521f7",
-   "baslik": "Topluluk Tanıtım ve Üye Kaydı",
-   "tarih": "2026-11-30",
+   "id": "e7839cab3ed2",
+   "baslik": "Söyleşi",
+   "tarih": "2026-12-01",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Merkez",
+   "mekan": "Mediko Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/01/soylesi-",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/01/soylesi-/thumb/%C4%B1mg-20261130-wa0025.jpg"
+  },
+  {
+   "id": "16b24b600cf9",
+   "baslik": "Halk Oyunları Topluluğu Tanıtım Standı",
+   "tarih": "2026-12-02",
    "bitis": null,
    "saat": "09:00",
    "ilce": "Merkez",
-   "mekan": "ADYÜ Gençlik Meydanı",
-   "kategori": "Diğer",
+   "mekan": "Gençlik Meydanı",
+   "kategori": "Dans",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Adıyaman Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/11/30/topluluk-tanitim-ve-uye-kaydi",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/11/30/topluluk-tanitim-ve-uye-kaydi/thumb/whatsapp%20%C4%B1mage%202026-11-26%20at%2018.05.54%20%284%29.jpeg"
-  },
-  {
-   "id": "0ada8c7aaf69",
-   "baslik": "Kariyer Söyleşileri 1",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Merkez",
-   "mekan": "ADYÜ Aziz Sancar Amfisi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/11/30/kariyer-soylesileri-1",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/11/30/kariyer-soylesileri-1/thumb/%C4%B1mg-20261129-wa0067.jpg"
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/02/halk-oyunlari-toplulugu-tanitim-standi",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/02/halk-oyunlari-toplulugu-tanitim-standi/thumb/%C4%B1mg-20261130-wa0018.jpg"
   },
   {
    "id": "b6a1d6dd942b",
@@ -62,6 +62,38 @@
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/02/farkindaliklarla-birlikte-engelsiz-bir-gelecege/thumb/whatsapp%20%C4%B1mage%202026-11-26%20at%2018.05.54.jpeg"
   },
   {
+   "id": "87460c498d9b",
+   "baslik": "Sosyal Sorumluluk",
+   "tarih": "2026-12-02",
+   "bitis": null,
+   "saat": "12:45",
+   "ilce": "Merkez",
+   "mekan": "Adıyaman Özel Eğitim Okulu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/02/sosyal-sorumluluk-",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/02/sosyal-sorumluluk-/thumb/%C4%B1mg-20261130-wa0024.jpg"
+  },
+  {
+   "id": "e3bfee5ca9c4",
+   "baslik": "Dünya Engelliler Günü Farkındalık Standı",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Merkez",
+   "mekan": "Gençlik Meydanı",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/03/dunya-engelliler-gunu-farkindalik-standi",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/03/dunya-engelliler-gunu-farkindalik-standi/thumb/%C4%B1mg-20261130-wa0020.jpg"
+  },
+  {
    "id": "ca1594de5476",
    "baslik": "Bir Gün Değil Her Gün Farkındalık",
    "tarih": "2026-12-03",
@@ -75,7 +107,7 @@
    "kaynak_ad": "Adıyaman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/03/bir-gun-degil-her-gun-farkindalik",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/03/bir-gun-degil-her-gun-farkindalik/thumb/engellikonf..jpg"
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/03/bir-gun-degil-her-gun-farkindalik/thumb/%C4%B1mg-20261130-wa0028.jpg"
   },
   {
    "id": "c2754a80bff9",
@@ -126,6 +158,38 @@
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/04/parmak-uclarindan-dunyaya/thumb/whatsapp%20%C4%B1mage%202026-11-26%20at%2018.05.53%20%285%29.jpeg"
   },
   {
+   "id": "b5d83034f79c",
+   "baslik": "Genç Liderler Topluluğu Tanıtım Standı",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Merkez",
+   "mekan": "Gençlik Meydanı",
+   "kategori": "Gençlik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/07/genc-liderler-toplulugu-tanitim-standi",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/07/genc-liderler-toplulugu-tanitim-standi/thumb/%C4%B1mg-20261130-wa0019.jpg"
+  },
+  {
+   "id": "adbb43f7c78f",
+   "baslik": "Farklı Disiplinlerin Perspektiflerinden Bağımlılık",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "Mustafa V. Koç Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/07/farkli-disiplinlerin-perspektiflerinden-bagimlilik-",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/07/farkli-disiplinlerin-perspektiflerinden-bagimlilik-/thumb/%C4%B1mg-20261130-wa0039.jpg"
+  },
+  {
    "id": "f743ec831b77",
    "baslik": "Erasmus+Talks: Bosnia and Herzegovina",
    "tarih": "2026-12-15",
@@ -140,6 +204,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/15/erasmustalks-bosnia-and-herzegovina",
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/15/erasmustalks-bosnia-and-herzegovina/thumb/whatsapp%20%C4%B1mage%202026-11-26%20at%2018.31.18.jpeg"
+  },
+  {
+   "id": "403485e64314",
+   "baslik": "Yeşil Zekâ Destekli Mesleki Eğitim",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "21:00",
+   "ilce": "Merkez",
+   "mekan": "Mustafa Vehbi Koç Konferans Salonu",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/17/yesil-zeka-destekli-mesleki-egitim-",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/17/yesil-zeka-destekli-mesleki-egitim-/thumb/%C4%B1mg-20261130-wa0027.jpg"
   }
  ],
  "kaynaklar": [
@@ -147,7 +227,7 @@
    "ad": "Adıyaman Üniversitesi",
    "tur": "universite",
    "url": "https://adiyaman.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {

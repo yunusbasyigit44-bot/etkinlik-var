@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-11-30T16:15+03:00",
+ "guncelleme": "2026-12-01T23:43+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -13,54 +13,6 @@
   "Türkeli"
  ],
  "etkinlikler": [
-  {
-   "id": "b4d0b902f1ca",
-   "baslik": "Deniz Şehitlerini Anma Programı (Panel)",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/deniz-sehitlerini-anma-programi-panel/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/11/denizsehitleripanel.webp"
-  },
-  {
-   "id": "704aa449d316",
-   "baslik": "Vefa Taşı Anıt Açılış Töreni",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "16:30",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/vefa-tasi-anit-acilis-toreni/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/11/vefatasiacilis.webp"
-  },
-  {
-   "id": "7a20004de36a",
-   "baslik": "Kariyer Günleri",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/kariyer-gunleri/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/11/kariyergunleri.webp"
-  },
   {
    "id": "821c454b2894",
    "baslik": "TÖMER / 2026-2027 Eğitim-Öğretim Yılı Türkçe Seviye Tespit Sınavı",
@@ -147,7 +99,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

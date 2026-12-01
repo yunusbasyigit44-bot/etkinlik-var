@@ -1,5 +1,37 @@
 [
  {
+  "id": "75d9e650ac98",
+  "baslik": "8. Turizm Fakültesi Kariyer Günü Etkinliği",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Kariyer",
+  "ucretsiz": true,
+  "ozet": "Konferanslar",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/8-turizm-fakultesi-kariyer-gunu-etkinligi-1794566022",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe9e99e7e6e.jpg"
+ },
+ {
+  "id": "6805af8636de",
+  "baslik": "Yaylı Çalgılar Ana Sanat Dalı İlköğretim-Lise Konseri",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "18:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser ve Dinletiler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/yayli-calgilar-ana-sanat-dali-ilkogretim-lise-konseri-1792482637",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0817bb293ba.jpg"
+ },
+ {
   "id": "c6bdbd23d1d1",
   "baslik": "Verimsizler",
   "tarih": "2026-11-29",

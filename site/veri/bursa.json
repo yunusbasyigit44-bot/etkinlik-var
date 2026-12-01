@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-11-30T16:00+03:00",
+ "guncelleme": "2026-12-01T23:27+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -132,22 +132,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bursa.bel.tr/etkinlik/kasim-ayi-etkinlik-takvimi-2",
    "gorsel": null
-  },
-  {
-   "id": "5d0d0f787814",
-   "baslik": "Barış Adası",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/baris-adasi",
-   "gorsel": "veri/gorsel/dt-baris-adasi.jpg"
   },
   {
    "id": "413c2146684c",
@@ -307,6 +291,22 @@
    "kaynak_ad": "Bursa Teknik Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11954/%C3%BCniversite-tan%C4%B1t%C4%B1m-program%C4%B1",
+   "gorsel": null
+  },
+  {
+   "id": "e966cbd543d6",
+   "baslik": "İŞKUR Gençlik Programı kapsamında İş Ahlakı, Motivasyon ve Stres Yönetimi Eğitimi",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "12:00",
+   "ilce": "Yıldırım",
+   "mekan": "Yıldırım Bayezid Yerleşkesi Kırmızı Salon (A Blok Zemin Kat)",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bursa Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13028/i%CC%87%C5%9Fkur-gen%C3%A7lik-program%C4%B1-kapsam%C4%B1nda-i%CC%87%C5%9F-ahlak%C4%B1-motivasyon-ve-stres-y%C3%B6netimi-e%C4%9Fitimi",
    "gorsel": null
   },
   {
@@ -534,22 +534,6 @@
    "gorsel": "veri/gorsel/dt-baris-adasi.jpg"
   },
   {
-   "id": "2f8ab9175cf5",
-   "baslik": "Yangın Eğitimi ve Tatbikatı",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Yıldırım",
-   "mekan": "Mimar Sinan Yerleşkesi Yeşil Salon (A Blok 2. Kat)",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bursa Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/12864/yang%C4%B1n-e%C4%9Fitimi-ve-tatbikat%C4%B1",
-   "gorsel": null
-  },
-  {
    "id": "dd0c333a9a0e",
    "baslik": "Bu da Geçer ya Hu",
    "tarih": "2026-12-08",
@@ -764,7 +748,7 @@
    "bitis": null,
    "saat": "11:00",
    "ilce": "Osmangazi",
-   "mekan": "Çek Sanat Görükle Kültür Merkezi",
+   "mekan": "Çeksanat Görükle Kültür Merkezi",
    "kategori": "Çocuk",
    "ucretsiz": false,
    "ozet": "Devlet Tiyatroları",
@@ -1115,7 +1099,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 47,
+   "etkinlik_sayisi": 46,
    "durum": "çalışıyor"
   },
   {

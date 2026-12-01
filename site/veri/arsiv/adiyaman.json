@@ -1,5 +1,37 @@
 [
  {
+  "id": "2c06bfc521f7",
+  "baslik": "Topluluk Tanıtım ve Üye Kaydı",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "09:00",
+  "ilce": "Merkez",
+  "mekan": "ADYÜ Gençlik Meydanı",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Adıyaman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/11/30/topluluk-tanitim-ve-uye-kaydi",
+  "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/11/30/topluluk-tanitim-ve-uye-kaydi/thumb/whatsapp%20%C4%B1mage%202026-11-26%20at%2018.05.54%20%284%29.jpeg"
+ },
+ {
+  "id": "0ada8c7aaf69",
+  "baslik": "Kariyer Söyleşileri 1",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Merkez",
+  "mekan": "ADYÜ Aziz Sancar Amfisi",
+  "kategori": "Kariyer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Adıyaman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/11/30/kariyer-soylesileri-1",
+  "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/11/30/kariyer-soylesileri-1/thumb/%C4%B1mg-20261129-wa0067.jpg"
+ },
+ {
   "id": "524df6996694",
   "baslik": "Algı Yönetimi ve Manipülasyon",
   "tarih": "2026-11-28",

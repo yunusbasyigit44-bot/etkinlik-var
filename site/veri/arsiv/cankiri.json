@@ -1,5 +1,37 @@
 [
  {
+  "id": "a878f6f18e06",
+  "baslik": "Türkiye-Arjantin Dostluk Antlaşması’nın 100. Yıl Dönümü Töreni",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Çankırı Karatekin Üniversitesi",
+  "kategori": "Anma / Tören",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8821",
+  "gorsel": "https://medya.karatekin.edu.tr/users/tugbacaglak/etkinlik/20261125_072450_12c046515b4b41949e95aa7c278f232f.jpeg"
+ },
+ {
+  "id": "59603d34c729",
+  "baslik": "Film Analizi ve Altyazı Çevirisi Atölyesi",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Çankırı Karatekin Üniversitesi",
+  "kategori": "Sinema",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8733",
+  "gorsel": "https://medya.karatekin.edu.tr/users/rabiaarikan/etkinlik/20261104_232858_dd23d37d913441148911be1ed7117992.png"
+ },
+ {
   "id": "92deb51cd5d5",
   "baslik": "Windows'tan Linux'a Geçiş: Ubuntu ve Zorin OS ile Kurumsal Masaüstü Kullanım",
   "tarih": "2026-11-27",

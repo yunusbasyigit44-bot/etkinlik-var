@@ -1,5 +1,37 @@
 [
  {
+  "id": "1243d23b4633",
+  "baslik": "Organ Bagisi",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4175",
+  "gorsel": null
+ },
+ {
+  "id": "77fc3e412324",
+  "baslik": "Sira Gecesi",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "18:00",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4176",
+  "gorsel": null
+ },
+ {
   "id": "cfa6056f2a7c",
   "baslik": "Tip Ögrencileri Birligi 3. Bölge Toplantisi",
   "tarih": "2026-11-28",

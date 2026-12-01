@@ -1,5 +1,37 @@
 [
  {
+  "id": "257afed3debf",
+  "baslik": "Sulak Alanlar Fotoğraf Sergisi",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Yakutiye",
+  "mekan": "Mavi Salon",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Atatürk Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://atauni.edu.tr/etkinlik/sulak-alanlar-fotograf-sergisi/",
+  "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/11/Sulak-Alanlar-Fotograf-Sergisi-724x1024.jpeg"
+ },
+ {
+  "id": "9fcac55201e5",
+  "baslik": "Şampiyonlar Yeni Evinde",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Yakutiye",
+  "mekan": "Erzurum Teknik Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Erzurum Teknik Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://erzurum.edu.tr/etkinlik/sampiyonlar-yeni-evinde1",
+  "gorsel": "https://erzurum.edu.tr/Content/etkinlik/image/b1389815-8d08-4f40-a374-093c133c0626.webp?width=600&height=749&mode=carve"
+ },
+ {
   "id": "f8198db801e0",
   "baslik": "Çocuklar için Felsefe (P4C) Eğitici Eğitimi",
   "tarih": "2026-11-28",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "38306df67bb6",
+  "baslik": "Bağlama Resitali",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Sivas Cumhuriyet Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Bağlama Resitali",
+  "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19266-baglama-resitali",
+  "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/192/Baglama-Resitali-84882.jpg"
+ },
+ {
   "id": "b8ef3918ab7c",
   "baslik": "Karacaoğlan",
   "tarih": "2026-11-28",

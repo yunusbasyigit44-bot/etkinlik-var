@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-11-30T16:13+03:00",
+ "guncelleme": "2026-12-01T23:40+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -17,86 +17,6 @@
   "Yatağan"
  ],
  "etkinlikler": [
-  {
-   "id": "eafc787d7095",
-   "baslik": "Gerontoloji Bölümü Beyaz Önlük Giyme Töreni",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/gerontoloji-bolumu-beyaz-onluk-giyme-toreni--4743",
-   "gorsel": null
-  },
-  {
-   "id": "6d25626ad565",
-   "baslik": "Kitap Saati",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/kitap-saati-4657",
-   "gorsel": null
-  },
-  {
-   "id": "e9494e12c029",
-   "baslik": "Mary Jane Konseri",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mary-jane-konseri-4754",
-   "gorsel": null
-  },
-  {
-   "id": "1591ad137eea",
-   "baslik": "Mülakat Teknikleri",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "11:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mulakat-teknikleri-4679",
-   "gorsel": null
-  },
-  {
-   "id": "6c7468d976e4",
-   "baslik": "Kariye'yi Okumak Din, Sanat ve İkonografi",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/kariyeyi-okumak-din-sanat-ve-ikonografi-4733",
-   "gorsel": null
-  },
   {
    "id": "f024f2eea30b",
    "baslik": "Mezun & Öğrenci Buluşması",
@@ -130,8 +50,24 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
-   "id": "0e82e2c85c2a",
-   "baslik": "Mezun-Öğrenci Buluşması",
+   "id": "3c8112df0370",
+   "baslik": "Dünya Engelliler Günü Etkinlikleri",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Bodrum",
+   "mekan": "Bitez Gülümser Mehmet Danacı İlkokulu Mehmet Efe Spor Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2853/Etkinlik-Dunya_Engelliler_Gunu_Etkinlikleri",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+  },
+  {
+   "id": "e7c248cdc7bf",
+   "baslik": "İletişimde Etkili Bir Diksiyonun Önemi Prof. Dr. Nagehan Uçan Eke İle Akademik ve Sosyal Yaşamın Sanatı",
    "tarih": "2026-12-03",
    "bitis": null,
    "saat": "14:00",
@@ -142,7 +78,7 @@
    "ozet": null,
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mezunogrenci-bulusmasi--4751",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/iletisimde-etkili-bir-diksiyonun-onemi-prof_-dr_-nagehan-ucan-eke-ile-akademik-ve-sosyal-yasamin-sanati-4755",
    "gorsel": null
   },
   {
@@ -159,6 +95,22 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/saglikli-yarinlar-guvenli-adimlar--ureme-sagligi-ve-bulasici-hastaliklardan-korunma-4737",
+   "gorsel": null
+  },
+  {
+   "id": "0e82e2c85c2a",
+   "baslik": "Mezun-Öğrenci Buluşması",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mezunogrenci-bulusmasi--4751",
    "gorsel": null
   },
   {
@@ -210,20 +162,20 @@
    "gorsel": null
   },
   {
-   "id": "1acc853d68c4",
-   "baslik": "“İyilik Pazarı” Etkinliği",
+   "id": "affd5ce06ea6",
+   "baslik": "Bitez Köyiçi İyilik Buluşması",
    "tarih": "2026-12-05",
    "bitis": null,
-   "saat": "10:00",
+   "saat": "11:00",
    "ilce": "Bodrum",
    "mekan": "Bitez Köyiçi Arap Çavuş Kahvesi",
-   "kategori": "Festival",
+   "kategori": "Söyleşi",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Bodrum Belediyesi",
    "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2841/FEstival-%E2%80%9CIyilik_Pazari%E2%80%9D_Etkinligi",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2841/FEstival-Bitez_Koyici_Iyilik_Bulusmasi",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2841_1796110387.4201.jpeg"
   },
   {
    "id": "a2f4afb549c1",
@@ -322,6 +274,22 @@
    "gorsel": null
   },
   {
+   "id": "a5bbdcc0945b",
+   "baslik": "TUBİTAK 2209-A Öğrenci Araştırma Projeleri: Bilgilendirme ve Deneyim Paylaşımları",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/tubitak-2209a-ogrenci-arastirma-projeleri--bilgilendirme-ve-deneyim-paylasimlari-4756",
+   "gorsel": null
+  },
+  {
    "id": "30992d34f59b",
    "baslik": "Özel Okullarda Beden Eğitimi ve Spor Öğretmenliği",
    "tarih": "2026-12-09",
@@ -335,6 +303,38 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/ozel-okullarda-beden-egitimi-ve-spor-ogretmenligi-4739",
+   "gorsel": null
+  },
+  {
+   "id": "1ed28ec5090e",
+   "baslik": "Üreme Sağlığı ve Güvenli Yaşam",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/ureme-sagligi-ve-guvenli-yasam-4758",
+   "gorsel": null
+  },
+  {
+   "id": "1625381a2d36",
+   "baslik": "Toprağın Derinliklerinden Gelen Gizem: Trüf Mantarı İle Tanışın",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/topragin-derinliklerinden-gelen-gizem--truf-mantari-ile-tanisin-4757",
    "gorsel": null
   },
   {
@@ -400,6 +400,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2848/Mac-TFF_1_Lig_Futbol_Karsilasmasi_Bodrumspor-_Igdir_Futbol_Kulubu_As",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+  },
+  {
+   "id": "b9422072d3f6",
+   "baslik": "Erasmus + Yükseköğretim Alanında Kapasite Geliştirme Çevrimiçi Bilgilendirme Sistemi",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/erasmus--yuksekogretim-alaninda-kapasite-gelistirme-cevrimici-bilgilendirme-sistemi-4759",
+   "gorsel": null
   },
   {
    "id": "b9b92dad9b9b",
@@ -526,7 +542,7 @@
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 13,
+   "etkinlik_sayisi": 14,
    "durum": "çalışıyor"
   },
   {

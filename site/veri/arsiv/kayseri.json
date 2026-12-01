@@ -1,5 +1,21 @@
 [
  {
+  "id": "a31824431944",
+  "baslik": "Gölgeler ve Işıklar Konseri",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Melikgazi",
+  "mekan": "Erciyes Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Erciyes Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/golgeler-ve-isiklar-konseri/10459",
+  "gorsel": "https://www.erciyes.edu.tr/images/Etkinlik/a8bc3a83-d58c-4112-b098-f0200312f276.png"
+ },
+ {
   "id": "410619deaa8d",
   "baslik": "Masal Gülleri",
   "tarih": "2026-11-29",

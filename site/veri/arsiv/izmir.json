@@ -1,5 +1,21 @@
 [
  {
+  "id": "1d50151b66de",
+  "baslik": "Aziz Vukolos'ta Akustik Günler",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Konak",
+  "mekan": "Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)",
+  "kategori": "Konser",
+  "ucretsiz": null,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-10-19/594966e2-ad9c-4d9b-be13-cfc8d3af0e51-mv0e3d44.jpg"
+ },
+ {
   "id": "37db1f137bd2",
   "baslik": "Böcek Oteli",
   "tarih": "2026-11-29",
@@ -1424,6 +1440,22 @@
   "gorsel": null
  },
  {
+  "id": "3c678baa2088",
+  "baslik": "Bargilya Grubu Resim Sergisi",
+  "tarih": "2026-11-10",
+  "bitis": "2026-11-30",
+  "saat": null,
+  "ilce": "Konak",
+  "mekan": "Ahmed Adnan Saygun Sanat Merkezi Üst Kat Doğu Galeri",
+  "kategori": "Sergi",
+  "ucretsiz": null,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-05/6fdd8156-439d-4268-91a9-dab9b9640c37-0e5jkozs.jpeg"
+ },
+ {
   "id": "ce7c648365cf",
   "baslik": "Fareler ve İnsanlar",
   "tarih": "2026-11-09",
@@ -2206,6 +2238,22 @@
   "kaynak_tur": "belediye",
   "kaynak_url": "https://www.konak.bel.tr/tr/etkinlikler/etkinlik/cumhuriyet-bayrami-karma-sergisi",
   "gorsel": "https://www.konak.bel.tr/upload/activity/0394d568-758a-4c40-aaa2-bd101bd207af_6ad9a7afccf74.jpg"
+ },
+ {
+  "id": "284f22cc2baa",
+  "baslik": "İFOD Kadın Eli Fotoğraf Sergisi",
+  "tarih": "2026-10-15",
+  "bitis": "2026-11-30",
+  "saat": null,
+  "ilce": "Konak",
+  "mekan": "Ahmed Adnan Saygun Sanat Merkezi Üst Kat Batı Galeri",
+  "kategori": "Sergi",
+  "ucretsiz": null,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-10-14/b0b7abe8-f704-45ad-9229-1bcf5a5528df-0t01dnrn.jpeg"
  },
  {
   "id": "144f9139862f",

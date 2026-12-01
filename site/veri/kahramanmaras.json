@@ -1,6 +1,6 @@
 {
  "il": "kahramanmaras",
- "guncelleme": "2026-11-30T16:11+03:00",
+ "guncelleme": "2026-12-01T23:38+03:00",
  "ilceler": [
   "Afşin",
   "Andırın",
@@ -15,22 +15,6 @@
   "Türkoğlu"
  ],
  "etkinlikler": [
-  {
-   "id": "be92a56dde22",
-   "baslik": "Voleybol Eleme Grupları Türkiye Şampiyonası",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "00:00",
-   "ilce": "Onikişubat",
-   "mekan": "KSÜ Atatürk Spor Merkezi",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Spor Toto, Türkiye Üniversite Sporları Federasyonu, Ünilig, KSÜ",
-   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=153",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611301123192911.jpg"
-  },
   {
    "id": "719d3384661c",
    "baslik": "Genç KSÜ Söyleşileri \"İki Şair Bin Şiir\"",
@@ -80,6 +64,38 @@
    "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611241401139972.jpg"
   },
   {
+   "id": "0ca8d8f47d51",
+   "baslik": "Buğday Tanesi Film Gösterimi ve Söyleşi",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Onikişubat",
+   "mekan": "Cahit Zarifoğlu Konferans Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": "Kahramanmaraş Sütçü İmam Üniversitesi - Kahramanmaraş Gençlik ve Spor İl Müdürlüğü",
+   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=155",
+   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612010947383178.jpeg"
+  },
+  {
+   "id": "aa0f1ad3047c",
+   "baslik": "Her Dem Sağlık Her Dem Huzur",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Onikişubat",
+   "mekan": "Şehit Hakan Duygal Huzurevi",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": "Kahramanmaraş Sütçü İmam Üniversitesi ile Aile ve Sosyal Hizmetler İl Müdürlüğü",
+   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=156",
+   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612011140372545.jpg"
+  },
+  {
    "id": "512e04944681",
    "baslik": "KSÜ Edem Söyleşileri \"Anlatı İçinde Geçen Bir Ömür\"",
    "tarih": "2026-12-09",
@@ -94,22 +110,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=140",
    "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611131457018682.jpg"
-  },
-  {
-   "id": "ebc60b681479",
-   "baslik": "Nabız \"Hayatın Nabzı, Müziğin Nefesi\"",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Onikişubat",
-   "mekan": "Yunus Emre Kongre ve Kültür Merkezi Sezai Karakoç Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "KSÜ Tıp Fakültesi ve Güzel Sanatlar Fakültesi",
-   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=147",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611251514085707.jpeg"
   }
  ],
  "kaynaklar": [

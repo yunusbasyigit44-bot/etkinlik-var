@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-11-30T16:02+03:00",
+ "guncelleme": "2026-12-01T23:30+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -24,38 +24,6 @@
   "Uzundere"
  ],
  "etkinlikler": [
-  {
-   "id": "257afed3debf",
-   "baslik": "Sulak Alanlar Fotoğraf Sergisi",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Yakutiye",
-   "mekan": "Mavi Salon",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/sulak-alanlar-fotograf-sergisi/",
-   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/11/Sulak-Alanlar-Fotograf-Sergisi-724x1024.jpeg"
-  },
-  {
-   "id": "9fcac55201e5",
-   "baslik": "Şampiyonlar Yeni Evinde",
-   "tarih": "2026-11-30",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum Teknik Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Erzurum Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erzurum.edu.tr/etkinlik/sampiyonlar-yeni-evinde1",
-   "gorsel": "https://erzurum.edu.tr/Content/etkinlik/image/b1389815-8d08-4f40-a374-093c133c0626.webp?width=600&height=749&mode=carve"
-  },
   {
    "id": "8d3ab78c309a",
    "baslik": "İbiş'in Uzay Macerası",
@@ -121,6 +89,22 @@
    "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/11/spss-temel-819x1024.jpeg"
   },
   {
+   "id": "3c9b0a610321",
+   "baslik": "Artificial Intelligence and Simulation in Nursing Education",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Yakutiye",
+   "mekan": "Çevrim İçi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/artificial-intelligence-and-simulation-in-nursing-education/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Nursing_AI_Webinar--1024x719.jpg"
+  },
+  {
    "id": "63833d53e0dc",
    "baslik": "Seferi Ramazan Bey'in Nafile Dünyası",
    "tarih": "2026-12-03",
@@ -167,6 +151,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/seferi-ramazan-beyin-nafile-dunyasi",
    "gorsel": "veri/gorsel/dt-seferi-ramazan-beyin-nafile-dunyasi.webp"
+  },
+  {
+   "id": "9f67b5d6777e",
+   "baslik": "Kariyer Günü ve Mülakat Simülasyonu",
+   "tarih": "2026-12-04",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yakutiye",
+   "mekan": "Erzurum Teknik Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Erzurum Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erzurum.edu.tr/etkinlik/kariyer-gunu-ve-mulakat-simulasyonu1",
+   "gorsel": "https://erzurum.edu.tr/Content/etkinlik/image/4e40e5c0-1bc7-4c79-9646-1638ce10f82e.webp?width=600&height=749&mode=carve"
   },
   {
    "id": "d15520273efb",
@@ -663,22 +663,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/delikburunlular-kabilesi",
    "gorsel": "veri/gorsel/dt-delikburunlular-kabilesi.webp"
-  },
-  {
-   "id": "7f4595130e6e",
-   "baslik": "Pratik İngilizce Konuşma Eğitimi",
-   "tarih": "2027-01-02",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum Teknik Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Erzurum Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erzurum.edu.tr/etkinlik/pratik-ingilizce-konusma-egitimi1",
-   "gorsel": "https://erzurum.edu.tr/Content/etkinlik/image/f14844d5-24cc-493e-850d-3a9136dc83a8.webp?width=600&height=749&mode=carve"
   }
  ],
  "kaynaklar": [
@@ -700,7 +684,7 @@
    "ad": "Erzurum Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://erzurum.edu.tr/",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

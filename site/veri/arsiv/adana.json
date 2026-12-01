@@ -1,5 +1,37 @@
 [
  {
+  "id": "2a9a0dec042e",
+  "baslik": "Parola Yönetimi, Veri Yedekleme ve Cihaz Güvenliği",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Sarıçam",
+  "mekan": "Yusuf Has Hacib Kütüphanesi Konferans Salonu",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Seminer",
+  "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.atu.edu.tr",
+  "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/11/271120262043_K_g_379_98d928d4-6e2a-4dbc-a47f-d4642a8deade.jpeg"
+ },
+ {
+  "id": "21ebb32dbd69",
+  "baslik": "İlk Baretim İlk Yeleğim",
+  "tarih": "2026-11-30",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Sarıçam",
+  "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "Etkinlik",
+  "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.atu.edu.tr",
+  "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/11/301120260945_K_226_ee568e1b-b829-4d07-b5b5-f8b2066d38b0.jpeg"
+ },
+ {
   "id": "c5a829134a6e",
   "baslik": "Devlet Ana",
   "tarih": "2026-11-28",

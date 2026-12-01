@@ -1,6 +1,6 @@
 {
  "il": "nevsehir",
- "guncelleme": "2026-11-30T16:14+03:00",
+ "guncelleme": "2026-12-01T23:41+03:00",
  "ilceler": [
   "Merkez",
   "Acıgöl",
@@ -13,35 +13,35 @@
  ],
  "etkinlikler": [
   {
-   "id": "58eb69ea0e3d",
-   "baslik": "NEVÜ Tiyatro Kulübü Tarafından “O.B.E.B” Adlı Tiyatro Oyunu Sahnelenecek",
-   "tarih": "2026-11-30",
+   "id": "38c99a559557",
+   "baslik": "\"Tütün Bağımlılığından Korunma\" Başlıklı Etkinlik",
+   "tarih": "2026-12-02",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
    "mekan": "Nevşehir Hacı Bektaş Veli Üniversitesi",
-   "kategori": "Tiyatro",
+   "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": "Kültürel Etkinlik",
    "kaynak_ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.nevsehir.edu.tr/tr/59754",
+   "kaynak_url": "https://www.nevsehir.edu.tr/tr/59915",
    "gorsel": null
   },
   {
-   "id": "3b3af5cfa31e",
-   "baslik": "Özlem Narin Yılmaz ile 'Okuma Tutkusundan Yazma Serüvenine Edebiyat' Söyleşisi",
-   "tarih": "2026-11-30",
+   "id": "b79f9b345c70",
+   "baslik": "3 Aralık Dünya Engelliler Günü Kapsamında \"Farkındalık ve İstihdam Programı\" Başlıklı Etkinlik",
+   "tarih": "2026-12-03",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
    "mekan": "Nevşehir Hacı Bektaş Veli Üniversitesi",
-   "kategori": "Edebiyat",
+   "kategori": "Kariyer",
    "ucretsiz": true,
    "ozet": "Kültürel Etkinlik",
    "kaynak_ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.nevsehir.edu.tr/tr/59802",
+   "kaynak_url": "https://www.nevsehir.edu.tr/tr/59868",
    "gorsel": null
   }
  ],

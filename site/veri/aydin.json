@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-11-30T15:58+03:00",
+ "guncelleme": "2026-12-01T23:26+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -118,6 +118,22 @@
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103161403-VSILD7TF23OHC5VY17S4-000024810402441686762721.png"
   },
   {
+   "id": "ac57c8f799ee",
+   "baslik": "Vefatının 915. Yılında İmam Gazali'nin Düşünce Mirası",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Efeler",
+   "mekan": "Atatürk Kongre Merkezi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": "Sempozyum",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/vefatinin-915-yilinda-imam-gazali-nin-dusunce-mirasi-2000148844",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261201082038-I4TTD8RGEQIJARJ9ZLX2-000010342038816366723700.jpeg"
+  },
+  {
    "id": "ea96db5d243c",
    "baslik": "İHA-1 Ticari Pilot Eğitimleri",
    "tarih": "2026-12-18",
@@ -180,6 +196,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://haber.adu.edu.tr/etkinlik/saglikta-kalite-standartlari-sks-kalite-yonetimi-oz-degerlendirme-ve-iyilestirme-uygulamalari-2000148732",
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103162605-7FPP7DDE94RUCR5QPPE3-000070638957461106058421.jpeg"
+  },
+  {
+   "id": "c466aacec68c",
+   "baslik": "Aydın'ın Manevi Atlası Dini Mekanlar, Şahsiyetler, Değerler ve Yaşayan Miras",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Efeler",
+   "mekan": "Atatürk Kongre Merkezi Aydın Bey Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferans",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/aydin-in-manevi-atlasi-dini-mekanlar-sahsiyetler-degerler-ve-yasayan-miras-2000148837",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261201081545-DA3N4HJH7M6PG95D146Q-000064954806202739587027.jpeg"
   },
   {
    "id": "e190826ea56e",
@@ -283,8 +315,8 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 16,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 18,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Aydın Büyükşehir Belediyesi",
