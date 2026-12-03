@@ -1,6 +1,6 @@
 {
  "il": "erzincan",
- "guncelleme": "2026-12-01T23:29+03:00",
+ "guncelleme": "2026-12-03T04:41+03:00",
  "ilceler": [
   "Merkez",
   "Çayırlı",
@@ -46,6 +46,38 @@
    "gorsel": null
   },
   {
+   "id": "2fa88a6ff1cc",
+   "baslik": "7 Aralık Sivil Havacılık Günü \"Gökyüzünün Arka Planı\"",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "Prof. Dr. Erdoğan Büyükkasap Kongre ve Kültür Merkezi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "KONFERANS",
+   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://ebyu.edu.tr/etkinlik/7-aralik-sivil-havacilik-gunu-gokyuzunun-arka-plani/",
+   "gorsel": null
+  },
+  {
+   "id": "8887f1afaa4a",
+   "baslik": "7. Türk Dünyası Ozanlar Şöleni ve Aşık Daimi Adına Aşık Edebiyatı Sempozyumu",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Merkez",
+   "mekan": "Prof. Dr. Erdoğan Büyükkasap Kongre ve Kültür Merkezi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": "Sempoyum",
+   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://ebyu.edu.tr/etkinlik/7-turk-dunyasi-ozanlar-soleni-ve-asik-daimi-adina-asik-edebiyati-sempozyumu/",
+   "gorsel": null
+  },
+  {
    "id": "4f60ae0d5f7c",
    "baslik": "Raylı Sistemler İşletmeciliği / Teknik Gezi",
    "tarih": "2026-12-11",
@@ -83,7 +115,7 @@
    "ad": "Erzincan Binali Yıldırım Üniversitesi",
    "tur": "universite",
    "url": "https://ebyu.edu.tr/etkinlik/?ical=1",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

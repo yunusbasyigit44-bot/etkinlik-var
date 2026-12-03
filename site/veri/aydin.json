@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-01T23:26+03:00",
+ "guncelleme": "2026-12-03T04:37+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -68,6 +68,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://haber.adu.edu.tr/etkinlik/ulusal-staj-programi-2027-2000148802",
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261116161858-I95O959CN2B29HNAT292-000002452318824945251846.jpeg"
+  },
+  {
+   "id": "05097fb7617c",
+   "baslik": "Batı Anadolu Beylikler Çağı ve Osmanlılar",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Efeler",
+   "mekan": "Atatürk Kongre Merkezi Aydın Bey Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferans",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/bati-anadolu-beylikler-cagi-ve-osmanlilar-2000148858",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261202133325-Z23UVYOJP5EPC0ZSY0P1-000055077461608715606913.jpeg"
   },
   {
    "id": "7bf0af490bde",
@@ -198,6 +214,22 @@
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103162605-7FPP7DDE94RUCR5QPPE3-000070638957461106058421.jpeg"
   },
   {
+   "id": "29e401bc8b4c",
+   "baslik": "Büyük Dönüşümün Coğrafyasında Mitlerin Doğuşu",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Efeler",
+   "mekan": "Atatürk Kongre Merkezi Yörük Ali Efe Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferans",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/buyuk-donusumun-cografyasinda-mitlerin-dogusu-2000148851",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261202122610-DE0560FFPG58R8FX9911-000086465235102451123840.jpeg"
+  },
+  {
    "id": "c466aacec68c",
    "baslik": "Aydın'ın Manevi Atlası Dini Mekanlar, Şahsiyetler, Değerler ve Yaşayan Miras",
    "tarih": "2026-12-24",
@@ -315,7 +347,7 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 18,
+   "etkinlik_sayisi": 20,
    "durum": "çalışıyor"
   },
   {

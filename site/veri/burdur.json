@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-01T23:26+03:00",
+ "guncelleme": "2026-12-03T04:38+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,38 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "a8c709d56872",
-   "baslik": "Biyolojik Araştırmalar için Multi-Omik Çözümler",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Fen-Edebiyat Fakültesi Konferans Salonu 1",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13724/1/biyolojik-arastirmalar-icin-multi-omik-cozumler",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13724/4_13724_2026-12-01-09-34-52-871484_thumb.webp"
-  },
-  {
-   "id": "7a4be335f646",
-   "baslik": "Denemeye Değer: Deneme Tahlilleri",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Hocabali Hamam Kafe (Şeyh Sinan Camii Karşısı)",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13683/1/denemeye-deger-deneme-tahlilleri",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13683/4_13683_2026-11-23-06-22-40-692625_thumb.webp"
-  },
   {
    "id": "a90bad814b89",
    "baslik": "Dijital Sağlık ve Rehabilitasyonda Erişilebilirlik: Geleceğin Teknolojileri ve Hukuki Sınırlar",
@@ -110,6 +78,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13720/1/lego-etkinligi",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13720/4_13720_2026-11-30-06-33-51-454880_thumb.webp"
+  },
+  {
+   "id": "16763ee5f0f3",
+   "baslik": "1936 Modern Zamanlar",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Merkez",
+   "mekan": "Avşar Han Sinema Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13712/1/1936-modern-zamanlar",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13712/4_13712_2026-11-27-07-46-53-599404_thumb.webp"
+  },
+  {
+   "id": "3a20011ae9b6",
+   "baslik": "Prof. Dr. Deniz SAY ŞAHİN ile Geleceğimizi Şimdiden Planlayalım: Nasıl Yaşlanacağız?",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Merkez",
+   "mekan": "MAKÜ İİBF Yaşlılık Çalışmaları Uygulama ve Araştırma Merkezi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13701/1/prof-dr-deniz-say-sahin-ile-gelecegimizi-simdiden-planlayalim-nasil-yaslanacagiz",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13701/4_13701_2026-11-25-11-33-13-277214_thumb.webp"
   }
  ],
  "kaynaklar": [

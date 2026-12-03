@@ -1,5 +1,37 @@
 [
  {
+  "id": "b7688b36fcc5",
+  "baslik": "Kapsayıcılık ve Erişilebilirlik: Multidisipliner Yaklaşımlar",
+  "tarih": "2026-12-02",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Yozgat Bozok Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Yozgat Bozok Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4290",
+  "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/24b6ae32.png"
+ },
+ {
+  "id": "86e3abc63eeb",
+  "baslik": "İİBF - VI. Bozok Öğrenci Paneli",
+  "tarih": "2026-12-01",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Yozgat Bozok Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Yozgat Bozok Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4252",
+  "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/3181a56f.jpg"
+ },
+ {
   "id": "23f25395c1a4",
   "baslik": "Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü",
   "tarih": "2026-11-26",

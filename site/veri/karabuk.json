@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-01T23:46+03:00",
+ "guncelleme": "2026-12-03T04:58+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -9,8 +9,96 @@
   "Safranbolu",
   "Yenice"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "ebb89ebc8ece",
+   "baslik": "Yapay Zeka Çağında Yeni Nesil Girişimcilik",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Karabük Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://takvim.karabuk.edu.tr/03-12-2026-yapay-zeka-caginda-yeni-nesil-girisimcilik-etkinlik-1109",
+   "gorsel": null
+  },
+  {
+   "id": "eeedbce05f9d",
+   "baslik": "Suriye Uyruklu Öğrencilerin \"Suriye'nin Özgürlük Günü ve Kurtuluşunun Yıldönümü\" etkinliği",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Karabük Üniversitesi · Uluslararası Öğrenci Koordinatörlüğü",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Kültür ve Sanat Etkinlikleri",
+   "kaynak_ad": "Karabük Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://takvim.karabuk.edu.tr/08-12-2026-suriye-uyruklu-ogrencilerin-suriyenin-ozgurluk-gunu-ve-kurtulusunun-yildonumu-etkinligi-etkinlik-1106",
+   "gorsel": null
+  },
+  {
+   "id": "dc5d4a5c1aac",
+   "baslik": "Fas Uyruklu Öğrencilerin \"Fas Kültür Günü\" Salon Tahsisi",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Karabük Üniversitesi · Uluslararası Öğrenci Koordinatörlüğü",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Kültür ve Sanat Etkinlikleri",
+   "kaynak_ad": "Karabük Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://takvim.karabuk.edu.tr/09-12-2026-fas-uyruklu-ogrencilerin-fas-kultur-gunu-salon-tahsisi-etkinlik-1105",
+   "gorsel": null
+  },
+  {
+   "id": "28dbab73fb18",
+   "baslik": "Türk Gecesi",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Safranbolu",
+   "mekan": "Karabük Üniversitesi · Safranbolu Turizm Fakültesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Kültür ve Sanat Etkinlikleri",
+   "kaynak_ad": "Karabük Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://takvim.karabuk.edu.tr/16-12-2026-turk-gecesi-etkinlik-1086",
+   "gorsel": null
+  },
+  {
+   "id": "37e48e1232dc",
+   "baslik": "Türk Gecesi",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Safranbolu",
+   "mekan": "Karabük Üniversitesi · Safranbolu Turizm Fakültesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Karabük Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://takvim.karabuk.edu.tr/17-12-2026-turk-gecesi-etkinlik-1099",
+   "gorsel": null
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Karabük Üniversitesi",
+   "tur": "universite",
+   "url": "https://takvim.karabuk.edu.tr/",
+   "etkinlik_sayisi": 5,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -38,13 +126,6 @@
    "url": "https://www.karabuk.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
-  },
-  {
-   "ad": "Karabük Üniversitesi",
-   "tur": "universite",
-   "url": "https://takvim.karabuk.edu.tr/",
-   "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "ad": "Karabük İl Kültür ve Turizm Müdürlüğü",

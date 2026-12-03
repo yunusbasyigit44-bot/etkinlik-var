@@ -1,6 +1,6 @@
 {
  "il": "aksaray",
- "guncelleme": "2026-12-01T23:45+03:00",
+ "guncelleme": "2026-12-03T04:57+03:00",
  "ilceler": [
   "Merkez",
   "Ağaçören",
@@ -45,22 +45,6 @@
    "gorsel": null
   },
   {
-   "id": "c51698cf29fe",
-   "baslik": "Türkiye'nin Rüzgar Enerjisi Hikayesi",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "ASÜ Mühendislik Fakültesi Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Aksaray Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.aksaray.edu.tr/turkiye-nin-ruzgar-enerjisi-hikayesi",
-   "gorsel": null
-  },
-  {
    "id": "c2eccfb4b3db",
    "baslik": "Bağımlılıklarla Mücadelede Eğitimi",
    "tarih": "2026-12-04",
@@ -98,7 +82,7 @@
    "ad": "Aksaray Üniversitesi",
    "tur": "universite",
    "url": "https://www.aksaray.edu.tr/Etkinlik-takvimi",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

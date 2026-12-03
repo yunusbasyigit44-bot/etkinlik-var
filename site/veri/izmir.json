@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-01T23:36+03:00",
+ "guncelleme": "2026-12-03T04:48+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -209,86 +209,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-05/4f798846-aac7-4db9-86ee-6bdf0c4ad256-3lnys3y5.jpeg"
-  },
-  {
-   "id": "d306b6d3d791",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
-   "id": "b4cf25b86a27",
-   "baslik": "Yalancının Resmi",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
-   "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
-  },
-  {
-   "id": "2d9508c653b8",
-   "baslik": "İzmir Tarihi Kemeraltı Esnaflar Derneği Korosu Konseri",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Elhamra Sahnesi",
-   "kategori": "Konser",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-23/9c97bac5-b3b3-41af-abc6-dfe72f8dd229-qc5ne5kn.jpg"
-  },
-  {
-   "id": "b5bd0257c221",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
-   "id": "7c40bba20d52",
-   "baslik": "Yalancının Resmi",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
-   "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
   },
   {
    "id": "5f6c64e5c93a",
@@ -1283,6 +1203,22 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/b073939e-7d9e-4b28-a8a6-ebe6f4bd9e10-uoasd2z4.jpg"
   },
   {
+   "id": "66bdfb9a2399",
+   "baslik": "İzmir Oda Orkestrası Konseri",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Konak",
+   "mekan": "Ahmed Adnan Saygun Sanat Merkezi Büyük Salon",
+   "kategori": "Konser",
+   "ucretsiz": false,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-02/7e82e2ba-a173-4974-914b-735dc05b8e6a-g2wmfd21.jpg"
+  },
+  {
    "id": "bb95ad17bdf8",
    "baslik": "Nizamülmülk",
    "tarih": "2026-12-16",
@@ -1856,7 +1792,7 @@
    "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-01/318def0d-773b-4c9e-aa43-253c4706179a-ffdywlpl.jpg"
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-02/f139f4ba-c112-4879-8bc9-6c55857dd4b7-luk04hbs.jpg"
   },
   {
    "id": "080accaa7a7d",
@@ -1944,7 +1880,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 67,
+   "etkinlik_sayisi": 63,
    "durum": "çalışıyor"
   },
   {

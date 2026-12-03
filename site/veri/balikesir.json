@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-01T23:26+03:00",
+ "guncelleme": "2026-12-03T04:38+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,38 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "286857a69f67",
-   "baslik": "Bump VI",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "11:30",
-   "ilce": "Altıeylül",
-   "mekan": "GÜZEL SANATLAR FAKÜLTESİ",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Güzel Sanatlar Fakültesi̇",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_BUMP_VI_G%C3%9CNCEL_1796038280.jpeg"
-  },
-  {
-   "id": "b27ab7647600",
-   "baslik": "Bilim Kafe; \"Ormanın Şifreleri: Dursunbey'de Yaban Hayatı ve Doğa Bilimi\"",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Dursunbey",
-   "mekan": "Dursunbey Atatürk Ortaokulu Koferans Salonu",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Basin",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_1_1795768497.jpg"
-  },
   {
    "id": "9928f4b834f9",
    "baslik": "4. Balıkesir Psikoloji Sempozyumu",
@@ -134,7 +102,7 @@
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Wellness_Turizmi_Bilgi_ve_Tecr%C3%BCbe_Bulu%C5%9Fmas%C4%B1_1796133144.jpeg"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Wellness_Turizmi_Bilgi_ve_Tecr%C3%BCbe_Bulu%C5%9Fmas%C4%B1_1796191804.png"
   },
   {
    "id": "1a5732815c6d",
@@ -150,7 +118,7 @@
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Edremit_K%C3%B6rfezi%E2%80%99nden_Giri%C5%9Fimcilik_%C3%96rnekleri_1796133271.jpeg"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Edremit_K%C3%B6rfezi%E2%80%99nden_Giri%C5%9Fimcilik_%C3%96rnekleri_1796200359.png"
   },
   {
    "id": "d13d8929c5e9",
@@ -238,7 +206,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 13,
+   "etkinlik_sayisi": 11,
    "durum": "çalışıyor"
   },
   {

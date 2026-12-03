@@ -1,6 +1,6 @@
 {
  "il": "karaman",
- "guncelleme": "2026-12-01T23:45+03:00",
+ "guncelleme": "2026-12-03T04:57+03:00",
  "ilceler": [
   "Merkez",
   "Ayrancı",
@@ -10,70 +10,6 @@
   "Sarıveliler"
  ],
  "etkinlikler": [
-  {
-   "id": "f70f2f008edb",
-   "baslik": "Dini Musiki Meydan Meski Dinletisi",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "12:20",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4180",
-   "gorsel": null
-  },
-  {
-   "id": "f67550fa7d21",
-   "baslik": "Enkaz Söylesisi",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4181",
-   "gorsel": null
-  },
-  {
-   "id": "4949f974d3dd",
-   "baslik": "Geri Dönüsüm Etkintigi (Çiçek açan siseler)",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "14:30",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4182",
-   "gorsel": null
-  },
-  {
-   "id": "7e22cb0dcf2d",
-   "baslik": "Endülüs Akademi",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4183",
-   "gorsel": null
-  },
   {
    "id": "ca703d608de1",
    "baslik": "3 Aralik Dünya Engelliler Günü",
@@ -272,7 +208,7 @@
    "ad": "Karamanoğlu Mehmetbey Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.kmu.edu.tr/index.aspx",
-   "etkinlik_sayisi": 16,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {

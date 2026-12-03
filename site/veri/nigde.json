@@ -1,6 +1,6 @@
 {
  "il": "nigde",
- "guncelleme": "2026-12-01T23:41+03:00",
+ "guncelleme": "2026-12-03T04:53+03:00",
  "ilceler": [
   "Merkez",
   "Altunhisar",
@@ -10,22 +10,6 @@
   "Ulukışla"
  ],
  "etkinlikler": [
-  {
-   "id": "243d17b6c893",
-   "baslik": "Niğde Savunma Sanayi Yatırım ve Girişimcilik Buluşması",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Niğde Ömer Halisdemir Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Niğde Ömer Halisdemir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ohu.edu.tr/etkinlik/nigde-savunma-sanayi-yatirim-ve-girisimcilik-bulusmasi/11271",
-   "gorsel": null
-  },
   {
    "id": "ee426ae06a85",
    "baslik": "VIII. Uluslararası Türk Dünyası Fen Bilimleri ve Mühendislik Kongresi",
@@ -61,16 +45,16 @@
  ],
  "kaynaklar": [
   {
-   "ad": "Niğde Ömer Halisdemir Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.ohu.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 2,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Niğde Belediyesi Kültür Online (tiyatro, gösteri)",
    "tur": "belediye",
    "url": "https://kulturonline.nigde.bel.tr/etkinlikler.php",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Niğde Ömer Halisdemir Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.ohu.edu.tr/etkinlikler",
    "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },

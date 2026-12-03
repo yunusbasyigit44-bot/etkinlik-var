@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-01T23:43+03:00",
+ "guncelleme": "2026-12-03T04:54+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -13,22 +13,6 @@
   "Türkeli"
  ],
  "etkinlikler": [
-  {
-   "id": "821c454b2894",
-   "baslik": "TÖMER / 2026-2027 Eğitim-Öğretim Yılı Türkçe Seviye Tespit Sınavı",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Bilgilendirme",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/tomer-2026-2027-egitim-ogretim-yili-turkce-seviye-tespit-sinavi/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/11/turkceseviyetespitsinavi.webp"
-  },
   {
    "id": "755a7a0dc417",
    "baslik": "ISUSS 2026 2. Uluslararası Sinop Üniversitesi Öğrenci Sempozyumu",
@@ -99,7 +83,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

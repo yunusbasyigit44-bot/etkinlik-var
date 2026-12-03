@@ -1,5 +1,21 @@
 [
  {
+  "id": "821c454b2894",
+  "baslik": "TÖMER / 2026-2027 Eğitim-Öğretim Yılı Türkçe Seviye Tespit Sınavı",
+  "tarih": "2026-12-02",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Bilgilendirme",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/tomer-2026-2027-egitim-ogretim-yili-turkce-seviye-tespit-sinavi/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/11/turkceseviyetespitsinavi.webp"
+ },
+ {
   "id": "b4d0b902f1ca",
   "baslik": "Deniz Şehitlerini Anma Programı (Panel)",
   "tarih": "2026-11-30",

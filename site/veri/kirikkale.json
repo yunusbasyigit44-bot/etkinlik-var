@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-01T23:45+03:00",
+ "guncelleme": "2026-12-03T04:57+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -13,54 +13,6 @@
   "Yahşihan"
  ],
  "etkinlikler": [
-  {
-   "id": "a9a5316f7e18",
-   "baslik": "Dijital Aktivizm ve Medyanın Farkındalık ile Kamuoyu Oluşturmadaki Rolü",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10106",
-   "gorsel": null
-  },
-  {
-   "id": "a7928f210555",
-   "baslik": "Engelli Bireylerde Görünmeyen Engeller: Farkındalık ve Toplumsal Katılım",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10110",
-   "gorsel": null
-  },
-  {
-   "id": "368d16a73330",
-   "baslik": "3 Aralık Dünya Engelliler Günü",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10105",
-   "gorsel": null
-  },
   {
    "id": "99b26efa9c5a",
    "baslik": "1. Sınıf Öğrencilerimizin Eğitim Fakültesine Ziyareti",
@@ -94,9 +46,41 @@
    "gorsel": null
   },
   {
-   "id": "253fb669e55f",
-   "baslik": "Günümüz Penceresinden Egzotik Kuş Hekimliği",
-   "tarih": "2026-12-03",
+   "id": "d2c302f4c5e6",
+   "baslik": "\"TÜRMOB\" Kurum Gezisi",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Doğa & Gezi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10142",
+   "gorsel": null
+  },
+  {
+   "id": "09cf4a266b05",
+   "baslik": "Lipödemde Beslenme Yaklaşımı ve Vaka Çözümü",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10141",
+   "gorsel": null
+  },
+  {
+   "id": "f8393a3f928a",
+   "baslik": "İktisat Öğrenimi Zormu?",
+   "tarih": "2026-12-08",
    "bitis": null,
    "saat": null,
    "ilce": "Yahşihan",
@@ -106,7 +90,7 @@
    "ozet": null,
    "kaynak_ad": "Kırıkkale Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10108",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10140",
    "gorsel": null
   },
   {
@@ -179,7 +163,7 @@
    "ad": "Kırıkkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {

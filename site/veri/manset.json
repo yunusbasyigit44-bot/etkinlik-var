@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-01",
+ "guncelleme": "2026-12-03",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,20 +9,16 @@
    "elle": true
   },
   {
-   "id": "db600400f8f2",
-   "not": "Erzurum'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "dcbdad3f70ac",
+   "id": "75cb9bf42ff4",
    "not": "Ankara'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "3bb81a28ce29",
-   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
+   "id": "2727348852a4",
+   "not": "İzmir'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "720f204ae9c1",
-   "not": "Eskişehir'de canlı müzik keyfi."
+   "id": "b421e605f907",
+   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "4ab323d5ded2",
@@ -31,6 +27,10 @@
   {
    "id": "6c3f3983be54",
    "not": "Hakkari'de canlı müzik keyfi."
+  },
+  {
+   "id": "daf51736c6ec",
+   "not": "Çankırı'da canlı müzik keyfi."
   },
   {
    "id": "0966781e1967",
@@ -45,28 +45,28 @@
    "not": "Kocaeli'de geleneksel ezgiler."
   },
   {
-   "id": "97d390d77140",
-   "not": "İzmir'de festival havası."
+   "id": "c502d4b5116e",
+   "not": "Muş'ta kahkaha garantili bir akşam."
   },
   {
-   "id": "3ce2d6b82959",
-   "not": "Afyonkarahisar'da perde açılıyor."
+   "id": "639fbd4450a8",
+   "not": "Eskişehir'de perde açılıyor."
   },
   {
-   "id": "f4b836d54926",
-   "not": "Adana'da perde açılıyor."
+   "id": "a3ea110e39b9",
+   "not": "Hakkari'de perde açılıyor."
   },
   {
-   "id": "759070d0fe49",
-   "not": "Muş'ta perde açılıyor."
+   "id": "8182150ab474",
+   "not": "Denizli'de perde açılıyor."
   },
   {
-   "id": "16b24b600cf9",
-   "not": "Adıyaman'da ritim ve dans dolu bir gösteri."
+   "id": "a00303c71871",
+   "not": "Gaziantep'te gezip görülecek bir sergi."
   },
   {
-   "id": "35a4af18b06c",
-   "not": "İstanbul'da kahkaha garantili bir akşam."
+   "id": "430ea86ad1f5",
+   "not": "Afyonkarahisar'da gezip görülecek bir sergi."
   }
  ]
 }

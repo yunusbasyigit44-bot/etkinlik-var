@@ -1,5 +1,21 @@
 [
  {
+  "id": "c51698cf29fe",
+  "baslik": "Türkiye'nin Rüzgar Enerjisi Hikayesi",
+  "tarih": "2026-12-01",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Merkez",
+  "mekan": "ASÜ Mühendislik Fakültesi Konferans Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Aksaray Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.aksaray.edu.tr/turkiye-nin-ruzgar-enerjisi-hikayesi",
+  "gorsel": null
+ },
+ {
   "id": "7f79ef500de9",
   "baslik": "Ulusal Proje Destekleri Bilgilendirme Eğitimi",
   "tarih": "2026-11-26",

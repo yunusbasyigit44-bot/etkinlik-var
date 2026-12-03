@@ -1,5 +1,21 @@
 [
  {
+  "id": "9e9e8f80fccb",
+  "baslik": "İki Keman Konseri",
+  "tarih": "2026-12-01",
+  "bitis": null,
+  "saat": "12:30",
+  "ilce": "Altınordu",
+  "mekan": "Müzik ve Sahne Sanatları Ceren Özdemir Konser ve Konferans Salonu",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Ordu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://odu.edu.tr/Etkinlikler/413/iki-keman-konseri",
+  "gorsel": null
+ },
+ {
   "id": "05010acfbc56",
   "baslik": "Keman Masterclass",
   "tarih": "2026-11-30",

@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-01T23:41+03:00",
+ "guncelleme": "2026-12-03T04:52+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -10,54 +10,6 @@
   "Varto"
  ],
  "etkinlikler": [
-  {
-   "id": "759070d0fe49",
-   "baslik": "William Shakespeare'ın ''Lady Macbeth'' Adlı Tiyatro Oyunu Üniversitemizde Sahnede",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/lady-macbeth-adli-tiyatro-oyunu-9753",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1795677515.jpg"
-  },
-  {
-   "id": "722f01aa66a4",
-   "baslik": "Contents",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/contents-9769",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796041278.jpg"
-  },
-  {
-   "id": "375c1d717d9c",
-   "baslik": "Rektörümüz Cevaplıyor",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/rektorumuz-cevapliyor-9772",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796047339.jpg"
-  },
   {
    "id": "c502d4b5116e",
    "baslik": "Ahmet Vefik Paşa'nın Komedi Eseri ''Zoraki Tabip'' Üniversitemizde Sahnede",
@@ -71,8 +23,8 @@
    "ozet": null,
    "kaynak_ad": "Muş Alparslan Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/ahmet-vefik-pasanin-komedi-eseri-zoraki-tabip-universitemizde-sahnede-9756",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1795682042.jpg"
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/zoraki-tabip-9784",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796200147.jpg"
   },
   {
    "id": "0b6dafd08509",
@@ -128,7 +80,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

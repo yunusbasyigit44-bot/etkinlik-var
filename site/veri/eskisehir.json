@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-01T23:31+03:00",
+ "guncelleme": "2026-12-03T04:43+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -65,54 +65,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/marketing-anadolu-kulup-tanitim-standi-1792755781",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe9ee559f29.jpg"
-  },
-  {
-   "id": "958a8e7d9af9",
-   "baslik": "Zirve \"Alışılmışın Dışında",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminerler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/zirve-alisilmisin-disinda-1788958407",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee4c30a323.jpg"
-  },
-  {
-   "id": "a220f95a6d43",
-   "baslik": "Kalite ve Kurumsal Gelişim Koordinatörlüğü Toplantısı",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Toplantılar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/kalite-ve-kurumsal-gelisim-koordinatorlugu-toplantisi-1794565513",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee4e450e26.jpg"
-  },
-  {
-   "id": "720f204ae9c1",
-   "baslik": "Konvansiyonlar ve Sapmalar: Müzikte Anlam Çabası",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Seminerler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/konvansiyonlar-ve-sapmalar-muzikte-anlam-cabasi-1796134683",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0ed6be397eb.jpg"
   },
   {
    "id": "b3a599ce3b58",
@@ -336,7 +288,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-resitali-1795163890",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0027c0ca97a.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc52ee2bc0.jpg"
   },
   {
    "id": "25c2750028ee",
@@ -384,7 +336,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ozge-guncan-piyano-sinif-konseri-1795163773",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004a7a6ecfb.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc4d262b9f.jpg"
   },
   {
    "id": "437a232f213d",
@@ -400,7 +352,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/tanitim-standi-1795780428",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b096f2f24a49.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc322c2fc6.jpg"
   },
   {
    "id": "9fe46e9239f7",
@@ -432,7 +384,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/fundamentals-of-audit26-1796026447",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0d3022e3d81.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc308f3a91.jpg"
   },
   {
    "id": "f95404982ef9",
@@ -512,7 +464,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/dijital-kulturde-romantik-birliktelik-pratiklerin-degisimi-1796023252",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0d23bd7d066.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc2cc41ddb.jpg"
   },
   {
    "id": "6cb8979d125d",
@@ -560,7 +512,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/vergi-vergi-bilinci-servetlerin-vergilendirmesi-ve-mali-musavirlik-meslegi-1796026268",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0d2f6e61377.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc29749d3d.jpg"
   },
   {
    "id": "4a6d724534db",
@@ -721,6 +673,54 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/lilian-tonella-tuzun-piyano-sinif-konseri-1795163293",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00488785718.jpg"
+  },
+  {
+   "id": "21e17d3aefaa",
+   "baslik": "Kalite Öğrencinin DE İşidir",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminerler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/kalite-ogrencinin-de-isidir-1795768749",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b09739969f97.jpg"
+  },
+  {
+   "id": "d98546e5ffff",
+   "baslik": "Pelin Bedir ''Sınıf Konseri''",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/pelin-bedir-sinif-konseri-1795163334",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0048662503b.jpg"
+  },
+  {
+   "id": "4f2ceb4f91d6",
+   "baslik": "Uçmayı Unutanlar",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": "Tiyatro Gösterileri",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ucmayi-unutanlar-1794295237",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee76d8f96a.jpg"
   }
  ],
  "kaynaklar": [
@@ -771,7 +771,7 @@
    "tur": "kultur",
    "url": "https://eskisehir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error [Errno -5] No address associated with hostname>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Eskişehir Şehir Tiyatroları",

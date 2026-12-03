@@ -1,6 +1,6 @@
 {
  "il": "siirt",
- "guncelleme": "2026-12-01T23:42+03:00",
+ "guncelleme": "2026-12-03T04:54+03:00",
  "ilceler": [
   "Merkez",
   "Aydınlar",
@@ -11,32 +11,8 @@
   "Şirvan",
   "Tillo"
  ],
- "etkinlikler": [
-  {
-   "id": "5cef27ded731",
-   "baslik": "Siber Dolandiricilik Ve Dijital Guvenlik Semineri",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Siirt Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Genel",
-   "kaynak_ad": "Siirt Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.siirt.edu.tr/etkinliktakvimi.html",
-   "gorsel": "https://www.siirt.edu.tr/foto/etkinlik/siber-dolandiricilik-ve-dijital-guvenlik-semineri202612116202427.jpg"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Siirt Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.siirt.edu.tr/etkinliktakvimi.html",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -71,6 +47,13 @@
    "url": "https://www.siirt.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
+  },
+  {
+   "ad": "Siirt Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.siirt.edu.tr/etkinliktakvimi.html",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Siirt İl Kültür ve Turizm Müdürlüğü",

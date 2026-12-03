@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-01T23:32+03:00",
+ "guncelleme": "2026-12-03T04:44+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -10,20 +10,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "d2f1ef22d3ca",
-   "baslik": "İklim Krizi-Su İlişkisi: Anlamak, Anlatmak ve Anlamı ile Yaşamak” ve “Ulusal ve Uluslararası Proje Fırsatları” Semineri",
-   "tarih": "2026-12-02",
+   "id": "9a8644d1a782",
+   "baslik": "Farklı Deneyimler, Ortak Yaşam: 3 Aralık Farkındalık Buluşması",
+   "tarih": "2026-12-03",
    "bitis": null,
-   "saat": "13:00",
-   "ilce": "Yüksekova",
-   "mekan": "Yüksekova MYO Konferans Salonu",
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "Abdürrahim Zapsu Konferans Salonu (2. Kat)",
    "kategori": "Söyleşi",
    "ucretsiz": true,
-   "ozet": "Seminer",
+   "ozet": "Diğer",
    "kaynak_ad": "Hakkari Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/557/iklim-krizi-su-iliskisi-anlamak-anlatmak-ve-anlami-ile-yasamak-ve-ulusal-ve-uluslararasi-proje-firsatlari-semineri",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/557/cover/thumb/5c440fea276e428c9eb3345be4cffa38.webp"
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/562/farkli-deneyimler-ortak-yasam-3-aralik-farkindalik-bulusmasi",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/562/cover/thumb/05f3c31f7dd749c581229a2bb6f20aa1.webp"
   },
   {
    "id": "6c3f3983be54",

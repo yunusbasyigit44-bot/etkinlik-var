@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-01T23:25+03:00",
+ "guncelleme": "2026-12-03T04:37+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -24,99 +24,19 @@
  ],
  "etkinlikler": [
   {
-   "id": "fe0e17346717",
-   "baslik": "Kırmızı Cüce",
-   "tarih": "2026-12-01",
+   "id": "ca208ec8b03e",
+   "baslik": "Yeşilay ve Bağımlılıkla Mücadele",
+   "tarih": "2026-12-03",
    "bitis": null,
    "saat": "11:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-cuce",
-   "gorsel": "veri/gorsel/dt-kirmizi-cuce.jpg"
-  },
-  {
-   "id": "b76f9e379b50",
-   "baslik": "Üç Kedi Bir Dilek",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Muratpaşa",
-   "mekan": "H.i.k.m. Sanat Galerisi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
-   "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
-  },
-  {
-   "id": "79b9201de352",
-   "baslik": "Dino Ormanı",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/dino-ormani-antalya-dob",
-   "gorsel": null
-  },
-  {
-   "id": "d780ef24189f",
-   "baslik": "Gramofon Hala Çalıyor",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gramofon-hala-caliyor",
-   "gorsel": "veri/gorsel/dt-gramofon-hala-caliyor.webp"
-  },
-  {
-   "id": "32231cea498c",
-   "baslik": "Panel \"Özel Gereksinimli Çocuklarda Fiziksel Aktivite ve Spor: Uygulamadan Deneyime\"",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Spor Bilimleri Fakültesi Prof. Dr. Kamil Özer Konferans Salonu",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/panel_ozel_gereksinimli_cocuklarda_fiziksel_aktivite_ve_spor%3A_uygulamadan_deneyime-5815",
-   "gorsel": null
-  },
-  {
-   "id": "cdf0166447e8",
-   "baslik": "Etkinlik ‘Bilim ve Felsefede Dünyaya Yön Veren Filozoflar – III Aristoteles: Hayatı, Yöntemi, Katkıları ve Etkileri’",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Yavuz Tekelioğlu Konferans Salonu",
+   "ilce": "Döşemealtı",
+   "mekan": "Antalya Bilim Üniversitesi",
    "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_ad": "Antalya Bilim Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/etkinlik_%E2%80%98bilim_ve_felsefede_dunyaya_yon_veren_filozoflar_%E2%80%93_iii_aristoteles%3A_hayati_yontemi_katkilari_ve_etkileri%E2%80%99-5828",
+   "kaynak_url": "https://www.antalya.edu.tr/tr/etkinlikler/yesilay-ve-bagimlilikla-mucadele",
    "gorsel": null
   },
   {
@@ -165,6 +85,22 @@
    "kaynak_ad": "Akdeniz Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/17__tip_bilisimi_kongresi-5731",
+   "gorsel": null
+  },
+  {
+   "id": "9a34da22ded1",
+   "baslik": "Sağlık Hizmetleri Meslek Yüksekokulu “Ben Mezunum Bana Sor” Etkinliği",
+   "tarih": "2026-12-03",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Sağlık Hizmetleri Meslek Yüksekokulu, Konferans Salonu",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/saglik_hizmetleri_meslek_yuksekokulu_%E2%80%9Cben_mezunum_bana_sor%E2%80%9D_etkinligi-5835",
    "gorsel": null
   },
   {
@@ -248,6 +184,22 @@
    "gorsel": "veri/gorsel/dt-gramofon-hala-caliyor.webp"
   },
   {
+   "id": "ab22f03d243d",
+   "baslik": "Çalıştay “Serik’te Tarım Sektörü: Fırsatlar, Sorunlar ve Çözüm Önerileri”",
+   "tarih": "2026-12-04",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Ziraat Fakültesi Tevfik Aksoy Konferans Salonu",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/calistay_%E2%80%9Cserik%E2%80%99te_tarim_sektoru%3A_firsatlar_sorunlar_ve_cozum_onerileri%E2%80%9D-5834",
+   "gorsel": null
+  },
+  {
    "id": "ddce16045e63",
    "baslik": "Gramofon Hala Çalıyor",
    "tarih": "2026-12-05",
@@ -326,6 +278,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
    "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
+  },
+  {
+   "id": "6fb605322405",
+   "baslik": "Prof. Dr. Nevzat Çevik 'Söyleşi ve Kitap İmza Günü'",
+   "tarih": "2026-12-06",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Çelebice Kitap ve Sanat Galerisi (Andrey Karlov / Müze Cd. No: 25, Demre)",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/prof__dr__nevzat_cevik_soylesi_ve_kitap_imza_gunu-5836",
+   "gorsel": null
   },
   {
    "id": "e8dbdeb40541",
@@ -648,6 +616,22 @@
    "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani.webp"
   },
   {
+   "id": "621994041511",
+   "baslik": "Fındıkkıran",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-antdob",
+   "gorsel": "veri/gorsel/dob-5-280.jpg"
+  },
+  {
    "id": "38465c8f9c1c",
    "baslik": "Karısına Göre Bir Halk Düşmanı",
    "tarih": "2026-12-17",
@@ -941,7 +925,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 40,
+   "etkinlik_sayisi": 37,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Akdeniz Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {
@@ -952,17 +943,10 @@
    "durum": "çalışıyor"
   },
   {
-   "ad": "Akdeniz Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 7,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Antalya Bilim Üniversitesi",
    "tur": "universite",
    "url": "https://www.antalya.edu.tr/tr/etkinlik-takvimi",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

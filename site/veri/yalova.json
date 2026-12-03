@@ -1,6 +1,6 @@
 {
  "il": "yalova",
- "guncelleme": "2026-12-01T23:46+03:00",
+ "guncelleme": "2026-12-03T04:58+03:00",
  "ilceler": [
   "Merkez",
   "Altınova",
@@ -33,7 +33,7 @@
    "tur": "universite",
    "url": "https://www.yalova.edu.tr/tr/Etkinlik",
    "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Devlet Tiyatroları",

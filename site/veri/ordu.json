@@ -1,6 +1,6 @@
 {
  "il": "ordu",
- "guncelleme": "2026-12-01T23:42+03:00",
+ "guncelleme": "2026-12-03T04:53+03:00",
  "ilceler": [
   "Altınordu",
   "Akkuş",
@@ -24,19 +24,19 @@
  ],
  "etkinlikler": [
   {
-   "id": "9e9e8f80fccb",
-   "baslik": "İki Keman Konseri",
-   "tarih": "2026-12-01",
+   "id": "d1c16636523e",
+   "baslik": "3 Aralık Dünya Engelliler Günü Paneli",
+   "tarih": "2026-12-03",
    "bitis": null,
-   "saat": "12:30",
+   "saat": "13:00",
    "ilce": "Altınordu",
-   "mekan": "Müzik ve Sahne Sanatları Ceren Özdemir Konser ve Konferans Salonu",
-   "kategori": "Konser",
+   "mekan": "Çevrimiçi Etkinlik",
+   "kategori": "Söyleşi",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Ordu Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://odu.edu.tr/Etkinlikler/413/iki-keman-konseri",
+   "kaynak_url": "https://odu.edu.tr/Etkinlikler/414/3-aralik-dunya-engelliler-gunu-paneli",
    "gorsel": null
   }
  ],

@@ -1,6 +1,6 @@
 {
  "il": "diyarbakir",
- "guncelleme": "2026-12-01T23:29+03:00",
+ "guncelleme": "2026-12-03T04:40+03:00",
  "ilceler": [
   "Bağlar",
   "Bismil",
@@ -21,70 +21,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "59a90eb9aa77",
-   "baslik": "Değişen Dünyada Aile Sorunlar, Sorumluluklar ve Stratejiler Uluslararası Sempozyumu",
-   "tarih": "2026-11-30",
-   "bitis": "2026-12-01",
-   "saat": null,
-   "ilce": "Sur",
-   "mekan": "Dicle Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Dicle Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.dicle.edu.tr/etkinlikler/degisen-dunyada-aile-sorunlar-sorumluluklar-ve-stratejiler_uluslararasi-sempozyumu-12877",
-   "gorsel": "https://www.dicle.edu.tr/contents/events/photos/a3936925-7174-4be6-8e4e-035cb083a9e7/ss_thumb_08147762ad254cf8a2df71b3451d1cdc_1_1.jpeg"
-  },
-  {
-   "id": "7127b736640a",
-   "baslik": "Borderline",
-   "tarih": "2026-12-01",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Yenişehir",
-   "mekan": "Oda Tiyatrosu Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/borderline",
-   "gorsel": "veri/gorsel/dt-borderline.webp"
-  },
-  {
-   "id": "a5d149bca5f1",
-   "baslik": "Gizli Bahçe'nin Bezelyesi",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Kayapınar",
-   "mekan": "Kayapınar Kültür Merkezi Fuaye",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gizli-bahcenin-bezelyesi",
-   "gorsel": "veri/gorsel/dt-gizli-bahcenin-bezelyesi.webp"
-  },
-  {
-   "id": "318f6bd54f4f",
-   "baslik": "Borderline",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Yenişehir",
-   "mekan": "Oda Tiyatrosu Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/borderline",
-   "gorsel": "veri/gorsel/dt-borderline.webp"
-  },
   {
    "id": "276430f9e503",
    "baslik": "Cinayet Kumpanyası",
@@ -635,14 +571,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 34,
+   "etkinlik_sayisi": 31,
    "durum": "çalışıyor"
   },
   {
    "ad": "Dicle Üniversitesi",
    "tur": "universite",
    "url": "https://www.dicle.edu.tr/etkinlikler/tumu",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {

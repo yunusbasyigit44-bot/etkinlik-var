@@ -1,54 +1,14 @@
 {
  "il": "igdir",
- "guncelleme": "2026-12-01T23:46+03:00",
+ "guncelleme": "2026-12-03T04:58+03:00",
  "ilceler": [
   "Merkez",
   "Aralık",
   "Karakoyunlu",
   "Tuzluca"
  ],
- "etkinlikler": [
-  {
-   "id": "59971396031b",
-   "baslik": "“Kitap Tahlili” Etkinliği",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Iğdır Üniversitesi",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Iğdır Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/kitap-tahlili-etkinligi-47/register",
-   "gorsel": "https://www.igdir.edu.tr/web/image/57594-c5a7e0f2/1.jfif"
-  },
-  {
-   "id": "35af8108402c",
-   "baslik": "''25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü'' Etkinliği",
-   "tarih": "2026-12-02",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Iğdır Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Iğdır Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/25-kasm-kadna-yonelik-siddete-kars-uluslararas-mucadele-gunu-etkinligi-49/register",
-   "gorsel": "https://www.igdir.edu.tr/web/image/57722-919f3624/1.jfif"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Iğdır Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.igdir.edu.tr/events/",
-   "etkinlik_sayisi": 2,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Aralık, Karakoyunlu, Tuzluca belediyeleri",
    "tur": "belediye",
@@ -83,6 +43,13 @@
    "url": "https://www.igdir.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
+  },
+  {
+   "ad": "Iğdır Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.igdir.edu.tr/events/",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Iğdır İl Kültür ve Turizm Müdürlüğü",

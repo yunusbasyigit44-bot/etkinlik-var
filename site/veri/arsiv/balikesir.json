@@ -1,5 +1,37 @@
 [
  {
+  "id": "286857a69f67",
+  "baslik": "Bump VI",
+  "tarih": "2026-12-02",
+  "bitis": null,
+  "saat": "11:30",
+  "ilce": "Altıeylül",
+  "mekan": "GÜZEL SANATLAR FAKÜLTESİ",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "Güzel Sanatlar Fakültesi̇",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_BUMP_VI_G%C3%9CNCEL_1796038280.jpeg"
+ },
+ {
+  "id": "b27ab7647600",
+  "baslik": "Bilim Kafe; \"Ormanın Şifreleri: Dursunbey'de Yaban Hayatı ve Doğa Bilimi\"",
+  "tarih": "2026-12-02",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Dursunbey",
+  "mekan": "Dursunbey Atatürk Ortaokulu Koferans Salonu",
+  "kategori": "Doğa & Gezi",
+  "ucretsiz": true,
+  "ozet": "Basin",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_1_1795768497.jpg"
+ },
+ {
   "id": "59e8ec7af849",
   "baslik": "Ünilig Voleybol Türkiye Şampiyonası Müsabakaları",
   "tarih": "2026-11-30",
