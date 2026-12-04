@@ -1,6 +1,6 @@
 {
  "il": "karaman",
- "guncelleme": "2026-12-03T04:57+03:00",
+ "guncelleme": "2026-12-04T07:13+03:00",
  "ilceler": [
   "Merkez",
   "Ayrancı",
@@ -10,38 +10,6 @@
   "Sarıveliler"
  ],
  "etkinlikler": [
-  {
-   "id": "ca703d608de1",
-   "baslik": "3 Aralik Dünya Engelliler Günü",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4184",
-   "gorsel": null
-  },
-  {
-   "id": "90f20579ab90",
-   "baslik": "\"Ebru Gündes Gecesi\" Konser",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4185",
-   "gorsel": null
-  },
   {
    "id": "370f3fe1685e",
    "baslik": "Köy Okulu Projesi",
@@ -208,7 +176,7 @@
    "ad": "Karamanoğlu Mehmetbey Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.kmu.edu.tr/index.aspx",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-03T04:57+03:00",
+ "guncelleme": "2026-12-04T07:13+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -13,38 +13,6 @@
   "Yahşihan"
  ],
  "etkinlikler": [
-  {
-   "id": "99b26efa9c5a",
-   "baslik": "1. Sınıf Öğrencilerimizin Eğitim Fakültesine Ziyareti",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10111",
-   "gorsel": null
-  },
-  {
-   "id": "c5d922bd93eb",
-   "baslik": "Geleceğin Mali Müşavirleri: Yapay Zekâ, Küresel Fırsatlar ve Kariyer Yolculuğu",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10109",
-   "gorsel": null
-  },
   {
    "id": "d2c302f4c5e6",
    "baslik": "\"TÜRMOB\" Kurum Gezisi",
@@ -163,7 +131,7 @@
    "ad": "Kırıkkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

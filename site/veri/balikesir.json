@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-03T04:38+03:00",
+ "guncelleme": "2026-12-04T06:56+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,38 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "9928f4b834f9",
-   "baslik": "4. Balıkesir Psikoloji Sempozyumu",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Altıeylül",
-   "mekan": "Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Sağlik Kültür Ve Spor Daire Başkanliği",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-11-18_at_17.10.08_1795602020.jpeg"
-  },
-  {
-   "id": "77de483d098f",
-   "baslik": "Osmanlı’yı Doğru Anlamak",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Altıeylül",
-   "mekan": "Şehit Savcı Mehmet Selim Kiraz Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Osmanl%C4%B1%E2%80%99y%C4%B1_Do%C4%9Fru_Anlamak_1795778798.jpeg"
-  },
   {
    "id": "9a2c2fea63b2",
    "baslik": "Kültürel ve Teknik Bursa Gezisi",
@@ -89,6 +57,22 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-01_at_15.27.27_1796128138.jpeg"
   },
   {
+   "id": "74045ce263f0",
+   "baslik": "Teknik Gezi",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Ayvalık",
+   "mekan": "Ayvalık Hudut Kapısı, Ayvalık Liman Başkanlığı, Ayvalık Gümrük Müdürlüğü",
+   "kategori": "Doğa & Gezi",
+   "ucretsiz": true,
+   "ozet": "Ayvalik Meslek Yüksekokulu",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Hayribey_Gezi_1796293965.jpeg"
+  },
+  {
    "id": "83a243a078ab",
    "baslik": "Wellness Turizminin Kalbinden Bilgi ve Tecrübe Buluşması",
    "tarih": "2026-12-08",
@@ -102,7 +86,7 @@
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Wellness_Turizmi_Bilgi_ve_Tecr%C3%BCbe_Bulu%C5%9Fmas%C4%B1_1796191804.png"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_wellnes_turizmi_1796290603.jpeg"
   },
   {
    "id": "1a5732815c6d",
@@ -119,6 +103,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Edremit_K%C3%B6rfezi%E2%80%99nden_Giri%C5%9Fimcilik_%C3%96rnekleri_1796200359.png"
+  },
+  {
+   "id": "f13d05ddcbe0",
+   "baslik": "PC Gümrük Külliyatı ile Teoriden Pratiğe Uluslararası Ticaret",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Altıeylül",
+   "mekan": "Şehit Savcı Mehmet Selim Kiraz Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_UAT_G%C3%BCmr%C3%BCk_K%C3%BClliyat%C4%B1_1796291385.png"
   },
   {
    "id": "d13d8929c5e9",

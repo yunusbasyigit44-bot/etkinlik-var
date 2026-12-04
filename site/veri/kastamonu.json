@@ -1,6 +1,6 @@
 {
  "il": "kastamonu",
- "guncelleme": "2026-12-03T04:48+03:00",
+ "guncelleme": "2026-12-04T07:05+03:00",
  "ilceler": [
   "Merkez",
   "Abana",
@@ -25,38 +25,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "fcfd4c1cda5e",
-   "baslik": "İKLİMİN GÖRSEL HAFIZASI: Genç Objektiflerden Kastamonu'nun Çevre Hikayeleri Fotoğraf Sergisi",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Kastamonu Üniversitesi Merkezi Kütüphane Sergi Salonu",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kastamonu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://kastamonu.edu.tr/tr/etkinlikler/iklimin-gorsel-hafizasi-genc-objektiflerden-kastamonunun-cevre-hikayeleri-fotograf-sergisi-184",
-   "gorsel": "https://files.kastamonu.edu.tr/Ortam/2026/Aral%C4%B1k/Etkinlik/d3479069-02a2-41d7-b7e4-ef8ab5868d51.jpg"
-  },
-  {
-   "id": "c1ee1bb401b4",
-   "baslik": "Engelsiz Yaşam: Erişilebilirlik ve Fark Yaratan İyi Uygulamalar",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "KÜ Merkezi Kütüphane Sezai Karakoç Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kastamonu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://kastamonu.edu.tr/tr/etkinlikler/engelsiz-yasam-erisilebilirlik-ve-fark-yaratan-iyi-uygulamalar-181",
-   "gorsel": "https://files.kastamonu.edu.tr/Ortam/2026/Kas%C4%B1m/Etkinlik/405b9f00-7486-456c-bf1f-1070fd91f165.jpg"
-  },
-  {
    "id": "649f3f775e2b",
    "baslik": "Engelsiz Kariyer Buluşması",
    "tarih": "2026-12-04",
@@ -78,7 +46,7 @@
    "ad": "Kastamonu Üniversitesi",
    "tur": "universite",
    "url": "https://kastamonu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

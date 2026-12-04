@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-03T04:41+03:00",
+ "guncelleme": "2026-12-04T06:59+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -24,38 +24,6 @@
   "Uzundere"
  ],
  "etkinlikler": [
-  {
-   "id": "3c9b0a610321",
-   "baslik": "Artificial Intelligence and Simulation in Nursing Education",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Yakutiye",
-   "mekan": "Çevrim İçi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/artificial-intelligence-and-simulation-in-nursing-education/",
-   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Nursing_AI_Webinar--1024x719.jpg"
-  },
-  {
-   "id": "63833d53e0dc",
-   "baslik": "Seferi Ramazan Bey'in Nafile Dünyası",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/seferi-ramazan-beyin-nafile-dunyasi",
-   "gorsel": "veri/gorsel/dt-seferi-ramazan-beyin-nafile-dunyasi.webp"
-  },
   {
    "id": "640557bfafda",
    "baslik": "ÖSYM Eşdeğerlik Tablosunda Yer Alan İngilizce Sınavlar",
@@ -606,14 +574,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 28,
+   "etkinlik_sayisi": 27,
    "durum": "çalışıyor"
   },
   {
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

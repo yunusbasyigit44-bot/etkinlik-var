@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-03T04:50+03:00",
+ "guncelleme": "2026-12-04T07:06+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -34,70 +34,6 @@
   "Yunak"
  ],
  "etkinlikler": [
-  {
-   "id": "12c81b6a520d",
-   "baslik": "Hz. Mevlana ve Tasavvuf Söyleşi Dr. H.C. Esin Çelebi Bayru",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Meram",
-   "mekan": "Necmettin Erbakan Üniversitesi",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": "Sosyo-Kültürel",
-   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/hz-mevlana-ve-tasavvuf-soylesi-dr-h-c-esin-celebi-bayru-2588",
-   "gorsel": null
-  },
-  {
-   "id": "29eba571db95",
-   "baslik": "Woyzeck",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/woyzeck",
-   "gorsel": "veri/gorsel/dt-woyzeck.webp"
-  },
-  {
-   "id": "0966781e1967",
-   "baslik": "Bando ve Mehteran Takımı",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/bando-ve-mehteran-takimi/1023",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/eAyBilmjccQ296naROtXR3SHNgU-hwjQ.jpeg"
-  },
-  {
-   "id": "d6d4a5d535e7",
-   "baslik": "Konya Okulu - Prof. Dr. Ömer Özpınar",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-omer-ozpinar/1212",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/D0JfVX30v_QV6zHMCiLrLbEeJJUhCC60.jpeg"
-  },
   {
    "id": "7c09c10d0671",
    "baslik": "Woyzeck",
@@ -259,22 +195,6 @@
    "gorsel": null
   },
   {
-   "id": "c48d26614ac7",
-   "baslik": "Hz. Mevlana'nın Yaşam Felsefesinin Özel Eğitime Öncülüğü ve Etkileri Söyleşisi",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Meram",
-   "mekan": "Necmettin Erbakan Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Sosyo-Kültürel",
-   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/hz-mevlana-nin-yasam-felsefesinin-ozel-egitime-onculugu-ve-etkileri-soylesisi-2599",
-   "gorsel": null
-  },
-  {
    "id": "b38c5d013d96",
    "baslik": "Tarihin Kadrajından Tv Programı",
    "tarih": "2026-12-08",
@@ -289,6 +209,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/tarihin-kadrajindan-tv-programi-2597",
    "gorsel": null
+  },
+  {
+   "id": "ea9543511068",
+   "baslik": "Bando ve Mehteran Takımı",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/bando-ve-mehteran-takimi/1023",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/eAyBilmjccQ296naROtXR3SHNgU-hwjQ.jpeg"
   },
   {
    "id": "5bb073c31d77",
@@ -401,6 +337,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yunus-benem-kumdan-sehir",
    "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
+  },
+  {
+   "id": "aa397772061e",
+   "baslik": "Konya Okulu - Prof. Dr. Ömer Özpınar",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-omer-ozpinar/1212",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/D0JfVX30v_QV6zHMCiLrLbEeJJUhCC60.jpeg"
   },
   {
    "id": "ad5862779371",
@@ -792,14 +744,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 25,
+   "etkinlik_sayisi": 24,
    "durum": "çalışıyor"
   },
   {
    "ad": "Necmettin Erbakan Üniversitesi",
    "tur": "universite",
    "url": "https://erbakan.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 14,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {

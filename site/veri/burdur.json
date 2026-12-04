@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-03T04:38+03:00",
+ "guncelleme": "2026-12-04T06:56+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,22 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "a90bad814b89",
-   "baslik": "Dijital Sağlık ve Rehabilitasyonda Erişilebilirlik: Geleceğin Teknolojileri ve Hukuki Sınırlar",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Merkez",
-   "mekan": "Avşarhan Sinema Salonu",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13662/1/dijital-saglik-ve-rehabilitasyonda-erisilebilirlik-gelecegin-teknolojileri-ve-hukuki-sinirlar",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13662/4_13662_2026-11-20-14-24-35-865478_thumb.webp"
-  },
   {
    "id": "b5761780e531",
    "baslik": "Temiz Bir Kampüs 3",
@@ -94,6 +78,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13712/1/1936-modern-zamanlar",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13712/4_13712_2026-11-27-07-46-53-599404_thumb.webp"
+  },
+  {
+   "id": "f39dbabfef6c",
+   "baslik": "Üç Aylara Merhaba paneli",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "12:00",
+   "ilce": "Merkez",
+   "mekan": "MAKÜ İlahiyat Fakültesi Doç. Dr. Necati Avcı Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13736/1/uc-aylara-merhaba-paneli",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13736/4_13736_2026-12-03-10-33-47-331299_thumb.webp"
   },
   {
    "id": "3a20011ae9b6",

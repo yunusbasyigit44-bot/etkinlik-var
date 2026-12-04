@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "id": "118e057e2159",
+  "baslik": "Özel Eğitim ve Engelliler İçin Spor",
+  "tarih": "2026-12-03",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Merkez",
+  "mekan": "Fırat Üniversitesi Çok Amaçlı Spor Salonu",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Fırat Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.firat.edu.tr/page/event/ozel-egitim-ve-engelliler-icin-spor-7683",
+  "gorsel": "https://www.firat.edu.tr/images/event/1796195534file.jpeg"
+ }
+]

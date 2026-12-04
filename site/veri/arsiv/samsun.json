@@ -1,5 +1,21 @@
 [
  {
+  "id": "0f0632b3d14e",
+  "baslik": "Mezun-Öğrenci Buluşması",
+  "tarih": "2026-12-03",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Atakum",
+  "mekan": "Ondokuz Mayıs Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Söyleşi",
+  "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/mezun-ogrenci-bulusmasi-1",
+  "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/afis_8.png"
+ },
+ {
   "id": "6d6213bee708",
   "baslik": "Siber Farkındalık ve Bilinçlendirme Eğitimi",
   "tarih": "2026-12-02",

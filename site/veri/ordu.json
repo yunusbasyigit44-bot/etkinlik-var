@@ -1,6 +1,6 @@
 {
  "il": "ordu",
- "guncelleme": "2026-12-03T04:53+03:00",
+ "guncelleme": "2026-12-04T07:10+03:00",
  "ilceler": [
   "Altınordu",
   "Akkuş",
@@ -22,32 +22,8 @@
   "Ulubey",
   "Ünye"
  ],
- "etkinlikler": [
-  {
-   "id": "d1c16636523e",
-   "baslik": "3 Aralık Dünya Engelliler Günü Paneli",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Altınordu",
-   "mekan": "Çevrimiçi Etkinlik",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Ordu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://odu.edu.tr/Etkinlikler/414/3-aralik-dunya-engelliler-gunu-paneli",
-   "gorsel": null
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Ordu Üniversitesi",
-   "tur": "universite",
-   "url": "https://odu.edu.tr/TumEtkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Altınordu Belediyesi",
    "tur": "belediye",
@@ -89,6 +65,13 @@
    "url": "https://www.ordu.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
+  },
+  {
+   "ad": "Ordu Üniversitesi",
+   "tur": "universite",
+   "url": "https://odu.edu.tr/TumEtkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Ordu İl Kültür ve Turizm Müdürlüğü",

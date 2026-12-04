@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-03T04:52+03:00",
+ "guncelleme": "2026-12-04T07:09+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -10,54 +10,6 @@
   "Varto"
  ],
  "etkinlikler": [
-  {
-   "id": "c502d4b5116e",
-   "baslik": "Ahmet Vefik Paşa'nın Komedi Eseri ''Zoraki Tabip'' Üniversitemizde Sahnede",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Komedi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/zoraki-tabip-9784",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796200147.jpg"
-  },
-  {
-   "id": "0b6dafd08509",
-   "baslik": "Müslüman Olarak Ekonomi ve Faize Nasıl Bakmalıyız?",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/musluman-olarak-ekonomi-ve-faize-nasil-bakmaliyiz-9778",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796128082.jpg"
-  },
-  {
-   "id": "5c22c5e53b2b",
-   "baslik": "\"Tutunma\" Seminer",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/tutunma-seminer-9749",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1795618966.jpg"
-  },
   {
    "id": "bdfe7f4181ea",
    "baslik": "İş Sağlığı ve Güvenliği Kültürü ve Önemi",
@@ -73,6 +25,70 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/is-sagligi-ve-guvenligi-kulturu-ve-onemi-9763",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1795776135.jpg"
+  },
+  {
+   "id": "407e5fc3d421",
+   "baslik": "Çay, Kitap, Simit",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/cay-kitap-simit-9794",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796288101.jpg"
+  },
+  {
+   "id": "1220dbc84d37",
+   "baslik": "Ulusal Staj Programı (USP) Tanıtımı ve Bilgilendirilmesi",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/ulusal-staj-programi-usp-tanitimi-ve-bilgilendirilmesi-9789",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796279113.jpg"
+  },
+  {
+   "id": "5c95c5e4b12b",
+   "baslik": "Tarih Bize Ne Söyler?",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/tarih-bize-ne-soyler-9787",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796278468.jpg"
+  },
+  {
+   "id": "86efd83a3e4a",
+   "baslik": "İlk Yardım Bilinci ve Doğru Müdahale",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/ilk-yardim-bilinci-ve-dogru-mudahale-9793",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796288045.jpg"
   }
  ],
  "kaynaklar": [
@@ -80,7 +96,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

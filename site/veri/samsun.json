@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-03T04:54+03:00",
+ "guncelleme": "2026-12-04T07:10+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,22 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "0f0632b3d14e",
-   "baslik": "Mezun-Öğrenci Buluşması",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/mezun-ogrenci-bulusmasi-1",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/afis_8.png"
-  },
   {
    "id": "4d47f4ef25cd",
    "baslik": "Bağımlılık Kavramı Toplumsal Algı",
@@ -315,7 +299,7 @@
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {

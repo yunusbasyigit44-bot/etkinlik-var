@@ -1,6 +1,6 @@
 {
  "il": "elazig",
- "guncelleme": "2026-12-03T04:41+03:00",
+ "guncelleme": "2026-12-04T06:58+03:00",
  "ilceler": [
   "Merkez",
   "Ağın",
@@ -14,32 +14,8 @@
   "Palu",
   "Sivrice"
  ],
- "etkinlikler": [
-  {
-   "id": "118e057e2159",
-   "baslik": "Özel Eğitim ve Engelliler İçin Spor",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Fırat Üniversitesi Çok Amaçlı Spor Salonu",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Fırat Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.firat.edu.tr/page/event/ozel-egitim-ve-engelliler-icin-spor-7683",
-   "gorsel": "https://www.firat.edu.tr/images/event/1796195534file.jpeg"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Fırat Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.firat.edu.tr/page/event",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "11 ilçe kaymakamlığı ve belediyeleri",
    "tur": "kaymakamlik",
@@ -81,6 +57,13 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "yıllık; 2026-27 tarihleri henüz yayımlanmamış"
+  },
+  {
+   "ad": "Fırat Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.firat.edu.tr/page/event",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",

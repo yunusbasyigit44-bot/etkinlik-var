@@ -1,6 +1,6 @@
 {
  "il": "yalova",
- "guncelleme": "2026-12-03T04:58+03:00",
+ "guncelleme": "2026-12-04T07:14+03:00",
  "ilceler": [
   "Merkez",
   "Altınova",
@@ -9,32 +9,8 @@
   "Çınarcık",
   "Termal"
  ],
- "etkinlikler": [
-  {
-   "id": "7b4f53ff17a7",
-   "baslik": "Sessiz Tanıkların İzinden Kişisel Fotoğraf Sergisi",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Yalova Kent Müzesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Sergi",
-   "kaynak_ad": "Yalova Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.yalova.edu.tr/Page/Etkinlik/sessiz-taniklarin-izinden-kisisel-fotograf-sergisi",
-   "gorsel": "https://www.yalova.edu.tr/Uploads/www/Etkinlikler/Kucuk/1.jpeg"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Yalova Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.yalova.edu.tr/tr/Etkinlik",
-   "etkinlik_sayisi": 1,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -69,6 +45,13 @@
    "url": "https://www.yalova.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
+  },
+  {
+   "ad": "Yalova Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.yalova.edu.tr/tr/Etkinlik",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yalova İl Kültür ve Turizm Müdürlüğü",

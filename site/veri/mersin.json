@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-03T04:45+03:00",
+ "guncelleme": "2026-12-04T07:01+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -18,36 +18,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "27f17d03edc1",
-   "baslik": "3 Aralık Dünya Engelliler Günü: Okçulukta Engel Yok Etkinliği",
-   "tarih": "2026-12-03",
+   "id": "38870dcd4468",
+   "baslik": "Yükseköğretimde Kalite Kültürü: Öğrencinin Rolü ve Katkısı",
+   "tarih": "2026-12-04",
    "bitis": null,
-   "saat": "12:00",
-   "ilce": "Yenişehir",
-   "mekan": "MEÜ Stadyum",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Spor",
-   "kaynak_ad": "Mersin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/3-aralik-dunya-engelliler-gunu-okculukta-engel-yok-etkinligi-n-10002217",
-   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/780e82ad-f046-4b79-8a20-97b82dd5d133/2f39f6b1-a15e-4df1-8808-bf6fee9edee0/1642571e-76ad-4bae-a7be-3152c5f266b8/1280-ee6dd8960d0c99fc9baf376a9a3be268c674fa9a12935c9d3439cb04e135a1e6.webp"
-  },
-  {
-   "id": "9898add435d5",
-   "baslik": "Mersin’de Denizcilik İşletmeciliği: Dijitalleşme, Sürdürülebilirlik ve Rekabetçilik Uluslararası Paneli",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "13:00",
+   "saat": "10:00",
    "ilce": "Akdeniz",
-   "mekan": "Prof. Dr. Uğur Oral Kültür Merkezi C Salonu",
+   "mekan": "Prof. Dr. Uğur Oral Kültür Merkezi A Salonu",
    "kategori": "Söyleşi",
    "ucretsiz": true,
-   "ozet": "Uluslararası",
+   "ozet": "Seminer",
    "kaynak_ad": "Mersin Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/mersinde-denizcilik-isletmeciligi-dijitallesme-surdurulebilirlik-ve-rekabetcilik-uluslararasi-paneli-n-10002170",
-   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/5bfd17e6-27eb-4a99-80a2-63657fb35397/d23071da-1bb5-4d20-9d14-fba7185df0f8/49c9003d-27cd-494e-b582-4591372792cc/1280-cc1af0197ab0883b949e79a05efdc209f1b544d108f74f0dd5758ed7228504eb.webp"
+   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/yuksekogretimde-kalite-kulturu-ogrencinin-rolu-ve-katkisi-n-10002243",
+   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/8451e416-2f51-4439-bace-757fc7f45151/ab619840-57da-427f-8c85-ccddec24f030/d6136128-6486-4f61-aba4-d39e17b9285c/960-b00eb5406de29578c0fbf773f6cb5abdaec99920367358a9c3f9877da2c43cca.webp"
   },
   {
    "id": "b344457e9e72",
@@ -66,6 +50,22 @@
    "gorsel": "veri/gorsel/dob-4-3192.jpg"
   },
   {
+   "id": "37dc71887cc5",
+   "baslik": "IEEE Mersin Kariyer Günleri Semineri",
+   "tarih": "2026-12-07",
+   "bitis": "2026-12-08",
+   "saat": "09:30",
+   "ilce": "Akdeniz",
+   "mekan": "Prof. Dr. Uğur Oral Kültür Merkezi A Salonu",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Kariyer",
+   "kaynak_ad": "Mersin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/ieee-mersin-kariyer-gunleri-semineri-n-10002231",
+   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/63c06367-07e4-4272-849e-20519c67ebd8/32fdcf44-c938-4878-ad78-e77d00dd2271/41858a37-0aa6-4c2a-9e42-b228bbe5ece1/1280-72cbc3d247f8c9978875ec9bb633e97a30d0a20053dabe44538c59b194e24515.webp"
+  },
+  {
    "id": "f0d7c8672b73",
    "baslik": "Çöplük Kralı ve İcatçı",
    "tarih": "2026-12-07",
@@ -80,6 +80,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/copluk-krali-ve-icatci-mersin-dob",
    "gorsel": "veri/gorsel/dob-4-3269.webp"
+  },
+  {
+   "id": "5b921a8a5331",
+   "baslik": "Kariyer ve Akademi Topluluğu 4. Kariyer Zirvesi",
+   "tarih": "2026-12-07",
+   "bitis": "2026-12-08",
+   "saat": "10:30",
+   "ilce": "Akdeniz",
+   "mekan": "Prof. Dr. Uğur Oral Kültür Merkezi B Salonu",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Kariyer",
+   "kaynak_ad": "Mersin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/kariyer-ve-akademi-toplulugu-4-kariyer-zirvesi-n-10002230",
+   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/4454fd48-c921-4885-8697-334a854fa747/d07ebf7b-84b8-4c5c-8e02-31ba3d2902b4/a8d7c19d-d627-4b53-bfdd-7b17aa50b9c2/1280-e3fd4587e78ffb450d01dfc5561b70ee0b377890a4706e24d8d46b7afd935203.webp"
   },
   {
    "id": "f31bbcc9698c",
@@ -190,7 +206,7 @@
    "ad": "Mersin Üniversitesi",
    "tur": "universite",
    "url": "https://www.mersin.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

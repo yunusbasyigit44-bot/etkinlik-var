@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-12-03T04:33+03:00",
+ "guncelleme": "2026-12-04T06:52+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -13,54 +13,6 @@
   "Tut"
  ],
  "etkinlikler": [
-  {
-   "id": "e3bfee5ca9c4",
-   "baslik": "Dünya Engelliler Günü Farkındalık Standı",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Gençlik Meydanı",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/03/dunya-engelliler-gunu-farkindalik-standi",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/03/dunya-engelliler-gunu-farkindalik-standi/thumb/%C4%B1mg-20261130-wa0020.jpg"
-  },
-  {
-   "id": "ca1594de5476",
-   "baslik": "Bir Gün Değil Her Gün Farkındalık",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Merkez",
-   "mekan": "Mustafa V. Koç Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/03/bir-gun-degil-her-gun-farkindalik",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/03/bir-gun-degil-her-gun-farkindalik/thumb/%C4%B1mg-20261130-wa0028.jpg"
-  },
-  {
-   "id": "c2754a80bff9",
-   "baslik": "Kintsugi Workshop",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "ADYÜ Genç Ofis",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/03/kintsugi-workshop",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/03/kintsugi-workshop/thumb/whatsapp%20%C4%B1mage%202026-11-26%20at%2018.05.54%20%282%29.jpeg"
-  },
   {
    "id": "beacb21bbc30",
    "baslik": "Topluluğumuzu Tanıtıyoruz",
@@ -126,6 +78,22 @@
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/07/farkli-disiplinlerin-perspektiflerinden-bagimlilik-/thumb/%C4%B1mg-20261130-wa0039.jpg"
   },
   {
+   "id": "88c1c5f28969",
+   "baslik": "Anne Üniversitesi",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Mustafa V. Koç Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/08/anne-universitesi",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/08/anne-universitesi/thumb/whatsapp%20%C4%B1mage%202026-12-02%20at%2020.43.02.jpeg"
+  },
+  {
    "id": "f743ec831b77",
    "baslik": "Erasmus+Talks: Bosnia and Herzegovina",
    "tarih": "2026-12-15",
@@ -163,7 +131,7 @@
    "ad": "Adıyaman Üniversitesi",
    "tur": "universite",
    "url": "https://adiyaman.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

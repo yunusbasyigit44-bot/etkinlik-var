@@ -1,5 +1,21 @@
 [
  {
+  "id": "276430f9e503",
+  "baslik": "Cinayet Kumpanyası",
+  "tarih": "2026-12-03",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Yenişehir",
+  "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cinayet-kumpanyasi",
+  "gorsel": null
+ },
+ {
   "id": "a5d149bca5f1",
   "baslik": "Gizli Bahçe'nin Bezelyesi",
   "tarih": "2026-12-02",

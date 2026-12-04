@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-03T04:33+03:00",
+ "guncelleme": "2026-12-04T06:52+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -52,22 +52,6 @@
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/011220261652_K_1_6f022b58-6ccb-445a-a71b-e202606b858d.jpg"
   },
   {
-   "id": "cb5ffe47ffb0",
-   "baslik": "Google Classroom ile Etkin Ders Yönetimi",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "14:15",
-   "ilce": "Sarıçam",
-   "mekan": "Google Meet (Çevrimiçi)",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Etkinlik",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/011220260942_K_471_4cdc4d48-6ffe-4715-b4c7-835c746ff3ac.jpg"
-  },
-  {
    "id": "9a0eb78380a3",
    "baslik": "3 Aralık Engelliler Günü",
    "tarih": "2026-12-03",
@@ -82,54 +66,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.atu.edu.tr",
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/011220261615_K_g_1_1c201785-c032-49ef-9c89-e2e54931c5e3.jpg"
-  },
-  {
-   "id": "f2be4fa80905",
-   "baslik": "3 Aralık Dünya Engelliler Farkındalık Günü Farkındalık ve Dayanışma Etkinliği",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Sarıçam",
-   "mekan": "Yusuf Has Hacib Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Etkinlik",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/11/271120261454_K_339_9a00699e-7329-46a7-bd2a-db3ba3b2592e.jpg"
-  },
-  {
-   "id": "3272b7d2ccf0",
-   "baslik": "Bernarda Alba'nın Evi",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Ramazanoğlu Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları Adana",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bernarda-albanin-evi",
-   "gorsel": "veri/gorsel/dt-bernarda-albanin-evi.jpg"
-  },
-  {
-   "id": "cb8461cd7e2d",
-   "baslik": "Yapı Bilgi Modellemesi Eğitimi ve Baret Takma Töreni",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/11/271120261606_K_68_94cecc9a-25b6-4195-a8c7-33ab83665fb9.png"
   },
   {
    "id": "36e5b747a4f2",
@@ -258,6 +194,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
+  },
+  {
+   "id": "c96e82270388",
+   "baslik": "Patent Eğitimi",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "17:00",
+   "ilce": "Sarıçam",
+   "mekan": "Teams",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim",
+   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.atu.edu.tr",
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/031220261126_K_262_505d2a3b-9738-4a61-89cc-c267e120dd88.jpg"
   },
   {
    "id": "7cd3e6a8b4a9",
@@ -434,6 +386,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
    "gorsel": "veri/gorsel/dt-fareli-koyun-kavalcisi-peynir-kasabasinda.webp"
+  },
+  {
+   "id": "f23a28c5cc78",
+   "baslik": "Afetler ve Korunma Bilinci, İklim Değişiklği Eğitimi",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/afetler-ve-korunma-bilinci-ıklim-degisiklgi-egitimi/",
+   "gorsel": "https://www.cu.edu.tr/media/evhbxg24/aosb.jpeg"
   },
   {
    "id": "a4956bb95cfe",
@@ -857,7 +825,7 @@
    "ad": "Devlet Tiyatroları Adana",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 25,
+   "etkinlik_sayisi": 24,
    "durum": "çalışıyor"
   },
   {
@@ -865,20 +833,20 @@
    "tur": "belediye",
    "url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "etkinlik_sayisi": 14,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Adana Alparslan Türkeş BTÜ",
    "tur": "universite",
    "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {
    "ad": "Çukurova Üniversitesi",
    "tur": "universite",
    "url": "https://www.cu.edu.tr",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-03T04:58+03:00",
+ "guncelleme": "2026-12-04T07:14+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -10,22 +10,6 @@
   "Yenice"
  ],
  "etkinlikler": [
-  {
-   "id": "ebb89ebc8ece",
-   "baslik": "Yapay Zeka Çağında Yeni Nesil Girişimcilik",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/03-12-2026-yapay-zeka-caginda-yeni-nesil-girisimcilik-etkinlik-1109",
-   "gorsel": null
-  },
   {
    "id": "eeedbce05f9d",
    "baslik": "Suriye Uyruklu Öğrencilerin \"Suriye'nin Özgürlük Günü ve Kurtuluşunun Yıldönümü\" etkinliği",
@@ -56,6 +40,22 @@
    "kaynak_ad": "Karabük Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://takvim.karabuk.edu.tr/09-12-2026-fas-uyruklu-ogrencilerin-fas-kultur-gunu-salon-tahsisi-etkinlik-1105",
+   "gorsel": null
+  },
+  {
+   "id": "a35c690f6641",
+   "baslik": "Filistin İçin Adalet Arayışı ve Dünya Barışı",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Kültür ve Sanat Etkinlikleri",
+   "kaynak_ad": "Karabük Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://takvim.karabuk.edu.tr/15-12-2026-filistin-icin-adalet-arayisi-ve-dunya-barisi-etkinlik-1112",
    "gorsel": null
   },
   {

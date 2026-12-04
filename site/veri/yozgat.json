@@ -1,6 +1,6 @@
 {
  "il": "yozgat",
- "guncelleme": "2026-12-03T04:57+03:00",
+ "guncelleme": "2026-12-04T07:13+03:00",
  "ilceler": [
   "Merkez",
   "Akdağmadeni",
@@ -19,56 +19,8 @@
  ],
  "etkinlikler": [
   {
-   "id": "4a406153fa4e",
-   "baslik": "Tek Sağlık Paneli",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4296",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/1e70ff39.jpeg"
-  },
-  {
-   "id": "d3d7cfed563b",
-   "baslik": "Türkiye'nin En Kapsamlı Ulaşım Festivali Yozgat'ta",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4297",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/0aedca71.png"
-  },
-  {
-   "id": "0d85a264d890",
+   "id": "eb44662a1e11",
    "baslik": "Bilim İletişimi Ofisi - Kendi Kendine Meme Muayenesi: Fark Et, Tanı, Erken Önlem Al!",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4299",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/e36286b9.png"
-  },
-  {
-   "id": "a46bcfa36f59",
-   "baslik": "Bilim İletişimi Ofisi - Pelvik Tabanını Güçlendir, Yaşam Kaliteni Yükselt!",
    "tarih": "2026-12-10",
    "bitis": null,
    "saat": null,
@@ -79,8 +31,24 @@
    "ozet": null,
    "kaynak_ad": "Yozgat Bozok Üniversitesi",
    "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4299",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/ee13bf09.png"
+  },
+  {
+   "id": "c8a044f9177c",
+   "baslik": "Bilim İletişimi Ofisi - Pelvik Tabanını Güçlendir, Yaşam Kaliteni Yükselt!",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
    "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4300",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/df220401.png"
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/52f84ada.png"
   },
   {
    "id": "9296e962a07d",
@@ -120,7 +88,7 @@
    "ad": "Yozgat Bozok Üniversitesi",
    "tur": "universite",
    "url": "https://www.bozok.edu.tr/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

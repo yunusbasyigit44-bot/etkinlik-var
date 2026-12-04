@@ -1,5 +1,37 @@
 [
  {
+  "id": "9a8644d1a782",
+  "baslik": "Farklı Deneyimler, Ortak Yaşam: 3 Aralık Farkındalık Buluşması",
+  "tarih": "2026-12-03",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Merkez",
+  "mekan": "Abdürrahim Zapsu Konferans Salonu (2. Kat)",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Diğer",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/562/farkli-deneyimler-ortak-yasam-3-aralik-farkindalik-bulusmasi",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/562/cover/thumb/05f3c31f7dd749c581229a2bb6f20aa1.webp"
+ },
+ {
+  "id": "6c3f3983be54",
+  "baslik": "Zeruda Popüler Müzik Dinletisi",
+  "tarih": "2026-12-03",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Merkez",
+  "mekan": "KYK Afife Kız Yurdu Konferans Salonu",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/560/zeruda-populer-muzik-dinletisi",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/560/cover/thumb/2c2a839dfed24c03a6655930f07080b0.webp"
+ },
+ {
   "id": "d2f1ef22d3ca",
   "baslik": "İklim Krizi-Su İlişkisi: Anlamak, Anlatmak ve Anlamı ile Yaşamak” ve “Ulusal ve Uluslararası Proje Fırsatları” Semineri",
   "tarih": "2026-12-02",

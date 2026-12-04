@@ -1,5 +1,37 @@
 [
  {
+  "id": "9928f4b834f9",
+  "baslik": "4. Balıkesir Psikoloji Sempozyumu",
+  "tarih": "2026-12-03",
+  "bitis": null,
+  "saat": "09:00",
+  "ilce": "Altıeylül",
+  "mekan": "Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": "Sağlik Kültür Ve Spor Daire Başkanliği",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-11-18_at_17.10.08_1795602020.jpeg"
+ },
+ {
+  "id": "77de483d098f",
+  "baslik": "Osmanlı’yı Doğru Anlamak",
+  "tarih": "2026-12-03",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Altıeylül",
+  "mekan": "Şehit Savcı Mehmet Selim Kiraz Konferans Salonu",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Osmanl%C4%B1%E2%80%99y%C4%B1_Do%C4%9Fru_Anlamak_1795778798.jpeg"
+ },
+ {
   "id": "286857a69f67",
   "baslik": "Bump VI",
   "tarih": "2026-12-02",

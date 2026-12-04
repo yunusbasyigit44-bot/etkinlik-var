@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-03T04:34+03:00",
+ "guncelleme": "2026-12-04T06:53+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -87,38 +87,6 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261121212759_gts_sergi.jpg"
   },
   {
-   "id": "aceca306fd2c",
-   "baslik": "Sosyal Medya Okuryazarlığı",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Bayat",
-   "mekan": "Bayat MYO Konferans Salonu",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim Programı · Bayat Meslek Yüksekokulu",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": null
-  },
-  {
-   "id": "a6af4c256e58",
-   "baslik": "Sokratik Seminer Yöntemiyle Kitap Tahlili Etkinliği",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Bolvadin",
-   "mekan": "Bolvadin Meslek Yüksekokulu C Blok 107",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": "Seminer · Bolvadi̇n Meslek Yüksekokulu",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261127142856_a1.jpg"
-  },
-  {
    "id": "dac647cd53a8",
    "baslik": "Kentin Erişilebilirlik Haritası Adlı Evrensel Tasarım Dersi Öğrenci Çalışmaları Sergisi",
    "tarih": "2026-12-03",
@@ -149,6 +117,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20260428172105_whatsapp_image_2026-04-28_at_15..jpg"
+  },
+  {
+   "id": "edb0e6a5c78e",
+   "baslik": "Ayşegül Türedi Özenin Kişisel Sergisi",
+   "tarih": "2026-12-08",
+   "bitis": "2026-12-31",
+   "saat": "17:00",
+   "ilce": "Merkez",
+   "mekan": "M. Rıza Çerçel Kültür ve Sanat Merkezi Sergi Salonu",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "Kişisel Sergi · Güzel Sanatlar Fakültesi̇",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261203013659_aysegul_turedi_ozen_afis.jpeg"
   },
   {
    "id": "860c25209773",
@@ -231,6 +215,22 @@
    "gorsel": null
   },
   {
+   "id": "5a4607271068",
+   "baslik": "Yurt Dışında Lisansüstü Eğitim Olanakları",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Prof. Dr. Sabri Bektöre Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminer · İkti̇sadi̇ Ve İdari̇ Bi̇li̇mler Fakültesi̇",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261201134420_whatsapp_image_2026-11-27_at_15..jpg"
+  },
+  {
    "id": "ef4933b9a086",
    "baslik": "5. Biyoinformatik Günleri",
    "tarih": "2026-12-25",
@@ -253,7 +253,7 @@
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
    "etkinlik_sayisi": 14,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "17 ilçe kaymakamlığı",

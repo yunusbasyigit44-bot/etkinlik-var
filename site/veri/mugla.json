@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-03T04:52+03:00",
+ "guncelleme": "2026-12-04T07:08+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -17,86 +17,6 @@
   "Yatağan"
  ],
  "etkinlikler": [
-  {
-   "id": "3c8112df0370",
-   "baslik": "Dünya Engelliler Günü Etkinlikleri",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "Bodrum",
-   "mekan": "Bitez Gülümser Mehmet Danacı İlkokulu Mehmet Efe Spor Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2853/Etkinlik-Dunya_Engelliler_Gunu_Etkinlikleri",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
-  {
-   "id": "4ba58c414d75",
-   "baslik": "Sağlıklı Yarınlar, Güvenli Adımlar: Üreme Sağlığı ve Bulaşıcı Hastalıklardan Korunma",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/saglikli-yarinlar-guvenli-adimlar--ureme-sagligi-ve-bulasici-hastaliklardan-korunma-4737",
-   "gorsel": null
-  },
-  {
-   "id": "0e82e2c85c2a",
-   "baslik": "Mezun-Öğrenci Buluşması",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mezunogrenci-bulusmasi--4751",
-   "gorsel": null
-  },
-  {
-   "id": "e7c248cdc7bf",
-   "baslik": "İletişimde Etkili Bir Diksiyonun Önemi Prof. Dr. Nagehan Uçan Eke İle Akademik ve Sosyal Yaşamın Sanatı",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/iletisimde-etkili-bir-diksiyonun-onemi-prof_-dr_-nagehan-ucan-eke-ile-akademik-ve-sosyal-yasamin-sanati-4755",
-   "gorsel": null
-  },
-  {
-   "id": "825fd36df6ce",
-   "baslik": "Mezunlarımız Ne yapıyor?",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "16:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mezunlarimiz-ne-yapiyor-4719",
-   "gorsel": null
-  },
   {
    "id": "3b33c2697f58",
    "baslik": "Stratonikeia Antik Kenti Teknik Gezi",
@@ -146,6 +66,22 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2841_1796110387.4201.jpeg"
   },
   {
+   "id": "029b2f6b40f2",
+   "baslik": "Muğla Basketbol Büyük Erkekler Ligi Bodrum Kartalları-Milas Sempati SK",
+   "tarih": "2026-12-05",
+   "bitis": null,
+   "saat": "16:30",
+   "ilce": "Bodrum",
+   "mekan": "B.B Binnaz Karakaya Spor Salonu",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2854/Mac-Mugla_Basketbol_Buyuk_Erkekler_Ligi_Bodrum_Kartallari-Milas_Sempati_SK",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+  },
+  {
    "id": "a2f4afb549c1",
    "baslik": "“Bodrum Mavisi” Karma Sergi",
    "tarih": "2026-12-05",
@@ -160,6 +96,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2852/Sergi-%E2%80%9CBodrum_Mavisi%E2%80%9D_Karma_Sergi",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
+  },
+  {
+   "id": "25992505629a",
+   "baslik": "Muğla Basketbol Büyük Erkekler Ligi B.B.Bodrumspor-Muğlaspor",
+   "tarih": "2026-12-05",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Bodrum",
+   "mekan": "B.B Binnaz Karakaya Spor Salonu",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2855/Mac-Mugla_Basketbol_Buyuk_Erkekler_Ligi_BBBodrumspor-Muglaspor",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
    "id": "45b954190bce",
@@ -223,6 +175,38 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/ilk-yardim-4753",
+   "gorsel": null
+  },
+  {
+   "id": "b9c10f72d4c2",
+   "baslik": "Kariyer Planlaması: Yüksekten Uçmak İçin Yol Haritası",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/kariyer-planlamasi--yuksekten-ucmak-icin-yol-haritasi-4766",
+   "gorsel": null
+  },
+  {
+   "id": "004673c6f1e4",
+   "baslik": "Hava Yönetiminin Geleceği: Riskler ve Fırsatlar",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/hava-yonetiminin-gelecegi--riskler-ve-firsatlar-4767",
    "gorsel": null
   },
   {
@@ -615,14 +599,14 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 24,
+   "etkinlik_sayisi": 22,
    "durum": "çalışıyor"
   },
   {
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 13,
+   "etkinlik_sayisi": 14,
    "durum": "çalışıyor"
   },
   {

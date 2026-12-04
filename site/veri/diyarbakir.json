@@ -1,6 +1,6 @@
 {
  "il": "diyarbakir",
- "guncelleme": "2026-12-03T04:40+03:00",
+ "guncelleme": "2026-12-04T06:58+03:00",
  "ilceler": [
   "Bağlar",
   "Bismil",
@@ -21,22 +21,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "276430f9e503",
-   "baslik": "Cinayet Kumpanyası",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Yenişehir",
-   "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cinayet-kumpanyasi",
-   "gorsel": "veri/gorsel/dt-cinayet-kumpanyasi.webp"
-  },
   {
    "id": "c82997a18558",
    "baslik": "II. DİCLE DİL ve EDEBİYAT SEMPOZYUMU (DÎDE '26)",
@@ -571,7 +555,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 31,
+   "etkinlik_sayisi": 30,
    "durum": "çalışıyor"
   },
   {

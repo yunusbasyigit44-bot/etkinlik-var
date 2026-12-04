@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-03",
+ "guncelleme": "2026-12-04",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,48 +9,40 @@
    "elle": true
   },
   {
-   "id": "75cb9bf42ff4",
-   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "2727348852a4",
-   "not": "İzmir'de opera ve bale sahnesinden bir akşam."
-  },
-  {
    "id": "b421e605f907",
    "not": "Ankara'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "4ab323d5ded2",
+   "id": "1ae5be46ef7f",
+   "not": "İzmir'de opera ve bale sahnesinden bir akşam."
+  },
+  {
+   "id": "a404b23d361b",
+   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
+  },
+  {
+   "id": "76d9c7bcce43",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "6c3f3983be54",
-   "not": "Hakkari'de canlı müzik keyfi."
+   "id": "6bbf5c569d9d",
+   "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "daf51736c6ec",
-   "not": "Çankırı'da canlı müzik keyfi."
-  },
-  {
-   "id": "0966781e1967",
-   "not": "Konya'da geleneksel ezgiler."
-  },
-  {
-   "id": "d3d7cfed563b",
-   "not": "Yozgat'ta festival havası."
+   "id": "682bbadb3f24",
+   "not": "Bursa'da canlı müzik keyfi."
   },
   {
    "id": "7738ceff0093",
    "not": "Kocaeli'de geleneksel ezgiler."
   },
   {
-   "id": "c502d4b5116e",
-   "not": "Muş'ta kahkaha garantili bir akşam."
+   "id": "ab89d7a75367",
+   "not": "Sivas'ta festival havası."
   },
   {
-   "id": "639fbd4450a8",
-   "not": "Eskişehir'de perde açılıyor."
+   "id": "ea9543511068",
+   "not": "Konya'da geleneksel ezgiler."
   },
   {
    "id": "a3ea110e39b9",
@@ -61,11 +53,19 @@
    "not": "Denizli'de perde açılıyor."
   },
   {
+   "id": "acfbc46e113f",
+   "not": "İstanbul'da perde açılıyor."
+  },
+  {
    "id": "a00303c71871",
    "not": "Gaziantep'te gezip görülecek bir sergi."
   },
   {
    "id": "430ea86ad1f5",
+   "not": "Afyonkarahisar'da gezip görülecek bir sergi."
+  },
+  {
+   "id": "be15b62f3bf1",
    "not": "Afyonkarahisar'da gezip görülecek bir sergi."
   }
  ]

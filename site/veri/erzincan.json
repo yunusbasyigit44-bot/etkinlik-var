@@ -1,6 +1,6 @@
 {
  "il": "erzincan",
- "guncelleme": "2026-12-03T04:41+03:00",
+ "guncelleme": "2026-12-04T06:58+03:00",
  "ilceler": [
   "Merkez",
   "Çayırlı",
@@ -13,22 +13,6 @@
   "Üzümlü"
  ],
  "etkinlikler": [
-  {
-   "id": "df149ca19cb1",
-   "baslik": "Erteleme Döngüsünü Kırıyorum / Atölye Çalışması",
-   "tarih": "2026-12-03",
-   "bitis": null,
-   "saat": "08:00",
-   "ilce": "Merkez",
-   "mekan": "Erzincan Binali Yıldırım Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://ebyu.edu.tr/etkinlik/erteleme-dongusunu-kiriyorum-atolye-calismasi/",
-   "gorsel": null
-  },
   {
    "id": "e7fcd4ceedb4",
    "baslik": "3 Aralık Dünya Engelliler Günü Festivali",
@@ -115,7 +99,7 @@
    "ad": "Erzincan Binali Yıldırım Üniversitesi",
    "tur": "universite",
    "url": "https://ebyu.edu.tr/etkinlik/?ical=1",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {
