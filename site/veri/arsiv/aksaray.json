@@ -1,5 +1,21 @@
 [
  {
+  "id": "c2eccfb4b3db",
+  "baslik": "Bağımlılıklarla Mücadelede Eğitimi",
+  "tarih": "2026-12-04",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Merkez",
+  "mekan": "İlahiyat Fakültesi 105 Nolu Konferans Salonu",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Aksaray Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.aksaray.edu.tr/bagimliliklarla-mucadelede-egitimi-9",
+  "gorsel": null
+ },
+ {
   "id": "c51698cf29fe",
   "baslik": "Türkiye'nin Rüzgar Enerjisi Hikayesi",
   "tarih": "2026-12-01",

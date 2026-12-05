@@ -1,5 +1,37 @@
 [
  {
+  "id": "53a3414fa94a",
+  "baslik": "Gençlerle 360° 12. Uluslararası Öğrenci Kongresi",
+  "tarih": "2026-12-03",
+  "bitis": "2026-12-04",
+  "saat": "10:00",
+  "ilce": "Yunusemre",
+  "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/genclerle-360-12-uluslararasi-ogrenci-kongresi#baslangic",
+  "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261116095822431-CBKEV.jpg"
+ },
+ {
+  "id": "c3be8835128b",
+  "baslik": "Aile Akademisi",
+  "tarih": "2026-11-30",
+  "bitis": "2026-12-04",
+  "saat": "09:00",
+  "ilce": "Yunusemre",
+  "mekan": "MCBÜ Süleyman Demirel Kültür Merkezi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://aileakademisi.mcbu.edu.tr/",
+  "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261120103026906-C8JGT.jpg"
+ },
+ {
   "id": "ca41ffc1e2b5",
   "baslik": "BİLTEVT'2026 Uluslararası Engelsiz Bilişim 2026 Kongresi",
   "tarih": "2026-11-26",

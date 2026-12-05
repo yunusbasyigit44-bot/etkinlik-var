@@ -1,5 +1,21 @@
 [
  {
+  "id": "e872414c1319",
+  "baslik": "Töre",
+  "tarih": "2026-12-04",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Ortahisar",
+  "mekan": "Haluk Ongan Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
+  "gorsel": null
+ },
+ {
   "id": "a3741c855c8f",
   "baslik": "ChatGPT",
   "tarih": "2026-12-03",

@@ -1,6 +1,6 @@
 {
  "il": "diyarbakir",
- "guncelleme": "2026-12-04T06:58+03:00",
+ "guncelleme": "2026-12-05T14:34+03:00",
  "ilceler": [
   "Bağlar",
   "Bismil",
@@ -21,38 +21,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "c82997a18558",
-   "baslik": "II. DİCLE DİL ve EDEBİYAT SEMPOZYUMU (DÎDE '26)",
-   "tarih": "2026-12-03",
-   "bitis": "2026-12-04",
-   "saat": null,
-   "ilce": "Sur",
-   "mekan": "Dicle Üniversitesi",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Dicle Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.dicle.edu.tr/etkinlikler/ii-dicle-dil-ve-edebiyat-sempozyumu-d%C3%AEde-26-12920",
-   "gorsel": "https://www.dicle.edu.tr/contents/events/photos/7963aa54-ba82-406a-ae54-612bd200a018/ss_thumb_a6e2f445dda94643a14e2b86b11b5be9_IMG-20261009-WA0004.jpg"
-  },
-  {
-   "id": "6f2c033bed75",
-   "baslik": "Cinayet Kumpanyası",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Yenişehir",
-   "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cinayet-kumpanyasi",
-   "gorsel": "veri/gorsel/dt-cinayet-kumpanyasi.webp"
-  },
   {
    "id": "0df18c881218",
    "baslik": "Cinayet Kumpanyası",
@@ -214,6 +182,38 @@
    "gorsel": "veri/gorsel/dt-midasin-kulaklari.jpg"
   },
   {
+   "id": "4bf3e3d94acb",
+   "baslik": "Hekim; Yaşam, Ölüm, İnsanlık",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "17:00",
+   "ilce": "Yenişehir",
+   "mekan": "Çandamed/Sezai̇ Karakoç Kültür Ve Kongre Merkezi̇",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Diyarbakır Büyükşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.diyarbakir.bel.tr/etkinlikler/hekim-yasam-olum-insanlik",
+   "gorsel": "https://www.diyarbakir.bel.tr/uploads/medium_Hekim_Tuerkce_afis_7868af00b3.png"
+  },
+  {
+   "id": "c19ccee9e13c",
+   "baslik": "Hawa'yi Yazmak",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Yenişehir",
+   "mekan": "Çandamed/Sezai̇ Karakoç Kültür Ve Kongre Merkezi̇",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Diyarbakır Büyükşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.diyarbakir.bel.tr/etkinlikler/hawayi-yazmak",
+   "gorsel": "https://www.diyarbakir.bel.tr/uploads/medium_Hawa_yi_Yazmak_Writin_Hawa_POSTER_9a2dd7155e.jpg"
+  },
+  {
    "id": "fac76cdcf9d0",
    "baslik": "Midas'ın Kulakları",
    "tarih": "2026-12-12",
@@ -244,6 +244,54 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/alacali-semsiye",
    "gorsel": "veri/gorsel/dt-alacali-semsiye.webp"
+  },
+  {
+   "id": "d7e1cb21df31",
+   "baslik": "Gökyüzüne Uzanan Dallar",
+   "tarih": "2026-12-13",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Yenişehir",
+   "mekan": "Çandamed/Sezai̇ Karakoç Kültür Ve Kongre Merkezi̇",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Diyarbakır Büyükşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.diyarbakir.bel.tr/etkinlikler/gokyuzune-uzanan-dallar",
+   "gorsel": "https://www.diyarbakir.bel.tr/uploads/goekyuezuene_uzzanan_dallar_Branches_Reaching_Up_to_the_Sky_Poster_b640d67b19.jpg"
+  },
+  {
+   "id": "343662888af1",
+   "baslik": "Foka",
+   "tarih": "2026-12-13",
+   "bitis": null,
+   "saat": "17:00",
+   "ilce": "Yenişehir",
+   "mekan": "Çandamed/Sezai̇ Karakoç Kültür Ve Kongre Merkezi̇",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Diyarbakır Büyükşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.diyarbakir.bel.tr/etkinlikler/foka",
+   "gorsel": "https://www.diyarbakir.bel.tr/uploads/medium_FOKA_Film_Poster_f8f32a93bd.png"
+  },
+  {
+   "id": "85ef0ff562ed",
+   "baslik": "Yağmur",
+   "tarih": "2026-12-13",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Yenişehir",
+   "mekan": "Çandamed/Sezai̇ Karakoç Kültür Ve Kongre Merkezi̇",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Diyarbakır Büyükşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.diyarbakir.bel.tr/etkinlikler/yagmur",
+   "gorsel": "https://www.diyarbakir.bel.tr/uploads/Rain_Yagmur_3b9332dd43.jpeg"
   },
   {
    "id": "a3c4dddbeee5",
@@ -555,22 +603,22 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 30,
+   "etkinlik_sayisi": 29,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Diyarbakır Büyükşehir Belediyesi",
+   "tur": "belediye",
+   "url": "https://www.diyarbakir.bel.tr/etkinlikler",
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {
    "ad": "Dicle Üniversitesi",
    "tur": "universite",
    "url": "https://www.dicle.edu.tr/etkinlikler/tumu",
-   "etkinlik_sayisi": 2,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
-  {
-   "ad": "Diyarbakır Büyükşehir Belediyesi",
-   "tur": "belediye",
-   "url": "https://www.diyarbakir.bel.tr/etkinlikler",
    "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "16 ilçe kaymakamlığı",

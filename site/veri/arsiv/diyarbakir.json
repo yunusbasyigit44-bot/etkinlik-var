@@ -1,5 +1,21 @@
 [
  {
+  "id": "6f2c033bed75",
+  "baslik": "Cinayet Kumpanyası",
+  "tarih": "2026-12-04",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Yenişehir",
+  "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cinayet-kumpanyasi",
+  "gorsel": null
+ },
+ {
   "id": "276430f9e503",
   "baslik": "Cinayet Kumpanyası",
   "tarih": "2026-12-03",
@@ -14,6 +30,22 @@
   "kaynak_tur": "kultur",
   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cinayet-kumpanyasi",
   "gorsel": null
+ },
+ {
+  "id": "c82997a18558",
+  "baslik": "II. DİCLE DİL ve EDEBİYAT SEMPOZYUMU (DÎDE '26)",
+  "tarih": "2026-12-03",
+  "bitis": "2026-12-04",
+  "saat": null,
+  "ilce": "Sur",
+  "mekan": "Dicle Üniversitesi",
+  "kategori": "Edebiyat",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Dicle Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.dicle.edu.tr/etkinlikler/ii-dicle-dil-ve-edebiyat-sempozyumu-d%C3%AEde-26-12920",
+  "gorsel": "https://www.dicle.edu.tr/contents/events/photos/7963aa54-ba82-406a-ae54-612bd200a018/ss_thumb_a6e2f445dda94643a14e2b86b11b5be9_IMG-20261009-WA0004.jpg"
  },
  {
   "id": "a5d149bca5f1",

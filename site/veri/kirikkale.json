@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-04T07:13+03:00",
+ "guncelleme": "2026-12-05T14:49+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -94,6 +94,22 @@
    "gorsel": null
   },
   {
+   "id": "bbf2ab4d6150",
+   "baslik": "Akademik Kariyer Planlaması",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10145",
+   "gorsel": null
+  },
+  {
    "id": "e6ed579f180e",
    "baslik": "Tatar Aydınlarının Türk Düşüncesine Etkisi",
    "tarih": "2026-12-14",
@@ -131,7 +147,7 @@
    "ad": "Kırıkkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

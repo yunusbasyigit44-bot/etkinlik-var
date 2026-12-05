@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-04T06:52+03:00",
+ "guncelleme": "2026-12-05T14:28+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -19,118 +19,6 @@
   "Yüreğir"
  ],
  "etkinlikler": [
-  {
-   "id": "c809705a1a13",
-   "baslik": "İlk Baretim İlk Yeleğim",
-   "tarih": "2026-12-03",
-   "bitis": "2026-12-04",
-   "saat": "13:00",
-   "ilce": "Sarıçam",
-   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Etkinlik",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/11/271120262221_K_1_18b258a6-e78c-45e8-87f3-197122724c73.jpg"
-  },
-  {
-   "id": "f3f6550e12d4",
-   "baslik": "Başarısızlık Güzeldir",
-   "tarih": "2026-12-03",
-   "bitis": "2026-12-04",
-   "saat": "14:00",
-   "ilce": "Sarıçam",
-   "mekan": "Yusuf Has Hacib Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Konferans",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/011220261652_K_1_6f022b58-6ccb-445a-a71b-e202606b858d.jpg"
-  },
-  {
-   "id": "9a0eb78380a3",
-   "baslik": "3 Aralık Engelliler Günü",
-   "tarih": "2026-12-03",
-   "bitis": "2026-12-04",
-   "saat": "17:00",
-   "ilce": "Sarıçam",
-   "mekan": "Yusuf Has Hacip Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Konferans",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/011220261615_K_g_1_1c201785-c032-49ef-9c89-e2e54931c5e3.jpg"
-  },
-  {
-   "id": "36e5b747a4f2",
-   "baslik": "Bernarda Alba'nın Evi",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Ramazanoğlu Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları Adana",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bernarda-albanin-evi",
-   "gorsel": "veri/gorsel/dt-bernarda-albanin-evi.jpg"
-  },
-  {
-   "id": "6322ff28f8c6",
-   "baslik": "Türkiye'deki Metalik Madenlerin Değerlendirilmesi",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "Yusuf Has Hacib Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminer",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/11/251120261319_K_g_68_ff7b7d96-cdc1-435d-876b-48ee7d138689.png"
-  },
-  {
-   "id": "40de97b2b2c9",
-   "baslik": "Abdi Sütcü'yü Anma Töreni",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "Çukurova Üniversitesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çukurova Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cu.edu.tr/haber-detay/abdi-sutcu-yu-anma-toreni/",
-   "gorsel": "https://www.cu.edu.tr/media/s33gjkpb/29315240-abdi-sutcu_yu-anma-toreni-daveti.png"
-  },
-  {
-   "id": "d16f61f2da05",
-   "baslik": "Geçmişten Geleceğe Tehdit: Tütün Salgını",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "Çukurova Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çukurova Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cu.edu.tr/haber-detay/gecmisten-gelecege-tehdit-tutun-salgini/",
-   "gorsel": "https://www.cu.edu.tr/media/5yobqlmo/29315241-gecmisten-gelecege-tutun-salgini.png"
-  },
   {
    "id": "94eb03b65434",
    "baslik": "Geçmem Gerek",
@@ -353,7 +241,7 @@
    "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/011220261656_K_1_f65ae127-815e-40f0-b3d0-700ab7297e24.jpeg"
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/041220261518_K_g_1_f65ae127-815e-40f0-b3d0-700ab7297e24.jpeg"
   },
   {
    "id": "8a59cc374859",
@@ -825,7 +713,7 @@
    "ad": "Devlet Tiyatroları Adana",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {
@@ -839,14 +727,14 @@
    "ad": "Adana Alparslan Türkeş BTÜ",
    "tur": "universite",
    "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {
    "ad": "Çukurova Üniversitesi",
    "tur": "universite",
    "url": "https://www.cu.edu.tr",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

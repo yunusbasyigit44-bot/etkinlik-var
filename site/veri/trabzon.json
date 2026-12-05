@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-04T07:12+03:00",
+ "guncelleme": "2026-12-05T14:48+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,22 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "e872414c1319",
-   "baslik": "Töre",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
-   "gorsel": "veri/gorsel/dt-tore.webp"
-  },
   {
    "id": "72ad69da4aef",
    "baslik": "Trabzon İhracat Uzmanlığı Eğitim Programı",
@@ -228,7 +212,7 @@
    "kaynak_ad": "Trabzon Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3682",
-   "gorsel": "https://www.trabzon.edu.tr/storage/2026/12/3/ae4289a1-a9bc-4702-aea6-dc76fda941f6.jpeg"
+   "gorsel": "https://www.trabzon.edu.tr/storage/2026/12/5/97737ceb-7058-41b3-a8b4-7a43179597d1.jpeg"
   },
   {
    "id": "325327465c78",
@@ -748,7 +732,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 31,
+   "etkinlik_sayisi": 30,
    "durum": "çalışıyor"
   },
   {

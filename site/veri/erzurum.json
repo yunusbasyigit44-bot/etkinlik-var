@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-04T06:59+03:00",
+ "guncelleme": "2026-12-05T14:35+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -24,54 +24,6 @@
   "Uzundere"
  ],
  "etkinlikler": [
-  {
-   "id": "640557bfafda",
-   "baslik": "ÖSYM Eşdeğerlik Tablosunda Yer Alan İngilizce Sınavlar",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yakutiye",
-   "mekan": "Atatürk Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/osym-esdegerlik-tablosunda-yer-alan-ingilizce-sinavlar/",
-   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/11/afis-esdegerlik-777x1024.jpeg"
-  },
-  {
-   "id": "d425f47ed32f",
-   "baslik": "Seferi Ramazan Bey'in Nafile Dünyası",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/seferi-ramazan-beyin-nafile-dunyasi",
-   "gorsel": "veri/gorsel/dt-seferi-ramazan-beyin-nafile-dunyasi.webp"
-  },
-  {
-   "id": "9f67b5d6777e",
-   "baslik": "Kariyer Günü ve Mülakat Simülasyonu",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum Teknik Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Erzurum Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erzurum.edu.tr/etkinlik/kariyer-gunu-ve-mulakat-simulasyonu1",
-   "gorsel": "https://erzurum.edu.tr/Content/etkinlik/image/4e40e5c0-1bc7-4c79-9646-1638ce10f82e.webp?width=600&height=749&mode=carve"
-  },
   {
    "id": "d15520273efb",
    "baslik": "Seferi Ramazan Bey'in Nafile Dünyası",
@@ -574,21 +526,21 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 27,
+   "etkinlik_sayisi": 26,
    "durum": "çalışıyor"
   },
   {
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {
    "ad": "Erzurum Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://erzurum.edu.tr/",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

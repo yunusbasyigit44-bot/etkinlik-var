@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-04T07:14+03:00",
+ "guncelleme": "2026-12-05T14:50+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -27,6 +27,22 @@
    "gorsel": null
   },
   {
+   "id": "9e3f6e86ddfa",
+   "baslik": "3 Sektör 3 Lider",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Karabük Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://takvim.karabuk.edu.tr/08-12-2026-3-sektor-3-lider-etkinlik-1113",
+   "gorsel": null
+  },
+  {
    "id": "dc5d4a5c1aac",
    "baslik": "Fas Uyruklu Öğrencilerin \"Fas Kültür Günü\" Salon Tahsisi",
    "tarih": "2026-12-09",
@@ -43,8 +59,8 @@
    "gorsel": null
   },
   {
-   "id": "a35c690f6641",
-   "baslik": "Filistin İçin Adalet Arayışı ve Dünya Barışı",
+   "id": "f9dcef5c2c8a",
+   "baslik": "Kbü Kürsü: Filistin İçin Adalet Arayışı ve Dünya Barışı",
    "tarih": "2026-12-15",
    "bitis": null,
    "saat": null,
@@ -55,7 +71,7 @@
    "ozet": "Kültür ve Sanat Etkinlikleri",
    "kaynak_ad": "Karabük Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/15-12-2026-filistin-icin-adalet-arayisi-ve-dunya-barisi-etkinlik-1112",
+   "kaynak_url": "https://takvim.karabuk.edu.tr/15-12-2026-kbu-kursu-filistin-icin-adalet-arayisi-ve-dunya-barisi-etkinlik-1112",
    "gorsel": null
   },
   {
@@ -96,7 +112,7 @@
    "ad": "Karabük Üniversitesi",
    "tur": "universite",
    "url": "https://takvim.karabuk.edu.tr/",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

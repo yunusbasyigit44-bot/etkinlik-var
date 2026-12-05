@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-04T06:53+03:00",
+ "guncelleme": "2026-12-05T14:28+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -55,22 +55,6 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261115123933_sultan_sokmen_afis.jpeg"
   },
   {
-   "id": "be15b62f3bf1",
-   "baslik": "Hülya Vurnal İkizgülün Görü Adlı Kişisel Sergisi",
-   "tarih": "2026-11-17",
-   "bitis": "2026-12-04",
-   "saat": "17:00",
-   "ilce": "Merkez",
-   "mekan": "M. Rıza Çerçel Kültür ve Sanat Merkezi Sergi Salonu",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Kişisel Sergi · Güzel Sanatlar Fakültesi̇",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261115123613_17kasimafis.jpeg"
-  },
-  {
    "id": "2584500079ec",
    "baslik": "Geleneksel Türk Sanatları Bölümü Öğretim Elemanları ve 4. Sınıf Öğrencileri Karma Sergisi",
    "tarih": "2026-11-24",
@@ -103,20 +87,52 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261201013544_3_aralik_poster.jpeg"
   },
   {
-   "id": "dd9d6a1b4efc",
-   "baslik": "Şirketler İçin Halka Arz Süreçleri",
-   "tarih": "2026-12-04",
+   "id": "10b591a24656",
+   "baslik": "Panoryus Academy Çevrimiçi Kullanıcı Eğitimi",
+   "tarih": "2026-12-07",
    "bitis": null,
-   "saat": "14:00",
+   "saat": "13:00",
    "ilce": "Merkez",
-   "mekan": "Afyonkarahisar Ticaret ve Sanayi Odası",
+   "mekan": "Çevrimiçi",
    "kategori": "Atölye",
    "ucretsiz": true,
-   "ozet": "Eğitim Programı · İkti̇sadi̇ Ve İdari̇ Bi̇li̇mler Fakültesi̇",
+   "ozet": "Eğitim Programı · Kütüphane Ve Dokümantasyon Dai̇re Başkanliği",
    "kaynak_ad": "Afyon Kocatepe Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20260428172105_whatsapp_image_2026-04-28_at_15..jpg"
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204135431_panoryus_academy_1-476.jpg"
+  },
+  {
+   "id": "c0542ff57dbf",
+   "baslik": "TV3 Haber Müdürü Kadir KAPLAN ile Kariyer Söyleşisi",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "11:30",
+   "ilce": "Merkez",
+   "mekan": "Güzel Sanatlar Fakültesi Film İzleme Salonu",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Söyleşi · Güzel Sanatlar Fakültesi̇",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204141609_kadir_kaplan.jpg"
+  },
+  {
+   "id": "af768c2db428",
+   "baslik": "Genç 2030 Yapay Zeka Okuryazarlığı",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "Afyon Kocatepe Üniversitesi Çay MYO Konferans Salonu",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Eğitim Programı · Çay Meslek Yüksekokulu",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204002340_whatsapp_image_2026-12-01_at_18.14.05.jpeg"
   },
   {
    "id": "edb0e6a5c78e",
@@ -151,22 +167,6 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261113161620_whatsapp_image_2026-11-13_at_12..jpg"
   },
   {
-   "id": "33326651cc88",
-   "baslik": "Şirket Yönetiminde Bir Tecrübe Paylaşımı",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "15:30",
-   "ilce": "Merkez",
-   "mekan": "Prof. Dr. Sabri Bektöre Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminer · Sosyal Bi̇li̇mler Ensti̇tüsü",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": null
-  },
-  {
    "id": "058f28fea2b2",
    "baslik": "İnsan Hakları Gününde Gazze Soykırımı Paneline Konuşmacılarla Katılım",
    "tarih": "2026-12-10",
@@ -183,36 +183,20 @@
    "gorsel": null
   },
   {
-   "id": "fc7db16e0337",
-   "baslik": "Mezun Söyleşi",
-   "tarih": "2026-12-11",
+   "id": "e501402df0d9",
+   "baslik": "Kariyer Yolunda: Neleri Yapmalı? Neleri Yapmamalı?",
+   "tarih": "2026-12-10",
    "bitis": null,
    "saat": "14:00",
    "ilce": "Merkez",
    "mekan": "Prof. Dr. Sabri Bektöre Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Eğitim Programı · Sosyal Bi̇li̇mler Ensti̇tüsü",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": null
-  },
-  {
-   "id": "82b0d5a6673c",
-   "baslik": "Kariyer Basamaklarında Başarının Sırrı",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "14:30",
-   "ilce": "Merkez",
-   "mekan": "Prof. Dr. Sabri Bektöre Konferans Salonu",
    "kategori": "Kariyer",
    "ucretsiz": true,
-   "ozet": "Konferans · Sosyal Bi̇li̇mler Ensti̇tüsü",
+   "ozet": "Seminer · İkti̇sadi̇ Ve İdari̇ Bi̇li̇mler Fakültesi̇",
    "kaynak_ad": "Afyon Kocatepe Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": null
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204101731_whatsapp_image_2026-12-04_at_09..jpg"
   },
   {
    "id": "5a4607271068",
@@ -229,6 +213,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261201134420_whatsapp_image_2026-11-27_at_15..jpg"
+  },
+  {
+   "id": "36578e9f862d",
+   "baslik": "Sektör Buluşması: Mermer Sektöründe Kariyer",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Prof. Dr. Sabri Bektöre Konferans Salonu",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Söyleşi · İkti̇sadi̇ Ve İdari̇ Bi̇li̇mler Fakültesi̇",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204103848_whatsapp_image_2026-12-04_at_09._1.jpg"
   },
   {
    "id": "ef4933b9a086",

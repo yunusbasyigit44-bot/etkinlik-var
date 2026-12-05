@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-12-04T06:52+03:00",
+ "guncelleme": "2026-12-05T14:28+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -13,38 +13,6 @@
   "Tut"
  ],
  "etkinlikler": [
-  {
-   "id": "beacb21bbc30",
-   "baslik": "Topluluğumuzu Tanıtıyoruz",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "ADYÜ Gençlik Meydanı",
-   "kategori": "Gençlik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/04/toplulugumuzu-tanitiyoruz",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/04/toplulugumuzu-tanitiyoruz/thumb/whatsapp%20%C4%B1mage%202026-11-26%20at%2018.05.54%20%281%29.jpeg"
-  },
-  {
-   "id": "c87a973cf393",
-   "baslik": "Parmak Uçlarından Dünyaya",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Şehit Mehmet Kılıç İlkokulu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/04/parmak-uclarindan-dunyaya",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/04/parmak-uclarindan-dunyaya/thumb/whatsapp%20%C4%B1mage%202026-11-26%20at%2018.05.53%20%285%29.jpeg"
-  },
   {
    "id": "b5d83034f79c",
    "baslik": "Genç Liderler Topluluğu Tanıtım Standı",
@@ -131,7 +99,7 @@
    "ad": "Adıyaman Üniversitesi",
    "tur": "universite",
    "url": "https://adiyaman.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

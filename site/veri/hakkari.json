@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-04T07:01+03:00",
+ "guncelleme": "2026-12-05T14:37+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -9,38 +9,6 @@
   "Yüksekova"
  ],
  "etkinlikler": [
-  {
-   "id": "dc7af671cec5",
-   "baslik": "Köy Okulları Etkinliği",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Çukurca",
-   "mekan": "Üzümlü Köyü Kaymakam Avni Kula Ortaokulu Çukurca / HAKKARİ",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Topluluk",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/559/koy-okullari-etkinligi",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/559/cover/thumb/9db5b51f24a94823b55ad78e4a1c48ff.webp"
-  },
-  {
-   "id": "a3ea110e39b9",
-   "baslik": "Film Gösterimi",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Merkez",
-   "mekan": "KYK Afife Kız Yurdu Konferans Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": "Diğer",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/561/film-gosterimi",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/561/cover/thumb/2b4c7b6a83ce4c4b860fcc8bae8dcd4f.webp"
-  },
   {
    "id": "664f38f4f576",
    "baslik": "YEDAM Bağımlılıkla Mücadele Faaliyetleri Seminerleri",
@@ -56,6 +24,54 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/563/yedam-bagimlilikla-mucadele-faaliyetleri-seminerleri",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/563/cover/thumb/f36a5b287434449f999bda4e4a1a6547.webp"
+  },
+  {
+   "id": "a7113e3f2472",
+   "baslik": "Akademik Teşvikte Yol Haritası: Başvuru Süreci ve Uygulamaları",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Yüksekova",
+   "mekan": "Yüksekova MYO Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminer",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/566/akademik-tesvikte-yol-haritasi-basvuru-sureci-ve-uygulamalari",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/566/cover/thumb/ede088532a444d3b925dfb0e5dcc1dc4.webp"
+  },
+  {
+   "id": "b52bd11404fa",
+   "baslik": "Kütüphaneler İçin Bir Kitap da Senden",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "08:00",
+   "ilce": "Yüksekova",
+   "mekan": "(10 Aralık 2026) TOBB İlkokulu ve Yüksekova Fen Lisesi Hakkari/ Yüksekova – (11 Aralık 2026) Gelişen Serhatkale İlk/Ortaokulu Hakkari/Derecik",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": "Diğer",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/565/kutuphaneler-icin-bir-kitap-da-senden",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/565/cover/thumb/b79c85c8fbee48e4b3e4419adeba6475.webp"
+  },
+  {
+   "id": "2761518dccbd",
+   "baslik": "Regaib Kandili Dinî Musiki Dinletisi",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "Zeynelbey Yerleşkesi Merkezi Derslikler Binası Öğrenci Toplulukları Merkezi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Diğer",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/564/regaib-kandili-dini-musiki-dinletisi",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/564/cover/thumb/17925f60d3a244fba070a662c2a47338.webp"
   }
  ],
  "kaynaklar": [
@@ -63,7 +79,7 @@
    "ad": "Hakkari Üniversitesi",
    "tur": "universite",
    "url": "https://www.hakkari.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

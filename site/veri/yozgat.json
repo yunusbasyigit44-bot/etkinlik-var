@@ -1,6 +1,6 @@
 {
  "il": "yozgat",
- "guncelleme": "2026-12-04T07:13+03:00",
+ "guncelleme": "2026-12-05T14:49+03:00",
  "ilceler": [
   "Merkez",
   "Akdağmadeni",
@@ -18,6 +18,22 @@
   "Yerköy"
  ],
  "etkinlikler": [
+  {
+   "id": "81c20993c7f1",
+   "baslik": "Akademik Bilgiden Sanayiye Fikirden Geleceğe",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4302",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/201c14a8.jpeg"
+  },
   {
    "id": "eb44662a1e11",
    "baslik": "Bilim İletişimi Ofisi - Kendi Kendine Meme Muayenesi: Fark Et, Tanı, Erken Önlem Al!",
@@ -88,7 +104,7 @@
    "ad": "Yozgat Bozok Üniversitesi",
    "tur": "universite",
    "url": "https://www.bozok.edu.tr/",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

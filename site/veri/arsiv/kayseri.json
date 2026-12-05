@@ -1,5 +1,21 @@
 [
  {
+  "id": "928db15c0b03",
+  "baslik": "Diktat",
+  "tarih": "2026-12-04",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Melikgazi",
+  "mekan": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/diktat",
+  "gorsel": null
+ },
+ {
   "id": "8b22b8a78c69",
   "baslik": "Yeşil Frekans Radyo Programı",
   "tarih": "2026-12-03",

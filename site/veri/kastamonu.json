@@ -1,6 +1,6 @@
 {
  "il": "kastamonu",
- "guncelleme": "2026-12-04T07:05+03:00",
+ "guncelleme": "2026-12-05T14:41+03:00",
  "ilceler": [
   "Merkez",
   "Abana",
@@ -23,32 +23,8 @@
   "Taşköprü",
   "Tosya"
  ],
- "etkinlikler": [
-  {
-   "id": "649f3f775e2b",
-   "baslik": "Engelsiz Kariyer Buluşması",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Rektörlük Binası Giriş Kat",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kastamonu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://kastamonu.edu.tr/tr/etkinlikler/engelsiz-kariyer-bulusmasi-182",
-   "gorsel": "https://files.kastamonu.edu.tr/Ortam/2026/Aral%C4%B1k/Etkinlik/7c9e7b2c-eb66-4ae9-af1f-349936dd7e86.jpg"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Kastamonu Üniversitesi",
-   "tur": "universite",
-   "url": "https://kastamonu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -76,6 +52,13 @@
    "url": "https://www.kastamonu.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
+  },
+  {
+   "ad": "Kastamonu Üniversitesi",
+   "tur": "universite",
+   "url": "https://kastamonu.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Kastamonu İl Kültür ve Turizm Müdürlüğü",

@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-04T07:04+03:00",
+ "guncelleme": "2026-12-05T14:40+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -163,22 +163,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-05/52f968d3-919e-4591-8578-c2d7abdb2f9c-3h5koq1w.jpeg"
   },
   {
-   "id": "b6a865bccdac",
-   "baslik": "Ulusal Genç Solist Yarışması 2027",
-   "tarih": "2026-11-23",
-   "bitis": "2026-12-21",
-   "saat": "10:00",
-   "ilce": "Konak",
-   "mekan": "Ahmed Adnan Saygun Sanat Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-25/1b0936fe-cc6a-4243-93f7-8456ce33bca9-fbnsmu1g.jpg"
-  },
-  {
    "id": "aff0d51bfff4",
    "baslik": "Çelebi'nin Rotası Resim Sergisi",
    "tarih": "2026-11-24",
@@ -243,54 +227,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-01/c5814d46-d914-46b6-8471-56706dcc075f-pd0mh0ri.jpg"
   },
   {
-   "id": "0ea36d5a80a1",
-   "baslik": "Yenilmez",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "İzBBŞT İsmet İnönü Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-12/6bf0a2f1-8da1-4e1a-b1d5-88be2b247149-g0hfgjd3.jpeg"
-  },
-  {
-   "id": "80b3735cddde",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
-   "id": "74cd702153ef",
-   "baslik": "Yalancının Resmi",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
-   "gorsel": "veri/gorsel/dt-yalancinin-resmi.jpg"
-  },
-  {
    "id": "7cecc6b65b29",
    "baslik": "3. Uluslararası Seramiğin Genç İzleri Seramik Yarışması Sergisi",
    "tarih": "2026-12-04",
@@ -305,6 +241,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/0a6ede05-be1f-4f07-a6d5-1d79ba31a3fd-tqfkgpxz.jpeg"
+  },
+  {
+   "id": "68bfc72a99c8",
+   "baslik": "İzmir Yeni Yıl Festivali",
+   "tarih": "2026-12-05",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Konak",
+   "mekan": "Kültürpark",
+   "kategori": "Festival",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-04/33724830-0e32-44f9-a34c-f63e0109247f-q1zw3se4.jpg"
   },
   {
    "id": "6ae1a7e4db8a",
@@ -1841,6 +1793,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-13/857c8126-a73f-45ba-a1ac-be8ff0258021-ypux0fl3.jpg"
+  },
+  {
+   "id": "b2f45d17c8f0",
+   "baslik": "Ulusal Genç Solist Yarışması 2027",
+   "tarih": "2027-02-06",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Konak",
+   "mekan": "Ahmed Adnan Saygun Sanat Merkezi",
+   "kategori": "Diğer",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-04/e5d77dee-7aff-4e9c-96f2-323c1613b2c8-1v4ke0pl.jpg"
   }
  ],
  "kaynaklar": [
@@ -1848,7 +1816,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 61,
+   "etkinlik_sayisi": 59,
    "durum": "çalışıyor"
   },
   {

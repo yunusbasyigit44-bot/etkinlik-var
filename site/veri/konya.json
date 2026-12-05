@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-04T07:06+03:00",
+ "guncelleme": "2026-12-05T14:42+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -35,70 +35,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "7c09c10d0671",
-   "baslik": "Woyzeck",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/woyzeck",
-   "gorsel": "veri/gorsel/dt-woyzeck.webp"
-  },
-  {
-   "id": "5d63092a2cac",
-   "baslik": "Konya Okulu - Prof. Dr. İbrahim Işıtan",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ibrahim-isitan/1213",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/oET8lUtuoOMCDVGMfJLHfOT2Bg4F3FHY.jpeg"
-  },
-  {
-   "id": "264a87a51ec3",
-   "baslik": "Mevlid-i Şerif Sohbetleri ve Musiki Dinletisi",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/mevlid-i-serif-sohbetleri-ve-musiki-dinletisi/1260",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/5OrQICE4fnnwGHV_oucalNtjQpjdbUgZ.jpeg"
-  },
-  {
-   "id": "8f7bd683be1a",
-   "baslik": "Seydişehir Kuğulu Park Ferzene Mağarası Trekking",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "07:45",
-   "ilce": "Meram",
-   "mekan": "Necmettin Erbakan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Sosyo-Kültürel",
-   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/seydisehir-kugulu-park-ferzene-magarasi-trekking-2583",
-   "gorsel": null
-  },
-  {
    "id": "dae74126ae0d",
    "baslik": "Woyzeck",
    "tarih": "2026-12-05",
@@ -129,6 +65,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/woyzeck",
    "gorsel": "veri/gorsel/dt-woyzeck.webp"
+  },
+  {
+   "id": "89aed180b38d",
+   "baslik": "V. Frank",
+   "tarih": "2026-12-05",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/v-frank/1227",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/5BvmfUD2Tgl5juAspvqagmHt_lcHRHk0.jpeg"
   },
   {
    "id": "79f3e15029c0",
@@ -371,6 +323,38 @@
    "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
   },
   {
+   "id": "e176f3650e7e",
+   "baslik": "Konya Okulu - Prof. Dr. İbrahim Işıtan",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ibrahim-isitan/1213",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/oET8lUtuoOMCDVGMfJLHfOT2Bg4F3FHY.jpeg"
+  },
+  {
+   "id": "8e9dbe464f30",
+   "baslik": "Şehir Konferansları - Saliha ERDİM",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-saliha-erdim/1345",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/o9BzeIWoh1ZU81csWK4OGblgLj0NiXaS.jpeg"
+  },
+  {
    "id": "d5995ac93b26",
    "baslik": "Yunus Benem (Kumdan Şehir)",
    "tarih": "2026-12-12",
@@ -515,6 +499,22 @@
    "gorsel": null
   },
   {
+   "id": "fe401446daf1",
+   "baslik": "Şehir Konferansları - Derbent",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-derbent/1347",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/ADoN5n9PvVWP-RA4fPTRWqfMmatqeM7c.jpeg"
+  },
+  {
    "id": "fd02dcd35708",
    "baslik": "Yunus Benem (Kumdan Şehir)",
    "tarih": "2026-12-17",
@@ -531,6 +531,22 @@
    "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
   },
   {
+   "id": "b4ce1a5f547a",
+   "baslik": "Şehir Konferansları - Mustafa KARATAŞ",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-mustafa-karatas/1348",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/HdcQMwjv6rQiCD-DoRWm7f1w1h9Dutv2.jpeg"
+  },
+  {
    "id": "2e3ca5fc917d",
    "baslik": "Yunus Benem (Kumdan Şehir)",
    "tarih": "2026-12-18",
@@ -545,6 +561,38 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yunus-benem-kumdan-sehir",
    "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
+  },
+  {
+   "id": "a9a018f47ce9",
+   "baslik": "Amak-ı Hayal",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/amak-i-hayal/39",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/KEvfeqxEEGPIcYSD57wqe3lcwZnSapNn.jpeg"
+  },
+  {
+   "id": "0aeebf264632",
+   "baslik": "Fotoğraf Söyleşileri",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/fotograf-soylesileri/1353",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/Z7TrdvR98pFnd7auocHi93RDRlc02ATm.jpeg"
   },
   {
    "id": "4a7622231488",
@@ -579,6 +627,22 @@
    "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
   },
   {
+   "id": "7d3466f59609",
+   "baslik": "Klasik Kemençe - Müzik Atölyesi",
+   "tarih": "2026-12-20",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/klasik-kemence-muzik-atolyesi/1349",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/zohcZw_olGJhBvek746-1xMbxntc9ewc.jpeg"
+  },
+  {
    "id": "0bf135bcd1d8",
    "baslik": "Boğaç Han",
    "tarih": "2026-12-22",
@@ -609,6 +673,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
    "gorsel": "veri/gorsel/dt-bogac-han.jpg"
+  },
+  {
+   "id": "911dfaf282b2",
+   "baslik": "Hiçu'da Yolculuk",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/hicuda-yolculuk/831",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/xvHGUPW18WakKy4UlO5hPdKajgpC1Cn3.jpeg"
   },
   {
    "id": "6fdee9926b6d",
@@ -657,6 +737,38 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/esas-misafir",
    "gorsel": "veri/gorsel/dt-esas-misafir.jpg"
+  },
+  {
+   "id": "bd507d4b5c5f",
+   "baslik": "Kafesten Bir Kuş Uçtu",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/kafesten-bir-kus-uctu/1215",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/wcbyD2JrgJZ0D3-Xu8jC3m3JcLLf7HSU.jpeg"
+  },
+  {
+   "id": "9d75bf69d6a4",
+   "baslik": "Müzikli Maarif Takvimi",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/muzikli-maarif-takvimi/1351",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/adpQfPWKSelqUC8N_4YdowegEGQvIsKz.jpeg"
   },
   {
    "id": "3129f1e406e3",
@@ -744,21 +856,21 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Necmettin Erbakan Üniversitesi",
-   "tur": "universite",
-   "url": "https://erbakan.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {
    "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
    "tur": "belediye",
    "url": "https://www.konya.bel.tr/etkinlik",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 17,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Necmettin Erbakan Üniversitesi",
+   "tur": "universite",
+   "url": "https://erbakan.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 11,
    "durum": "çalışıyor"
   },
   {

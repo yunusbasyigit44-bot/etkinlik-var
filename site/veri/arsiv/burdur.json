@@ -1,5 +1,37 @@
 [
  {
+  "id": "b5761780e531",
+  "baslik": "Temiz Bir Kampüs 3",
+  "tarih": "2026-12-04",
+  "bitis": null,
+  "saat": "16:00",
+  "ilce": "Merkez",
+  "mekan": "Avşar Han Bahçesi",
+  "kategori": "Doğa & Gezi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13709/1/temiz-bir-kampus-3",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13709/4_13709_2026-11-27-07-36-46-679828_thumb.webp"
+ },
+ {
+  "id": "e972213f810e",
+  "baslik": "ADEM Dostluk ve Spor Maçı",
+  "tarih": "2026-12-04",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Burdur Arena Halı Saha",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13710/1/adem-dostluk-ve-spor-maci",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13710/4_13710_2026-11-27-07-39-56-537130_thumb.webp"
+ },
+ {
   "id": "a90bad814b89",
   "baslik": "Dijital Sağlık ve Rehabilitasyonda Erişilebilirlik: Geleceğin Teknolojileri ve Hukuki Sınırlar",
   "tarih": "2026-12-03",

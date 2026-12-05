@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-04T06:56+03:00",
+ "guncelleme": "2026-12-05T14:32+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,38 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "b5761780e531",
-   "baslik": "Temiz Bir Kampüs 3",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Merkez",
-   "mekan": "Avşar Han Bahçesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13709/1/temiz-bir-kampus-3",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13709/4_13709_2026-11-27-07-36-46-679828_thumb.webp"
-  },
-  {
-   "id": "e972213f810e",
-   "baslik": "ADEM Dostluk ve Spor Maçı",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Burdur Arena Halı Saha",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13710/1/adem-dostluk-ve-spor-maci",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13710/4_13710_2026-11-27-07-39-56-537130_thumb.webp"
-  },
   {
    "id": "32e3cdd4b960",
    "baslik": "Lego Etkinliği",
@@ -110,6 +78,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13701/1/prof-dr-deniz-say-sahin-ile-gelecegimizi-simdiden-planlayalim-nasil-yaslanacagiz",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13701/4_13701_2026-11-25-11-33-13-277214_thumb.webp"
+  },
+  {
+   "id": "007cb35149a3",
+   "baslik": "Yaşlılık ve Doğa Temalı Sürdürülebilir Ayraç Yapımı Etkinliği",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "Yaşlılık Çalışmaları Uygulama ve Araştırma Merkezi",
+   "kategori": "Doğa & Gezi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13719/1/yaslilik-ve-doga-temali-surdurulebilir-ayrac-yapimi-etkinligi",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13719/4_13719_2026-11-30-06-29-25-842438_thumb.webp"
   }
  ],
  "kaynaklar": [
@@ -117,7 +101,7 @@
    "ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
    "tur": "universite",
    "url": "https://www.mehmetakif.edu.tr/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

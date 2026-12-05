@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-04T07:08+03:00",
+ "guncelleme": "2026-12-05T14:45+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -17,38 +17,6 @@
   "Yatağan"
  ],
  "etkinlikler": [
-  {
-   "id": "3b33c2697f58",
-   "baslik": "Stratonikeia Antik Kenti Teknik Gezi",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/stratonikeia-antik-kenti-teknik-gezi-4744",
-   "gorsel": null
-  },
-  {
-   "id": "6c32e6385b6d",
-   "baslik": "Geleneksel Zeytin Hasat Şenliği",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/geleneksel-zeytin-hasat-senligi--4747",
-   "gorsel": null
-  },
   {
    "id": "affd5ce06ea6",
    "baslik": "Bitez Köyiçi İyilik Buluşması",
@@ -599,7 +567,7 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 22,
+   "etkinlik_sayisi": 20,
    "durum": "çalışıyor"
   },
   {

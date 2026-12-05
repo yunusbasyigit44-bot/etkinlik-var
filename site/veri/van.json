@@ -1,6 +1,6 @@
 {
  "il": "van",
- "guncelleme": "2026-12-04T07:13+03:00",
+ "guncelleme": "2026-12-05T14:49+03:00",
  "ilceler": [
   "İpekyolu",
   "Tuşba",
@@ -17,22 +17,6 @@
   "Saray"
  ],
  "etkinlikler": [
-  {
-   "id": "aeed8daf6a3d",
-   "baslik": "Grönholm Metodu",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "İpekyolu",
-   "mekan": "Van Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
-   "gorsel": "veri/gorsel/dt-gronholm-metodu.webp"
-  },
   {
    "id": "23e62173613b",
    "baslik": "Grönholm Metodu",
@@ -375,7 +359,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 22,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "cankiri",
- "guncelleme": "2026-12-04T06:57+03:00",
+ "guncelleme": "2026-12-05T14:33+03:00",
  "ilceler": [
   "Merkez",
   "Atkaracalar",
@@ -17,84 +17,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "75c8a745da49",
-   "baslik": "Uluslararası Göç ve Toplumsal Dayanışma Buluşması: Krefeld’de Anlatımlı Keman-Piyano Konseri",
-   "tarih": "2026-12-04",
+   "id": "86319556ee4e",
+   "baslik": "İş Hayatında Yönetici Beklentileri ve Çalışan Sorumlulukları",
+   "tarih": "2026-12-07",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
    "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Konser",
+   "kategori": "Kariyer",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Çankırı Karatekin Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8836",
-   "gorsel": "https://medya.karatekin.edu.tr/users/tugbacaglak/etkinlik/20261128_171832_6527daf8235e4304bfec800e9138b0af.jpeg"
-  },
-  {
-   "id": "dc0134918bcc",
-   "baslik": "3 Aralık Dünya Engelliler Günü - Vali Ayhan Çevik Özel Eğitim Uygulama Okulu Etkinliği",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8825",
-   "gorsel": "https://medya.karatekin.edu.tr/users/feyzasengul/etkinlik/20261125_174053_159b175e2c6e40b28afb4d9a7134e78f.png"
-  },
-  {
-   "id": "bf1071b258e5",
-   "baslik": "Hipoterapi ve Ergoterapi",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8796",
-   "gorsel": "https://medya.karatekin.edu.tr/users/feyzasengul/etkinlik/20261118_131408_cd0a6245d6084a5e8663ac35eb55bc72.png"
-  },
-  {
-   "id": "6cd256611967",
-   "baslik": "Türk Kültüründe Renkler",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8806",
-   "gorsel": "https://medya.karatekin.edu.tr/users/sevimciftci/etkinlik/20261122_115725_64e962cf5da94435b8a4ebb23f29d35b.png"
-  },
-  {
-   "id": "d1370382fdf8",
-   "baslik": "\"İzin Hafızası\" Kişisel Sergi",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8793",
-   "gorsel": "https://medya.karatekin.edu.tr/users/ozgekilic/etkinlik/20261118_084112_2cf00302506e4f7ea6d8cace3a330dc8.jpeg"
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8854",
+   "gorsel": "https://medya.karatekin.edu.tr/users/asliozturk/etkinlik/20261130_202742_89073a2d5d8e43e8b6bebc4671047f81.png"
   },
   {
    "id": "550a3639fedd",
@@ -143,6 +79,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8628",
    "gorsel": "https://medya.karatekin.edu.tr/users/okanurker/etkinlik/20261015_181754_fee583459bab410dade4e7012c79e030.pdf"
+  },
+  {
+   "id": "b776ea165d08",
+   "baslik": "Ferit Akalın Radyo Ve İletişim Müzesi Teknik Gezisi",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8873",
+   "gorsel": null
   },
   {
    "id": "99a3bb1b8726",
@@ -241,6 +193,22 @@
    "gorsel": "https://medya.karatekin.edu.tr/users/burhanconkor/etkinlik/20261115_190421_9ed63d1526f94d038313dff711febd62.jpeg"
   },
   {
+   "id": "a63b0f261432",
+   "baslik": "Elektronik Haberleşme Teknolojisi Programı Fiber Optik Uygulamalı Eğitimi ve Semineri",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8874",
+   "gorsel": null
+  },
+  {
    "id": "ce1c034ff289",
    "baslik": "İş Sağlığı ve Güvenliği Temel Eğitimi",
    "tarih": "2026-12-09",
@@ -303,6 +271,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8743",
    "gorsel": "https://medya.karatekin.edu.tr/users/haticepolat/etkinlik/20261106_215522_7bfb995bbf4c4747b580cdcc90f86cf7.png"
+  },
+  {
+   "id": "0517f66f5c08",
+   "baslik": "Elektronik Haberleşme Teknolojisi Programı İşletmede Mesleki Eğitim (İME) bilgilendirme toplantısı",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8875",
+   "gorsel": null
   },
   {
    "id": "8416b8979c9b",
@@ -369,22 +353,6 @@
    "gorsel": "https://medya.karatekin.edu.tr/users/didaru/etkinlik/20261024_100644_6006407ffd61488baf9ab957508a23af.png"
   },
   {
-   "id": "d17b18f1feeb",
-   "baslik": "İçimizden Gelenler Serisi 1: Muhasebe Mesleğinin Geleceği, Kariyer Olanakları ve Mali Müşavirlik Süreci",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8843",
-   "gorsel": null
-  },
-  {
    "id": "fa5e98ae0e51",
    "baslik": "Çocuk Sanat Atölyeleri",
    "tarih": "2026-12-14",
@@ -399,6 +367,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8812",
    "gorsel": "https://medya.karatekin.edu.tr/users/elvankarakoc/etkinlik/20261123_111426_3fa2a4ba1b6d4666ae64f2de41b2fe3a.jpeg"
+  },
+  {
+   "id": "676614c9e9b7",
+   "baslik": "Erasmus+ Programı Öğrenci Bilgilendirme Sunumu",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8877",
+   "gorsel": "https://medya.karatekin.edu.tr/users/oaydemir/etkinlik/20261204_062703_52d997aab9034e6abbd160513f06617d.png"
   },
   {
    "id": "42bdf6821ea0",
@@ -433,6 +417,22 @@
    "gorsel": "https://medya.karatekin.edu.tr/users/semihkuter/etkinlik/20261118_112826_43ba8d4e6a3a45a5b218b8e0ea3f30cd.png"
   },
   {
+   "id": "a5bc8dc5dbb4",
+   "baslik": "Yarının Ekonomisi: Kadınların Ekonomideki Rolü, Girişimcilik, Finansal Okuryazarlık ve Tüketici Hakları",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8840",
+   "gorsel": null
+  },
+  {
    "id": "37c3646ffe9b",
    "baslik": "YEDAM’ı Tanımak: Bağımlılık Alanında Psikolojik Destek ve Kariyer Fırsatları",
    "tarih": "2026-12-16",
@@ -463,6 +463,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8849",
    "gorsel": null
+  },
+  {
+   "id": "682564e81872",
+   "baslik": "Sustainable Development: A Global, Transdisciplinary Path to the Future",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8883",
+   "gorsel": null
+  },
+  {
+   "id": "ee472515afff",
+   "baslik": "Engel Değil, Erişilebilirlik",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8867",
+   "gorsel": "https://medya.karatekin.edu.tr/users/gulsumconoglu/etkinlik/20261202_102017_e7265834e5a041888f5e3bc169605ff8.jpg"
   },
   {
    "id": "51ea3f376e71",
@@ -577,22 +609,6 @@
    "gorsel": "https://medya.karatekin.edu.tr/users/didaru/etkinlik/20261201_122136_bfe82cbdc7494e6c951ad609ddd06372.jpg"
   },
   {
-   "id": "122cb5b50fd5",
-   "baslik": "Müzede Antropoloji: Çankırı Müzesi'nde Kültürün İzini Sürmek",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8865",
-   "gorsel": null
-  },
-  {
    "id": "2cf6dc55ad7d",
    "baslik": "Coğrafya Kariyer etkinlikleri: Öğretmenlik Süreci ve Deneyimler",
    "tarih": "2026-12-22",
@@ -622,6 +638,22 @@
    "kaynak_ad": "Çankırı Karatekin Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8780",
+   "gorsel": null
+  },
+  {
+   "id": "fe6abd8fd9af",
+   "baslik": "Kariyer Gelişim Süreci ve Avrupa Birliği: Gençlik Programları",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8880",
    "gorsel": null
   },
   {
@@ -726,7 +758,7 @@
    "ad": "Çankırı Karatekin Üniversitesi",
    "tur": "universite",
    "url": "https://www.karatekin.edu.tr/tum-etkinlikler",
-   "etkinlik_sayisi": 44,
+   "etkinlik_sayisi": 46,
    "durum": "çalışıyor"
   },
   {

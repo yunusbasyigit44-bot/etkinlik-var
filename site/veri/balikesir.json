@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-04T06:56+03:00",
+ "guncelleme": "2026-12-05T14:32+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -25,11 +25,11 @@
  ],
  "etkinlikler": [
   {
-   "id": "9a2c2fea63b2",
+   "id": "dc29d8ce3dc6",
    "baslik": "Kültürel ve Teknik Bursa Gezisi",
    "tarih": "2026-12-05",
    "bitis": null,
-   "saat": "09:00",
+   "saat": "05:00",
    "ilce": "Burhaniye",
    "mekan": "Burhaniye Uygulamalı Bilimler Fakültesi",
    "kategori": "Doğa & Gezi",
@@ -73,11 +73,27 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Hayribey_Gezi_1796293965.jpeg"
   },
   {
-   "id": "83a243a078ab",
+   "id": "1baba82e7cef",
+   "baslik": "Basınç Yaralanmalarını Durduralım: Önlemek İyileştirmekten Daha Kolay” Etkinliği",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Bandırma",
+   "mekan": "Nazım Hikmet Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bandırma Onyedi Eylül Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste/Basinc-Yaralanmalarini-Durduralim-Onlemek-Iyilestirmekten-Daha-Kolay-Etkinligi-1984?k=-1",
+   "gorsel": null
+  },
+  {
+   "id": "0c93def2c86a",
    "baslik": "Wellness Turizminin Kalbinden Bilgi ve Tecrübe Buluşması",
    "tarih": "2026-12-08",
    "bitis": null,
-   "saat": "13:00",
+   "saat": "10:00",
    "ilce": "Altıeylül",
    "mekan": "Derslik 302",
    "kategori": "Söyleşi",
@@ -127,14 +143,14 @@
    "bitis": null,
    "saat": "11:00",
    "ilce": "Altıeylül",
-   "mekan": "Şehit Savcı Mehmet Selim Kiraz Konferans Salonu",
+   "mekan": "Kırmızı Salon",
    "kategori": "Atölye",
    "ucretsiz": true,
    "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Sayg%C4%B1l%C4%B1_Ya%C5%9Fam_ve_G%C3%BCvenli_%C4%B0li%C5%9Fkiler_E%C4%9Fitimi_1796028196.jpeg"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Sa%C4%9Fl%C4%B1kl%C4%B1_Ya%C5%9Fam_ve_G%C3%BCvenli_%C4%B0li%C5%9Fkiler_1796382811.jpeg"
   },
   {
    "id": "f0a17eed615d",
@@ -210,6 +226,13 @@
    "durum": "çalışıyor"
   },
   {
+   "ad": "Bandırma Onyedi Eylül Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste?k=-1",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
+  {
    "ad": "Altıeylül, Karesi, Edremit, Ayvalık belediyeleri",
    "tur": "belediye",
    "url": null,
@@ -243,13 +266,6 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "oyun takvimi yayımlanmıyor"
-  },
-  {
-   "ad": "Bandırma Onyedi Eylül Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste?k=-1",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",

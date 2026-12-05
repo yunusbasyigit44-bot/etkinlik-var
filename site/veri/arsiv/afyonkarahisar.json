@@ -1,5 +1,21 @@
 [
  {
+  "id": "dd9d6a1b4efc",
+  "baslik": "Şirketler İçin Halka Arz Süreçleri",
+  "tarih": "2026-12-04",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Merkez",
+  "mekan": "Afyonkarahisar Ticaret ve Sanayi Odası",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Eğitim Programı · İkti̇sadi̇ Ve İdari̇ Bi̇li̇mler Fakültesi̇",
+  "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://aku.edu.tr/etkinlikler",
+  "gorsel": "https://etkinlik.aku.edu.tr/afisler/20260428172105_whatsapp_image_2026-04-28_at_15..jpg"
+ },
+ {
   "id": "aceca306fd2c",
   "baslik": "Sosyal Medya Okuryazarlığı",
   "tarih": "2026-12-03",
@@ -798,6 +814,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://aku.edu.tr/etkinlikler",
   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261116095338_2026_agac_dikme_.jpg"
+ },
+ {
+  "id": "be15b62f3bf1",
+  "baslik": "Hülya Vurnal İkizgülün Görü Adlı Kişisel Sergisi",
+  "tarih": "2026-11-17",
+  "bitis": "2026-12-04",
+  "saat": "17:00",
+  "ilce": "Merkez",
+  "mekan": "M. Rıza Çerçel Kültür ve Sanat Merkezi Sergi Salonu",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": "Kişisel Sergi · Güzel Sanatlar Fakültesi̇",
+  "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://aku.edu.tr/etkinlikler",
+  "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261115123613_17kasimafis.jpeg"
  },
  {
   "id": "8f90d74402c2",

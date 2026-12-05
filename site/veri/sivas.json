@@ -1,6 +1,6 @@
 {
  "il": "sivas",
- "guncelleme": "2026-12-04T07:11+03:00",
+ "guncelleme": "2026-12-05T14:47+03:00",
  "ilceler": [
   "Merkez",
   "Akıncılar",
@@ -21,118 +21,6 @@
   "Zara"
  ],
  "etkinlikler": [
-  {
-   "id": "6350741b5e21",
-   "baslik": "Resimli Osmanlı Tarihi",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": "19:20",
-   "ilce": "Merkez",
-   "mekan": "Atatürk Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/resimli-osmanli-tarihi",
-   "gorsel": "veri/gorsel/dt-resimli-osmanli-tarihi.webp"
-  },
-  {
-   "id": "028a22192d7e",
-   "baslik": "Engelim, Engel Değil",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Engelim, Engel Değil",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19644-engelim-engel-degil",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Engelim-Engel-Degil-46746.jpg"
-  },
-  {
-   "id": "14442b32615d",
-   "baslik": "Erasmus+ Deneyim Paylaşımı",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Erasmus+ Deneyim Paylaşımı",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19634-erasmus-deneyim-paylasimi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Erasmus-Deneyim-Paylasimi-31034.jpg"
-  },
-  {
-   "id": "e989baefae7e",
-   "baslik": "Romanya Vize Başvurusu Deneyim Paylaşımı",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": "Romanya Vize Başvurusu Deneyim Paylaşımı",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19633-romanya-vize-basvurusu-deneyim-paylasimi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Romanya-Vize-Basvurusu-Deneyim-Paylasimi-89124.jpg"
-  },
-  {
-   "id": "8103b41b64b0",
-   "baslik": "ABD \"Work And Travel\" Deneyim Paylaşımı",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "ABD \"Work And Travel\" Deneyim Paylaşımı",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19632-abd-work-and-travel-deneyim-paylasimi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/ABD-Work-And-Travel-Deneyim-Paylasimi-60075.jpg"
-  },
-  {
-   "id": "5148afc52f81",
-   "baslik": "Özel Çocuklarımız İçin Suyla Tanışma Etkinliği",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Özel Çocuklarımız İçin Suyla Tanışma Etkinliği",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19615-ozel-cocuklarimiz-icin-suyla-tanisma-etkinligi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/ozel-cocuklarimiz-icin-Suyla-Tanisma-Etkinligi-82467.jpg"
-  },
-  {
-   "id": "4dfb87fc5eca",
-   "baslik": "İş Sağlığı ve Güvenliği Eğitimi",
-   "tarih": "2026-12-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "İş Sağlığı ve Güvenliği Eğitimi",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19471-is-sagligi-ve-guvenligi-egitimi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/194/is-Sagligi-ve-Guvenligi-Egitimi-72386.jpeg"
-  },
   {
    "id": "d6d96bee508c",
    "baslik": "Resimli Osmanlı Tarihi",
@@ -196,6 +84,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi",
    "gorsel": "veri/gorsel/dt-cayirin-en-tuhaf-yuvasi.jpg"
+  },
+  {
+   "id": "f81281c7de38",
+   "baslik": "Rektörlük Kupası Kadın Voleybol Takımı Maçları",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": "Rektörlük Kupası Kadın Voleybol Takımı Maçları",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19669-rektorluk-kupasi-kadin-voleybol-takimi-maclari",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Rektorluk-Kupasi-Kadin-Voleybol-Takimi-Maclari-55423.png"
   },
   {
    "id": "02fb65fc1fa5",
@@ -262,22 +166,6 @@
    "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/195/Hukuk-Fakultesi-Panel--Tahkim-Yargilamasi-66917.jpg"
   },
   {
-   "id": "a64c439368ae",
-   "baslik": "\"Tohumdan Öze\" Resim Sergisi",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "\"Tohumdan Öze\" Resim Sergisi",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19547-tohumdan-oze-resim-sergisi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/195/Tohumdan-oze-Resim-Sergisi-25401.jpeg"
-  },
-  {
    "id": "334a4551a130",
    "baslik": "Erasmus+ Bilgilendirme Toplantısı- Sağlık Hizmetleri Meslek Yüksekokulu",
    "tarih": "2026-12-09",
@@ -342,6 +230,22 @@
    "gorsel": "veri/gorsel/dt-sark-discisi.jpg"
   },
   {
+   "id": "85c9dfd8b0a1",
+   "baslik": "Evlilik Öncesi Eğitim Modül 3 Aile ve Sağlık",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": "Evlilik Öncesi Eğitim Modül 3- Aile ve Sağlık",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19670-evlilik-oncesi-egitim-modul-3-aile-ve-saglik",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Evlilik-oncesi-Egitim-Modul-3-Aile-ve-Saglik-84289.png"
+  },
+  {
    "id": "317e375a2c31",
    "baslik": "Moleküllerden Duygulara: Parfüm",
    "tarih": "2026-12-11",
@@ -388,6 +292,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sark-discisi",
    "gorsel": "veri/gorsel/dt-sark-discisi.jpg"
+  },
+  {
+   "id": "3b296b2ba2d3",
+   "baslik": "Sigortacılıkla İlgili Temel Kavramlar ve Elementer Branşlar",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sigortacılıkla İlgili Temel Kavramlar ve Elementer Branşlar",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19671-sigortacilikla-ilgili-temel-kavramlar-ve-elementer-branslar",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Sigortacilikla-ilgili-Temel-Kavramlar-ve-Elementer-Branslar--40307.png"
   },
   {
    "id": "8c74dc5ca404",
@@ -438,6 +358,22 @@
    "gorsel": "veri/gorsel/dt-cayirin-en-tuhaf-yuvasi.jpg"
   },
   {
+   "id": "2b001b0e88e5",
+   "baslik": "Rektörlük Kupası Erkek Voleybol Takımı Maçları",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": "Rektörlük Kupası Erkek Voleybol Takımı Maçları",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19672-rektorluk-kupasi-erkek-voleybol-takimi-maclari",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Rektorluk-Kupasi-Erkek-Voleybol-Takimi-Maclari-83709.jpg"
+  },
+  {
    "id": "7897986f4742",
    "baslik": "Beyaz",
    "tarih": "2026-12-17",
@@ -468,6 +404,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/beyaz",
    "gorsel": "veri/gorsel/dt-beyaz.jpg"
+  },
+  {
+   "id": "a3bb58ebd1e5",
+   "baslik": "Evlilik Öncesi Eğitim Modül 4- Aile, Kadın ve Emek",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Evlilik Öncesi Eğitim Modül 4- Aile, Kadın ve Emek",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19673-evlilik-oncesi-egitim-modul-4-aile-kadin-ve-emek",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Evlilik-oncesi-Egitim-Modul-4--Aile-Kadin-ve-Emek--14249.jpg"
   },
   {
    "id": "898c8d211773",
@@ -548,6 +500,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kral-olmak-istemeyen-aslan",
    "gorsel": "veri/gorsel/dt-kral-olmak-istemeyen-aslan.webp"
+  },
+  {
+   "id": "e7ce324bc7f7",
+   "baslik": "\"Korsantinopolis\" - Tiyatro Oyunu",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": "\"Korsantinopolis\" - Tiyatro Oyunu",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19663-korsantinopolis-tiyatro-oyunu",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Korsantinopolis---Tiyatro-Oyunu-25046.jpeg"
   },
   {
    "id": "40f55a9462fd",
@@ -662,6 +630,22 @@
    "gorsel": "veri/gorsel/dt-kral-olmak-istemeyen-aslan.webp"
   },
   {
+   "id": "7f1b72621369",
+   "baslik": "\"Tohumdan Öze\" Resim Sergisi",
+   "tarih": "2027-01-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "\"Tohumdan Öze\" Resim Sergisi",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19547-tohumdan-oze-resim-sergisi",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/195/Tohumdan-oze-Resim-Sergisi-73021.jpg"
+  },
+  {
    "id": "cbb97b55d68b",
    "baslik": "Belleğin Görsel Anlatısı: Sözlü Tarih ve Sinema",
    "tarih": "2027-01-29",
@@ -715,14 +699,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {
    "ad": "Sivas Cumhuriyet Üniversitesi",
    "tur": "universite",
    "url": "https://www.cumhuriyet.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 20,
+   "etkinlik_sayisi": 19,
    "durum": "çalışıyor"
   },
   {
