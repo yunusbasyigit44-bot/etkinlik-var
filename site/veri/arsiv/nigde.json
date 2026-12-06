@@ -1,5 +1,21 @@
 [
  {
+  "id": "dc089618d218",
+  "baslik": "Curcuna",
+  "tarih": "2026-12-05",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Merkez",
+  "mekan": "Niğde Belediyesi Kültür Merkezi",
+  "kategori": "Diğer",
+  "ucretsiz": false,
+  "ozet": null,
+  "kaynak_ad": "Niğde Belediyesi Kültür Online (tiyatro, gösteri)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kulturonline.nigde.bel.tr/etkinlikdetay.php?s=curcuna&q=190",
+  "gorsel": "https://kulturonline.nigde.bel.tr/upload/1795523878_592.jpg"
+ },
+ {
   "id": "ee426ae06a85",
   "baslik": "VIII. Uluslararası Türk Dünyası Fen Bilimleri ve Mühendislik Kongresi",
   "tarih": "2026-12-03",

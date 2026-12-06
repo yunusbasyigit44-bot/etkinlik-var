@@ -1,6 +1,6 @@
 {
  "il": "osmaniye",
- "guncelleme": "2026-12-05T14:51+03:00",
+ "guncelleme": "2026-12-06T14:42+03:00",
  "ilceler": [
   "Merkez",
   "Bahçe",
@@ -10,32 +10,8 @@
   "Sumbas",
   "Toprakkale"
  ],
- "etkinlikler": [
-  {
-   "id": "a547a11426cc",
-   "baslik": "Uluslararası Enerji Çalışmaları Kongresi",
-   "tarih": "2026-12-02",
-   "bitis": "2026-12-05",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Osmaniye Korkut Ata Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2069-uluslararasi-enerji-calismalari-kongresi",
-   "gorsel": null
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Osmaniye Korkut Ata Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.osmaniye.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -63,6 +39,13 @@
    "url": "https://www.osmaniye.bel.tr",
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi sayfası 2019'dan beri boş; duyurular idari"
+  },
+  {
+   "ad": "Osmaniye Korkut Ata Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.osmaniye.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "hata: SSL hatası (sertifika doğrulanamadı): https://www.osmaniye.edu.tr/tr/etkinlikler"
   },
   {
    "ad": "Osmaniye Valiliği ve ilçe kaymakamlıkları",

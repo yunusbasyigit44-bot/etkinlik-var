@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-05T14:32+03:00",
+ "guncelleme": "2026-12-06T14:23+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -21,22 +21,6 @@
   "Yenipazar"
  ],
  "etkinlikler": [
-  {
-   "id": "7bc5d67f4a86",
-   "baslik": "ISO 9001:2006 Kalite Yönetim Sistemi Standardı: Yeni Gereklilikler, ISO 9001:2015 ile Karşılaştırma ve Geçiş Süreci",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "08:30",
-   "ilce": "Efeler",
-   "mekan": "ADÜ Çarşı 101 Nolu Derslik",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/iso-9001-2006-kalite-yonetim-sistemi-standardi-yeni-gereklilikler-iso-9001-2015-ile-karsilastirma-ve-gecis-sureci-2000148676",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103160915-X24PYZRZYR0H2QDMZ444-000050468067669223619366.jpeg"
-  },
   {
    "id": "7a227b0158ce",
    "baslik": "Süreç Yönetimi ve İyileştirme Süreçlerin Tanımlanması, Performans Ölçümü ve Yönetimi",
@@ -132,22 +116,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://haber.adu.edu.tr/etkinlik/para-yonetimi-ve-ileri-duzey-borsa--trade-teknikleri-2000148690",
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103161403-VSILD7TF23OHC5VY17S4-000024810402441686762721.png"
-  },
-  {
-   "id": "ac57c8f799ee",
-   "baslik": "Vefatının 915. Yılında İmam Gazali'nin Düşünce Mirası",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Efeler",
-   "mekan": "Atatürk Kongre Merkezi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Sempozyum",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/vefatinin-915-yilinda-imam-gazali-nin-dusunce-mirasi-2000148844",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261201082038-I4TTD8RGEQIJARJ9ZLX2-000010342038816366723700.jpeg"
   },
   {
    "id": "ea96db5d243c",
@@ -347,7 +315,7 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 20,
+   "etkinlik_sayisi": 18,
    "durum": "çalışıyor"
   },
   {

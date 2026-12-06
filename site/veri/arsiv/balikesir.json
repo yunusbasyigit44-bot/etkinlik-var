@@ -1,5 +1,37 @@
 [
  {
+  "id": "dc29d8ce3dc6",
+  "baslik": "Kültürel ve Teknik Bursa Gezisi",
+  "tarih": "2026-12-05",
+  "bitis": null,
+  "saat": "05:00",
+  "ilce": "Burhaniye",
+  "mekan": "Burhaniye Uygulamalı Bilimler Fakültesi",
+  "kategori": "Doğa & Gezi",
+  "ucretsiz": true,
+  "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_bursa_k%C3%BClt%C3%BCrel_ve_teknik_gezisi_1794588491.jpeg"
+ },
+ {
+  "id": "dff5ffa79172",
+  "baslik": "Tüb Ar-ge Teknoloji Proje Pazarı Başvuru Süresi Uzatıldı",
+  "tarih": "2026-12-05",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Altıeylül",
+  "mekan": "TÜB ARGE",
+  "kategori": "Bilim & Teknoloji",
+  "ucretsiz": true,
+  "ozet": "Basin",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-01_at_15.27.27_1796128138.jpeg"
+ },
+ {
   "id": "9928f4b834f9",
   "baslik": "4. Balıkesir Psikoloji Sempozyumu",
   "tarih": "2026-12-03",

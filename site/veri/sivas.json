@@ -1,6 +1,6 @@
 {
  "il": "sivas",
- "guncelleme": "2026-12-05T14:47+03:00",
+ "guncelleme": "2026-12-06T14:39+03:00",
  "ilceler": [
   "Merkez",
   "Akıncılar",
@@ -22,36 +22,36 @@
  ],
  "etkinlikler": [
   {
-   "id": "d6d96bee508c",
-   "baslik": "Resimli Osmanlı Tarihi",
-   "tarih": "2026-12-05",
+   "id": "5e4f39fe16f1",
+   "baslik": "Güzellik ve Beden Algısı: Psikoloji, Medya ve Hukuk Paneli",
+   "tarih": "2026-12-07",
    "bitis": null,
-   "saat": "14:00",
+   "saat": null,
    "ilce": "Merkez",
-   "mekan": "Atatürk Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/resimli-osmanli-tarihi",
-   "gorsel": "veri/gorsel/dt-resimli-osmanli-tarihi.webp"
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": "Güzellik ve Beden Algısı: Psikoloji, Medya ve Hukuk Paneli",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19688-guzellik-ve-beden-algisi-psikoloji-medya-ve-hukuk-paneli",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Guzellik-ve-Beden-Algisi--Psikoloji-Medya-ve-Hukuk-Paneli-44008.jpg"
   },
   {
-   "id": "c2c8d8155907",
-   "baslik": "Resimli Osmanlı Tarihi",
-   "tarih": "2026-12-05",
+   "id": "4c69c3eddff1",
+   "baslik": "Bozkırın Tanıkları- Kişisel Resim Sergisi",
+   "tarih": "2026-12-07",
    "bitis": null,
-   "saat": "19:30",
+   "saat": null,
    "ilce": "Merkez",
-   "mekan": "Atatürk Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/resimli-osmanli-tarihi",
-   "gorsel": "veri/gorsel/dt-resimli-osmanli-tarihi.webp"
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "Bozkırın Tanıkları- Kişisel Resim Sergisi",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19687-bozkirin-taniklari-kisisel-resim-sergisi",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Bozkirin-Taniklari--Kisisel-Resim-Sergisi-83380.jpg"
   },
   {
    "id": "ab89d7a75367",
@@ -699,14 +699,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 23,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {
    "ad": "Sivas Cumhuriyet Üniversitesi",
    "tur": "universite",
    "url": "https://www.cumhuriyet.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 19,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {

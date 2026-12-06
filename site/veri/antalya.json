@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-05T14:31+03:00",
+ "guncelleme": "2026-12-06T14:23+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,54 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "ddce16045e63",
-   "baslik": "Gramofon Hala Çalıyor",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gramofon-hala-caliyor",
-   "gorsel": "veri/gorsel/dt-gramofon-hala-caliyor.webp"
-  },
-  {
-   "id": "62d595b9e24c",
-   "baslik": "Nefes",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/nefes-antalya-dob",
-   "gorsel": "veri/gorsel/dob-5-3292.webp"
-  },
-  {
-   "id": "70278da9140b",
-   "baslik": "Gramofon Hala Çalıyor",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gramofon-hala-caliyor",
-   "gorsel": "veri/gorsel/dt-gramofon-hala-caliyor.webp"
-  },
   {
    "id": "bdefc3f1053d",
    "baslik": "Kırmızı Cüce",
@@ -488,6 +440,22 @@
    "gorsel": "veri/gorsel/dob-5-280.jpg"
   },
   {
+   "id": "1cef0e98f2e3",
+   "baslik": "Okulumuz Orman",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/okulumuz-orman-antalya-dob",
+   "gorsel": "veri/gorsel/dob-5-3425.webp"
+  },
+  {
    "id": "e80d8690c8d6",
    "baslik": "Karısına Göre Bir Halk Düşmanı",
    "tarih": "2026-12-16",
@@ -797,7 +765,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 35,
+   "etkinlik_sayisi": 33,
    "durum": "çalışıyor"
   },
   {

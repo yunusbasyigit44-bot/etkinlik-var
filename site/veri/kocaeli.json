@@ -1,6 +1,6 @@
 {
  "il": "kocaeli",
- "guncelleme": "2026-12-05T14:42+03:00",
+ "guncelleme": "2026-12-06T14:34+03:00",
  "ilceler": [
   "Başiskele",
   "Çayırova",
@@ -16,70 +16,6 @@
   "Körfez"
  ],
  "etkinlikler": [
-  {
-   "id": "99bfcae03c4f",
-   "baslik": "Akıl Ormanı",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Gebze",
-   "mekan": "Beylikbağı Bilim Sanat Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Çocuk Tiyatrosu",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/akil-ormani_1074.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129114540.jpg"
-  },
-  {
-   "id": "e5d5e15dd18b",
-   "baslik": "Şirinler Sınıfı",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Gebze",
-   "mekan": "İstasyon Bilim Sanat Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Çocuk Tiyatrosu",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/sirinler-sinifi_1076.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129114805.jpg"
-  },
-  {
-   "id": "d7f9e998e7b3",
-   "baslik": "Kelimelerden Dünyalar Kurmak - Yazar Nehir Aydın Gökduman",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Gebze",
-   "mekan": "Kardelen Nikah Salonu",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/kelimelerden-dunyalar-kurmak-yazar-nehir-aydin-gokduman_1062.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129110841.jpg"
-  },
-  {
-   "id": "7738ceff0093",
-   "baslik": "Gebzede Şeb-i Arûs Tasavvuf Musikisi Konseri ve Sema Mukabelesi",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Gebze",
-   "mekan": "Gebze Kültür Merkezi",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": "Konser",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/gebzede-seb-i-arûs-tasavvuf-musikisi-konseri-ve-sema-mukabelesi_1063.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129111401.jpg"
-  },
   {
    "id": "0bd7dd24b0ef",
    "baslik": "Küçük Mamut Dünyanın Bir Ucuna Macera Dolu Bir Yolculuk",
@@ -278,7 +214,7 @@
    "ad": "Gebze Belediyesi",
    "tur": "belediye",
    "url": "https://www.gebze.bel.tr/json/etkinlik.json",
-   "etkinlik_sayisi": 16,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {

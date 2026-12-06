@@ -1,6 +1,6 @@
 {
  "il": "karaman",
- "guncelleme": "2026-12-05T14:49+03:00",
+ "guncelleme": "2026-12-06T14:41+03:00",
  "ilceler": [
   "Merkez",
   "Ayrancı",
@@ -10,22 +10,6 @@
   "Sarıveliler"
  ],
  "etkinlikler": [
-  {
-   "id": "8c30eb125e81",
-   "baslik": "Gönüllülügün Önemi Söylesisi",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4192",
-   "gorsel": null
-  },
   {
    "id": "f09ec15692e8",
    "baslik": "Dünya Engelliler Günü Söylesisi",
@@ -80,7 +64,7 @@
    "ad": "Karamanoğlu Mehmetbey Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.kmu.edu.tr/index.aspx",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

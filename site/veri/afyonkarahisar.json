@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-05T14:28+03:00",
+ "guncelleme": "2026-12-06T14:20+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -53,22 +53,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261115123933_sultan_sokmen_afis.jpeg"
-  },
-  {
-   "id": "2584500079ec",
-   "baslik": "Geleneksel Türk Sanatları Bölümü Öğretim Elemanları ve 4. Sınıf Öğrencileri Karma Sergisi",
-   "tarih": "2026-11-24",
-   "bitis": "2026-12-05",
-   "saat": "16:00",
-   "ilce": "Merkez",
-   "mekan": "GSF Zemin Kat",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Karma Sergi · Güzel Sanatlar Fakültesi̇",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261121212759_gts_sergi.jpg"
   },
   {
    "id": "dac647cd53a8",
@@ -252,7 +236,7 @@
    "ad": "Afyon Kocatepe Üniversitesi",
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 14,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {

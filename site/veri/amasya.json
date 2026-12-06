@@ -1,6 +1,6 @@
 {
  "il": "amasya",
- "guncelleme": "2026-12-05T14:29+03:00",
+ "guncelleme": "2026-12-06T14:21+03:00",
  "ilceler": [
   "Merkez",
   "Göynücek",
@@ -24,7 +24,7 @@
    "tur": "belediye",
    "url": "https://amasya.bel.tr/etkinlikler",
    "etkinlik_sayisi": 0,
-   "durum": "hata: The read operation timed out"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Amasya Belediyesi Şehir Tiyatrosu",

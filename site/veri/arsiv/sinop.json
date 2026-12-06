@@ -16,6 +16,22 @@
   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/11/turkceseviyetespitsinavi.webp"
  },
  {
+  "id": "755a7a0dc417",
+  "baslik": "ISUSS 2026 2. Uluslararası Sinop Üniversitesi Öğrenci Sempozyumu",
+  "tarih": "2026-12-02",
+  "bitis": "2026-12-05",
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": "Sempozyum",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/isuss-2026-2-uluslararasi-sinop-universitesi-ogrenci-sempozyumu/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/isuss2026.webp"
+ },
+ {
   "id": "b4d0b902f1ca",
   "baslik": "Deniz Şehitlerini Anma Programı (Panel)",
   "tarih": "2026-11-30",

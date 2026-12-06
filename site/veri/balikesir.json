@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-05T14:32+03:00",
+ "guncelleme": "2026-12-06T14:23+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,38 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "dc29d8ce3dc6",
-   "baslik": "Kültürel ve Teknik Bursa Gezisi",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "05:00",
-   "ilce": "Burhaniye",
-   "mekan": "Burhaniye Uygulamalı Bilimler Fakültesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_bursa_k%C3%BClt%C3%BCrel_ve_teknik_gezisi_1794588491.jpeg"
-  },
-  {
-   "id": "dff5ffa79172",
-   "baslik": "Tüb Ar-ge Teknoloji Proje Pazarı Başvuru Süresi Uzatıldı",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Altıeylül",
-   "mekan": "TÜB ARGE",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Basin",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-01_at_15.27.27_1796128138.jpeg"
-  },
   {
    "id": "74045ce263f0",
    "baslik": "Teknik Gezi",
@@ -222,7 +190,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {

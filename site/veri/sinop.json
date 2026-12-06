@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-05T14:47+03:00",
+ "guncelleme": "2026-12-06T14:38+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -13,22 +13,6 @@
   "Türkeli"
  ],
  "etkinlikler": [
-  {
-   "id": "755a7a0dc417",
-   "baslik": "ISUSS 2026 2. Uluslararası Sinop Üniversitesi Öğrenci Sempozyumu",
-   "tarih": "2026-12-02",
-   "bitis": "2026-12-05",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Sempozyum",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/isuss-2026-2-uluslararasi-sinop-universitesi-ogrenci-sempozyumu/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/isuss2026.webp"
-  },
   {
    "id": "dac34ba32180",
    "baslik": "III. Uluslararası Siyaset, Ekonomi ve İşletme Bilimleri Kongresi 2026 \"Küresel Düzeni Yeniden Düşünmek\"",
@@ -83,7 +67,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

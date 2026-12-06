@@ -1,6 +1,6 @@
 {
  "il": "nigde",
- "guncelleme": "2026-12-05T14:46+03:00",
+ "guncelleme": "2026-12-06T14:37+03:00",
  "ilceler": [
   "Merkez",
   "Altunhisar",
@@ -9,32 +9,8 @@
   "Çiftlik",
   "Ulukışla"
  ],
- "etkinlikler": [
-  {
-   "id": "dc089618d218",
-   "baslik": "Curcuna",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Merkez",
-   "mekan": "Niğde Belediyesi Kültür Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": false,
-   "ozet": null,
-   "kaynak_ad": "Niğde Belediyesi Kültür Online (tiyatro, gösteri)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kulturonline.nigde.bel.tr/etkinlikdetay.php?s=curcuna&q=190",
-   "gorsel": "https://kulturonline.nigde.bel.tr/upload/1795523878_592.jpg"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Niğde Belediyesi Kültür Online (tiyatro, gösteri)",
-   "tur": "belediye",
-   "url": "https://kulturonline.nigde.bel.tr/etkinlikler.php",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Bor Belediyesi",
    "tur": "belediye",
@@ -55,6 +31,13 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi yok"
+  },
+  {
+   "ad": "Niğde Belediyesi Kültür Online (tiyatro, gösteri)",
+   "tur": "belediye",
+   "url": "https://kulturonline.nigde.bel.tr/etkinlikler.php",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Niğde Belediyesi ana sitesi",

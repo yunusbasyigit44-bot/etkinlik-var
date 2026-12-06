@@ -1,5 +1,21 @@
 [
  {
+  "id": "8c30eb125e81",
+  "baslik": "Gönüllülügün Önemi Söylesisi",
+  "tarih": "2026-12-05",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4192",
+  "gorsel": null
+ },
+ {
   "id": "370f3fe1685e",
   "baslik": "Köy Okulu Projesi",
   "tarih": "2026-12-04",

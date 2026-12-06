@@ -1,5 +1,21 @@
 [
  {
+  "id": "b344457e9e72",
+  "baslik": "Cyrano de Bergerac",
+  "tarih": "2026-12-05",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Yenişehir",
+  "mekan": "Mersin Opera Büyük Sahne",
+  "kategori": "Opera & Bale",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/cyrano-de-bergerac-mersin-dob",
+  "gorsel": null
+ },
+ {
   "id": "38870dcd4468",
   "baslik": "Yükseköğretimde Kalite Kültürü: Öğrencinin Rolü ve Katkısı",
   "tarih": "2026-12-04",

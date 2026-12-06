@@ -1,5 +1,37 @@
 [
  {
+  "id": "69df26f35858",
+  "baslik": "Ünilig Salon Okçuluk Türkiye Şampiyonası",
+  "tarih": "2026-12-05",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Samsun İlkadım Okçuluk Tesisleri",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": "Sportif Faaliyet",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=E9BAAB07-9491-6BB5-D035-3A2551D0F649"
+ },
+ {
+  "id": "06ab8e190ad3",
+  "baslik": "Frp 101",
+  "tarih": "2026-12-05",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Fatih Mahallesi Marje Coffee",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Workshop",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": null
+ },
+ {
   "id": "f2a92798b784",
   "baslik": "Ünilig Kick Boks Türkiye Şampiyonası",
   "tarih": "2026-12-04",

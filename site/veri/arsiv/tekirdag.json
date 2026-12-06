@@ -1,5 +1,37 @@
 [
  {
+  "id": "f17da5b2d554",
+  "baslik": "Genç Hukukçular Topluluğu “Hukuk Okulu-9” Ataköy/İstanbul Uluslararası Gençlik Merkezi",
+  "tarih": "2026-12-05",
+  "bitis": null,
+  "saat": "07:00",
+  "ilce": "Süleymanpaşa",
+  "mekan": "Tekirdağ Namık Kemal Üniversitesi",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://bhi.nku.edu.tr/haberler/genc-hukukcular-toplulugu-hukuk-okulu-9-atakoyistanbul-uluslararasi-genclik-merkezi/s/72044",
+  "gorsel": null
+ },
+ {
+  "id": "4733be18f7a6",
+  "baslik": "Bahçe Bitkileri Topluluğu \"Kırklareli Tarım Fuarı\"",
+  "tarih": "2026-12-05",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Süleymanpaşa",
+  "mekan": "Tekirdağ Namık Kemal Üniversitesi",
+  "kategori": "Fuar & Kermes",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://bhi.nku.edu.tr/haberler/bahce-bitkileri-toplulugu-kirklareli-tarim-fuari/s/72525",
+  "gorsel": null
+ },
+ {
   "id": "e9b751acd145",
   "baslik": "Acil Durum ve İlk Yardım Topluluğu \"İlk Yardımda Bazı Temel Kavramlar\"",
   "tarih": "2026-12-04",

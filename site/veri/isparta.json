@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-05T14:37+03:00",
+ "guncelleme": "2026-12-06T14:29+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -17,38 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "69df26f35858",
-   "baslik": "Ünilig Salon Okçuluk Türkiye Şampiyonası",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Samsun İlkadım Okçuluk Tesisleri",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Sportif Faaliyet",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=E9BAAB07-9491-6BB5-D035-3A2551D0F649"
-  },
-  {
-   "id": "06ab8e190ad3",
-   "baslik": "Frp 101",
-   "tarih": "2026-12-05",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Fatih Mahallesi Marje Coffee",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Workshop",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": null
-  },
   {
    "id": "809f49e70fd9",
    "baslik": "Geleneksel FRP Etkinliği",
@@ -80,6 +48,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
    "gorsel": null
+  },
+  {
+   "id": "e5444c06443e",
+   "baslik": "7 Aralık Sivil Havacılık Günü Konferansı",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.iste.edu.tr/etkinlik-merkezi/2026/12/07/962",
+   "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/962_event_1796555172.jpeg"
   },
   {
    "id": "c12edc866519",
@@ -119,14 +103,14 @@
    "ad": "Süleyman Demirel Üniversitesi",
    "tur": "universite",
    "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {
    "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
    "tur": "universite",
    "url": "https://www.iste.edu.tr/etkinlik-merkezi",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

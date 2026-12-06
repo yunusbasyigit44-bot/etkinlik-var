@@ -1,5 +1,37 @@
 [
  {
+  "id": "4d47f4ef25cd",
+  "baslik": "Bağımlılık Kavramı Toplumsal Algı",
+  "tarih": "2026-12-05",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Atakum",
+  "mekan": "Ondokuz Mayıs Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Panel",
+  "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/panel/bagimlilik-kavrami-toplumsal-algi",
+  "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/bagimlilik_kavrami.jpeg"
+ },
+ {
+  "id": "c625e05b384f",
+  "baslik": "La Boheme (2026)",
+  "tarih": "2026-12-05",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "İlkadım",
+  "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/la-boheme-samsun-dob",
+  "gorsel": null
+ },
+ {
   "id": "0f0632b3d14e",
   "baslik": "Mezun-Öğrenci Buluşması",
   "tarih": "2026-12-03",

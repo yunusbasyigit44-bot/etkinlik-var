@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-05",
+ "guncelleme": "2026-12-06",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,36 +9,32 @@
    "elle": true
   },
   {
-   "id": "67a26db27371",
+   "id": "dba5051e05df",
    "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "1ae5be46ef7f",
-   "not": "İzmir'de opera ve bale sahnesinden bir akşam."
+   "id": "f0d7c8672b73",
+   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "a404b23d361b",
+   "id": "90cd52947081",
    "not": "Ankara'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "b10e852077ba",
+   "id": "8f3d0a11233d",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "b457946439fe",
+   "id": "9fe46e9239f7",
    "not": "Eskişehir'de canlı müzik keyfi."
-  },
-  {
-   "id": "ed61036655fd",
-   "not": "İstanbul'da canlı müzik keyfi."
-  },
-  {
-   "id": "7738ceff0093",
-   "not": "Kocaeli'de geleneksel ezgiler."
   },
   {
    "id": "ab89d7a75367",
    "not": "Sivas'ta festival havası."
+  },
+  {
+   "id": "97d390d77140",
+   "not": "İzmir'de festival havası."
   },
   {
    "id": "ea9543511068",
@@ -49,16 +45,20 @@
    "not": "Ankara'da geleneksel ezgiler."
   },
   {
-   "id": "20a5eee329b7",
-   "not": "Adana'da perde açılıyor."
+   "id": "2761518dccbd",
+   "not": "Hakkari'de canlı müzik keyfi."
   },
   {
-   "id": "89aed180b38d",
+   "id": "91196992bc24",
    "not": "Konya'da perde açılıyor."
   },
   {
-   "id": "d15520273efb",
-   "not": "Erzurum'da perde açılıyor."
+   "id": "caa61ab38cd0",
+   "not": "Van'da perde açılıyor."
+  },
+  {
+   "id": "0a2964c0ea2a",
+   "not": "İstanbul'da perde açılıyor."
   },
   {
    "id": "a00303c71871",
