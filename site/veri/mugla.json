@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-06T14:36+03:00",
+ "guncelleme": "2026-12-07T15:53+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -34,54 +34,6 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
   },
   {
-   "id": "d734e3de9f72",
-   "baslik": "Bodrum Belediyesi Ev Sahipliğinde “Zülfü Livaneli’ye Saygı Gecesi”",
-   "tarih": "2026-12-06",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Bodrum",
-   "mekan": "B.B Herodot Kültür Merkezi",
-   "kategori": "Sinema",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2846/Belgesel-Bodrum_Belediyesi_Ev_Sahipliginde_%E2%80%9CZulfu_Livaneli%E2%80%99ye_Saygi_Gecesi%E2%80%9D",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2846_1796026809.1885.jpeg"
-  },
-  {
-   "id": "bf7d62f05dcd",
-   "baslik": "Aralıkta Aralıksız Tiyatro Günleri",
-   "tarih": "2026-12-06",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/aralikta-araliksiz-tiyatro-gunleri-4745",
-   "gorsel": null
-  },
-  {
-   "id": "cf86f5a5f7f0",
-   "baslik": "İlk Yardım",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "11:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/ilk-yardim-4753",
-   "gorsel": null
-  },
-  {
    "id": "b9c10f72d4c2",
    "baslik": "Kariyer Planlaması: Yüksekten Uçmak İçin Yol Haritası",
    "tarih": "2026-12-08",
@@ -111,6 +63,22 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/hava-yonetiminin-gelecegi--riskler-ve-firsatlar-4767",
+   "gorsel": null
+  },
+  {
+   "id": "c828382d9326",
+   "baslik": "Bölüm Başkanı & Öğrenci Buluşması",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/bolum-baskani--ogrenci-bulusmasi-4769",
    "gorsel": null
   },
   {
@@ -162,6 +130,22 @@
    "gorsel": null
   },
   {
+   "id": "9ac148ab34f9",
+   "baslik": "Bölgesel Kalkınma",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/bolgesel-kalkinma-4770",
+   "gorsel": null
+  },
+  {
    "id": "1ed28ec5090e",
    "baslik": "Üreme Sağlığı ve Güvenli Yaşam",
    "tarih": "2026-12-10",
@@ -191,6 +175,22 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/topragin-derinliklerinden-gelen-gizem--truf-mantari-ile-tanisin-4757",
+   "gorsel": null
+  },
+  {
+   "id": "10743d615e9d",
+   "baslik": "Mezun & Öğrenci Buluşması",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mezun--ogrenci-bulusmasi-4768",
    "gorsel": null
   },
   {
@@ -503,14 +503,14 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 20,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {

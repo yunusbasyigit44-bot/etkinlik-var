@@ -1,6 +1,6 @@
 {
  "il": "erzincan",
- "guncelleme": "2026-12-06T14:26+03:00",
+ "guncelleme": "2026-12-07T15:43+03:00",
  "ilceler": [
   "Merkez",
   "Çayırlı",
@@ -13,22 +13,6 @@
   "Üzümlü"
  ],
  "etkinlikler": [
-  {
-   "id": "e7fcd4ceedb4",
-   "baslik": "3 Aralık Dünya Engelliler Günü Festivali",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "yalnızbağ yerleşkesi Kapalı spor salonu",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": "Fiziksel Etkinlik",
-   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://ebyu.edu.tr/etkinlik/3-aralik-dunya-engelliler-gunu-festivali/",
-   "gorsel": null
-  },
   {
    "id": "2fa88a6ff1cc",
    "baslik": "7 Aralık Sivil Havacılık Günü \"Gökyüzünün Arka Planı\"",
@@ -62,6 +46,22 @@
    "gorsel": null
   },
   {
+   "id": "34ae75e05df1",
+   "baslik": "Yaratılış ve Hayatın Kimyası / Söyleşi",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Refahiye Gençlik Merkezi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "söyleşi",
+   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://ebyu.edu.tr/etkinlik/yaratilis-ve-hayatin-kimyasi-soylesi/",
+   "gorsel": null
+  },
+  {
    "id": "4f60ae0d5f7c",
    "baslik": "Raylı Sistemler İşletmeciliği / Teknik Gezi",
    "tarih": "2026-12-11",
@@ -76,22 +76,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://ebyu.edu.tr/etkinlik/rayli-sistemler-isletmeciligi-teknik-gezi/",
    "gorsel": null
-  },
-  {
-   "id": "1aa91d876213",
-   "baslik": "Yaratılış ve Hayatın Kimyası / Söyleşi",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Refahiye Gençlik Merkezi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "söyleşi",
-   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://ebyu.edu.tr/etkinlik/yaratilis-ve-hayatin-kimyasi-soylesi/",
-   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -99,7 +83,7 @@
    "ad": "Erzincan Binali Yıldırım Üniversitesi",
    "tur": "universite",
    "url": "https://ebyu.edu.tr/etkinlik/?ical=1",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

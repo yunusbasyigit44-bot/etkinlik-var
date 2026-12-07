@@ -1,5 +1,37 @@
 [
  {
+  "id": "809f49e70fd9",
+  "baslik": "Geleneksel FRP Etkinliği",
+  "tarih": "2026-12-06",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Fatih Mahallesi Tworoutes Coffee & Shop",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Workshop",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": null
+ },
+ {
+  "id": "3f9853751336",
+  "baslik": "Obje Boyama Workshop",
+  "tarih": "2026-12-06",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Horto Design",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Workshop",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": null
+ },
+ {
   "id": "69df26f35858",
   "baslik": "Ünilig Salon Okçuluk Türkiye Şampiyonası",
   "tarih": "2026-12-05",

@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-06T14:36+03:00",
+ "guncelleme": "2026-12-07T15:54+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -27,6 +27,38 @@
    "gorsel": "https://www.alparslan.edu.tr/images/event/1796288101.jpg"
   },
   {
+   "id": "c449e89b1fae",
+   "baslik": "Erasmus Bilgilendirme Toplantısı",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/erasmus-bilgilendirme-toplantisi-9806",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796642147.jpg"
+  },
+  {
+   "id": "795756dac45b",
+   "baslik": "MAUN FM- 5'te 5",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/maun-fm-5te-5-9808",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796643461.jpg"
+  },
+  {
    "id": "1220dbc84d37",
    "baslik": "Ulusal Staj Programı (USP) Tanıtımı ve Bilgilendirilmesi",
    "tarih": "2026-12-08",
@@ -41,6 +73,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/ulusal-staj-programi-usp-tanitimi-ve-bilgilendirilmesi-9789",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1796279113.jpg"
+  },
+  {
+   "id": "81264283a3eb",
+   "baslik": "Nasreddin Hoca ve Yapay Zeka",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/nasreddin-hoca-ve-yapay-zeka-9805",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796629607.jpg"
   },
   {
    "id": "5c95c5e4b12b",
@@ -73,6 +121,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/ilk-yardim-bilinci-ve-dogru-mudahale-9793",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1796288045.jpg"
+  },
+  {
+   "id": "00936a76aab6",
+   "baslik": "Sosyal Bilimler MYO- Sektör Ziyareti",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/sosyal-bilimler-myo-sektor-ziyareti-9807",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796643258.jpg"
   }
  ],
  "kaynaklar": [
@@ -80,7 +144,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

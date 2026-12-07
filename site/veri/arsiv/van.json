@@ -1,5 +1,21 @@
 [
  {
+  "id": "caa61ab38cd0",
+  "baslik": "Çorap Gonzo",
+  "tarih": "2026-12-06",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "İpekyolu",
+  "mekan": "Erhan Gökgücü DT Genç Sahne",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/corap-gonzo-",
+  "gorsel": null
+ },
+ {
   "id": "23e62173613b",
   "baslik": "Grönholm Metodu",
   "tarih": "2026-12-05",

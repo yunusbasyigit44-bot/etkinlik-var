@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-06T14:28+03:00",
+ "guncelleme": "2026-12-07T15:45+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -51,22 +51,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6af41909d021f.jpg"
   },
   {
-   "id": "f7b724d17ef4",
-   "baslik": "Sıfırın Altında Marketing'26",
-   "tarih": "2026-12-05",
-   "bitis": "2026-12-06",
-   "saat": "08:30",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Konferanslar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/sifirin-altinda-marketing26-1782904064",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee5fd1e8ef.jpg"
-  },
-  {
    "id": "32e1cdcae1ba",
    "baslik": "EMK ve EMÖS Tanıtım/Kültür Gezisi Tanıtım Standı",
    "tarih": "2026-12-06",
@@ -83,22 +67,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b129496ba5c7.jpg"
   },
   {
-   "id": "8f3d0a11233d",
-   "baslik": "Özge Güncan ''Piyano Sınıf Konseri''",
-   "tarih": "2026-12-06",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ozge-guncan-piyano-sinif-konseri-1795163773",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc4d262b9f.jpg"
-  },
-  {
    "id": "437a232f213d",
    "baslik": "Tanıtım Standı",
    "tarih": "2026-12-07",
@@ -113,22 +81,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/tanitim-standi-1795780428",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc322c2fc6.jpg"
-  },
-  {
-   "id": "2658a1179b78",
-   "baslik": "Tezhip Atölyesi",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/tezhip-atolyesi-1796382908",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12baeb95337.jpg"
   },
   {
    "id": "9fe46e9239f7",
@@ -193,6 +145,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/irem-celikten-hepguler-piyano-resitali-1795163609",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12b9a18829d.jpg"
+  },
+  {
+   "id": "bcfc95901ccd",
+   "baslik": "Erişilebilir Erasmus: Hareketlilik Fırsatlarını Keşfet, Deneyimlerini Paylaş!",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminerler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/erisilebilir-erasmus-hareketlilik-firsatlarini-kesfet-deneyimlerini-paylas-1796628741",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1660b3e359e.jpg"
   },
   {
    "id": "58a88a0fe464",
@@ -433,6 +401,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899505",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee72bb6056.jpg"
+  },
+  {
+   "id": "7d89597c0cf0",
+   "baslik": "Özge Güncan ''Piyano Sınıf Konseri''",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ozge-guncan-piyano-sinif-konseri-1795163773",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc4d262b9f.jpg"
   },
   {
    "id": "4e63f44c03b7",
@@ -737,6 +721,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/efe-cankal-berkin-bayrak-keman-resitali-1795163091",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0047dfaaa23.jpg"
+  },
+  {
+   "id": "f3d967d89fe9",
+   "baslik": "Karakaya Eğitim Kampı",
+   "tarih": "2026-12-19",
+   "bitis": null,
+   "saat": "17:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Doğa & Gezi",
+   "ucretsiz": true,
+   "ozet": "Geziler ve Turlar",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899547",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0003f1c4de1.jpg"
   }
  ],
  "kaynaklar": [

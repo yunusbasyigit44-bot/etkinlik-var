@@ -1,5 +1,21 @@
 [
  {
+  "id": "47af32de9a86",
+  "baslik": "Tiyatro Topluluğu \"Tiyatro Oyun Provası\"",
+  "tarih": "2026-12-06",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Süleymanpaşa",
+  "mekan": "Rektörlük Konf. Salonu",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://bhi.nku.edu.tr/haberler/tiyatro-toplulugu-tiyatro-oyun-provasi/s/72530",
+  "gorsel": null
+ },
+ {
   "id": "f17da5b2d554",
   "baslik": "Genç Hukukçular Topluluğu “Hukuk Okulu-9” Ataköy/İstanbul Uluslararası Gençlik Merkezi",
   "tarih": "2026-12-05",

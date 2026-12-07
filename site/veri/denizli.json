@@ -1,6 +1,6 @@
 {
  "il": "denizli",
- "guncelleme": "2026-12-06T14:25+03:00",
+ "guncelleme": "2026-12-07T15:42+03:00",
  "ilceler": [
   "Pamukkale",
   "Merkezefendi",
@@ -22,8 +22,32 @@
   "Serinhisar",
   "Tavas"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "15d3a28d232c",
+   "baslik": "Sessizlik (+16)",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Merkezefendi",
+   "mekan": "Merkezefendi Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Merkezefendi Belediyesi Kültür-Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlik.aspx?etkinlik=5GC6Y-2026-12-6-sessizlik-16",
+   "gorsel": "https://www.merkezefendi.bel.tr/kultursanat/Content/yuklemeler/etkinlikler/9XS8I6-12-2026-1-WhatsAppImage2026-12-06at16.26.17.jpeg"
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Merkezefendi Belediyesi Kültür-Sanat",
+   "tur": "belediye",
+   "url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlikler.aspx",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "17 ilçe kaymakamlığı ve belediyeleri",
    "tur": "kaymakamlik",
@@ -72,13 +96,6 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi yok"
-  },
-  {
-   "ad": "Merkezefendi Belediyesi Kültür-Sanat",
-   "tur": "belediye",
-   "url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlikler.aspx",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Pamukkale Belediyesi",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "59d84f53221c",
+  "baslik": "Sefiller",
+  "tarih": "2026-12-06",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Çankaya",
+  "mekan": "Büyük Tiyatro",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+  "gorsel": null
+ },
+ {
   "id": "b65b50e6cd51",
   "baslik": "Edmond",
   "tarih": "2026-12-05",

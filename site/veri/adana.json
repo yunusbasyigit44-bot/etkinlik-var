@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-06T14:20+03:00",
+ "guncelleme": "2026-12-07T15:37+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -178,6 +178,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.atu.edu.tr",
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/041220261518_K_g_1_f65ae127-815e-40f0-b3d0-700ab7297e24.jpeg"
+  },
+  {
+   "id": "7331e08d56cf",
+   "baslik": "Seminer: Mühendislik Etiği",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminer",
+   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.atu.edu.tr",
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/061220261828_K_68_9609c37f-5f59-4d59-8bcc-f50dff00b020.jpeg"
   },
   {
    "id": "8a59cc374859",
@@ -663,7 +679,7 @@
    "ad": "Adana Alparslan Türkeş BTÜ",
    "tur": "universite",
    "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

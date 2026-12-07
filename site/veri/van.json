@@ -1,6 +1,6 @@
 {
  "il": "van",
- "guncelleme": "2026-12-06T14:40+03:00",
+ "guncelleme": "2026-12-07T15:58+03:00",
  "ilceler": [
   "İpekyolu",
   "Tuşba",
@@ -17,22 +17,6 @@
   "Saray"
  ],
  "etkinlikler": [
-  {
-   "id": "caa61ab38cd0",
-   "baslik": "Çorap Gonzo",
-   "tarih": "2026-12-06",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "İpekyolu",
-   "mekan": "Erhan Gökgücü DT Genç Sahne",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/corap-gonzo-",
-   "gorsel": "veri/gorsel/dt-corap-gonzo-.webp"
-  },
   {
    "id": "8900b211dc34",
    "baslik": "Papağan Kaçtı",
@@ -126,8 +110,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/corap-gonzo-",
-   "gorsel": "veri/gorsel/dt-corap-gonzo-.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/corap-gonzo",
+   "gorsel": "veri/gorsel/dt-corap-gonzo.webp"
   },
   {
    "id": "555003dabc76",
@@ -206,8 +190,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/corap-gonzo",
-   "gorsel": "veri/gorsel/dt-corap-gonzo.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cg",
+   "gorsel": "veri/gorsel/dt-cg.jpg"
   },
   {
    "id": "f1fff7c2ad9c",
@@ -302,8 +286,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/corap-gonzo",
-   "gorsel": "veri/gorsel/dt-corap-gonzo.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cg",
+   "gorsel": "veri/gorsel/dt-cg.jpg"
   },
   {
    "id": "245adb08eb90",
@@ -327,7 +311,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 19,
+   "etkinlik_sayisi": 18,
    "durum": "çalışıyor"
   },
   {

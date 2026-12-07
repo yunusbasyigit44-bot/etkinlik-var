@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-06T14:41+03:00",
+ "guncelleme": "2026-12-07T15:59+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -13,22 +13,6 @@
   "Yahşihan"
  ],
  "etkinlikler": [
-  {
-   "id": "d2c302f4c5e6",
-   "baslik": "\"TÜRMOB\" Kurum Gezisi",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10142",
-   "gorsel": null
-  },
   {
    "id": "09cf4a266b05",
    "baslik": "Lipödemde Beslenme Yaklaşımı ve Vaka Çözümü",
@@ -78,19 +62,19 @@
    "gorsel": null
   },
   {
-   "id": "f8833f781080",
-   "baslik": "Sağlıklı Dişler Mutlu Gülüşler",
-   "tarih": "2026-12-08",
+   "id": "c39636ce7f4e",
+   "baslik": "Engeller Engel Değil \"Engelli Bireylerin İstihdamında Uzaktan Çalışma Modeli\"",
+   "tarih": "2026-12-10",
    "bitis": null,
    "saat": null,
    "ilce": "Yahşihan",
    "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Sağlık",
+   "kategori": "Kariyer",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Kırıkkale Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10112",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10150",
    "gorsel": null
   },
   {
@@ -140,6 +124,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10099",
    "gorsel": null
+  },
+  {
+   "id": "55eac033a7a9",
+   "baslik": "Başka Bir Kariyer Mümkün mü? Dönem Filmlerinde Danışmanlık",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Sinema",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10147",
+   "gorsel": null
+  },
+  {
+   "id": "0bf6a3ff174b",
+   "baslik": "Beslenmenin Dijital Dünyasına Doğru: Bebis Beslenme Bilgi Sistemi",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10149",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -147,7 +163,7 @@
    "ad": "Kırıkkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {

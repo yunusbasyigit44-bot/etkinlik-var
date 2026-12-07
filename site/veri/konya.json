@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-06T14:34+03:00",
+ "guncelleme": "2026-12-07T15:51+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -34,38 +34,6 @@
   "Yunak"
  ],
  "etkinlikler": [
-  {
-   "id": "91196992bc24",
-   "baslik": "V. Frank",
-   "tarih": "2026-12-06",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/v-frank/1227",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/5BvmfUD2Tgl5juAspvqagmHt_lcHRHk0.jpeg"
-  },
-  {
-   "id": "8eb8f5fab5da",
-   "baslik": "Mesnevi'den Tuvale Yansıyanlar",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Meram",
-   "mekan": "Necmettin Erbakan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Sosyo-Kültürel",
-   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/mesnevi-den-tuvale-yansiyanlar-2592",
-   "gorsel": null
-  },
   {
    "id": "72911a7538d2",
    "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
@@ -831,14 +799,14 @@
    "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
    "tur": "belediye",
    "url": "https://www.konya.bel.tr/etkinlik",
-   "etkinlik_sayisi": 17,
+   "etkinlik_sayisi": 16,
    "durum": "çalışıyor"
   },
   {
    "ad": "Necmettin Erbakan Üniversitesi",
    "tur": "universite",
    "url": "https://erbakan.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {

@@ -1,5 +1,21 @@
 [
  {
+  "id": "8f3d0a11233d",
+  "baslik": "Özge Güncan ''Piyano Sınıf Konseri''",
+  "tarih": "2026-12-06",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser ve Dinletiler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ozge-guncan-piyano-sinif-konseri-1795163773",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc4d262b9f.jpg"
+ },
+ {
   "id": "b10e852077ba",
   "baslik": "Ruba Pekdemir Peker \"Resitali",
   "tarih": "2026-12-05",
@@ -46,6 +62,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-sinif-konseri-1795163810",
   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0027f9caca7.jpg"
+ },
+ {
+  "id": "f7b724d17ef4",
+  "baslik": "Sıfırın Altında Marketing'26",
+  "tarih": "2026-12-05",
+  "bitis": "2026-12-06",
+  "saat": "08:30",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Konferanslar",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/sifirin-altinda-marketing26-1782904064",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee5fd1e8ef.jpg"
  },
  {
   "id": "d010c4316e9e",

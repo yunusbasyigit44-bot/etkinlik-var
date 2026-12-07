@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-06T14:29+03:00",
+ "guncelleme": "2026-12-07T15:46+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -72,6 +72,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/564/regaib-kandili-dini-musiki-dinletisi",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/564/cover/thumb/17925f60d3a244fba070a662c2a47338.webp"
+  },
+  {
+   "id": "97593fca2355",
+   "baslik": "\"Akıl ve Zeka Oyunları\" Etkinliği",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Merkez",
+   "mekan": "Zeynelbey Yerleşkesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Diğer",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/567/%22akil-ve-zeka-oyunlari%22-etkinligi",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/567/cover/thumb/a2a4e0c2fc464691b27e3deea46d309c.webp"
+  },
+  {
+   "id": "3862b45e7ffb",
+   "baslik": "\"Film Gösterimi ve Müzik Dinletisi\" Etkinliği",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Merkez",
+   "mekan": "KYK Afife Kız Yurdu Konferans Salonu",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Diğer",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/569/%22film-gosterimi-ve-muzik-dinletisi%22-etkinligi",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/569/cover/thumb/e785d944c6a24d8689e29f4b8a857ba6.webp"
   }
  ],
  "kaynaklar": [
@@ -79,7 +111,7 @@
    "ad": "Hakkari Üniversitesi",
    "tur": "universite",
    "url": "https://www.hakkari.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

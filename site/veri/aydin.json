@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-06T14:23+03:00",
+ "guncelleme": "2026-12-07T15:40+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -21,22 +21,6 @@
   "Yenipazar"
  ],
  "etkinlikler": [
-  {
-   "id": "7a227b0158ce",
-   "baslik": "Süreç Yönetimi ve İyileştirme Süreçlerin Tanımlanması, Performans Ölçümü ve Yönetimi",
-   "tarih": "2026-12-06",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Efeler",
-   "mekan": "https://adusem.adu.edu.tr/?",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/surec-yonetimi-ve-iyilestirme-sureclerin-tanimlanmasi-performans-olcumu-ve-yonetimi-2000148662",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103160458-MDE67AY1H2XGE22T3RO1-000022029664360813882154.jpeg"
-  },
   {
    "id": "26f0b6818662",
    "baslik": "Ulusal Staj Programı 2027",
@@ -188,14 +172,14 @@
    "bitis": null,
    "saat": "14:00",
    "ilce": "Efeler",
-   "mekan": "Atatürk Kongre Merkezi Yörük Ali Efe Salonu",
+   "mekan": "Atatürk Kongre Merkezi Aydın Bey Salonu",
    "kategori": "Söyleşi",
    "ucretsiz": true,
    "ozet": "Konferans",
    "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://haber.adu.edu.tr/etkinlik/buyuk-donusumun-cografyasinda-mitlerin-dogusu-2000148851",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261202122610-DE0560FFPG58R8FX9911-000086465235102451123840.jpeg"
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261207111205-C0RBJ2QA6TS37SYQ9111-000041155315270322808918.jpeg"
   },
   {
    "id": "c466aacec68c",
@@ -315,7 +299,7 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 18,
+   "etkinlik_sayisi": 17,
    "durum": "çalışıyor"
   },
   {

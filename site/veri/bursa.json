@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-12-06T14:25+03:00",
+ "guncelleme": "2026-12-07T15:41+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -116,22 +116,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bakarsan-cumhuriyeti-gorursun",
    "gorsel": null
-  },
-  {
-   "id": "2e1608c3bda3",
-   "baslik": "Barış Adası",
-   "tarih": "2026-12-06",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/baris-adasi",
-   "gorsel": "veri/gorsel/dt-baris-adasi.jpg"
   },
   {
    "id": "17c4c950f03d",
@@ -372,6 +356,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu",
    "gorsel": "veri/gorsel/dt-bu-da-gecer-ya-hu.jpg"
+  },
+  {
+   "id": "94e448d640f7",
+   "baslik": "Kişiler Arası İlişkiler ve Etkili İletişim Eğitimi",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Yıldırım",
+   "mekan": "Mimar Sinan Yerleşkesi Ali Sürmen Salon (G Blok Zemin Kat)",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bursa Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/12944/ki%C5%9Filer-aras%C4%B1-i%CC%87li%C5%9Fkiler-ve-etkili-i%CC%87leti%C5%9Fim-e%C4%9Fitimi",
+   "gorsel": null
   },
   {
    "id": "1415e04f6555",
@@ -891,14 +891,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 37,
+   "etkinlik_sayisi": 36,
    "durum": "çalışıyor"
   },
   {
    "ad": "Bursa Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://btu.edu.tr/tr/etkinlik",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {

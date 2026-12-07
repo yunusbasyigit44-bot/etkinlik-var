@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-06T14:26+03:00",
+ "guncelleme": "2026-12-07T15:44+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -24,22 +24,6 @@
   "Uzundere"
  ],
  "etkinlikler": [
-  {
-   "id": "afaf339a47c1",
-   "baslik": "Delikburunlular Kabilesi",
-   "tarih": "2026-12-06",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum DT Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/delikburunlular-kabilesi",
-   "gorsel": "veri/gorsel/dt-delikburunlular-kabilesi.webp"
-  },
   {
    "id": "4251b6aaf89c",
    "baslik": "Delikburunlular Kabilesi",
@@ -73,6 +57,22 @@
    "gorsel": null
   },
   {
+   "id": "9a7df30fdc9b",
+   "baslik": "Plant-Based Biopharmaceutical Platforms for Next-Generation Vaccines and Therapeutics Against İnfectious Diseases, Cancer and Aging",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Yakutiye",
+   "mekan": "Mavi Salon",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/plant-based-biopharmaceutical-platforms-for-next-generation-vaccines-and-therapeutics-against-infectious-diseases-cancer-and-aging/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Plant-Based-Biopharmaceutical-Platforms-for-Next-Generation-Vaccines-and-Therapeutics-Against-Infectious-Diseases-Cancer-and-Aging-731x1024.jpeg"
+  },
+  {
    "id": "ba4fb601400e",
    "baslik": "Delikburunlular Kabilesi",
    "tarih": "2026-12-09",
@@ -87,6 +87,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/delikburunlular-kabilesi",
    "gorsel": "veri/gorsel/dt-delikburunlular-kabilesi.webp"
+  },
+  {
+   "id": "08714c91f79f",
+   "baslik": "Kim Düşündü, Kim Sorumlu? Yapay Zekâ ile Öğrenmede Yargı ve Etik",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Yakutiye",
+   "mekan": "Atatürk Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/kim-dusundu-kim-sorumlu-yapay-zeka-ile-ogrenmede-yargi-ve-etik/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Kim-Dusundu-Kim-Sorumlu-762x1024.jpeg"
   },
   {
    "id": "a3c831f3e008",
@@ -478,14 +494,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

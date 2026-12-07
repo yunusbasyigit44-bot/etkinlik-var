@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-06T14:39+03:00",
+ "guncelleme": "2026-12-07T15:57+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,54 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "59b6347146b1",
-   "baslik": "Sıradan Kasabası",
-   "tarih": "2026-12-06",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
-   "gorsel": "veri/gorsel/dt-siradan-kasabasi.webp"
-  },
-  {
-   "id": "18acb49b8da5",
-   "baslik": "Hemşirelik Perspektifinden Palyatif Bakım",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Ortahisar",
-   "mekan": "Radyo/TV",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/hemsirelik-perspektifinden-palyatif-bakim",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_ae23bd40606e.jpg"
-  },
-  {
-   "id": "99c1362e70d4",
-   "baslik": "Şairler Mezarlığı'ndan Şiire Bakmak Şairin Dünyasında Şiirin Doğuş Hikayesi",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Ortahisar",
-   "mekan": "Edebiyat Fakültesi Hikmet Öksüz Konferans Salonu",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/batidilleri/etkinlik/sairler-mezarligindan-siire-bakmaksairin-dunyasinda-siirin-dogus-hikayesi",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/batidilleri_d90f66857d01.jpg"
-  },
   {
    "id": "8725ab80aba1",
    "baslik": "İklim Değişikliği Sonucunda Gemi Trafik Rotalarında Değişimler ve Arktik Seyir",
@@ -325,6 +277,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
    "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
+  },
+  {
+   "id": "b71562def175",
+   "baslik": "Turizmde Yeni Dönem: Deneyim Odaklı Turizm ve Değişen Turist Beklentileri",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/turizmde-yeni-donem-deneyim-odakli-turizm-ve-degisen-turist-beklentileri",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_e9aa597d82ff.jpg"
   },
   {
    "id": "5fdcb290528d",
@@ -684,14 +652,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 28,
+   "etkinlik_sayisi": 27,
    "durum": "çalışıyor"
   },
   {
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 11,
    "durum": "çalışıyor"
   },
   {

@@ -1,5 +1,37 @@
 [
  {
+  "id": "0bd7dd24b0ef",
+  "baslik": "Küçük Mamut Dünyanın Bir Ucuna Macera Dolu Bir Yolculuk",
+  "tarih": "2026-12-06",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Gebze",
+  "mekan": "Gebze Kültür Merkezi",
+  "kategori": "Çocuk",
+  "ucretsiz": true,
+  "ozet": "Çocuk Sineması",
+  "kaynak_ad": "Gebze Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.gebze.bel.tr/etkinlik/kucuk-mamut-dunyanin-bir-ucuna-macera-dolu-bir-yolculuk_1064.html",
+  "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129111641.jpg"
+ },
+ {
+  "id": "edb66e040641",
+  "baslik": "Maceracı Ayı Jumbo",
+  "tarih": "2026-12-06",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Gebze",
+  "mekan": "Arapçeşme Bilim Sanat Merkezi",
+  "kategori": "Çocuk",
+  "ucretsiz": true,
+  "ozet": "Çocuk Tiyatrosu",
+  "kaynak_ad": "Gebze Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.gebze.bel.tr/etkinlik/maceraci-ayi-jumbo_1072.html",
+  "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129114133.jpg"
+ },
+ {
   "id": "99bfcae03c4f",
   "baslik": "Akıl Ormanı",
   "tarih": "2026-12-05",

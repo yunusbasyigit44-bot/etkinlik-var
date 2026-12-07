@@ -848,6 +848,22 @@
   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261115123613_17kasimafis.jpeg"
  },
  {
+  "id": "430ea86ad1f5",
+  "baslik": "Sultan Sökmenin Zincir Adlı Kişisel Dokuma Sergisi",
+  "tarih": "2026-11-17",
+  "bitis": "2026-12-06",
+  "saat": "16:00",
+  "ilce": "Merkez",
+  "mekan": "Arkadaş Kafe (Afyonkarahisar Ulu Cami Karşısı))",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": "Kişisel Sergi · Güzel Sanatlar Fakültesi̇",
+  "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://aku.edu.tr/etkinlikler",
+  "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261115123933_sultan_sokmen_afis.jpeg"
+ },
+ {
   "id": "8f90d74402c2",
   "baslik": "Hizmet İçi Eğitim (Ön Mali Kontrol İşlemleri)",
   "tarih": "2026-11-16",

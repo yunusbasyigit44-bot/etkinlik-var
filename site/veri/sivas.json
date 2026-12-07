@@ -1,6 +1,6 @@
 {
  "il": "sivas",
- "guncelleme": "2026-12-06T14:39+03:00",
+ "guncelleme": "2026-12-07T15:57+03:00",
  "ilceler": [
   "Merkez",
   "Akıncılar",
@@ -84,6 +84,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi",
    "gorsel": "veri/gorsel/dt-cayirin-en-tuhaf-yuvasi.jpg"
+  },
+  {
+   "id": "59cdf8db9696",
+   "baslik": "Kent Sohbetleri- Algı, Hakikat ve Hakikat Ötesi",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Kent Sohbetleri- Algı, Hakikat ve Hakikat Ötesi",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19692-kent-sohbetleri-algi-hakikat-ve-hakikat-otesi",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Kent-Sohbetleri--Algi-Hakikat-ve-Hakikat-otesi-75936.jpg"
   },
   {
    "id": "f81281c7de38",
@@ -294,20 +310,20 @@
    "gorsel": "veri/gorsel/dt-sark-discisi.jpg"
   },
   {
-   "id": "3b296b2ba2d3",
-   "baslik": "Sigortacılıkla İlgili Temel Kavramlar ve Elementer Branşlar",
+   "id": "5fbe964a9d1a",
+   "baslik": "Ders Kitabında Yazmayanlar- Sigortacılıkta Sınavlar, Acentelik ve Kariyer Yolculuğu",
    "tarih": "2026-12-14",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
    "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Diğer",
+   "kategori": "Kariyer",
    "ucretsiz": true,
-   "ozet": "Sigortacılıkla İlgili Temel Kavramlar ve Elementer Branşlar",
+   "ozet": "Ders Kitabında Yazmayanlar- Sigortacılıkta Sınavlar, Acentelik ve Kariyer Yolculuğu",
    "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19671-sigortacilikla-ilgili-temel-kavramlar-ve-elementer-branslar",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Sigortacilikla-ilgili-Temel-Kavramlar-ve-Elementer-Branslar--40307.png"
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19671-ders-kitabinda-yazmayanlar-sigortacilikta-sinavlar-acentelik-ve-kariyer-yolculugu",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Ders-Kitabinda-Yazmayanlar--Sigortacilikta-Sinavlar-Acentelik-ve-Kariyer-Yolculugu-27382.png"
   },
   {
    "id": "8c74dc5ca404",
@@ -340,6 +356,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi",
    "gorsel": "veri/gorsel/dt-cayirin-en-tuhaf-yuvasi.jpg"
+  },
+  {
+   "id": "162a822ffa46",
+   "baslik": "Kitap Tahlili ve Söyleşi",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": "Kitap Tahlili ve Söyleşi",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19701-kitap-tahlili-ve-soylesi",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/197/Kitap-Tahlili-ve-Soylesi-13849.png"
   },
   {
    "id": "9ade2e54b6f6",
@@ -696,16 +728,16 @@
  ],
  "kaynaklar": [
   {
-   "ad": "Devlet Tiyatroları",
-   "tur": "kultur",
-   "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 21,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Sivas Cumhuriyet Üniversitesi",
    "tur": "universite",
    "url": "https://www.cumhuriyet.edu.tr/etkinlik/",
+   "etkinlik_sayisi": 23,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Devlet Tiyatroları",
+   "tur": "kultur",
+   "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },

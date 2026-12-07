@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-06T14:38+03:00",
+ "guncelleme": "2026-12-07T15:56+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -13,6 +13,22 @@
   "Türkeli"
  ],
  "etkinlikler": [
+  {
+   "id": "8a419c000e75",
+   "baslik": "İŞKUR CV Hazırlama ve İş Arama Becerileri Eğitimi",
+   "tarih": "2026-12-01",
+   "bitis": "2026-12-16",
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Bilgilendirme",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/iskur-cv-hazirlama-ve-is-arama-becerileri-egitimi-2/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/iskurcvhazirlama.webp"
+  },
   {
    "id": "dac34ba32180",
    "baslik": "III. Uluslararası Siyaset, Ekonomi ve İşletme Bilimleri Kongresi 2026 \"Küresel Düzeni Yeniden Düşünmek\"",
@@ -28,6 +44,54 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/iii-uluslararasi-siyaset-ekonomi-ve-isletme-bilimleri-kongresi-2026-kuresel-duzeni-yeniden-dusunmek/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/11/PEB1.webp"
+  },
+  {
+   "id": "0fb11224553c",
+   "baslik": "Eğiticiler İçin Etkili Öğretim Sertifika Programı III",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": "Susem",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/egiticiler-icin-etkili-ogretim-sertifika-programi-iii/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/susemsertifikaafisi.jpeg"
+  },
+  {
+   "id": "ab04f503a5d0",
+   "baslik": "Mavi Ekonomide Kadın Güçlendirme Vizyonu",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/mavi-ekonomide-kadin-guclendirme-vizyonu/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/maviekonomiprojesemineri.webp"
+  },
+  {
+   "id": "de530ae8ed91",
+   "baslik": "Mavi Ekonomide Kadın Emeği",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/mavi-ekonomide-kadin-emegi/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/maviekonomidekadinemegi.webp"
   },
   {
    "id": "a9a37df7597a",
@@ -60,6 +124,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/4th-isedir-2026/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/4theisedir-1.webp"
+  },
+  {
+   "id": "fe42011ccbde",
+   "baslik": "TÜBİTAK Bilim Söyleşisi \"Yolun Öğrettikleri\"",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/tubitak-bilim-soylesisi-yolun-ogrettikleri/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/tubitakbilimsoylesisi.webp"
   }
  ],
  "kaynaklar": [
@@ -67,7 +147,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

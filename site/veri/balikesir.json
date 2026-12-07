@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-06T14:23+03:00",
+ "guncelleme": "2026-12-07T15:40+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -57,6 +57,22 @@
    "gorsel": null
   },
   {
+   "id": "fb3871a2bb03",
+   "baslik": "Global Tourism Market | Uluslararası Çevrim İçi Seminer",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": "15:30",
+   "ilce": "Altıeylül",
+   "mekan": "Çevrimiçi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Turi̇zm Fakültesi̇",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_IMG-20261207-WA0002_1796636821.jpg"
+  },
+  {
    "id": "0c93def2c86a",
    "baslik": "Wellness Turizminin Kalbinden Bilgi ve Tecrübe Buluşması",
    "tarih": "2026-12-08",
@@ -71,6 +87,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_wellnes_turizmi_1796290603.jpeg"
+  },
+  {
+   "id": "f6838c1301bd",
+   "baslik": "Bilgisayar Mühendisliği Bölümü Etkinliği",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Altıeylül",
+   "mekan": "Balıkesir Üniversitesi, Atatürk Kongre ve Kültür Merkezi, Malazgirt Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Bilgisayar Mühendisliği",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-07_at_10.48.44_1796630121.jpeg"
   },
   {
    "id": "1a5732815c6d",
@@ -121,6 +153,22 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Sa%C4%9Fl%C4%B1kl%C4%B1_Ya%C5%9Fam_ve_G%C3%BCvenli_%C4%B0li%C5%9Fkiler_1796382811.jpeg"
   },
   {
+   "id": "08f638781fb8",
+   "baslik": "Akıl ve Zeka Oyunları Eğitici Eğitimi Sertifika Programı",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "05:00",
+   "ilce": "Karesi",
+   "mekan": "Necatibey Eğitim Fakültesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": "Sürekli̇ Eği̇ti̇m Uygulama Ve Araştirma Merkezi̇ Müdürlüğü",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Ak%C4%B1l_ve_Zeka_Oyunlar%C4%B1_Aral%C4%B1k_1791892389.png"
+  },
+  {
    "id": "f0a17eed615d",
    "baslik": "Teoride ve Pratikte Spor Hukuku Paneli",
    "tarih": "2026-12-17",
@@ -169,6 +217,22 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_KAR%C4%B0YER_FUARI_BALIKES%C4%B0R_AF%C4%B0%C5%9E_web_1793692539.jpg"
   },
   {
+   "id": "8cb81454d4bf",
+   "baslik": "P1 Ticari Pilot Eğitimi",
+   "tarih": "2027-01-07",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Edremit",
+   "mekan": "Edremit Sivil Havacılık Yüksekokulu",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Sürekli̇ Eği̇ti̇m Uygulama Ve Araştirma Merkezi̇ Müdürlüğü",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_P1_T%C4%B0CAR%C4%B0_P%C4%B0LOT_1792488160.png"
+  },
+  {
    "id": "47422d630a05",
    "baslik": "W.a.mozart Saraydan Kız Kaçırma",
    "tarih": "2027-02-28",
@@ -190,7 +254,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {

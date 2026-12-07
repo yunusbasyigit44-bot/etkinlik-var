@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-06T14:20+03:00",
+ "guncelleme": "2026-12-07T15:37+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -39,22 +39,6 @@
    "gorsel": "https://topluluklar.aku.edu.tr/admn/afisler/20261015131858_afyon_afis_son.jpg"
   },
   {
-   "id": "430ea86ad1f5",
-   "baslik": "Sultan Sökmenin Zincir Adlı Kişisel Dokuma Sergisi",
-   "tarih": "2026-11-17",
-   "bitis": "2026-12-06",
-   "saat": "16:00",
-   "ilce": "Merkez",
-   "mekan": "Arkadaş Kafe (Afyonkarahisar Ulu Cami Karşısı))",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Kişisel Sergi · Güzel Sanatlar Fakültesi̇",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261115123933_sultan_sokmen_afis.jpeg"
-  },
-  {
    "id": "dac647cd53a8",
    "baslik": "Kentin Erişilebilirlik Haritası Adlı Evrensel Tasarım Dersi Öğrenci Çalışmaları Sergisi",
    "tarih": "2026-12-03",
@@ -87,6 +71,22 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204135431_panoryus_academy_1-476.jpg"
   },
   {
+   "id": "b50c01569211",
+   "baslik": "Engelsiz Yaşam Şenliği",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Merkez",
+   "mekan": "Spor Bilimleri Fakültesi Antrenman Salonu",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": "Spor Etkinliği · Spor Bi̇li̇mleri̇ Fakültesi̇",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261207120705_engelsiz_yasam_senligi_2026.jpeg"
+  },
+  {
    "id": "c0542ff57dbf",
    "baslik": "TV3 Haber Müdürü Kadir KAPLAN ile Kariyer Söyleşisi",
    "tarih": "2026-12-08",
@@ -117,6 +117,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204002340_whatsapp_image_2026-12-01_at_18.14.05.jpeg"
+  },
+  {
+   "id": "6f907c99a663",
+   "baslik": "Airisto Çevrimiçi Kullanıcı Eğitimi",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "Çevrimiçi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim Programı · Kütüphane Ve Dokümantasyon Dai̇re Başkanliği",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261207094240_airistoai.jpg"
   },
   {
    "id": "edb0e6a5c78e",
@@ -183,6 +199,22 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204101731_whatsapp_image_2026-12-04_at_09..jpg"
   },
   {
+   "id": "6853116ddee1",
+   "baslik": "Zelişah \\u0026 Mustafa Konseri",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Merkez",
+   "mekan": "Afyonkarahisar Belediyesi Şehir Tiyatrosu",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Afyonkarahisar Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.afyon.bel.tr/guncel/etkinlikler/zelisah-mustafa-konseri",
+   "gorsel": "https://www.afyon.bel.tr/uploads/etkinlik/78ad65ee-05e9-4b25-af60-b278ffe7cab2/gorsel/2026/12/9ec12d9f-b597-47d9-8a07-ad0a5c5d573c-zelişah web sitesi-medium.webp"
+  },
+  {
    "id": "5a4607271068",
    "baslik": "Yurt Dışında Lisansüstü Eğitim Olanakları",
    "tarih": "2026-12-22",
@@ -236,7 +268,14 @@
    "ad": "Afyon Kocatepe Üniversitesi",
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 13,
+   "etkinlik_sayisi": 14,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Afyonkarahisar Belediyesi",
+   "tur": "belediye",
+   "url": "https://www.afyon.bel.tr/guncel/etkinlikler",
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -245,13 +284,6 @@
    "url": "https://www.sandikli.gov.tr/duyurular",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari (ihale vb.); etkinlik yok"
-  },
-  {
-   "ad": "Afyonkarahisar Belediyesi",
-   "tur": "belediye",
-   "url": "https://www.afyon.bel.tr/guncel/etkinlikler",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",

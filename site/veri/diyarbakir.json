@@ -1,6 +1,6 @@
 {
  "il": "diyarbakir",
- "guncelleme": "2026-12-06T14:26+03:00",
+ "guncelleme": "2026-12-07T15:43+03:00",
  "ilceler": [
   "Bağlar",
   "Bismil",
@@ -21,22 +21,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "b3198d9fe0d7",
-   "baslik": "Alacalı Şemsiye",
-   "tarih": "2026-12-06",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Kayapınar",
-   "mekan": "Kayapınar Kültür Merkezi Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/alacali-semsiye",
-   "gorsel": "veri/gorsel/dt-alacali-semsiye.webp"
-  },
   {
    "id": "67859140468f",
    "baslik": "Borderline",
@@ -571,7 +555,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 27,
+   "etkinlik_sayisi": 26,
    "durum": "çalışıyor"
   },
   {

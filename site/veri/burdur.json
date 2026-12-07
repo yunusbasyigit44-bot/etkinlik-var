@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-06T14:24+03:00",
+ "guncelleme": "2026-12-07T15:41+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -30,6 +30,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13720/1/lego-etkinligi",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13720/4_13720_2026-11-30-06-33-51-454880_thumb.webp"
+  },
+  {
+   "id": "96e1363dd2dd",
+   "baslik": "Bir Kelime Bin Hikaye",
+   "tarih": "2026-12-07",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Merkez",
+   "mekan": "Medusa Vadi Kafe",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13764/1/bir-kelime-bin-hikaye",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13764/4_13764_2026-12-07-06-58-54-709352_thumb.webp"
   },
   {
    "id": "16763ee5f0f3",
@@ -64,36 +80,36 @@
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13736/4_13736_2026-12-03-10-33-47-331299_thumb.webp"
   },
   {
-   "id": "3a20011ae9b6",
-   "baslik": "Prof. Dr. Deniz SAY ŞAHİN ile Geleceğimizi Şimdiden Planlayalım: Nasıl Yaşlanacağız?",
-   "tarih": "2026-12-14",
+   "id": "60b79d5c2f37",
+   "baslik": "Medeniyetin Renkleri: Akşamüstü Çizim Buluşması",
+   "tarih": "2026-12-08",
    "bitis": null,
-   "saat": "11:00",
+   "saat": "18:00",
    "ilce": "Merkez",
-   "mekan": "MAKÜ İİBF Yaşlılık Çalışmaları Uygulama ve Araştırma Merkezi",
-   "kategori": "Diğer",
+   "mekan": "Medusa Vadi Kafe",
+   "kategori": "Söyleşi",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13701/1/prof-dr-deniz-say-sahin-ile-gelecegimizi-simdiden-planlayalim-nasil-yaslanacagiz",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13701/4_13701_2026-11-25-11-33-13-277214_thumb.webp"
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13761/1/medeniyetin-renkleri-aksamustu-cizim-bulusmasi",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13761/4_13761_2026-12-07-06-46-38-22392_thumb.webp"
   },
   {
-   "id": "007cb35149a3",
-   "baslik": "Yaşlılık ve Doğa Temalı Sürdürülebilir Ayraç Yapımı Etkinliği",
-   "tarih": "2026-12-14",
+   "id": "4761fe22367a",
+   "baslik": "Film Gösterimi Olağan Şüpheliler",
+   "tarih": "2026-12-09",
    "bitis": null,
-   "saat": "13:00",
+   "saat": "17:45",
    "ilce": "Merkez",
-   "mekan": "Yaşlılık Çalışmaları Uygulama ve Araştırma Merkezi",
-   "kategori": "Doğa & Gezi",
+   "mekan": "Avşar Han Sinema Salonu",
+   "kategori": "Tiyatro",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13719/1/yaslilik-ve-doga-temali-surdurulebilir-ayrac-yapimi-etkinligi",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13719/4_13719_2026-11-30-06-29-25-842438_thumb.webp"
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13765/1/film-gosterimi-olagan-supheliler",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13765/4_13765_2026-12-07-07-02-04-971309_thumb.webp"
   }
  ],
  "kaynaklar": [
@@ -101,7 +117,7 @@
    "ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
    "tur": "universite",
    "url": "https://www.mehmetakif.edu.tr/",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {
