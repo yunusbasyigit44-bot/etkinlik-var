@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-07T15:40+03:00",
+ "guncelleme": "2026-12-08T16:59+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,70 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "d4fc0b9a49f3",
-   "baslik": "Kırmızı Cüce",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-cuce",
-   "gorsel": "veri/gorsel/dt-kirmizi-cuce.jpg"
-  },
-  {
-   "id": "d16cc9546b1a",
-   "baslik": "Sağlık Hizmetleri Meslek Yüksekokulu Beyaz Önlük Giyme Töreni",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Döşemealtı",
-   "mekan": "Antalya Bilim Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Antalya Bilim Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.antalya.edu.tr/tr/etkinlikler/saglik-hizmetleri-meslek-yuksekokulu-beyaz-onluk-giyme-toreni",
-   "gorsel": null
-  },
-  {
-   "id": "5f14c3265d87",
-   "baslik": "PDRUAM \"Gelişim Seminerleri VI\"",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, PDRUAM Seminer Odası (Merkezi yemekhane karşısı)",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/pdruam_gelisim_seminerleri_vi-5843",
-   "gorsel": null
-  },
-  {
-   "id": "189d0aaf8ebb",
-   "baslik": "AGEK Konferans Duyurusu ‘Akdeniz İklim Konferansı’",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Akdeniz Üniversitesi, Edebiyat Fakültesi, Coğrafya Bölümü, Sırrı Erinç Dersliği",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/agek_konferans_duyurusu_%E2%80%98akdeniz_iklim_konferansi%E2%80%99-5844",
-   "gorsel": null
-  },
   {
    "id": "72db1cc4ce8b",
    "baslik": "Kırmızı Cüce",
@@ -120,6 +56,22 @@
    "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
   },
   {
+   "id": "ace057ef2575",
+   "baslik": "Başarılı Bir İş Görüşmesinin Sanatı : Doğru Cevaplar Vermek ve Güçlü Bir İzlenim Bırakmak",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Döşemealtı",
+   "mekan": "Antalya Bilim Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Antalya Bilim Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.antalya.edu.tr/tr/etkinlikler/basarili-bir-is-gorusmesinin-sanati-dogru-cevaplar-vermek-ve-guclu-bir-izlenim-birakmak",
+   "gorsel": null
+  },
+  {
    "id": "affb473db39c",
    "baslik": "Nefes",
    "tarih": "2026-12-08",
@@ -134,6 +86,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/nefes-antalya-dob",
    "gorsel": "veri/gorsel/dob-5-3292.webp"
+  },
+  {
+   "id": "b3f0ed8e9530",
+   "baslik": "Antalya Teknokent \"KOBİ'ler için Ulusal ve Uluslararası Ar-Ge ve İnovasyon Teşvik Mekanizmaları\" Eğitimi",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Online",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/antalya_teknokent_kobiler_icin_ulusal_ve_uluslararasi_arge_ve_inovasyon_tesvik_mekanizmalari_egitimi_-5855",
+   "gorsel": null
   },
   {
    "id": "d0d730cc71ee",
@@ -200,6 +168,38 @@
    "gorsel": "veri/gorsel/dt-taziye.webp"
   },
   {
+   "id": "7ff179292ac7",
+   "baslik": "Kumluca Meslek Yüksekokulu, Söyleşi “Seralarda Akıllı Tarım Teknolojileri”",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Kumluca Meslek Yüksekokulu Konferans Salonu",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/kumluca_meslek_yuksekokulu_soylesi_%E2%80%9Cseralarda_akilli_tarim_teknolojileri%E2%80%9D-5864",
+   "gorsel": null
+  },
+  {
+   "id": "d5f1d091779b",
+   "baslik": "Sağlık Hizmetleri Meslek Yüksekokulu \"Yoga Sınıfta\" Etkinliği",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Sağlık Hizmetleri Meslek Yüksekokulu, Konferans Salonu",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/saglik_hizmetleri_meslek_yuksekokulu_yoga_sinifta_etkinligi-5863",
+   "gorsel": null
+  },
+  {
    "id": "d741f695b66a",
    "baslik": "Bilim, Teknoloji ve Yükseköğretimde Türkiye Dünyanın Neresinde? Türkiye için Bir Gelecek Hikayesi",
    "tarih": "2026-12-10",
@@ -264,6 +264,22 @@
    "gorsel": "veri/gorsel/dt-taziye.webp"
   },
   {
+   "id": "6cd311f6fe99",
+   "baslik": "Manavgat Turizm Fakültesi 'Kariyer Fırsatları ve Yetenek Geliştirme Programları' Hakkında Bilgilendirme",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Manavgat Turizm Fakültesi Konferans Salonu",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/manavgat_turizm_fakultesi_kariyer_firsatlari_ve_yetenek_gelistirme_programlari_hakkinda_bilgilendirme-5860",
+   "gorsel": null
+  },
+  {
    "id": "4ba5e0ec45a3",
    "baslik": "Taziye",
    "tarih": "2026-12-11",
@@ -278,6 +294,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/taziye",
    "gorsel": "veri/gorsel/dt-taziye.webp"
+  },
+  {
+   "id": "b7ac394f387e",
+   "baslik": "Manavgat Meslek Yüksekokulu, Söyleşi 'Ben Mezunum Bana Sor'",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Manavgat Meslek Yüksekokulu Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/manavgat_meslek_yuksekokulu_soylesi_ben_mezunum_bana_sor-5865",
+   "gorsel": null
   },
   {
    "id": "da00f15f5e04",
@@ -424,6 +456,22 @@
    "gorsel": "veri/gorsel/dob-5-280.jpg"
   },
   {
+   "id": "8fc05a9ef693",
+   "baslik": "Akdeniz Üniversitesi Senfoni Orkestrası '2026-2027 Sezon Açılış Konseri'",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, AKM Aspendos Salonu",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/akdeniz_universitesi_senfoni_orkestrasi_20262027_sezon_acilis_konseri-5862",
+   "gorsel": null
+  },
+  {
    "id": "1cef0e98f2e3",
    "baslik": "Okulumuz Orman",
    "tarih": "2026-12-16",
@@ -454,6 +502,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
    "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
+  },
+  {
+   "id": "f19edc57f451",
+   "baslik": "Sağlık Hizmetleri Meslek Yüksekokulu, Etkinlik “Ben Mezunum Bana Sor”",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Sağlık Hizmetleri Meslek Yüksekokulu, Konferans Salonu",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/saglik_hizmetleri_meslek_yuksekokulu_etkinlik_%E2%80%9Cben_mezunum_bana_sor%E2%80%9D-5866",
+   "gorsel": null
   },
   {
    "id": "621994041511",
@@ -765,7 +829,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 31,
+   "etkinlik_sayisi": 30,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Akdeniz Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {
@@ -773,13 +844,6 @@
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Akdeniz Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

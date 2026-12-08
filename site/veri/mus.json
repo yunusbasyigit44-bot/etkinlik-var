@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-07T15:54+03:00",
+ "guncelleme": "2026-12-08T17:16+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -10,38 +10,6 @@
   "Varto"
  ],
  "etkinlikler": [
-  {
-   "id": "407e5fc3d421",
-   "baslik": "Çay, Kitap, Simit",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/cay-kitap-simit-9794",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796288101.jpg"
-  },
-  {
-   "id": "c449e89b1fae",
-   "baslik": "Erasmus Bilgilendirme Toplantısı",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/erasmus-bilgilendirme-toplantisi-9806",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796642147.jpg"
-  },
   {
    "id": "795756dac45b",
    "baslik": "MAUN FM- 5'te 5",
@@ -137,6 +105,86 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/sosyal-bilimler-myo-sektor-ziyareti-9807",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1796643258.jpg"
+  },
+  {
+   "id": "4aaea89a22e3",
+   "baslik": "Yapay Zekanın Derinliklerinde Gezinti",
+   "tarih": "2026-12-13",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/yapay-zekanin-derinliklerinde-gezinti-9813",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796649601.jpg"
+  },
+  {
+   "id": "3d7ea61af139",
+   "baslik": "Son Ders",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/son-ders-9819",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796718822.jpg"
+  },
+  {
+   "id": "960d4ec30405",
+   "baslik": "Yeşil Dönüşüm ve Sürdürülebilirlik Perspektifinde Bireysel Karbon Ayak İzi Hesaplaması",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/yesil-donusum-ve-surdurulebilirlik-perspektifinde-bireysel-karbon-ayak-izi-hesaplamasi-9823",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796735846.jpg"
+  },
+  {
+   "id": "dad407ef6b99",
+   "baslik": "Satranç",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/satranc-9818",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796718545.jpg"
+  },
+  {
+   "id": "88498349c082",
+   "baslik": "Sıtmadan Sıhhate",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/sitmadan-sihhate-9820",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796718950.jpg"
   }
  ],
  "kaynaklar": [
@@ -144,7 +192,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 11,
    "durum": "çalışıyor"
   },
   {

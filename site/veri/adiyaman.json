@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-12-07T15:37+03:00",
+ "guncelleme": "2026-12-08T16:55+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -13,38 +13,6 @@
   "Tut"
  ],
  "etkinlikler": [
-  {
-   "id": "b5d83034f79c",
-   "baslik": "Genç Liderler Topluluğu Tanıtım Standı",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Gençlik Meydanı",
-   "kategori": "Gençlik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/07/genc-liderler-toplulugu-tanitim-standi",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/07/genc-liderler-toplulugu-tanitim-standi/thumb/%C4%B1mg-20261130-wa0019.jpg"
-  },
-  {
-   "id": "adbb43f7c78f",
-   "baslik": "Farklı Disiplinlerin Perspektiflerinden Bağımlılık",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Merkez",
-   "mekan": "Mustafa V. Koç Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/07/farkli-disiplinlerin-perspektiflerinden-bagimlilik-",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/07/farkli-disiplinlerin-perspektiflerinden-bagimlilik-/thumb/whatsapp%20%C4%B1mage%202026-12-07%20at%2010.05.17.jpeg"
-  },
   {
    "id": "1a000a5d3ab6",
    "baslik": "Stres Yönetimi ve Motivasyon",
@@ -99,7 +67,7 @@
    "ad": "Adıyaman Üniversitesi",
    "tur": "universite",
    "url": "https://adiyaman.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

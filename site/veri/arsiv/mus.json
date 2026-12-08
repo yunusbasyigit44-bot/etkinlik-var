@@ -1,5 +1,37 @@
 [
  {
+  "id": "407e5fc3d421",
+  "baslik": "Çay, Kitap, Simit",
+  "tarih": "2026-12-07",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Muş Alparslan Üniversitesi",
+  "kategori": "Edebiyat",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Muş Alparslan Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.alparslan.edu.tr/page/event/cay-kitap-simit-9794",
+  "gorsel": "https://www.alparslan.edu.tr/images/event/1796288101.jpg"
+ },
+ {
+  "id": "c449e89b1fae",
+  "baslik": "Erasmus Bilgilendirme Toplantısı",
+  "tarih": "2026-12-07",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Muş Alparslan Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Muş Alparslan Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.alparslan.edu.tr/page/event/erasmus-bilgilendirme-toplantisi-9806",
+  "gorsel": "https://www.alparslan.edu.tr/images/event/1796642147.jpg"
+ },
+ {
   "id": "bdfe7f4181ea",
   "baslik": "İş Sağlığı ve Güvenliği Kültürü ve Önemi",
   "tarih": "2026-12-04",

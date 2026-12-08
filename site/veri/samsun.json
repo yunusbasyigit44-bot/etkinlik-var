@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-07T15:56+03:00",
+ "guncelleme": "2026-12-08T17:18+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,70 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "07880d4d7f0c",
-   "baslik": "5. Uluslararası Katılımlı Orta Karadeniz Engelli ve Yaşlı Sağlığı Kongresi",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Kongre",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/kongre/5-uluslararasi-katilimli-orta-karadeniz-engelli-ve-yasli-sagligi",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/afis_50_x_70_cm_page-0001_1.jpg"
-  },
-  {
-   "id": "88f13675fb94",
-   "baslik": "Uluslararası Katılımlı Orta Karadeniz Engelli ve Yaşlı Sağlığı Kongresi – Prof. Dr. Sinan Canan'ın Katılımıyla",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Kongre",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/kongre/uluslararasi-katilimli-orta-karadeniz-engelli-ve-yasli-sagligi",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/sinan_canan_afis_50_x_70_cm_20261204_125108_0000_page-0001_1.jpg"
-  },
-  {
-   "id": "afd509d337b2",
-   "baslik": "Origo Beyaz Önlük Giyme Töreni",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": "Tören",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/toren/origo-beyaz-onluk-giyme-toreni-0",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/toren_afis.png"
-  },
-  {
-   "id": "6ce3fd2f222c",
-   "baslik": "La Boheme (2026)",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "İlkadım",
-   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/la-boheme-samsun-dob",
-   "gorsel": "veri/gorsel/dob-samsun-3402.webp"
-  },
   {
    "id": "6b89637fecb5",
    "baslik": "Turizm Sektörünü Yakından Tanımak: Sektör Profesyonelleriyle Öğrenciler Buluşuyor",
@@ -132,6 +68,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/ogrenci-mezun-bulusmasi-hastanede-cocuk-gelisimci-olmak",
    "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/vezirkopru_ogrenci-_mezun.jpeg"
+  },
+  {
+   "id": "1a1540abebf0",
+   "baslik": "EndNote Eğitim Webinarı",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Online (Çevrimiçi)",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/online-cevrimici/endnote-egitim-webinari",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/omu_endnote_2026_1_page-0001.jpg"
   },
   {
    "id": "ac403801ced6",
@@ -324,6 +276,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/beslenme-ve-diyetetik-bolumu-klinik-karar-verme-serisi-vii-cocuk",
    "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/klinik_karar_verme_serisi.jpeg"
+  },
+  {
+   "id": "92f5c1efd1d5",
+   "baslik": "Pinokyo",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "İlkadım",
+   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/pinokyo-samsun-dob",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -331,7 +299,7 @@
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {

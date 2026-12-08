@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-07T15:57+03:00",
+ "guncelleme": "2026-12-08T17:19+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,22 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "8725ab80aba1",
-   "baslik": "İklim Değişikliği Sonucunda Gemi Trafik Rotalarında Değişimler ve Arktik Seyir",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Ortahisar",
-   "mekan": "Radyo/TV",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/iklim-degisikligi-sonucunda-gemi-trafik-rotalarinda-degisimler-ve-arktik-seyir",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_e49f7cc53b86.jpg"
-  },
   {
    "id": "4106b646fecd",
    "baslik": "Sıradan Kasabası",
@@ -197,6 +181,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
    "gorsel": "veri/gorsel/dt-siradan-kasabasi.webp"
+  },
+  {
+   "id": "abb11768d0f8",
+   "baslik": "Yapay Zekâ Çağında Yaşamak: Fırsatlar, Tehditler ve Geleceğin Meslekleri",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/yapay-zeka-caginda-yasamak-firsatlar-tehditler-ve-gelecegin-meslekleri",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_68bd4a50e9f1.jpg"
   },
   {
    "id": "dd3d42a4a048",

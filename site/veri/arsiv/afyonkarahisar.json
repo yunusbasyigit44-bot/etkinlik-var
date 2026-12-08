@@ -1,5 +1,21 @@
 [
  {
+  "id": "10b591a24656",
+  "baslik": "Panoryus Academy Çevrimiçi Kullanıcı Eğitimi",
+  "tarih": "2026-12-07",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Merkez",
+  "mekan": "Çevrimiçi",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Eğitim Programı · Kütüphane Ve Dokümantasyon Dai̇re Başkanliği",
+  "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://aku.edu.tr/etkinlikler",
+  "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204135431_panoryus_academy_1-476.jpg"
+ },
+ {
   "id": "dd9d6a1b4efc",
   "baslik": "Şirketler İçin Halka Arz Süreçleri",
   "tarih": "2026-12-04",
@@ -46,6 +62,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://aku.edu.tr/etkinlikler",
   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261127142856_a1.jpg"
+ },
+ {
+  "id": "dac647cd53a8",
+  "baslik": "Kentin Erişilebilirlik Haritası Adlı Evrensel Tasarım Dersi Öğrenci Çalışmaları Sergisi",
+  "tarih": "2026-12-03",
+  "bitis": "2026-12-07",
+  "saat": "14:00",
+  "ilce": "Merkez",
+  "mekan": "GSF 1.Kat - İç Mimarlık ve Çevre Tasarımı Bölümü Sergi Alanı",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": "Karma Sergi · Güzel Sanatlar Fakültesi̇",
+  "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://aku.edu.tr/etkinlikler",
+  "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261201013544_3_aralik_poster.jpeg"
  },
  {
   "id": "0861511d7ad9",

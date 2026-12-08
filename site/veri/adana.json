@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-07T15:37+03:00",
+ "guncelleme": "2026-12-08T16:55+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -66,6 +66,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791805830_47d3f205c8da2f0947a7.jpeg"
+  },
+  {
+   "id": "f0b818d55d2b",
+   "baslik": "Lisansüstü Mezuniyet Töreni",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
+   "kategori": "Anma / Tören",
+   "ucretsiz": true,
+   "ozet": "Etkinlik",
+   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.atu.edu.tr",
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/081220261204_K_226_813afcb5-1447-422b-9e00-586482c45902.png"
   },
   {
    "id": "360747c522f5",
@@ -178,6 +194,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.atu.edu.tr",
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/041220261518_K_g_1_f65ae127-815e-40f0-b3d0-700ab7297e24.jpeg"
+  },
+  {
+   "id": "23efffd5f8df",
+   "baslik": "Türkiye Yapay Zeka Eylem Planı",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Sarıçam",
+   "mekan": "Yusuf Has Hacib Kütüphanesi Konferans Salonu",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Etkinlik",
+   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.atu.edu.tr",
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/081220261614_K_1_d1a25a64-426b-4a3b-b28c-11f7f85f9ba3.jpeg"
   },
   {
    "id": "7331e08d56cf",
@@ -400,8 +432,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları Adana",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis-",
-   "gorsel": "veri/gorsel/dt-mufettis-.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
+   "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
    "id": "ab3e74b33aae",
@@ -448,8 +480,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları Adana",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis-",
-   "gorsel": "veri/gorsel/dt-mufettis-.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
+   "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
    "id": "67aaf365f6fe",
@@ -496,8 +528,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları Adana",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis-",
-   "gorsel": "veri/gorsel/dt-mufettis-.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
+   "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
    "id": "9de1b45e4b25",
@@ -512,8 +544,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları Adana",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis-",
-   "gorsel": "veri/gorsel/dt-mufettis-.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
+   "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
    "id": "c9971ec4ea78",
@@ -528,8 +560,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları Adana",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis-",
-   "gorsel": "veri/gorsel/dt-mufettis-.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
+   "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
    "id": "14917aae0e05",
@@ -544,8 +576,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları Adana",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis-",
-   "gorsel": "veri/gorsel/dt-mufettis-.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
+   "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
    "id": "7b8661f3edda",
@@ -679,7 +711,7 @@
    "ad": "Adana Alparslan Türkeş BTÜ",
    "tur": "universite",
    "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

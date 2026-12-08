@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-07T16:00+03:00",
+ "guncelleme": "2026-12-08T17:23+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -75,8 +75,8 @@
    "gorsel": null
   },
   {
-   "id": "28dbab73fb18",
-   "baslik": "Türk Gecesi",
+   "id": "68eb455bba36",
+   "baslik": "Gelenekten Geleceğe Türk Kültür Şöleni",
    "tarih": "2026-12-16",
    "bitis": null,
    "saat": null,
@@ -87,23 +87,7 @@
    "ozet": "Kültür ve Sanat Etkinlikleri",
    "kaynak_ad": "Karabük Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/16-12-2026-turk-gecesi-etkinlik-1086",
-   "gorsel": null
-  },
-  {
-   "id": "37e48e1232dc",
-   "baslik": "Türk Gecesi",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Safranbolu",
-   "mekan": "Karabük Üniversitesi · Safranbolu Turizm Fakültesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/17-12-2026-turk-gecesi-etkinlik-1099",
+   "kaynak_url": "https://takvim.karabuk.edu.tr/16-12-2026-gelenekten-gelecege-turk-kultur-soleni-etkinlik-1086",
    "gorsel": null
   }
  ],
@@ -112,7 +96,7 @@
    "ad": "Karabük Üniversitesi",
    "tur": "universite",
    "url": "https://takvim.karabuk.edu.tr/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

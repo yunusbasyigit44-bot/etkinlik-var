@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-07T15:56+03:00",
+ "guncelleme": "2026-12-08T17:18+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -60,6 +60,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/egiticiler-icin-etkili-ogretim-sertifika-programi-iii/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/susemsertifikaafisi.jpeg"
+  },
+  {
+   "id": "0a0bd5ffa97b",
+   "baslik": "Araştırma Süreçlerinde Yapay Zeka Kullanımı",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/arastirma-sureclerinde-yapay-zeka-kullanimi-2/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/afis.jpeg"
   },
   {
    "id": "ab04f503a5d0",
@@ -147,7 +163,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {

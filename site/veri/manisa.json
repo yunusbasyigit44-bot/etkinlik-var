@@ -1,6 +1,6 @@
 {
  "il": "manisa",
- "guncelleme": "2026-12-07T15:52+03:00",
+ "guncelleme": "2026-12-08T17:13+03:00",
  "ilceler": [
   "Ahmetli",
   "Akhisar",
@@ -22,11 +22,11 @@
  ],
  "etkinlikler": [
   {
-   "id": "b546595ac041",
-   "baslik": "Yalçın Koç'un Arkitektonik Dil Anlayışı",
+   "id": "246c117cbba7",
+   "baslik": "Değişen Dünyada İnsan Onuru",
    "tarih": "2026-12-08",
    "bitis": null,
-   "saat": "14:00",
+   "saat": "10:30",
    "ilce": "Yunusemre",
    "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
    "kategori": "Diğer",
@@ -34,8 +34,8 @@
    "ozet": null,
    "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/yalcin-koc-un-arkitektonik-dil-anlayisi#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261202161045432-ZGQX2.jpg"
+   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/degisen-dunyada-insan-onuru#baslangic",
+   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261208095956531-KAC9X.jpg"
   },
   {
    "id": "87cd5e759703",
@@ -54,6 +54,38 @@
    "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261027112426373-65CXL.png"
   },
   {
+   "id": "3e8d44f4c7b9",
+   "baslik": "Geleceği Birlikte Şekillendirmek: Roketsan Vizyonu",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Yunusemre",
+   "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/gelecegi-birlikte-sekillendirmek-roketsan-vizyonu#baslangic",
+   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261208143521688-6N4YZ.jpg"
+  },
+  {
+   "id": "fafab307dec2",
+   "baslik": "Pusula: Hayat ve Geleceğe Hazırlık İçin Çoklu Okuryazarlık Akademisi",
+   "tarih": "2026-12-10",
+   "bitis": "2026-12-17",
+   "saat": "14:00",
+   "ilce": "Yunusemre",
+   "mekan": "Manisa Bülent Koşmaz Fen Lisesi, Manisa Sosyal Bilimler Lisesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/pusula-hayat-ve-gelecege-hazirlik-icin-coklu-okuryazarlik-akademisi#baslangic",
+   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261207162158893-CVCUJ.jpg"
+  },
+  {
    "id": "e370acfbe8e5",
    "baslik": "Gıda Güvenliği İlkeleri ve Standartları, Gıda Denetimleri ve Kontrolü",
    "tarih": "2026-12-10",
@@ -70,20 +102,20 @@
    "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261123142007419-M6E55.jpg"
   },
   {
-   "id": "fafab307dec2",
-   "baslik": "Pusula: Hayat ve Geleceğe Hazırlık İçin Çoklu Okuryazarlık Akademisi",
+   "id": "e4017a6fa8d4",
+   "baslik": "Ekranın Arkasındaki Haklarım",
    "tarih": "2026-12-10",
-   "bitis": "2026-12-17",
+   "bitis": null,
    "saat": "14:00",
    "ilce": "Yunusemre",
-   "mekan": "Manisa Bülent Koşmaz Fen Lisesi, Manisa Sosyal Bilimler Lisesi",
+   "mekan": "Manisa Dündar Çiloğlu Anadolu Lisesi",
    "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/pusula-hayat-ve-gelecege-hazirlik-icin-coklu-okuryazarlik-akademisi#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261203161501226-8JQMA.jpg"
+   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/ekranin-arkasindaki-haklarim#baslangic",
+   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261208084112512-VQPDV.jpg"
   }
  ],
  "kaynaklar": [
@@ -91,7 +123,7 @@
    "ad": "Manisa Celal Bayar Üniversitesi",
    "tur": "universite",
    "url": "https://www.mcbu.edu.tr",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

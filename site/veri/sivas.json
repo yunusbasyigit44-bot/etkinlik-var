@@ -1,6 +1,6 @@
 {
  "il": "sivas",
- "guncelleme": "2026-12-07T15:57+03:00",
+ "guncelleme": "2026-12-08T17:19+03:00",
  "ilceler": [
   "Merkez",
   "Akıncılar",
@@ -21,54 +21,6 @@
   "Zara"
  ],
  "etkinlikler": [
-  {
-   "id": "5e4f39fe16f1",
-   "baslik": "Güzellik ve Beden Algısı: Psikoloji, Medya ve Hukuk Paneli",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Güzellik ve Beden Algısı: Psikoloji, Medya ve Hukuk Paneli",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19688-guzellik-ve-beden-algisi-psikoloji-medya-ve-hukuk-paneli",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Guzellik-ve-Beden-Algisi--Psikoloji-Medya-ve-Hukuk-Paneli-44008.jpg"
-  },
-  {
-   "id": "4c69c3eddff1",
-   "baslik": "Bozkırın Tanıkları- Kişisel Resim Sergisi",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Bozkırın Tanıkları- Kişisel Resim Sergisi",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19687-bozkirin-taniklari-kisisel-resim-sergisi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Bozkirin-Taniklari--Kisisel-Resim-Sergisi-83380.jpg"
-  },
-  {
-   "id": "ab89d7a75367",
-   "baslik": "UFEST (Ulaşım Festivali)",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": "UFEST (Ulaşım Festivali) Etkinlik Programı 7 Aralık 2026 Pazartesi 10.00–17.00 | Stand Ziyaretleri 8 Aralık 2026 Salı 10.00–17.00 | Stand Ziyaretleri 13.00 | Ulaştırma ve Altyapı Bakan Yardımcısı Sayı",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19577-ufest-ulasim-festivali",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/195/UFEST--67221.jpeg"
-  },
   {
    "id": "e8f5c0e0122b",
    "baslik": "Çayırın En Tuhaf Yuvası",
@@ -148,6 +100,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi",
    "gorsel": "veri/gorsel/dt-cayirin-en-tuhaf-yuvasi.jpg"
+  },
+  {
+   "id": "13223948ebb7",
+   "baslik": "Stem Etkinliği- Odyometri Programı",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Stem Etkinliği- Odyometri Programı",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19708-stem-etkinligi-odyometri-programi",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/197/Stem-Etkinligi--Odyometri-Programi-76735.jpg"
   },
   {
    "id": "8a96cf7c213d",
@@ -246,6 +214,22 @@
    "gorsel": "veri/gorsel/dt-sark-discisi.jpg"
   },
   {
+   "id": "f57c0d360ba0",
+   "baslik": "Akademik Liderlik ve Yönetim Becerileri- Mendeley Programı",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Akademik Liderlik ve Yönetim Becerileri- Mendeley Programı",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19709-akademik-liderlik-ve-yonetim-becerileri-mendeley-programi",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/197/Akademik-Liderlik-ve-Yonetim-Becerileri--Mendeley-Programi-54621.jpg"
+  },
+  {
    "id": "85c9dfd8b0a1",
    "baslik": "Evlilik Öncesi Eğitim Modül 3 Aile ve Sağlık",
    "tarih": "2026-12-11",
@@ -310,6 +294,22 @@
    "gorsel": "veri/gorsel/dt-sark-discisi.jpg"
   },
   {
+   "id": "76198059f956",
+   "baslik": "Türk Dünyasında Entegrasyon ve Ortak Gelecek Çalıştayı",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": "Türk Dünyasında Entegrasyon ve Ortak Gelecek Çalıştayı",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19724-turk-dunyasinda-entegrasyon-ve-ortak-gelecek-calistayi",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/197/Turk-Dunyasinda-Entegrasyon-ve-Ortak-Gelecek-calistayi-31595.jpg"
+  },
+  {
    "id": "5fbe964a9d1a",
    "baslik": "Ders Kitabında Yazmayanlar- Sigortacılıkta Sınavlar, Acentelik ve Kariyer Yolculuğu",
    "tarih": "2026-12-14",
@@ -356,6 +356,38 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi",
    "gorsel": "veri/gorsel/dt-cayirin-en-tuhaf-yuvasi.jpg"
+  },
+  {
+   "id": "f03275014224",
+   "baslik": "Beyaz",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Atatürk Kültür Merkezi Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/beyaz",
+   "gorsel": "veri/gorsel/dt-beyaz.jpg"
+  },
+  {
+   "id": "431c8275e70c",
+   "baslik": "TÜBİTAK 2209-A ve Lisans Öğrencisi Katılımlı Araştırma Projeleri: Proje Hazırlama ve Süreçler Hakkında Genel Bilgilendirme",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "TÜBİTAK 2209-A ve Lisans Öğrencisi Katılımlı Araştırma Projeleri: Proje Hazırlama ve Süreçler Hakkında Genel Bilgilendirme",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19721-tubitak-2209-a-ve-lisans-ogrencisi-katilimli-arastirma-projeleri-proje-hazirlama-ve-surecler-hakkinda-genel-bilgilendirme",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/197/TuBiTAK-2209-A-ve-Lisans-ogrencisi-Katilimli-Arastirma-Projeleri--Proje-Hazirlama-ve-Surecler-Hakkinda-Genel-Bilgilendirme-18034.jpg"
   },
   {
    "id": "162a822ffa46",
@@ -630,6 +662,22 @@
    "gorsel": "veri/gorsel/dt-cayirin-en-tuhaf-yuvasi.jpg"
   },
   {
+   "id": "ecf10fe4d004",
+   "baslik": "Dönem Sonu Resim Sergisi",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "Dönem Sonu Resim Sergisi",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19710-donem-sonu-resim-sergisi",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/197/Donem-Sonu-Resim-Sergisi-29575.jpg"
+  },
+  {
    "id": "573e9942771c",
    "baslik": "Kral Olmak İstemeyen Aslan",
    "tarih": "2026-12-29",
@@ -691,7 +739,7 @@
    "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19233-bellegin-gorsel-anlatisi-sozlu-tarih-ve-sinema",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/192/Bellegin-Gorsel-Anlatisi--Sozlu-Tarih-ve-Sinema-93592.jpeg"
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/192/Bellegin-Gorsel-Anlatisi--Sozlu-Tarih-ve-Sinema-27475.jpeg"
   },
   {
    "id": "29c659f69832",
@@ -707,7 +755,7 @@
    "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19316-yapay-zeka-ve-medyanin-donusumu",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/193/Yapay-Zeka-ve-Medyanin-Donusumu-76217.jpeg"
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/193/Yapay-Zeka-ve-Medyanin-Donusumu-59296.jpeg"
   },
   {
    "id": "92099bdaa2f7",
@@ -723,7 +771,7 @@
    "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19234-dijital-ortamlarda-erkeklik-anlayisinin-olusmasi-yayilmasi-ve-kadin-dusmanligiyla-iliskisi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/192/Dijital-Ortamlarda-Erkeklik-Anlayisinin-Olusmasi-Yayilmasi-ve-Kadin-Dusmanligiyla-iliskisi-37157.jpeg"
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/192/Dijital-Ortamlarda-Erkeklik-Anlayisinin-Olusmasi-Yayilmasi-ve-Kadin-Dusmanligiyla-iliskisi-30440.jpeg"
   }
  ],
  "kaynaklar": [
@@ -731,14 +779,14 @@
    "ad": "Sivas Cumhuriyet Üniversitesi",
    "tur": "universite",
    "url": "https://www.cumhuriyet.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 23,
+   "etkinlik_sayisi": 25,
    "durum": "çalışıyor"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 21,
+   "etkinlik_sayisi": 22,
    "durum": "çalışıyor"
   },
   {

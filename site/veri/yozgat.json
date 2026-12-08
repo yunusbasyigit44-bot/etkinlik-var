@@ -1,6 +1,6 @@
 {
  "il": "yozgat",
- "guncelleme": "2026-12-07T15:58+03:00",
+ "guncelleme": "2026-12-08T17:20+03:00",
  "ilceler": [
   "Merkez",
   "Akdağmadeni",
@@ -19,22 +19,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "fe9d5da3977f",
-   "baslik": "Engel Tanımayan Minik Kalpler",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4303",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/d0fe9959.jpg"
-  },
-  {
    "id": "81c20993c7f1",
    "baslik": "Akademik Bilgiden Sanayiye Fikirden Geleceğe",
    "tarih": "2026-12-08",
@@ -49,6 +33,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4302",
    "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/201c14a8.jpeg"
+  },
+  {
+   "id": "da365b31ea36",
+   "baslik": "Veteriner Hekimlikte Akademik Kariyer Yolculuğu",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4310",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/0dc879d7.png"
   },
   {
    "id": "01f95f9ff8f2",
@@ -99,52 +99,52 @@
    "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/52f84ada.png"
   },
   {
-   "id": "9296e962a07d",
-   "baslik": "IV. Ulusal Bozok Fen Edebiyat Fakültesi Öğrenci Sempozyumu",
+   "id": "76518fdc7d79",
+   "baslik": "3. Matematik Günleri",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4306",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/0bb4fcf9.png"
+  },
+  {
+   "id": "8b89f0b4f5de",
+   "baslik": "3. Matematik Günleri - Gizlilik ve Güven: Modern Kriptografik Araçlara Genel Bakış",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4308",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/dde86ef4.png"
+  },
+  {
+   "id": "45cb8733a009",
+   "baslik": "Tiyatro: Neye Niyet Neye Kısmet",
    "tarih": "2026-12-15",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
    "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Edebiyat",
+   "kategori": "Tiyatro",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Yozgat Bozok Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4249",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/5c90865e.jpg"
-  },
-  {
-   "id": "a837035af7d6",
-   "baslik": "Şeb-i Arûs Töreni",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4301",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/33eb7e9b.jpg"
-  },
-  {
-   "id": "e4001f6a4864",
-   "baslik": "Konferans: \"Hz. Mevlana Bize Ne Söylüyor?\"",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4304",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/579d8ba2.png"
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4309",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/ca0fde36.png"
   }
  ],
  "kaynaklar": [

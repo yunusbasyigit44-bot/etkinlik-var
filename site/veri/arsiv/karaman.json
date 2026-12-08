@@ -1,5 +1,37 @@
 [
  {
+  "id": "f09ec15692e8",
+  "baslik": "Dünya Engelliler Günü Söylesisi",
+  "tarih": "2026-12-07",
+  "bitis": null,
+  "saat": "15:00",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4193",
+  "gorsel": null
+ },
+ {
+  "id": "cf1fb84ff0cd",
+  "baslik": "Konser",
+  "tarih": "2026-12-07",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4194",
+  "gorsel": null
+ },
+ {
   "id": "8c30eb125e81",
   "baslik": "Gönüllülügün Önemi Söylesisi",
   "tarih": "2026-12-05",

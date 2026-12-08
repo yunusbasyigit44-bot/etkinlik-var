@@ -1,5 +1,37 @@
 [
  {
+  "id": "32e3cdd4b960",
+  "baslik": "Lego Etkinliği",
+  "tarih": "2026-12-07",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Merkez",
+  "mekan": "Yaşlılık Çalışmaları Uygulama ve Araştırma Merkezi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13720/1/lego-etkinligi",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13720/4_13720_2026-11-30-06-33-51-454880_thumb.webp"
+ },
+ {
+  "id": "96e1363dd2dd",
+  "baslik": "Bir Kelime Bin Hikaye",
+  "tarih": "2026-12-07",
+  "bitis": null,
+  "saat": "18:00",
+  "ilce": "Merkez",
+  "mekan": "Medusa Vadi Kafe",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13764/1/bir-kelime-bin-hikaye",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13764/4_13764_2026-12-07-06-58-54-709352_thumb.webp"
+ },
+ {
   "id": "b5761780e531",
   "baslik": "Temiz Bir Kampüs 3",
   "tarih": "2026-12-04",

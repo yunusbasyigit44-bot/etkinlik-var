@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-12-07T15:41+03:00",
+ "guncelleme": "2026-12-08T17:01+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -116,22 +116,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bakarsan-cumhuriyeti-gorursun",
    "gorsel": null
-  },
-  {
-   "id": "17c4c950f03d",
-   "baslik": "Barış Adası",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/baris-adasi",
-   "gorsel": "veri/gorsel/dt-baris-adasi.jpg"
   },
   {
    "id": "9b2bb390b17e",
@@ -294,8 +278,8 @@
    "gorsel": null
   },
   {
-   "id": "2a00f9225ede",
-   "baslik": "\"Hak Neresi , İnsan Nereye Düşer\" Konferansı",
+   "id": "26b7743005e3",
+   "baslik": "Yusuf Kaplan Konferansi",
    "tarih": "2026-12-10",
    "bitis": null,
    "saat": "14:00",
@@ -306,8 +290,24 @@
    "ozet": null,
    "kaynak_ad": "Bursa Teknik Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/12850/hak-neresi-i%CC%87nsan-nereye-d%C3%BC%C5%9Fer-konferans%C4%B1",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/12798/yusuf-kaplan-konferansi",
    "gorsel": null
+  },
+  {
+   "id": "3aac5b403acb",
+   "baslik": "Toprak Ana Günü",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/toprak-ana-gunuEVL0W",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5217.jpg"
   },
   {
    "id": "b363c1d1eef9",
@@ -358,22 +358,6 @@
    "gorsel": "veri/gorsel/dt-bu-da-gecer-ya-hu.jpg"
   },
   {
-   "id": "94e448d640f7",
-   "baslik": "Kişiler Arası İlişkiler ve Etkili İletişim Eğitimi",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Yıldırım",
-   "mekan": "Mimar Sinan Yerleşkesi Ali Sürmen Salon (G Blok Zemin Kat)",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bursa Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/12944/ki%C5%9Filer-aras%C4%B1-i%CC%87li%C5%9Fkiler-ve-etkili-i%CC%87leti%C5%9Fim-e%C4%9Fitimi",
-   "gorsel": null
-  },
-  {
    "id": "1415e04f6555",
    "baslik": "İhsaniye Çalışma Kulübü açılıyor!",
    "tarih": "2026-12-11",
@@ -388,6 +372,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/ihsaniye-calisma-kulubu-aciliyor",
    "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5209.jpg"
+  },
+  {
+   "id": "c3b13be9cdf6",
+   "baslik": "Bir Yönetmen Bir Söyleşi",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "17:30",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/bir-yonetmen-bir-soylesiYHTRC",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5218.jpg"
   },
   {
    "id": "cd180bb5837d",
@@ -891,14 +891,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 36,
+   "etkinlik_sayisi": 35,
    "durum": "çalışıyor"
   },
   {
    "ad": "Bursa Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://btu.edu.tr/tr/etkinlik",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {
@@ -912,7 +912,7 @@
    "ad": "Nilüfer Belediyesi",
    "tur": "belediye",
    "url": "https://www.nilufer.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

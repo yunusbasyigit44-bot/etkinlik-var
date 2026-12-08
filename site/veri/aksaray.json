@@ -1,6 +1,6 @@
 {
  "il": "aksaray",
- "guncelleme": "2026-12-07T15:58+03:00",
+ "guncelleme": "2026-12-08T17:21+03:00",
  "ilceler": [
   "Merkez",
   "Ağaçören",
@@ -77,6 +77,22 @@
    "gorsel": null
   },
   {
+   "id": "8fdd31d30117",
+   "baslik": "Akademide Yapay Zekanın Etik Kullanımı",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Merkez",
+   "mekan": "ASÜ Fen Edebiyat Fakültesi Mine Nur Uysal Konferans Salonu",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Aksaray Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.aksaray.edu.tr/akademide-yapay-zekanin-etik-kullanimi",
+   "gorsel": null
+  },
+  {
    "id": "5eb57925221c",
    "baslik": "Sağlıklı Yaşam ve Pilates Eğitimi",
    "tarih": "2026-12-21",
@@ -98,7 +114,7 @@
    "ad": "Aksaray Üniversitesi",
    "tur": "universite",
    "url": "https://www.aksaray.edu.tr/Etkinlik-takvimi",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

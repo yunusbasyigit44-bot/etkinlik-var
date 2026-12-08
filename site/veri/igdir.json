@@ -1,14 +1,38 @@
 {
  "il": "igdir",
- "guncelleme": "2026-12-07T15:59+03:00",
+ "guncelleme": "2026-12-08T17:22+03:00",
  "ilceler": [
   "Merkez",
   "Aralık",
   "Karakoyunlu",
   "Tuzluca"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "5689329e5c00",
+   "baslik": "\"Haydar Aliyev’in Mirasıyla: Kardeşliğimiz Tuvalde!\" Konulu Resim Yarışması",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Merkez",
+   "mekan": "Iğdır Üniversitesi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Iğdır Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/haydar-aliyevin-mirasyla-kardesligimiz-tuvalde-konulu-resim-yarsmas-50/register",
+   "gorsel": "https://www.igdir.edu.tr/web/image/58147-dc56435b/1.jfif"
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Iğdır Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.igdir.edu.tr/events/",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Aralık, Karakoyunlu, Tuzluca belediyeleri",
    "tur": "belediye",
@@ -43,13 +67,6 @@
    "url": "https://www.igdir.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
-  },
-  {
-   "ad": "Iğdır Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.igdir.edu.tr/events/",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Iğdır İl Kültür ve Turizm Müdürlüğü",

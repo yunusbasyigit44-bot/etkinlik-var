@@ -1,5 +1,21 @@
 [
  {
+  "id": "fe9d5da3977f",
+  "baslik": "Engel Tanımayan Minik Kalpler",
+  "tarih": "2026-12-07",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Yozgat Bozok Üniversitesi",
+  "kategori": "Çocuk",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Yozgat Bozok Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4303",
+  "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/d0fe9959.jpg"
+ },
+ {
   "id": "4a406153fa4e",
   "baslik": "Tek Sağlık Paneli",
   "tarih": "2026-12-03",

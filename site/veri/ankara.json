@@ -1,6 +1,6 @@
 {
  "il": "ankara",
- "guncelleme": "2026-12-07T15:39+03:00",
+ "guncelleme": "2026-12-08T16:59+03:00",
  "ilceler": [
   "Akyurt",
   "Altındağ",
@@ -29,22 +29,6 @@
   "Yenimahalle"
  ],
  "etkinlikler": [
-  {
-   "id": "90cd52947081",
-   "baslik": "Le Nozze Dı Fıgaro ''Figaro’nun Düğünü''",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Opera Sahnesi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://www.operabale.gov.tr/directorates/ankara-opera-ve-balesi-1",
-   "gorsel": "veri/gorsel/dob-1-3373.webp"
-  },
   {
    "id": "1085ff7f634a",
    "baslik": "Kontrabas",
@@ -444,6 +428,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
    "gorsel": "veri/gorsel/dt-gun-eksilmesin-penceremden.jpg"
+  },
+  {
+   "id": "2738a9c397ac",
+   "baslik": "Doğa Yazınında Ekolojik Restorasyon: Tarboo'dan Ankara'ya",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "12:40",
+   "ilce": "Çankaya",
+   "mekan": "Hacettepe Üniversitesi",
+   "kategori": "Doğa & Gezi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Hacettepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlikler.hacettepe.edu.tr/tr/doga_yazininda_ekolojik_restor-3526",
+   "gorsel": "https://fs.hacettepe.edu.tr/etkinlik/2026/12-aralik/cevher_vitrin.jpg"
   },
   {
    "id": "5b445f568288",
@@ -1004,6 +1004,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
    "gorsel": "veri/gorsel/dt-iki-kisilik-hirgur.jpg"
+  },
+  {
+   "id": "21b52cfc7a03",
+   "baslik": "Frekans",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Opera Sahnesi",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/frekans-ankara-dob",
+   "gorsel": "veri/gorsel/dob-1-3288.webp"
   },
   {
    "id": "42acd1ef7cce",
@@ -2254,8 +2270,8 @@
    "gorsel": "veri/gorsel/dt-kilicarslan.webp"
   },
   {
-   "id": "2a6faf0a0477",
-   "baslik": "Adiedi",
+   "id": "a59b5a082baa",
+   "baslik": "İzafiyet",
    "tarih": "2026-12-29",
    "bitis": null,
    "saat": "20:00",
@@ -2266,8 +2282,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/adiedi",
-   "gorsel": "veri/gorsel/dt-adiedi.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/izafiyet",
+   "gorsel": "veri/gorsel/dt-izafiyet.jpg"
   },
   {
    "id": "6e387a1c6286",
@@ -2366,8 +2382,8 @@
    "gorsel": "veri/gorsel/dt-kilicarslan.webp"
   },
   {
-   "id": "71796ee41762",
-   "baslik": "Adiedi",
+   "id": "0c3a22f7565e",
+   "baslik": "İzafiyet",
    "tarih": "2026-12-30",
    "bitis": null,
    "saat": "20:00",
@@ -2378,8 +2394,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/adiedi",
-   "gorsel": "veri/gorsel/dt-adiedi.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/izafiyet",
+   "gorsel": "veri/gorsel/dt-izafiyet.jpg"
   },
   {
    "id": "189cef15f10f",
@@ -2593,7 +2609,7 @@
    "ad": "Hacettepe Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlikler.hacettepe.edu.tr/",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

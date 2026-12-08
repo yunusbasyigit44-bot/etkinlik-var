@@ -1,5 +1,21 @@
 [
  {
+  "id": "2fa88a6ff1cc",
+  "baslik": "7 Aralık Sivil Havacılık Günü \"Gökyüzünün Arka Planı\"",
+  "tarih": "2026-12-07",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Merkez",
+  "mekan": "Prof. Dr. Erdoğan Büyükkasap Kongre ve Kültür Merkezi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "KONFERANS",
+  "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://ebyu.edu.tr/etkinlik/7-aralik-sivil-havacilik-gunu-gokyuzunun-arka-plani/",
+  "gorsel": null
+ },
+ {
   "id": "df149ca19cb1",
   "baslik": "Erteleme Döngüsünü Kırıyorum / Atölye Çalışması",
   "tarih": "2026-12-03",

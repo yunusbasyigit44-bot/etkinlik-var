@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-07T15:37+03:00",
+ "guncelleme": "2026-12-08T16:55+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -37,38 +37,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://topluluklar.aku.edu.tr/admn/afisler/20261015131858_afyon_afis_son.jpg"
-  },
-  {
-   "id": "dac647cd53a8",
-   "baslik": "Kentin Erişilebilirlik Haritası Adlı Evrensel Tasarım Dersi Öğrenci Çalışmaları Sergisi",
-   "tarih": "2026-12-03",
-   "bitis": "2026-12-07",
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "GSF 1.Kat - İç Mimarlık ve Çevre Tasarımı Bölümü Sergi Alanı",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Karma Sergi · Güzel Sanatlar Fakültesi̇",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261201013544_3_aralik_poster.jpeg"
-  },
-  {
-   "id": "10b591a24656",
-   "baslik": "Panoryus Academy Çevrimiçi Kullanıcı Eğitimi",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Çevrimiçi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim Programı · Kütüphane Ve Dokümantasyon Dai̇re Başkanliği",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204135431_panoryus_academy_1-476.jpg"
   },
   {
    "id": "b50c01569211",
@@ -135,6 +103,22 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261207094240_airistoai.jpg"
   },
   {
+   "id": "2c16d6a4aacc",
+   "baslik": "Münazara Yarışması",
+   "tarih": "2026-12-08",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Merkez",
+   "mekan": "Abdullah Kaptan Konferans Salonu",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": "MÜNAZARA · Münazara Topluluğu",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": null
+  },
+  {
    "id": "edb0e6a5c78e",
    "baslik": "Ayşegül Türedi Özenin Kişisel Sergisi",
    "tarih": "2026-12-08",
@@ -149,6 +133,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261203013659_aysegul_turedi_ozen_afis.jpeg"
+  },
+  {
+   "id": "86f4b916b013",
+   "baslik": "Milli Teknoloji Zirvesi",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Merkez",
+   "mekan": "İbrahim Küçükkurt Konferans Salonu",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Konferans · Akü Teknofest Topluluğu",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://topluluklar.aku.edu.tr/admn/afisler/20261208103400_whatsapp_image_2026-12-08_at_10.05.48_1.jpeg"
   },
   {
    "id": "860c25209773",
@@ -199,6 +199,22 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204101731_whatsapp_image_2026-12-04_at_09..jpg"
   },
   {
+   "id": "ef71cfe5ecac",
+   "baslik": "Filistin için Ses Ver",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "15:30",
+   "ilce": "Merkez",
+   "mekan": "Atatürk Kongre Merkezi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "Yürüyüş - Konferans - Sergi · Uluslararasi Öğrenci̇ Topluluğu",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://topluluklar.aku.edu.tr/admn/afisler/20261208152236_filistin_icin_ses_ver_duzeltillmis.jpg"
+  },
+  {
    "id": "6853116ddee1",
    "baslik": "Zelişah \\u0026 Mustafa Konseri",
    "tarih": "2026-12-12",
@@ -213,6 +229,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.afyon.bel.tr/guncel/etkinlikler/zelisah-mustafa-konseri",
    "gorsel": "https://www.afyon.bel.tr/uploads/etkinlik/78ad65ee-05e9-4b25-af60-b278ffe7cab2/gorsel/2026/12/9ec12d9f-b597-47d9-8a07-ad0a5c5d573c-zelişah web sitesi-medium.webp"
+  },
+  {
+   "id": "6b2a72a7aef0",
+   "baslik": "İntihal.net ve Plagix.Ai Bilgilendirme Toplantısı",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Merkez",
+   "mekan": "Çevrimiçi (Zoom)",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim Programı · Kütüphane Ve Dokümantasyon Dai̇re Başkanliği",
+   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://aku.edu.tr/etkinlikler",
+   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261208091651_intihalnet_ve_plagixai.jpg"
   },
   {
    "id": "5a4607271068",
@@ -268,7 +300,7 @@
    "ad": "Afyon Kocatepe Üniversitesi",
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 14,
+   "etkinlik_sayisi": 17,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-07T15:40+03:00",
+ "guncelleme": "2026-12-08T16:59+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -100,6 +100,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://haber.adu.edu.tr/etkinlik/para-yonetimi-ve-ileri-duzey-borsa--trade-teknikleri-2000148690",
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103161403-VSILD7TF23OHC5VY17S4-000024810402441686762721.png"
+  },
+  {
+   "id": "ec2eb3cd586a",
+   "baslik": "ADÜ Dijital Dönüşüm Lansmanı",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Efeler",
+   "mekan": "Atatürk Kongre Merkezi Aydın Bey Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Lansman",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/adu-dijital-donusum-lansmani-2000148865",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261208085729-MAGE20261208AT084756-000056981304591182418026.jpeg"
   },
   {
    "id": "ea96db5d243c",
@@ -299,7 +315,7 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 17,
+   "etkinlik_sayisi": 18,
    "durum": "çalışıyor"
   },
   {

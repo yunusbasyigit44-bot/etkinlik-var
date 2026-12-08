@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-08",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,31 +9,19 @@
    "elle": true
   },
   {
-   "id": "90cd52947081",
+   "id": "0b8e6cd3e609",
    "not": "Ankara'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "4c79a7635c63",
-   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
+   "id": "affb473db39c",
+   "not": "Antalya'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "18d5c4d2881e",
+   "id": "f8edea1c6ae7",
    "not": "İzmir'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "9fe46e9239f7",
-   "not": "Eskişehir'de canlı müzik keyfi."
-  },
-  {
-   "id": "1b8895238ae4",
-   "not": "Isparta'da canlı müzik keyfi."
-  },
-  {
-   "id": "ab89d7a75367",
-   "not": "Sivas'ta festival havası."
-  },
-  {
-   "id": "f95404982ef9",
+   "id": "99cddc5b8a1d",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
@@ -43,6 +31,18 @@
   {
    "id": "fb0457ea39a4",
    "not": "Ankara'da geleneksel ezgiler."
+  },
+  {
+   "id": "6cb8979d125d",
+   "not": "Eskişehir'de canlı müzik keyfi."
+  },
+  {
+   "id": "4c2b904d72b7",
+   "not": "Muğla'da geleneksel ezgiler."
+  },
+  {
+   "id": "2761518dccbd",
+   "not": "Hakkari'de canlı müzik keyfi."
   },
   {
    "id": "0ca8d8f47d51",
@@ -57,12 +57,12 @@
    "not": "İstanbul'da perde açılıyor."
   },
   {
-   "id": "a00303c71871",
-   "not": "Gaziantep'te gezip görülecek bir sergi."
+   "id": "6bc1fa56d944",
+   "not": "İstanbul'da kahkaha garantili bir akşam."
   },
   {
-   "id": "dac647cd53a8",
-   "not": "Afyonkarahisar'da gezip görülecek bir sergi."
+   "id": "a00303c71871",
+   "not": "Gaziantep'te gezip görülecek bir sergi."
   },
   {
    "id": "a2f4afb549c1",

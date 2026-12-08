@@ -1,5 +1,21 @@
 [
  {
+  "id": "90cd52947081",
+  "baslik": "Le Nozze Dı Fıgaro ''Figaro’nun Düğünü''",
+  "tarih": "2026-12-07",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Çankaya",
+  "mekan": "Opera Sahnesi",
+  "kategori": "Opera & Bale",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://www.operabale.gov.tr/directorates/ankara-opera-ve-balesi-1",
+  "gorsel": null
+ },
+ {
   "id": "59d84f53221c",
   "baslik": "Sefiller",
   "tarih": "2026-12-06",

@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-07T15:40+03:00",
+ "guncelleme": "2026-12-08T17:00+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,54 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "74045ce263f0",
-   "baslik": "Teknik Gezi",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Ayvalık",
-   "mekan": "Ayvalık Hudut Kapısı, Ayvalık Liman Başkanlığı, Ayvalık Gümrük Müdürlüğü",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Ayvalik Meslek Yüksekokulu",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Hayribey_Gezi_1796293965.jpeg"
-  },
-  {
-   "id": "1baba82e7cef",
-   "baslik": "Basınç Yaralanmalarını Durduralım: Önlemek İyileştirmekten Daha Kolay” Etkinliği",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Bandırma",
-   "mekan": "Nazım Hikmet Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bandırma Onyedi Eylül Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste/Basinc-Yaralanmalarini-Durduralim-Onlemek-Iyilestirmekten-Daha-Kolay-Etkinligi-1984?k=-1",
-   "gorsel": null
-  },
-  {
-   "id": "fb3871a2bb03",
-   "baslik": "Global Tourism Market | Uluslararası Çevrim İçi Seminer",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "15:30",
-   "ilce": "Altıeylül",
-   "mekan": "Çevrimiçi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Turi̇zm Fakültesi̇",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_IMG-20261207-WA0002_1796636821.jpg"
-  },
   {
    "id": "0c93def2c86a",
    "baslik": "Wellness Turizminin Kalbinden Bilgi ve Tecrübe Buluşması",
@@ -121,6 +73,38 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Edremit_K%C3%B6rfezi%E2%80%99nden_Giri%C5%9Fimcilik_%C3%96rnekleri_1796200359.png"
   },
   {
+   "id": "db858322c295",
+   "baslik": "Bir Çocuğun Hayatına Dokunmak – Koruyucu Aile Modeli",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Karesi",
+   "mekan": "Balıkesir Üniversitesi Necatibey Eğitim Fakültesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "60+Tazelenme Üniversitesi Koordi̇natörlüğü",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_60%2B_Tazelenme_koruyucu_aile_konferans%C4%B1_1796674759.png"
+  },
+  {
+   "id": "17ec5d2cf5d5",
+   "baslik": "Turizm Sektöründe Kariyer Olanakları Söyleşisi",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Altıeylül",
+   "mekan": "Kırmızı Salon",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Turizm_Sekt%C3%B6r%C3%BCnde_Kariyer_Olanaklar%C4%B1_S%C3%B6yle%C5%9Fisi_1796733325.jpeg"
+  },
+  {
    "id": "f13d05ddcbe0",
    "baslik": "PC Gümrük Külliyatı ile Teoriden Pratiğe Uluslararası Ticaret",
    "tarih": "2026-12-11",
@@ -134,7 +118,7 @@
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_UAT_G%C3%BCmr%C3%BCk_K%C3%BClliyat%C4%B1_1796291385.png"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_UAT_G%C3%BCmr%C3%BCk_K%C3%BClliyat%C4%B1_1796735607.png"
   },
   {
    "id": "d13d8929c5e9",
@@ -258,13 +242,6 @@
    "durum": "çalışıyor"
   },
   {
-   "ad": "Bandırma Onyedi Eylül Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste?k=-1",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Altıeylül, Karesi, Edremit, Ayvalık belediyeleri",
    "tur": "belediye",
    "url": null,
@@ -298,6 +275,13 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "oyun takvimi yayımlanmıyor"
+  },
+  {
+   "ad": "Bandırma Onyedi Eylül Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste?k=-1",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",

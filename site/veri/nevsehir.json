@@ -1,6 +1,6 @@
 {
  "il": "nevsehir",
- "guncelleme": "2026-12-07T15:54+03:00",
+ "guncelleme": "2026-12-08T17:16+03:00",
  "ilceler": [
   "Merkez",
   "Acıgöl",
@@ -12,22 +12,6 @@
   "Ürgüp"
  ],
  "etkinlikler": [
-  {
-   "id": "97fd1095483a",
-   "baslik": "“Ayakta Durmak İstiyorum\" Tiyatro Oyunu",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Nevşehir Hacı Bektaş Veli Üniversitesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": "Kültürel Etkinlik",
-   "kaynak_ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.nevsehir.edu.tr/tr/59987",
-   "gorsel": null
-  },
   {
    "id": "029dc2bd091a",
    "baslik": "\"Bir Yaz Gecesi Rüyası\" Tiyatro Oyunu",
@@ -66,7 +50,7 @@
    "ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
    "tur": "universite",
    "url": "https://www.nevsehir.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

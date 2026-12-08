@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-07T15:46+03:00",
+ "guncelleme": "2026-12-08T17:06+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -9,22 +9,6 @@
   "Yüksekova"
  ],
  "etkinlikler": [
-  {
-   "id": "664f38f4f576",
-   "baslik": "YEDAM Bağımlılıkla Mücadele Faaliyetleri Seminerleri",
-   "tarih": "2026-12-07",
-   "bitis": null,
-   "saat": "09:30",
-   "ilce": "Merkez",
-   "mekan": "Abdürrahim Zapsu Konferans Salonu (2. Kat)",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/563/yedam-bagimlilikla-mucadele-faaliyetleri-seminerleri",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/563/cover/thumb/f36a5b287434449f999bda4e4a1a6547.webp"
-  },
   {
    "id": "a7113e3f2472",
    "baslik": "Akademik Teşvikte Yol Haritası: Başvuru Süreci ve Uygulamaları",
@@ -111,7 +95,7 @@
    "ad": "Hakkari Üniversitesi",
    "tur": "universite",
    "url": "https://www.hakkari.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

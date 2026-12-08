@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-07T15:53+03:00",
+ "guncelleme": "2026-12-08T17:15+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -32,54 +32,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2852/Sergi-%E2%80%9CBodrum_Mavisi%E2%80%9D_Karma_Sergi",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
-  },
-  {
-   "id": "b9c10f72d4c2",
-   "baslik": "Kariyer Planlaması: Yüksekten Uçmak İçin Yol Haritası",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/kariyer-planlamasi--yuksekten-ucmak-icin-yol-haritasi-4766",
-   "gorsel": null
-  },
-  {
-   "id": "004673c6f1e4",
-   "baslik": "Hava Yönetiminin Geleceği: Riskler ve Fırsatlar",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/hava-yonetiminin-gelecegi--riskler-ve-firsatlar-4767",
-   "gorsel": null
-  },
-  {
-   "id": "c828382d9326",
-   "baslik": "Bölüm Başkanı & Öğrenci Buluşması",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/bolum-baskani--ogrenci-bulusmasi-4769",
-   "gorsel": null
   },
   {
    "id": "606e1461f6f1",
@@ -128,6 +80,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/ozel-okullarda-beden-egitimi-ve-spor-ogretmenligi-4739",
    "gorsel": null
+  },
+  {
+   "id": "4c2b904d72b7",
+   "baslik": "Bodrum Türküleri Gecesi",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bodrum",
+   "mekan": "B.B Herodot Kültür Merkezi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2856/Turku_gecesi-Bodrum_Turkuleri_Gecesi",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
    "id": "9ac148ab34f9",
@@ -402,6 +370,22 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
+   "id": "c215d4b42385",
+   "baslik": "Yeni Yıl Şenliği",
+   "tarih": "2026-12-18",
+   "bitis": "2026-12-20",
+   "saat": "10:00",
+   "ilce": "Bodrum",
+   "mekan": "B.B Herodot Kültür Merkezi",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2857/Senlik-Yeni_Yil_Senligi",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+  },
+  {
    "id": "7595a4f1e66b",
    "baslik": "Akademik Personele Yönelik Öğretimsel Uyarlamalar",
    "tarih": "2026-12-18",
@@ -416,6 +400,54 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/akademik-personele-yonelik-ogretimsel-uyarlamalar-4765",
    "gorsel": null
+  },
+  {
+   "id": "404f4c0bd42f",
+   "baslik": "Deve Güreşi",
+   "tarih": "2026-12-20",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Bodrum",
+   "mekan": "Çamlık Mahallesi Deve Güreşi Arenası",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2859/Deve_Guresi-Deve_Guresi",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+  },
+  {
+   "id": "d284a0bce1ff",
+   "baslik": "Nar-Tugan Etkinlikleri",
+   "tarih": "2026-12-20",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Bodrum",
+   "mekan": "Gündoğan Balıkçılar Kahvesi Önü",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2858/Senlik-Nar-Tugan_Etkinlikleri",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+  },
+  {
+   "id": "1ef679016ccf",
+   "baslik": "Nar-Tugan Etkinlikleri",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "12:00",
+   "ilce": "Bodrum",
+   "mekan": "Kumbaçe Meydanı",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2860/Senlik-Nar-Tugan_Etkinlikleri",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
    "id": "dafaf32aa814",
@@ -466,6 +498,22 @@
    "gorsel": null
   },
   {
+   "id": "a7860341dfed",
+   "baslik": "Mandalina Festivali",
+   "tarih": "2026-12-27",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Bodrum",
+   "mekan": "Bitez Köy İçi",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2861/FEstival-Mandalina_Festivali",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+  },
+  {
    "id": "d4292aa1b0e9",
    "baslik": "Kadınlar Hentbol Süper Ligi Maçı Yalıkavakspor-Manisa B.B.",
    "tarih": "2026-12-27",
@@ -503,14 +551,14 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 21,
+   "etkinlik_sayisi": 18,
    "durum": "çalışıyor"
   },
   {
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 15,
    "durum": "çalışıyor"
   },
   {

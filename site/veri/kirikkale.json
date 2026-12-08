@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-07T15:59+03:00",
+ "guncelleme": "2026-12-08T17:21+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -14,25 +14,9 @@
  ],
  "etkinlikler": [
   {
-   "id": "09cf4a266b05",
-   "baslik": "Lipödemde Beslenme Yaklaşımı ve Vaka Çözümü",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10141",
-   "gorsel": null
-  },
-  {
-   "id": "f8393a3f928a",
-   "baslik": "İktisat Öğrenimi Zormu?",
-   "tarih": "2026-12-08",
+   "id": "7bed0be11d67",
+   "baslik": "AR-GE, İnovasyon, Yapy Zeka ve Dijitalleşmenin Geleceği",
+   "tarih": "2026-12-10",
    "bitis": null,
    "saat": null,
    "ilce": "Yahşihan",
@@ -42,13 +26,13 @@
    "ozet": null,
    "kaynak_ad": "Kırıkkale Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10140",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10152",
    "gorsel": null
   },
   {
-   "id": "d6a7f95ca856",
-   "baslik": "20 Saniye Büyük Bir Fark",
-   "tarih": "2026-12-08",
+   "id": "a141998888bc",
+   "baslik": "10 Aralık Dünya İnsan Hakları Günü",
+   "tarih": "2026-12-10",
    "bitis": null,
    "saat": null,
    "ilce": "Yahşihan",
@@ -58,7 +42,7 @@
    "ozet": null,
    "kaynak_ad": "Kırıkkale Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10113",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10151",
    "gorsel": null
   },
   {
@@ -110,6 +94,22 @@
    "gorsel": null
   },
   {
+   "id": "ca6df920170e",
+   "baslik": "Gençler İçin Avrpa Fırsatları",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10154",
+   "gorsel": null
+  },
+  {
    "id": "e2c56b2705f1",
    "baslik": "\"Topraktan Teknolojiye, Bilimden Geleceğe!\"",
    "tarih": "2026-12-16",
@@ -142,6 +142,22 @@
    "gorsel": null
   },
   {
+   "id": "b014441b28f5",
+   "baslik": "Geleceğe Hazırlık Konferans Serisi-IV",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10153",
+   "gorsel": null
+  },
+  {
    "id": "0bf6a3ff174b",
    "baslik": "Beslenmenin Dijital Dünyasına Doğru: Bebis Beslenme Bilgi Sistemi",
    "tarih": "2026-12-24",
@@ -163,7 +179,7 @@
    "ad": "Kırıkkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {

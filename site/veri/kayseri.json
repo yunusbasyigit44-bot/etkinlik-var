@@ -1,6 +1,6 @@
 {
  "il": "kayseri",
- "guncelleme": "2026-12-07T15:50+03:00",
+ "guncelleme": "2026-12-08T17:11+03:00",
  "ilceler": [
   "Akkışla",
   "Bünyan",
@@ -35,6 +35,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/masal-gulleri",
    "gorsel": "veri/gorsel/dt-masal-gulleri.webp"
+  },
+  {
+   "id": "0ba7809c6452",
+   "baslik": "''Sürdürülebilir Gelecek İçin; Su ve Su Analizleri\" Proje Açılış Dersi",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Melikgazi",
+   "mekan": "Erciyes Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Erciyes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/surdurulebilir-gelecek-icin-su-ve-su-analizleri-proje-acilis-dersi/10463",
+   "gorsel": "https://www.erciyes.edu.tr/images/Etkinlik/a9905692-9314-4222-9838-b678606cf1d1.jpg"
   },
   {
    "id": "d469906cb0f9",
@@ -273,7 +289,7 @@
    "ad": "Erciyes Üniversitesi",
    "tur": "universite",
    "url": "https://www.erciyes.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {
