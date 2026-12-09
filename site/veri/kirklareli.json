@@ -1,6 +1,6 @@
 {
  "il": "kirklareli",
- "guncelleme": "2026-12-08T17:11+03:00",
+ "guncelleme": "2026-12-09T19:09+03:00",
  "ilceler": [
   "Merkez",
   "Babaeski",
@@ -43,6 +43,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://etkinlik.luleburgaz.bel.tr/etkinlik/452",
    "gorsel": null
+  },
+  {
+   "id": "9200225b399e",
+   "baslik": "Trockyablues Seyirci Koroları",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Lüleburgaz",
+   "mekan": "LYSA",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Lüleburgaz Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://etkinlik.luleburgaz.bel.tr/etkinlik/453",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -50,7 +66,7 @@
    "ad": "Lüleburgaz Belediyesi",
    "tur": "belediye",
    "url": "https://etkinlik.luleburgaz.bel.tr/",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

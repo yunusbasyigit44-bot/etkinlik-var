@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-08",
+ "guncelleme": "2026-12-09",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,24 +9,16 @@
    "elle": true
   },
   {
-   "id": "0b8e6cd3e609",
-   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
+   "id": "1e6512004a9c",
+   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "affb473db39c",
-   "not": "Antalya'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "f8edea1c6ae7",
+   "id": "255c0c0df14c",
    "not": "İzmir'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "99cddc5b8a1d",
-   "not": "Eskişehir'de canlı müzik keyfi."
-  },
-  {
-   "id": "ea9543511068",
-   "not": "Konya'da geleneksel ezgiler."
+   "id": "500c2297b19f",
+   "not": "Antalya'da opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "fb0457ea39a4",
@@ -37,36 +29,44 @@
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "4c2b904d72b7",
-   "not": "Muğla'da geleneksel ezgiler."
-  },
-  {
    "id": "2761518dccbd",
    "not": "Hakkari'de canlı müzik keyfi."
   },
   {
-   "id": "0ca8d8f47d51",
-   "not": "Kahramanmaraş'ta perde açılıyor."
+   "id": "4f70193959b9",
+   "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "6757ee98c06a",
+   "id": "35dfb62446ba",
+   "not": "Konya'da geleneksel ezgiler."
+  },
+  {
+   "id": "301473884973",
+   "not": "Kahramanmaraş'ta geleneksel ezgiler."
+  },
+  {
+   "id": "4761fe22367a",
+   "not": "Burdur'da perde açılıyor."
+  },
+  {
+   "id": "783aacb265e7",
    "not": "Adana'da perde açılıyor."
   },
   {
-   "id": "0ac8172d7b34",
+   "id": "5039fdcbacb4",
    "not": "İstanbul'da perde açılıyor."
   },
   {
-   "id": "6bc1fa56d944",
-   "not": "İstanbul'da kahkaha garantili bir akşam."
+   "id": "761b6994ae3c",
+   "not": "Muğla'da festival havası."
+  },
+  {
+   "id": "c215d4b42385",
+   "not": "Muğla'da festival havası."
   },
   {
    "id": "a00303c71871",
    "not": "Gaziantep'te gezip görülecek bir sergi."
-  },
-  {
-   "id": "a2f4afb549c1",
-   "not": "Muğla'da gezip görülecek bir sergi."
   }
  ]
 }

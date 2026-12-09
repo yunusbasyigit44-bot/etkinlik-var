@@ -1,6 +1,6 @@
 {
  "il": "gaziantep",
- "guncelleme": "2026-12-08T17:06+03:00",
+ "guncelleme": "2026-12-09T19:04+03:00",
  "ilceler": [
   "Şahinbey",
   "Şehitkamil",
@@ -44,6 +44,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler/teknoloji-uzun-donem-atolyeleri-1524",
    "gorsel": "https://dosya.gaziantep.bel.tr/uploads/new/2026/11/a353880e-3192-4302-bba2-eac1d07f9f67_original.jpg"
+  },
+  {
+   "id": "9fd68e4c9ad9",
+   "baslik": "Bir Geleneğin Zerafeti, Sanatın Farklı Disiplinlerinde Yeniden Hayat Buluyor...",
+   "tarih": "2026-12-10",
+   "bitis": "2026-12-23",
+   "saat": "14:30",
+   "ilce": "Şahinbey",
+   "mekan": "Kahraman Emmioğlu Kültür ve Sanat Merkezi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "Sergi",
+   "kaynak_ad": "Gaziantep Büyükşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler/bir-gelenegin-zerafeti-sanatin-farkli-disiplinlerinde-yeniden-hayat-buluyor-1529",
+   "gorsel": "https://dosya.gaziantep.bel.tr/uploads/new/2026/12/a369a8e2-8923-4b5f-a9e1-cec7e0e3ee05_original.jpg"
   }
  ],
  "kaynaklar": [
@@ -51,7 +67,7 @@
    "ad": "Gaziantep Büyükşehir Belediyesi",
    "tur": "belediye",
    "url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-08T16:59+03:00",
+ "guncelleme": "2026-12-09T18:58+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -21,22 +21,6 @@
   "Yenipazar"
  ],
  "etkinlikler": [
-  {
-   "id": "26f0b6818662",
-   "baslik": "Ulusal Staj Programı 2027",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Efeler",
-   "mekan": "Atatürk Kongre Merkezi Yörük Ali Efe Salonu",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Bilgilendirme Semineri",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/ulusal-staj-programi-2027-2000148802",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261116161858-I95O959CN2B29HNAT292-000002452318824945251846.jpeg"
-  },
   {
    "id": "05097fb7617c",
    "baslik": "Batı Anadolu Beylikler Çağı ve Osmanlılar",
@@ -102,20 +86,20 @@
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103161403-VSILD7TF23OHC5VY17S4-000024810402441686762721.png"
   },
   {
-   "id": "ec2eb3cd586a",
-   "baslik": "ADÜ Dijital Dönüşüm Lansmanı",
-   "tarih": "2026-12-15",
+   "id": "92348494f4d6",
+   "baslik": "Vefatının 915. Yılında İmam Gazâlî'nin Düşünce Mirası",
+   "tarih": "2026-12-17",
    "bitis": null,
-   "saat": null,
+   "saat": "09:00",
    "ilce": "Efeler",
-   "mekan": "Atatürk Kongre Merkezi Aydın Bey Salonu",
-   "kategori": "Diğer",
+   "mekan": "Atatürk Kongre Merkezi",
+   "kategori": "Akademik",
    "ucretsiz": true,
-   "ozet": "Lansman",
+   "ozet": "Sempozyum",
    "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/adu-dijital-donusum-lansmani-2000148865",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261208085729-MAGE20261208AT084756-000056981304591182418026.jpeg"
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/vefatinin-915-yilinda-imam-gaz-l-nin-dusunce-mirasi-2000148879",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261209121247-MAGE20261209AT121127-000089727090178515805330.jpeg"
   },
   {
    "id": "ea96db5d243c",
@@ -180,6 +164,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://haber.adu.edu.tr/etkinlik/saglikta-kalite-standartlari-sks-kalite-yonetimi-oz-degerlendirme-ve-iyilestirme-uygulamalari-2000148732",
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103162605-7FPP7DDE94RUCR5QPPE3-000070638957461106058421.jpeg"
+  },
+  {
+   "id": "d8c08878a90b",
+   "baslik": "2026 Fen Bilimleri Enstitüsü, Sağlık Bilimleri Enstitüsü, Sosyal Bilimler Enstitüsü Lisansüstü Mezuniyet Töreni",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Efeler",
+   "mekan": "Atatürk Kongre Merkezi",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": "Mezuniyet Töreni",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/2026-fen-bilimleri-enstitusu-saglik-bilimleri-enstitusu-sosyal-bilimler-enstitusu-lisansustu-mezuniyet-toreni-2000148872",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261209111352-MAGE20261209AT092332-000028410658921931800997.jpeg"
   },
   {
    "id": "29e401bc8b4c",

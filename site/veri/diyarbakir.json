@@ -1,6 +1,6 @@
 {
  "il": "diyarbakir",
- "guncelleme": "2026-12-08T17:03+03:00",
+ "guncelleme": "2026-12-09T19:01+03:00",
  "ilceler": [
   "Bağlar",
   "Bismil",
@@ -21,38 +21,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "67859140468f",
-   "baslik": "Borderline",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Yenişehir",
-   "mekan": "Oda Tiyatrosu Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/borderline",
-   "gorsel": "veri/gorsel/dt-borderline.webp"
-  },
-  {
-   "id": "f7d5d193b56c",
-   "baslik": "Gizli Bahçe'nin Bezelyesi",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Kayapınar",
-   "mekan": "Kayapınar Kültür Merkezi Fuaye",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gizli-bahcenin-bezelyesi",
-   "gorsel": "veri/gorsel/dt-gizli-bahcenin-bezelyesi.webp"
-  },
   {
    "id": "f96174e37b1e",
    "baslik": "Borderline",
@@ -555,7 +523,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 26,
+   "etkinlik_sayisi": 24,
    "durum": "çalışıyor"
   },
   {

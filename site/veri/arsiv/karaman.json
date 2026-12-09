@@ -1,5 +1,21 @@
 [
  {
+  "id": "0e91e6f607c9",
+  "baslik": "Afetlerde Ip ve Dügüm Baglama Söylesisi",
+  "tarih": "2026-12-08",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4195",
+  "gorsel": null
+ },
+ {
   "id": "f09ec15692e8",
   "baslik": "Dünya Engelliler Günü Söylesisi",
   "tarih": "2026-12-07",

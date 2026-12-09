@@ -1,5 +1,37 @@
 [
  {
+  "id": "0c93def2c86a",
+  "baslik": "Wellness Turizminin Kalbinden Bilgi ve Tecrübe Buluşması",
+  "tarih": "2026-12-08",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Altıeylül",
+  "mekan": "Derslik 302",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_wellnes_turizmi_1796290603.jpeg"
+ },
+ {
+  "id": "f6838c1301bd",
+  "baslik": "Bilgisayar Mühendisliği Bölümü Etkinliği",
+  "tarih": "2026-12-08",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Altıeylül",
+  "mekan": "Balıkesir Üniversitesi, Atatürk Kongre ve Kültür Merkezi, Malazgirt Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "Bilgisayar Mühendisliği",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-07_at_10.48.44_1796630121.jpeg"
+ },
+ {
   "id": "74045ce263f0",
   "baslik": "Teknik Gezi",
   "tarih": "2026-12-07",

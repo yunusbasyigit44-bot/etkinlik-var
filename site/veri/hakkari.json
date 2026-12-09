@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-08T17:06+03:00",
+ "guncelleme": "2026-12-09T19:04+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -9,22 +9,6 @@
   "Yüksekova"
  ],
  "etkinlikler": [
-  {
-   "id": "a7113e3f2472",
-   "baslik": "Akademik Teşvikte Yol Haritası: Başvuru Süreci ve Uygulamaları",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Yüksekova",
-   "mekan": "Yüksekova MYO Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminer",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/566/akademik-tesvikte-yol-haritasi-basvuru-sureci-ve-uygulamalari",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/566/cover/thumb/ede088532a444d3b925dfb0e5dcc1dc4.webp"
-  },
   {
    "id": "b52bd11404fa",
    "baslik": "Kütüphaneler İçin Bir Kitap da Senden",
@@ -88,6 +72,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/569/%22film-gosterimi-ve-muzik-dinletisi%22-etkinligi",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/569/cover/thumb/e785d944c6a24d8689e29f4b8a857ba6.webp"
+  },
+  {
+   "id": "0115a9367774",
+   "baslik": "\"Sıra Gecesi ve Müzik Dinletisi\" Etkinliği",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "17:00",
+   "ilce": "Merkez",
+   "mekan": "KYK Afife Kız Yurdu Konferans Salonu",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Diğer",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/568/%22sira-gecesi-ve-muzik-dinletisi%22-etkinligi",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/568/cover/thumb/46fd25df641843d999c71bdfe34f2a8b.webp"
+  },
+  {
+   "id": "b408d67ec5dc",
+   "baslik": "\"Fikir ve Gençlik Ekseninde Mehmet Akif'in Düşünce Mirası\" Paneli",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "Abdürrahim Zapsu Konferans Salonu (2. Kat)",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Panel",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/571/%22fikir-ve-genclik-ekseninde-mehmet-akifin-dusunce-mirasi%22-paneli",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/571/cover/thumb/6aaea26e8ea2463da3f2327ba84487c2.webp"
   }
  ],
  "kaynaklar": [
@@ -95,7 +111,7 @@
    "ad": "Hakkari Üniversitesi",
    "tur": "universite",
    "url": "https://www.hakkari.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

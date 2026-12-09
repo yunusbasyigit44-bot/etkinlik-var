@@ -1,6 +1,6 @@
 {
  "il": "sivas",
- "guncelleme": "2026-12-08T17:19+03:00",
+ "guncelleme": "2026-12-09T19:15+03:00",
  "ilceler": [
   "Merkez",
   "Akıncılar",
@@ -22,70 +22,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "e8f5c0e0122b",
-   "baslik": "Çayırın En Tuhaf Yuvası",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "Merkez",
-   "mekan": "Sivas DT Fuaye",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi",
-   "gorsel": "veri/gorsel/dt-cayirin-en-tuhaf-yuvasi.jpg"
-  },
-  {
-   "id": "59cdf8db9696",
-   "baslik": "Kent Sohbetleri- Algı, Hakikat ve Hakikat Ötesi",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Kent Sohbetleri- Algı, Hakikat ve Hakikat Ötesi",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19692-kent-sohbetleri-algi-hakikat-ve-hakikat-otesi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Kent-Sohbetleri--Algi-Hakikat-ve-Hakikat-otesi-75936.jpg"
-  },
-  {
-   "id": "f81281c7de38",
-   "baslik": "Rektörlük Kupası Kadın Voleybol Takımı Maçları",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Rektörlük Kupası Kadın Voleybol Takımı Maçları",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19669-rektorluk-kupasi-kadin-voleybol-takimi-maclari",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Rektorluk-Kupasi-Kadin-Voleybol-Takimi-Maclari-55423.png"
-  },
-  {
-   "id": "02fb65fc1fa5",
-   "baslik": "Geleceğini Keşfet, Kariyerini Şekillendir",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Geleceğini Keşfet, Kariyerini Şekillendir",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19642-gelecegini-kesfet-kariyerini-sekillendir",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Gelecegini-Kesfet-Kariyerini-sekillendir-97502.jpg"
-  },
-  {
    "id": "e37bee3818b0",
    "baslik": "Çayırın En Tuhaf Yuvası",
    "tarih": "2026-12-09",
@@ -100,6 +36,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi",
    "gorsel": "veri/gorsel/dt-cayirin-en-tuhaf-yuvasi.jpg"
+  },
+  {
+   "id": "d52bf3c58a98",
+   "baslik": "Siber Farkındalık ve Bilinçlendirme Etkinliği",
+   "tarih": "2026-12-09",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Siber Farkındalık ve Bilinçlendirme Etkinliği",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19736-siber-farkindalik-ve-bilinclendirme-etkinligi",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/197/Siber-Farkindalik-ve-Bilinclendirme-Etkinligi-14264.jpeg"
   },
   {
    "id": "13223948ebb7",
@@ -180,6 +132,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sark-discisi",
    "gorsel": "veri/gorsel/dt-sark-discisi.jpg"
+  },
+  {
+   "id": "1c525fc12350",
+   "baslik": "8. Hazan Şiir Dinletisi",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "8. Hazan Şiir Dinletisi",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19741-8-hazan-siir-dinletisi",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/197/8-Hazan-siir-Dinletisi-42545.jpg"
   },
   {
    "id": "753f07e00bd8",
@@ -372,6 +340,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/beyaz",
    "gorsel": "veri/gorsel/dt-beyaz.jpg"
+  },
+  {
+   "id": "4a553dab1f29",
+   "baslik": "Yerli Üretim- Global Rota",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sivas Cumhuriyet Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Yerli Üretim- Global Rota",
+   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19739-yerli-uretim-global-rota",
+   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/197/Yerli-uretim--Global-Rota-92510.jpg"
   },
   {
    "id": "431c8275e70c",
@@ -786,7 +770,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 22,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {

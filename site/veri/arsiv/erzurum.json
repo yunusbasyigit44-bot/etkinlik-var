@@ -1,5 +1,21 @@
 [
  {
+  "id": "4f84d605ddcd",
+  "baslik": "Temel İngilizce Konuşma Eğitimi",
+  "tarih": "2026-12-08",
+  "bitis": null,
+  "saat": "18:00",
+  "ilce": "Yakutiye",
+  "mekan": "Atatürk Üniversitesi",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Atatürk Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://atauni.edu.tr/etkinlik/temel-ingilizce-konusma-egitimi/",
+  "gorsel": null
+ },
+ {
   "id": "afaf339a47c1",
   "baslik": "Delikburunlular Kabilesi",
   "tarih": "2026-12-06",

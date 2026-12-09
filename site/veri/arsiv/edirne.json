@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "id": "a79b3d123c0a",
+  "baslik": "Kendi Gök Kubbemiz (Yahya Kemal)",
+  "tarih": "2026-12-08",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Merkez",
+  "mekan": "Edirne DT Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kendi-gok-kubbemiz-yahya-kemal",
+  "gorsel": null
+ }
+]

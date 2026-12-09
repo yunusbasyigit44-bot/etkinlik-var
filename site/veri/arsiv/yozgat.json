@@ -1,5 +1,37 @@
 [
  {
+  "id": "81c20993c7f1",
+  "baslik": "Akademik Bilgiden Sanayiye Fikirden Geleceğe",
+  "tarih": "2026-12-08",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Yozgat Bozok Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Yozgat Bozok Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4302",
+  "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/201c14a8.jpeg"
+ },
+ {
+  "id": "da365b31ea36",
+  "baslik": "Veteriner Hekimlikte Akademik Kariyer Yolculuğu",
+  "tarih": "2026-12-08",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Yozgat Bozok Üniversitesi",
+  "kategori": "Kariyer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Yozgat Bozok Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4310",
+  "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/0dc879d7.png"
+ },
+ {
   "id": "fe9d5da3977f",
   "baslik": "Engel Tanımayan Minik Kalpler",
   "tarih": "2026-12-07",

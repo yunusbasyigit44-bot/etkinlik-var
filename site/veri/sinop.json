@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-08T17:18+03:00",
+ "guncelleme": "2026-12-09T19:15+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -46,6 +46,22 @@
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/11/PEB1.webp"
   },
   {
+   "id": "13c56a20def8",
+   "baslik": "Regaip; Neye Rağbet Ediyoruz",
+   "tarih": "2026-12-10",
+   "bitis": "2026-12-11",
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sosyal Etkinlik",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/regaip-neye-ragbet-ediyoruz/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/reagaip.png"
+  },
+  {
    "id": "0fb11224553c",
    "baslik": "Eğiticiler İçin Etkili Öğretim Sertifika Programı III",
    "tarih": "2026-12-11",
@@ -59,7 +75,7 @@
    "kaynak_ad": "Sinop Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/egiticiler-icin-etkili-ogretim-sertifika-programi-iii/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/susemsertifikaafisi.jpeg"
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/susemsertifikaafisi-1.jpeg"
   },
   {
    "id": "0a0bd5ffa97b",
@@ -91,7 +107,7 @@
    "kaynak_ad": "Sinop Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/mavi-ekonomide-kadin-guclendirme-vizyonu/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/maviekonomiprojesemineri.webp"
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/projesemineri.jpg"
   },
   {
    "id": "de530ae8ed91",
@@ -107,7 +123,7 @@
    "kaynak_ad": "Sinop Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/mavi-ekonomide-kadin-emegi/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/maviekonomidekadinemegi.webp"
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/maviekonomidekadinemegi.jpg"
   },
   {
    "id": "a9a37df7597a",
@@ -123,7 +139,7 @@
    "kaynak_ad": "Sinop Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/uluslararasi-guvenlik-ve-istihbarat-calismalari-3/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/10/Uluslararasi-Guvenlik-ve-Istihbarat-Calismalari-Egitim-Afisi.webp"
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/09/susem1.jpg"
   },
   {
    "id": "1fc8529ba719",
@@ -163,7 +179,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {

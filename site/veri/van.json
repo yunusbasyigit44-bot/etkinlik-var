@@ -1,6 +1,6 @@
 {
  "il": "van",
- "guncelleme": "2026-12-08T17:20+03:00",
+ "guncelleme": "2026-12-09T19:17+03:00",
  "ilceler": [
   "İpekyolu",
   "Tuşba",
@@ -169,13 +169,13 @@
    "saat": "14:00",
    "ilce": "İpekyolu",
    "mekan": "Erhan Gökgücü DT Genç Sahne",
-   "kategori": "Çocuk",
+   "kategori": "Tiyatro",
    "ucretsiz": false,
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cg",
-   "gorsel": "veri/gorsel/dt-cg.jpg"
+   "gorsel": null
   },
   {
    "id": "f1fff7c2ad9c",
@@ -265,13 +265,13 @@
    "saat": "14:00",
    "ilce": "İpekyolu",
    "mekan": "Erhan Gökgücü DT Genç Sahne",
-   "kategori": "Çocuk",
+   "kategori": "Tiyatro",
    "ucretsiz": false,
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cg",
-   "gorsel": "veri/gorsel/dt-cg.jpg"
+   "gorsel": null
   },
   {
    "id": "245adb08eb90",

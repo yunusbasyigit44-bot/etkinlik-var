@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-08T17:15+03:00",
+ "guncelleme": "2026-12-09T19:12+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -32,70 +32,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2852/Sergi-%E2%80%9CBodrum_Mavisi%E2%80%9D_Karma_Sergi",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
-  },
-  {
-   "id": "606e1461f6f1",
-   "baslik": "3. Dalaman İstihdam Fuarı",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/3_-dalaman-istihdam-fuari---4750",
-   "gorsel": null
-  },
-  {
-   "id": "a5bbdcc0945b",
-   "baslik": "TUBİTAK 2209-A Öğrenci Araştırma Projeleri: Bilgilendirme ve Deneyim Paylaşımları",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/tubitak-2209a-ogrenci-arastirma-projeleri--bilgilendirme-ve-deneyim-paylasimlari-4756",
-   "gorsel": null
-  },
-  {
-   "id": "30992d34f59b",
-   "baslik": "Özel Okullarda Beden Eğitimi ve Spor Öğretmenliği",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "14:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/ozel-okullarda-beden-egitimi-ve-spor-ogretmenligi-4739",
-   "gorsel": null
-  },
-  {
-   "id": "4c2b904d72b7",
-   "baslik": "Bodrum Türküleri Gecesi",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bodrum",
-   "mekan": "B.B Herodot Kültür Merkezi",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2856/Turku_gecesi-Bodrum_Turkuleri_Gecesi",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
    "id": "9ac148ab34f9",
@@ -274,6 +210,38 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
+   "id": "9caac6373d79",
+   "baslik": "Bölüm Başkanı & Öğrenci Buluşması",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "12:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/bolum-baskani--ogrenci-bulusmasi-4773",
+   "gorsel": null
+  },
+  {
+   "id": "973570ad84b8",
+   "baslik": "Mezun - Öğrenci Buluşması",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mezun--ogrenci-bulusmasi-4774",
+   "gorsel": null
+  },
+  {
    "id": "245646f39b96",
    "baslik": "Marmaris Kalesi ve Arkeoloji Müze Müdürlüğü Eğitim Gezisi",
    "tarih": "2026-12-16",
@@ -287,6 +255,22 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/marmaris-kalesi-ve-arkeoloji-muze-mudurlugu-egitim-gezisi-4763",
+   "gorsel": null
+  },
+  {
+   "id": "7d293c53f9e9",
+   "baslik": "Perge Stadiumu (2020-2025) Yeni Bulgular",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/perge-stadiumu-20202025-yeni-bulgular-4771",
    "gorsel": null
   },
   {
@@ -335,6 +319,22 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/kariyer-gunleri-4761",
+   "gorsel": null
+  },
+  {
+   "id": "ef6ae39d9f8f",
+   "baslik": "Kampüsten Girişimciliğe: IPARD ile Kendi Projemi Hayata Geçir",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Doğa & Gezi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/kampusten-girisimcilige--ipard-ile-kendi-projemi-hayata-gecir-4772",
    "gorsel": null
   },
   {
@@ -551,14 +551,14 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 18,
+   "etkinlik_sayisi": 19,
    "durum": "çalışıyor"
   },
   {
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 15,
+   "etkinlik_sayisi": 14,
    "durum": "çalışıyor"
   },
   {

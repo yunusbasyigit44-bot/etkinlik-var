@@ -1,5 +1,21 @@
 [
  {
+  "id": "67859140468f",
+  "baslik": "Borderline",
+  "tarih": "2026-12-08",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Yenişehir",
+  "mekan": "Oda Tiyatrosu Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/borderline",
+  "gorsel": null
+ },
+ {
   "id": "b3198d9fe0d7",
   "baslik": "Alacalı Şemsiye",
   "tarih": "2026-12-06",

@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-08T17:10+03:00",
+ "guncelleme": "2026-12-09T19:08+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -227,22 +227,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-01/c5814d46-d914-46b6-8471-56706dcc075f-pd0mh0ri.jpg"
   },
   {
-   "id": "ea105238f15e",
-   "baslik": "İzmir Yeni Yıl Festivali",
-   "tarih": "2026-12-04",
-   "bitis": "2026-12-31",
-   "saat": "17:30",
-   "ilce": "Konak",
-   "mekan": "Kültürpark Kaskatlı Havuz",
-   "kategori": "Festival",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-08/2fbd1423-d938-4ddb-aac7-3eaa20ff06e4-0bjtaupe.jpg"
-  },
-  {
    "id": "7cecc6b65b29",
    "baslik": "3. Uluslararası Seramiğin Genç İzleri Seramik Yarışması Sergisi",
    "tarih": "2026-12-04",
@@ -257,70 +241,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/0a6ede05-be1f-4f07-a6d5-1d79ba31a3fd-tqfkgpxz.jpeg"
-  },
-  {
-   "id": "4e50a1f89719",
-   "baslik": "İzmir Yeni Yıl Festivali",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "17:30",
-   "ilce": "Konak",
-   "mekan": "Kültürpark Kaskatlı Havuz",
-   "kategori": "Festival",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-08/1c205dc7-5830-47f2-bebe-d6f620572137-anvsni5f.jpg"
-  },
-  {
-   "id": "4dc3ee363f7e",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
-   "id": "4e1f0df154bb",
-   "baslik": "Radyo-yu Hümayun",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
-   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
-  },
-  {
-   "id": "f8edea1c6ae7",
-   "baslik": "Gıselle",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/giselle-izmir-dob",
-   "gorsel": "veri/gorsel/dob-3-1140.webp"
   },
   {
    "id": "7b3e9f2c8713",
@@ -579,6 +499,22 @@
    "gorsel": "veri/gorsel/dob-3-3349.webp"
   },
   {
+   "id": "6bca3587f9d2",
+   "baslik": "İzmir Yeni Yıl Festivali",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "17:30",
+   "ilce": "Konak",
+   "mekan": "Kültürpark Kaskatlı Havuz",
+   "kategori": "Festival",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-09/20bf2c66-4717-4d1a-aa2e-56e3a1e57117-xch1mswd.jpg"
+  },
+  {
    "id": "c892535a3b29",
    "baslik": "Bir Şehnaz Oyun- Ordu Büyükşehir Belediyesi Karadeniz Tiyatrosu",
    "tarih": "2026-12-11",
@@ -641,6 +577,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bir-dus-gibi-cahide-sonku",
    "gorsel": "veri/gorsel/dt-bir-dus-gibi-cahide-sonku.jpg"
+  },
+  {
+   "id": "2625450d8b3e",
+   "baslik": "İzmir Yeni Yıl Festivali",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Konak",
+   "mekan": "Kültürpark Kaskatlı Havuz",
+   "kategori": "Festival",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-09/475d97a3-3313-4415-8681-439de3f437c7-u0cnf3ln.jpg"
   },
   {
    "id": "6bd3fd545ba7",
@@ -819,6 +771,22 @@
    "gorsel": "veri/gorsel/dt-kirmizi-kanatli-baykus.jpg"
   },
   {
+   "id": "e8381e8cb225",
+   "baslik": "İzmir Yeni Yıl Festivali",
+   "tarih": "2026-12-13",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Konak",
+   "mekan": "Kültürpark Kaskatlı Havuz",
+   "kategori": "Festival",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-09/38c17fa0-afff-4630-9e00-c75f9bd461ee-53aatdie.jpg"
+  },
+  {
    "id": "fd2f9e86d661",
    "baslik": "Pamira ve Ağustos Böceği",
    "tarih": "2026-12-13",
@@ -848,7 +816,7 @@
    "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-07/7432cddb-ba8b-4793-a603-8830f0596b1e-gokolqkj.jpg"
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-09/99799f06-5a42-4a1b-b7c5-161a8cefeeea-r0yoqbyd.jpg"
   },
   {
    "id": "2c17f09ba504",
@@ -1009,6 +977,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/hayal-i-temsil",
    "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
+  },
+  {
+   "id": "822865ccfd7a",
+   "baslik": "Tosca",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/tosca-izmir-dob",
+   "gorsel": "veri/gorsel/dob-3-88.webp"
   },
   {
    "id": "6212130f8d4d",
@@ -1736,14 +1720,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 52,
+   "etkinlik_sayisi": 50,
    "durum": "çalışıyor"
   },
   {
    "ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "tur": "belediye",
    "url": "https://kultursanat.izmir.bel.tr/",
-   "etkinlik_sayisi": 46,
+   "etkinlik_sayisi": 47,
    "durum": "çalışıyor"
   },
   {
@@ -1828,7 +1812,7 @@
    "tur": "kultur",
    "url": "https://izmir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: The read operation timed out"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   }
  ]
 }

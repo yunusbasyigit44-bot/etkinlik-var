@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-12-08T16:55+03:00",
+ "guncelleme": "2026-12-09T18:56+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -14,20 +14,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "1a000a5d3ab6",
-   "baslik": "Stres Yönetimi ve Motivasyon",
-   "tarih": "2026-12-08",
+   "id": "9cc2871dab10",
+   "baslik": "10 Aralık Dünya İnsan Hakları Günü",
+   "tarih": "2026-12-10",
    "bitis": null,
-   "saat": "13:30",
+   "saat": "10:30",
    "ilce": "Merkez",
-   "mekan": "Mediko Sosyal Konferans Salonu",
+   "mekan": "Mustafa V. Koç Konferans Salonu",
    "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Adıyaman Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/08/stres-yonetimi-ve-motivasyon",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/08/stres-yonetimi-ve-motivasyon/thumb/stres%20y%C3%B6netimi%20ve%20motivasyon%20etkinli%C4%9Fi%20%285%29.jpg"
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/10/10-aralik-dunya-insan-haklari-gunu",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/10/10-aralik-dunya-insan-haklari-gunu/thumb/whatsapp%20%C4%B1mage%202026-12-09%20at%2009.12.06.jpeg"
   },
   {
    "id": "f743ec831b77",
@@ -46,6 +46,22 @@
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/15/erasmustalks-bosnia-and-herzegovina/thumb/whatsapp%20%C4%B1mage%202026-11-26%20at%2018.31.18.jpeg"
   },
   {
+   "id": "c65a18929c57",
+   "baslik": "Kabaran Umutlar (Pasta Yapım Etkinliği)",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Merkez",
+   "mekan": "Gastronomi ve Mutfak Sanatları Atölyesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/16/kabaran-umutlar-pasta-yapim-etkinligi",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/16/kabaran-umutlar-pasta-yapim-etkinligi/thumb/kabaran%20umutlar.jpg"
+  },
+  {
    "id": "403485e64314",
    "baslik": "Yeşil Zekâ Destekli Mesleki Eğitim",
    "tarih": "2026-12-17",
@@ -60,6 +76,54 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/17/yesil-zeka-destekli-mesleki-egitim-",
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/17/yesil-zeka-destekli-mesleki-egitim-/thumb/%C4%B1mg-20261130-wa0027.jpg"
+  },
+  {
+   "id": "ef655d922fb8",
+   "baslik": "Topraktan Veriye: Arkeolojinin Dijital Yolculuğu",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "ADYÜ ARKEOLOJİ LABORATUVARI",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/18/topraktan-veriye-arkeolojinin-dijital-yolculugu",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/18/topraktan-veriye-arkeolojinin-dijital-yolculugu/thumb/topraktan%20veriye.jpg"
+  },
+  {
+   "id": "adffe6765ed2",
+   "baslik": "Tarladan Tabağa (Seminer)",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "ADYÜ Merkezi Araştırma Laboratuvarı Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/23/tarladan-tabaga-seminer",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/23/tarladan-tabaga-seminer/thumb/tarladan%20taba%C4%9Fa.jpg"
+  },
+  {
+   "id": "ddd31234d9b8",
+   "baslik": "Deprem Sonrası Değerler ve Sosyal Sermaye Araştırması Proje Kapanış Çalıştayı",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Merkez",
+   "mekan": "Mustafa V. Koç Konferans Salonu",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/29/deprem-sonrasi-degerler-ve-sosyal-sermaye-arastirmasi-proje-kapanis-calistayi",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/29/deprem-sonrasi-degerler-ve-sosyal-sermaye-arastirmasi-proje-kapa/thumb/deprem%20sonras%C4%B1%20%C3%A7al%C4%B1%C5%9Ftay.jpg"
   }
  ],
  "kaynaklar": [
@@ -67,7 +131,7 @@
    "ad": "Adıyaman Üniversitesi",
    "tur": "universite",
    "url": "https://adiyaman.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

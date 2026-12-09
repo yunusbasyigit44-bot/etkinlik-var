@@ -1,6 +1,6 @@
 {
  "il": "manisa",
- "guncelleme": "2026-12-08T17:13+03:00",
+ "guncelleme": "2026-12-09T19:10+03:00",
  "ilceler": [
   "Ahmetli",
   "Akhisar",
@@ -22,22 +22,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "246c117cbba7",
-   "baslik": "Değişen Dünyada İnsan Onuru",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "Yunusemre",
-   "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/degisen-dunyada-insan-onuru#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261208095956531-KAC9X.jpg"
-  },
-  {
    "id": "87cd5e759703",
    "baslik": "VII. Ulusal Üniversite Sanayi İş Birliği Ar-Ge ve İnovasyon Kongresi",
    "tarih": "2026-12-09",
@@ -54,11 +38,11 @@
    "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261027112426373-65CXL.png"
   },
   {
-   "id": "3e8d44f4c7b9",
-   "baslik": "Geleceği Birlikte Şekillendirmek: Roketsan Vizyonu",
+   "id": "733c09fcbb4b",
+   "baslik": "Sürdürülebilir Gelecek ve Kaynak Yönetimi",
    "tarih": "2026-12-09",
    "bitis": null,
-   "saat": "10:00",
+   "saat": "11:00",
    "ilce": "Yunusemre",
    "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
    "kategori": "Diğer",
@@ -66,8 +50,8 @@
    "ozet": null,
    "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/gelecegi-birlikte-sekillendirmek-roketsan-vizyonu#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261208143521688-6N4YZ.jpg"
+   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/surdurulebilir-gelecek-ve-kaynak-yonetimi#baslangic",
+   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261208190235108-VYT7P.jpg"
   },
   {
    "id": "fafab307dec2",
@@ -123,7 +107,7 @@
    "ad": "Manisa Celal Bayar Üniversitesi",
    "tur": "universite",
    "url": "https://www.mcbu.edu.tr",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

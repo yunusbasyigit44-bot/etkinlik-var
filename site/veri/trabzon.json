@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-08T17:19+03:00",
+ "guncelleme": "2026-12-09T19:16+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -23,38 +23,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "4106b646fecd",
-   "baslik": "Sıradan Kasabası",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
-   "gorsel": "veri/gorsel/dt-siradan-kasabasi.webp"
-  },
-  {
-   "id": "ec4d7e1cba96",
-   "baslik": "İleri Yaşta Beyin Sağlığı ve Cerrahi Çözümler: Normal Basınçlı Hidrosefali ve Hareket Bozuklukları",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Ortahisar",
-   "mekan": "Radyo/TV",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/ileri-yasta-beyin-sagligi-ve-cerrahi-cozumler-normal-basincli-hidrosefali-ve-hareket-bozukluklari",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_01697b538a69.jpg"
-  },
-  {
    "id": "63e939ee21f4",
    "baslik": "Sıradan Kasabası",
    "tarih": "2026-12-09",
@@ -71,6 +39,22 @@
    "gorsel": "veri/gorsel/dt-siradan-kasabasi.webp"
   },
   {
+   "id": "5f9b8dd2a964",
+   "baslik": "Trabzon İli Temel Ulaşım ve Trafik Sorunlarına Güncel Çözümler",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/trabzon-ili-temel-ulasim-ve-trafik-sorunlarina-guncel-cozumler",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_50d482a7d974.jpeg"
+  },
+  {
    "id": "aba818b56f3f",
    "baslik": "Dijital Etik ve Veri Gizliliği",
    "tarih": "2026-12-10",
@@ -85,6 +69,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ktu.edu.tr/akademi/etkinlik/dijital-etik-ve-veri-gizliligi",
    "gorsel": "https://www.ktu.edu.tr/slayt/etk/akademi_8b89c7333c6e.jpg"
+  },
+  {
+   "id": "f44c9d224f75",
+   "baslik": "Aile Sohbetleri",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/aile-sohbetleri-Vc",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_6cf3487644ac.jpeg"
+  },
+  {
+   "id": "095945b46ba0",
+   "baslik": "Üç Aylar ve Regaip",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/uc-aylar-ve-regaip",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_336db1db73ae.jpeg"
   },
   {
    "id": "d7344743c60d",
@@ -652,14 +668,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 27,
+   "etkinlik_sayisi": 26,
    "durum": "çalışıyor"
   },
   {
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {

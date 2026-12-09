@@ -1,6 +1,6 @@
 {
  "il": "kirsehir",
- "guncelleme": "2026-12-08T17:12+03:00",
+ "guncelleme": "2026-12-09T19:09+03:00",
  "ilceler": [
   "Merkez",
   "Akçakent",
@@ -42,6 +42,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/muazzez-abaci-anma-konseri",
    "gorsel": "https://www.kirsehir.bel.tr/storage/events/P1kwL19GVnaSnZYudhPrzz31IHqVhAO3fn91oq4Q.jpg"
+  },
+  {
+   "id": "984c376df55b",
+   "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Merkez",
+   "mekan": "Kırşehir Belediyesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali",
+   "gorsel": "https://www.kirsehir.bel.tr/storage/events/K3hSlFOIGTcKTn6Rsq2HPb3gEwoMTs9gElsqbGPv.jpg"
   }
  ],
  "kaynaklar": [
@@ -49,7 +65,7 @@
    "ad": "Kırşehir Belediyesi",
    "tur": "belediye",
    "url": "https://www.kirsehir.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "batman",
- "guncelleme": "2026-12-08T17:22+03:00",
+ "guncelleme": "2026-12-09T19:18+03:00",
  "ilceler": [
   "Merkez",
   "Beşiri",
@@ -9,32 +9,8 @@
   "Kozluk",
   "Sason"
  ],
- "etkinlikler": [
-  {
-   "id": "6e07ee8245fa",
-   "baslik": "Nalınlar",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Merkez",
-   "mekan": "Batman DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
-   "gorsel": "veri/gorsel/dt-nalinlar.webp"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Devlet Tiyatroları",
-   "tur": "kultur",
-   "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Batman Belediyesi",
    "tur": "belediye",
@@ -60,6 +36,13 @@
    "ad": "Batman İl Kültür ve Turizm Müdürlüğü",
    "tur": "kultur",
    "url": "https://batman.ktb.gov.tr",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+  },
+  {
+   "ad": "Devlet Tiyatroları",
+   "tur": "kultur",
+   "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },

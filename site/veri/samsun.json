@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-08T17:18+03:00",
+ "guncelleme": "2026-12-09T19:14+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -182,6 +182,38 @@
    "gorsel": "veri/gorsel/dob-samsun-3402.webp"
   },
   {
+   "id": "0b0d3e641d4d",
+   "baslik": "Turizm Fakültesi – Dekan-Öğrenci Buluşması",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Söyleşi",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/turizm-fakultesi-dekan-ogrenci-bulusmasi",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/chatgpt_gorseli_9_ara_2026_13_41_51.jpg"
+  },
+  {
+   "id": "88f203d4e2e8",
+   "baslik": "Mühendislik Fakültesi – Gıda Mühendisliği Bölümü Mezun-Öğrenci Buluşması",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Söyleşi",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/muhendislik-fakultesi-gida-muhendisligi-bolumu-mezun-ogrenci",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/chatgpt_gorseli_9_ara_2026_13_35_57.jpg"
+  },
+  {
    "id": "3a50c6d21d8e",
    "baslik": "Erken Çocuklukta Adım Adım Tuvalet Eğitimi",
    "tarih": "2026-12-16",
@@ -212,6 +244,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/hanim-olan-hizmetci-samsun-dob",
    "gorsel": "veri/gorsel/dob-samsun-3306.webp"
+  },
+  {
+   "id": "466c5169ff94",
+   "baslik": "Dünya Arapça Günü",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Anma / Tören",
+   "ucretsiz": true,
+   "ozet": "Kutlama",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/kutlama/dunya-arapca-gunu",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/arapca_gunu.jpeg"
   },
   {
    "id": "782db73b614e",
@@ -299,7 +347,7 @@
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-08T17:00+03:00",
+ "guncelleme": "2026-12-09T18:59+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,38 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "0c93def2c86a",
-   "baslik": "Wellness Turizminin Kalbinden Bilgi ve Tecrübe Buluşması",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Altıeylül",
-   "mekan": "Derslik 302",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_wellnes_turizmi_1796290603.jpeg"
-  },
-  {
-   "id": "f6838c1301bd",
-   "baslik": "Bilgisayar Mühendisliği Bölümü Etkinliği",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Altıeylül",
-   "mekan": "Balıkesir Üniversitesi, Atatürk Kongre ve Kültür Merkezi, Malazgirt Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Bilgisayar Mühendisliği",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-07_at_10.48.44_1796630121.jpeg"
-  },
   {
    "id": "1a5732815c6d",
    "baslik": "Edremit Körfezi’nden Girişimcilik Örnekleri",
@@ -238,7 +206,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 13,
+   "etkinlik_sayisi": 11,
    "durum": "çalışıyor"
   },
   {

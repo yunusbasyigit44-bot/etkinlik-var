@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-08T17:00+03:00",
+ "guncelleme": "2026-12-09T18:59+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,38 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "60b79d5c2f37",
-   "baslik": "Medeniyetin Renkleri: Akşamüstü Çizim Buluşması",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Merkez",
-   "mekan": "Medusa Vadi Kafe",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13761/1/medeniyetin-renkleri-aksamustu-cizim-bulusmasi",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13761/4_13761_2026-12-07-06-46-38-22392_thumb.webp"
-  },
-  {
-   "id": "c8a587ba2109",
-   "baslik": "Ok Atma Etkinliği",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Merkez",
-   "mekan": "Spor Merkezi Okçuluk Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13771/1/ok-atma-etkinligi",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13771/4_13771_2026-12-08-07-12-18-183254_thumb.webp"
-  },
   {
    "id": "4761fe22367a",
    "baslik": "Film Gösterimi Olağan Şüpheliler",
@@ -110,6 +78,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13763/1/adem-masasinda-vampir-koylu-strateji-ve-ikna-gecesi",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13763/4_13763_2026-12-07-06-52-02-279990_thumb.webp"
+  },
+  {
+   "id": "f11365e03b75",
+   "baslik": "Temiz Bir Kampüs 4",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Merkez",
+   "mekan": "MAKÜ Cami",
+   "kategori": "Doğa & Gezi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13762/1/temiz-bir-kampus-4",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13762/4_13762_2026-12-07-06-49-25-970253_thumb.webp"
+  },
+  {
+   "id": "a4ccb2f417d2",
+   "baslik": "Film Gösterimi John Q",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "16:30",
+   "ilce": "Merkez",
+   "mekan": "Avşar Han Sinema Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13781/1/film-gosterimi-john-q",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13781/4_13781_2026-12-09-13-42-07-662847_thumb.webp"
   }
  ],
  "kaynaklar": [

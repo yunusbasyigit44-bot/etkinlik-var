@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-08T17:04+03:00",
+ "guncelleme": "2026-12-09T19:02+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -25,22 +25,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "4f84d605ddcd",
-   "baslik": "Temel İngilizce Konuşma Eğitimi",
-   "tarih": "2026-12-08",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Yakutiye",
-   "mekan": "Atatürk Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/temel-ingilizce-konusma-egitimi/",
-   "gorsel": null
-  },
-  {
    "id": "9a7df30fdc9b",
    "baslik": "Plant-Based Biopharmaceutical Platforms for Next-Generation Vaccines and Therapeutics Against İnfectious Diseases, Cancer and Aging",
    "tarih": "2026-12-09",
@@ -55,22 +39,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://atauni.edu.tr/etkinlik/plant-based-biopharmaceutical-platforms-for-next-generation-vaccines-and-therapeutics-against-infectious-diseases-cancer-and-aging/",
    "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Plant-Based-Biopharmaceutical-Platforms-for-Next-Generation-Vaccines-and-Therapeutics-Against-Infectious-Diseases-Cancer-and-Aging-731x1024.jpeg"
-  },
-  {
-   "id": "ba4fb601400e",
-   "baslik": "Delikburunlular Kabilesi",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum DT Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/delikburunlular-kabilesi",
-   "gorsel": "veri/gorsel/dt-delikburunlular-kabilesi.webp"
   },
   {
    "id": "08714c91f79f",
@@ -119,6 +87,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-mumu",
    "gorsel": "veri/gorsel/dt-yalancinin-mumu.jpg"
+  },
+  {
+   "id": "6ef13a89c213",
+   "baslik": "Kardeşlik Buluşması",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yakutiye",
+   "mekan": "Erzurum Teknik Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Erzurum Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erzurum.edu.tr/etkinlik/kardeslik-bulusmas1",
+   "gorsel": "https://erzurum.edu.tr/Content/etkinlik/image/d72164ed-76c5-4ba2-8224-db4ce9d3e1b7.webp?width=600&height=749&mode=carve"
   },
   {
    "id": "0a02b16b8282",
@@ -295,22 +279,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/savas-ve-baris",
    "gorsel": "veri/gorsel/dt-savas-ve-baris.webp"
-  },
-  {
-   "id": "1fb41b72363d",
-   "baslik": "Beyaz Şapkalı Hacker Eğitimi",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum Teknik Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Erzurum Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erzurum.edu.tr/etkinlik/beyaz-sapkal-hacker-egitimi1",
-   "gorsel": "https://erzurum.edu.tr/Content/etkinlik/image/efa3b949-eba0-465f-87e1-dd068c458476.webp?width=600&height=749&mode=carve"
   },
   {
    "id": "c1e3608eedd0",
@@ -494,14 +462,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 22,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

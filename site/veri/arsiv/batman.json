@@ -1,5 +1,21 @@
 [
  {
+  "id": "6e07ee8245fa",
+  "baslik": "Nalınlar",
+  "tarih": "2026-12-08",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Merkez",
+  "mekan": "Batman DT Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
+  "gorsel": null
+ },
+ {
   "id": "ea206e4e341b",
   "baslik": "Nalınlar",
   "tarih": "2026-12-07",
