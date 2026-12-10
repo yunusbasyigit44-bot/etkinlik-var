@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-09T19:14+03:00",
+ "guncelleme": "2026-12-10T20:59+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,102 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "6b89637fecb5",
-   "baslik": "Turizm Sektörünü Yakından Tanımak: Sektör Profesyonelleriyle Öğrenciler Buluşuyor",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/turizm-sektorunu-yakindan-tanimak-sektor-profesyonelleriyle",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/turizm_fakultesi_ve_turizm_myo.jpeg"
-  },
-  {
-   "id": "077feee0e527",
-   "baslik": "Öğrenci-Mezun Buluşması: Sağlıklı Yaşam ve Toplumsal Dayanışma",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/ogrenci-mezun-bulusmasi-saglikli-yasam-ve-toplumsal-dayanisma",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/alacam_myo_ogrenci-_mezun.jpeg"
-  },
-  {
-   "id": "eb7144b3a4f4",
-   "baslik": "Öğrenci-Mezun Buluşması: Hastanede Çocuk Gelişimci Olmak",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/ogrenci-mezun-bulusmasi-hastanede-cocuk-gelisimci-olmak",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/vezirkopru_ogrenci-_mezun.jpeg"
-  },
-  {
-   "id": "1a1540abebf0",
-   "baslik": "EndNote Eğitim Webinarı",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Online (Çevrimiçi)",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/online-cevrimici/endnote-egitim-webinari",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/omu_endnote_2026_1_page-0001.jpg"
-  },
-  {
-   "id": "ac403801ced6",
-   "baslik": "Hanım Olan Hizmetçi",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "İlkadım",
-   "mekan": "Samsun Devlet Opera ve Balesi · Zehra Yıldız Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/hanim-olan-hizmetci-samsun-dob",
-   "gorsel": "veri/gorsel/dob-samsun-3306.webp"
-  },
-  {
-   "id": "19ffb9c21df2",
-   "baslik": "5. Uluslararası Katılımlı Orta Karadeniz Engelli ve Yaşlı Sağlığı Kongresi - Karma Resim Sergisi",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Sergi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/sergi/5-uluslararasi-katilimli-orta-karadeniz-engelli-ve-yasli-sagligi",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/karma_resim_sergisi_-_afis_50_x_70_cm_page-0001_1.jpg"
-  },
   {
    "id": "f65ce3250526",
    "baslik": "Türk Kanunu Medenisi’nin Kabulünün 100. Yılı Sempozyumu",
@@ -262,6 +166,22 @@
    "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/arapca_gunu.jpeg"
   },
   {
+   "id": "f2e8b5365c72",
+   "baslik": "Türkiye Yüzyılı Maarif Modeli Okul Öncesi Eğitim Programı Semineri",
+   "tarih": "2026-12-19",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminer",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/seminer/turkiye-yuzyili-maarif-modeli-okul-oncesi-egitim-programi",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/chatgpt_gorseli_10_ara_2026_09_57_32.jpg"
+  },
+  {
    "id": "782db73b614e",
    "baslik": "Fındıkkıran",
    "tarih": "2026-12-19",
@@ -347,15 +267,15 @@
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {
    "ad": "Samsun Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/6",
-   "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 7,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Canik, İlkadım, Atakum, Tekkeköy belediyeleri",

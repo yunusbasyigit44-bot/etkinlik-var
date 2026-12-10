@@ -1,5 +1,37 @@
 [
  {
+  "id": "92820da15def",
+  "baslik": "İş Arama Becerileri Eğitimi",
+  "tarih": "2026-12-09",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Sivil Havacılık Yüksekokulu Konferans Salonu",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Eğitim Programı",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=BDD893B1-F83F-AA22-268F-3A2551D24944"
+ },
+ {
+  "id": "375b21d4e9f5",
+  "baslik": "AFAD Gönüllülük Sistemi Tanıtım Programı",
+  "tarih": "2026-12-09",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Sivil Havacılık Yüksekokulu Konferans Salonu",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Eğitim Programı",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=0481561F-6486-E978-4E65-3A25622ABD7E"
+ },
+ {
   "id": "00db4c14bcdc",
   "baslik": "Belediye Meclis Simülasyonu",
   "tarih": "2026-12-08",

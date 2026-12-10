@@ -1,5 +1,21 @@
 [
  {
+  "id": "1fb25461f351",
+  "baslik": "Çanakkale Savaşları Mobil Müzesi",
+  "tarih": "2026-12-09",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Tokat Belediyesi",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tokat Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.tokat.bel.tr/etkinlikler/canakkale-savaslari-mobil-muzesi",
+  "gorsel": "https://assets.tokat.bel.tr/tokatbld/events/1796126545334-b37347908edc914c.webp"
+ },
+ {
   "id": "6902f09762a9",
   "baslik": "İllüzyonist Sihirbaz",
   "tarih": "2026-12-06",

@@ -1,6 +1,6 @@
 {
  "il": "erzincan",
- "guncelleme": "2026-12-09T19:02+03:00",
+ "guncelleme": "2026-12-10T20:46+03:00",
  "ilceler": [
   "Merkez",
   "Çayırlı",
@@ -13,38 +13,6 @@
   "Üzümlü"
  ],
  "etkinlikler": [
-  {
-   "id": "8887f1afaa4a",
-   "baslik": "7. Türk Dünyası Ozanlar Şöleni ve Aşık Daimi Adına Aşık Edebiyatı Sempozyumu",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Prof. Dr. Erdoğan Büyükkasap Kongre ve Kültür Merkezi",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": "Sempoyum",
-   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://ebyu.edu.tr/etkinlik/7-turk-dunyasi-ozanlar-soleni-ve-asik-daimi-adina-asik-edebiyati-sempozyumu/",
-   "gorsel": null
-  },
-  {
-   "id": "34ae75e05df1",
-   "baslik": "Yaratılış ve Hayatın Kimyası / Söyleşi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Refahiye Gençlik Merkezi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "söyleşi",
-   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://ebyu.edu.tr/etkinlik/yaratilis-ve-hayatin-kimyasi-soylesi/",
-   "gorsel": null
-  },
   {
    "id": "4f60ae0d5f7c",
    "baslik": "Raylı Sistemler İşletmeciliği / Teknik Gezi",
@@ -67,7 +35,7 @@
    "ad": "Erzincan Binali Yıldırım Üniversitesi",
    "tur": "universite",
    "url": "https://ebyu.edu.tr/etkinlik/?ical=1",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

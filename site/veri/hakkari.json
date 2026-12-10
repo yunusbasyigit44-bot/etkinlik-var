@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-09T19:04+03:00",
+ "guncelleme": "2026-12-10T20:49+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -24,22 +24,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/565/kutuphaneler-icin-bir-kitap-da-senden",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/565/cover/thumb/b79c85c8fbee48e4b3e4419adeba6475.webp"
-  },
-  {
-   "id": "2761518dccbd",
-   "baslik": "Regaib Kandili Dinî Musiki Dinletisi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Zeynelbey Yerleşkesi Merkezi Derslikler Binası Öğrenci Toplulukları Merkezi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Diğer",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/564/regaib-kandili-dini-musiki-dinletisi",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/564/cover/thumb/17925f60d3a244fba070a662c2a47338.webp"
   },
   {
    "id": "97593fca2355",
@@ -104,6 +88,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/571/%22fikir-ve-genclik-ekseninde-mehmet-akifin-dusunce-mirasi%22-paneli",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/571/cover/thumb/6aaea26e8ea2463da3f2327ba84487c2.webp"
+  },
+  {
+   "id": "241cc5f97f24",
+   "baslik": "\"THK Tanıtım-Bilgilendirme\" Etkinliği",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "Muhammed Selim Seven Konferans Salonu (Zemin Kat)",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Diğer",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/570/%22thk-tanitim-bilgilendirme%22-etkinligi",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/570/cover/thumb/59d96a54f1144137bfba069efbd4203a.webp"
   }
  ],
  "kaynaklar": [

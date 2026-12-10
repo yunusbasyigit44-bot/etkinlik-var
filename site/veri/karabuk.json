@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-09T19:19+03:00",
+ "guncelleme": "2026-12-10T21:03+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -10,22 +10,6 @@
   "Yenice"
  ],
  "etkinlikler": [
-  {
-   "id": "dc5d4a5c1aac",
-   "baslik": "Fas Uyruklu Öğrencilerin \"Fas Kültür Günü\" Salon Tahsisi",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Uluslararası Öğrenci Koordinatörlüğü",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/09-12-2026-fas-uyruklu-ogrencilerin-fas-kultur-gunu-salon-tahsisi-etkinlik-1105",
-   "gorsel": null
-  },
   {
    "id": "f9dcef5c2c8a",
    "baslik": "Kbü Kürsü: Filistin İçin Adalet Arayışı ve Dünya Barışı",
@@ -64,7 +48,7 @@
    "ad": "Karabük Üniversitesi",
    "tur": "universite",
    "url": "https://takvim.karabuk.edu.tr/",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

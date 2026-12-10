@@ -1,5 +1,37 @@
 [
  {
+  "id": "d604fc5c54c5",
+  "baslik": "Dijital Kültürde Romantik Birliktelik Pratiklerin Değişimi",
+  "tarih": "2026-12-09",
+  "bitis": null,
+  "saat": "18:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Edebiyat",
+  "ucretsiz": true,
+  "ozet": "Seminerler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/dijital-kulturde-romantik-birliktelik-pratiklerin-degisimi-1796023252",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc2cc41ddb.jpg"
+ },
+ {
+  "id": "6cb8979d125d",
+  "baslik": "Şeniz Serter ''Öğrenci Konseri",
+  "tarih": "2026-12-09",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser ve Dinletiler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/seniz-serter-ogrenci-konseri-1795163555",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12b9cfda658.jpg"
+ },
+ {
   "id": "99cddc5b8a1d",
   "baslik": "İrem Çelikten Hepgüler \"Piyano Resitali",
   "tarih": "2026-12-08",

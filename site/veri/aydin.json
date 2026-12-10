@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-09T18:58+03:00",
+ "guncelleme": "2026-12-10T20:43+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -102,20 +102,20 @@
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261209121247-MAGE20261209AT121127-000089727090178515805330.jpeg"
   },
   {
-   "id": "ea96db5d243c",
-   "baslik": "İHA-1 Ticari Pilot Eğitimleri",
-   "tarih": "2026-12-18",
+   "id": "fea24f110496",
+   "baslik": "Diş SKS: Ağız ve Diş Sağlığı Kurumlarında Kalite Yönetimi ve Öz Değerlendirme Eğitimi",
+   "tarih": "2026-12-19",
    "bitis": null,
-   "saat": "09:00",
+   "saat": null,
    "ilce": "Efeler",
-   "mekan": "ADÜSEM",
+   "mekan": "https://adusem.adu.edu.tr/?",
    "kategori": "Atölye",
    "ucretsiz": true,
    "ozet": "Eğitim",
    "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/iha-1-ticari-pilot-egitimleri-2000148711",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103162435-X1IV3MM40BJR43CG6666-000038232791979057730960.png"
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/dis-sks-agiz-ve-dis-sagligi-kurumlarinda-kalite-yonetimi-ve-oz-degerlendirme-egitimi-2000148704",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103162029-2F0VG5F9G28H9MYGCEM1-000053739059204534260225.jpeg"
   },
   {
    "id": "d22231c57592",
@@ -132,22 +132,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://haber.adu.edu.tr/etkinlik/ilk-yardim-egitimi-2000148718",
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103162334-7GK89HA15XRFOIN4X532-000085060012217356401713.jpeg"
-  },
-  {
-   "id": "fea24f110496",
-   "baslik": "Diş SKS: Ağız ve Diş Sağlığı Kurumlarında Kalite Yönetimi ve Öz Değerlendirme Eğitimi",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Efeler",
-   "mekan": "https://adusem.adu.edu.tr/?",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/dis-sks-agiz-ve-dis-sagligi-kurumlarinda-kalite-yonetimi-ve-oz-degerlendirme-egitimi-2000148704",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103162029-2F0VG5F9G28H9MYGCEM1-000053739059204534260225.jpeg"
   },
   {
    "id": "6b15cd330fe7",
@@ -180,6 +164,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://haber.adu.edu.tr/etkinlik/2026-fen-bilimleri-enstitusu-saglik-bilimleri-enstitusu-sosyal-bilimler-enstitusu-lisansustu-mezuniyet-toreni-2000148872",
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261209111352-MAGE20261209AT092332-000028410658921931800997.jpeg"
+  },
+  {
+   "id": "21529233a5b4",
+   "baslik": "Anne-Çocuk Ağız Sağlığı",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Efeler",
+   "mekan": "Aydın Şehir Hastanesi (B Blok 2. Kat)",
+   "kategori": "Çocuk",
+   "ucretsiz": true,
+   "ozet": "Eğitim",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/anne-cocuk-agiz-sagligi-2000148886",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261210133326-OCUKAGIZSAGLIGIA3JPG-000042823418767441217434.jpeg"
   },
   {
    "id": "29e401bc8b4c",

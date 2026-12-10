@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-09T19:12+03:00",
+ "guncelleme": "2026-12-10T20:57+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -32,102 +32,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2852/Sergi-%E2%80%9CBodrum_Mavisi%E2%80%9D_Karma_Sergi",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
-  },
-  {
-   "id": "9ac148ab34f9",
-   "baslik": "Bölgesel Kalkınma",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/bolgesel-kalkinma-4770",
-   "gorsel": null
-  },
-  {
-   "id": "1ed28ec5090e",
-   "baslik": "Üreme Sağlığı ve Güvenli Yaşam",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/ureme-sagligi-ve-guvenli-yasam-4758",
-   "gorsel": null
-  },
-  {
-   "id": "1625381a2d36",
-   "baslik": "Toprağın Derinliklerinden Gelen Gizem: Trüf Mantarı İle Tanışın",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/topragin-derinliklerinden-gelen-gizem--truf-mantari-ile-tanisin-4757",
-   "gorsel": null
-  },
-  {
-   "id": "10743d615e9d",
-   "baslik": "Mezun & Öğrenci Buluşması",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mezun--ogrenci-bulusmasi-4768",
-   "gorsel": null
-  },
-  {
-   "id": "f949ec546625",
-   "baslik": "Bağımlılıkla Mücadele",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/bagimlilikla-mucadele-4762",
-   "gorsel": null
-  },
-  {
-   "id": "77730647149a",
-   "baslik": "Kitap Saati",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/kitap-saati-4657",
-   "gorsel": null
   },
   {
    "id": "c361aa59c318",
@@ -548,17 +452,17 @@
  ],
  "kaynaklar": [
   {
-   "ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 19,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
    "etkinlik_sayisi": 14,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.mu.edu.tr",
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {

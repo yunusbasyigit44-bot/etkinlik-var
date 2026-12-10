@@ -1,5 +1,37 @@
 [
  {
+  "id": "77c189a991ed",
+  "baslik": "Hû Konseri",
+  "tarih": "2026-12-09",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Meram",
+  "mekan": "Necmettin Erbakan Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Sosyo-Kültürel",
+  "kaynak_ad": "Necmettin Erbakan Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/hu-konseri-2569",
+  "gorsel": null
+ },
+ {
+  "id": "191a1fe9d466",
+  "baslik": "Konya Okulu - Prof. Dr. Orhan Çeker",
+  "tarih": "2026-12-09",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Selçuklu",
+  "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-orhan-ceker/1211",
+  "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/K8nMMKXeFONI784oSgYVXphYL02Olrrl.jpeg"
+ },
+ {
   "id": "b38c5d013d96",
   "baslik": "Tarihin Kadrajından Tv Programı",
   "tarih": "2026-12-08",

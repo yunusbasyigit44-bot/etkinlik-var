@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-09T18:55+03:00",
+ "guncelleme": "2026-12-10T20:40+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -19,54 +19,6 @@
   "Yüreğir"
  ],
  "etkinlikler": [
-  {
-   "id": "360747c522f5",
-   "baslik": "Umudunu Yitirmeyen Sığırcık",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Seyhan",
-   "mekan": "Ramazanoğlu Fuaye Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları Adana",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/umudunu-yitirmeyen-sigircik",
-   "gorsel": "veri/gorsel/dt-umudunu-yitirmeyen-sigircik.webp"
-  },
-  {
-   "id": "61f428273c05",
-   "baslik": "Ağır Roman",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Ramazanoğlu Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları Adana",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/agir-roman",
-   "gorsel": "veri/gorsel/dt-agir-roman.jpg"
-  },
-  {
-   "id": "783aacb265e7",
-   "baslik": "39 Basamak",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
-   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791805830_47d3f205c8da2f0947a7.jpeg"
-  },
   {
    "id": "1e1bd0e48485",
    "baslik": "Umudunu Yitirmeyen Sığırcık",
@@ -180,6 +132,22 @@
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/061220261828_K_68_9609c37f-5f59-4d59-8bcc-f50dff00b020.jpeg"
   },
   {
+   "id": "2c6d3d22f14c",
+   "baslik": "Meslek Yüksekokulları için Erasmus+ Staj Hareketliliği Ön Bilgilendirme Toplantısı",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/meslek-yuksekokullari-icin-erasmus-staj-hareketliligi-on-bilgilendirme-toplantisi/",
+   "gorsel": "https://www.cu.edu.tr/media/whjbmxvb/myo-&#246;n-bilgilendirme-staj.jpg"
+  },
+  {
    "id": "8a59cc374859",
    "baslik": "39 Basamak",
    "tarih": "2026-12-12",
@@ -260,6 +228,22 @@
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791805830_47d3f205c8da2f0947a7.jpeg"
   },
   {
+   "id": "38c0b4f9469f",
+   "baslik": "Engelsiz Hareketlilik ve Proje Fırsatları",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/engelsiz-hareketlilik-ve-proje-firsatlari/",
+   "gorsel": "https://www.cu.edu.tr/media/bpsczsja/engelsiz-erasmus-toplantı-posteri.jpg"
+  },
+  {
    "id": "f2ca6105f0f3",
    "baslik": "Umudunu Yitirmeyen Sığırcık",
    "tarih": "2026-12-16",
@@ -290,6 +274,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
    "gorsel": "veri/gorsel/dt-sekerpare.jpg"
+  },
+  {
+   "id": "b5f3f25b8f78",
+   "baslik": "Türk Edebiyatında Bohemin İzini Sürmek",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/turk-edebiyatinda-bohemin-ızini-surmek/",
+   "gorsel": "https://www.cu.edu.tr/media/tuulmswx/cilt1_sayfa_1.jpg"
   },
   {
    "id": "fb967bb5482b",
@@ -452,6 +452,22 @@
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
   },
   {
+   "id": "7740730e1b42",
+   "baslik": "Milano’da Moda Eğitimine Genel Bir Bakış",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/milano-da-moda-egitimine-genel-bir-bakis/",
+   "gorsel": "https://www.cu.edu.tr/media/ps4ejh1b/cilt1_sayfa_2.jpg"
+  },
+  {
    "id": "8cda89cccef5",
    "baslik": "Umudunu Yitirmeyen Sığırcık",
    "tarih": "2026-12-24",
@@ -532,22 +548,6 @@
    "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
-   "id": "7b8661f3edda",
-   "baslik": "Karanlıkta Komedi",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
-   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
-  },
-  {
    "id": "40718bb40f1d",
    "baslik": "Geçmem Gerek",
    "tarih": "2026-12-26",
@@ -562,6 +562,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/gecmem_gerek.jpg"
+  },
+  {
+   "id": "7b8661f3edda",
+   "baslik": "Karanlıkta Komedi",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
+   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
   },
   {
    "id": "1615c3bacb4f",
@@ -628,6 +644,22 @@
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
   },
   {
+   "id": "1ae4da767cc7",
+   "baslik": "Geçmişle Konuşmak – Nostalji ile Zihinsel Zaman Yolculuğu",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/gecmisle-konusmak-nostalji-ile-zihinsel-zaman-yolculugu/",
+   "gorsel": "https://www.cu.edu.tr/media/veplyd3z/cilt1_sayfa_4.jpg"
+  },
+  {
    "id": "71f9e1e7ae0a",
    "baslik": "VIII. Uluslararası Adana Rhapsody Piyano ve Oda Müziği Festivali ve Yarışması",
    "tarih": "2027-01-18",
@@ -649,14 +681,21 @@
    "ad": "Devlet Tiyatroları Adana",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 20,
+   "etkinlik_sayisi": 18,
    "durum": "çalışıyor"
   },
   {
    "ad": "Adana Büyükşehir Şehir Tiyatrosu",
    "tur": "belediye",
    "url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 10,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Çukurova Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.cu.edu.tr",
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {
@@ -665,13 +704,6 @@
    "url": "https://www.atu.edu.tr",
    "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
-  },
-  {
-   "ad": "Çukurova Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.cu.edu.tr",
-   "etkinlik_sayisi": 3,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "15 ilçe kaymakamlığı",

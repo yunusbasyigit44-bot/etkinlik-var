@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-09T19:13+03:00",
+ "guncelleme": "2026-12-10T20:58+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -10,70 +10,6 @@
   "Varto"
  ],
  "etkinlikler": [
-  {
-   "id": "81264283a3eb",
-   "baslik": "Nasreddin Hoca ve Yapay Zeka",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/nasreddin-hoca-ve-yapay-zeka-9805",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796629607.jpg"
-  },
-  {
-   "id": "5c95c5e4b12b",
-   "baslik": "Tarih Bize Ne Söyler?",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/tarih-bize-ne-soyler-9787",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796278468.jpg"
-  },
-  {
-   "id": "86efd83a3e4a",
-   "baslik": "İlk Yardım Bilinci ve Doğru Müdahale",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/ilk-yardim-bilinci-ve-dogru-mudahale-9793",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796288045.jpg"
-  },
-  {
-   "id": "00936a76aab6",
-   "baslik": "Sosyal Bilimler MYO- Sektör Ziyareti",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/sosyal-bilimler-myo-sektor-ziyareti-9807",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796643258.jpg"
-  },
   {
    "id": "7d6bdd21f3f2",
    "baslik": "Yapay Zeka Çağında Bilim ve Eğitim",
@@ -192,7 +128,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-09T19:02+03:00",
+ "guncelleme": "2026-12-10T20:47+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -25,38 +25,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "9a7df30fdc9b",
-   "baslik": "Plant-Based Biopharmaceutical Platforms for Next-Generation Vaccines and Therapeutics Against İnfectious Diseases, Cancer and Aging",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Yakutiye",
-   "mekan": "Mavi Salon",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/plant-based-biopharmaceutical-platforms-for-next-generation-vaccines-and-therapeutics-against-infectious-diseases-cancer-and-aging/",
-   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Plant-Based-Biopharmaceutical-Platforms-for-Next-Generation-Vaccines-and-Therapeutics-Against-Infectious-Diseases-Cancer-and-Aging-731x1024.jpeg"
-  },
-  {
-   "id": "08714c91f79f",
-   "baslik": "Kim Düşündü, Kim Sorumlu? Yapay Zekâ ile Öğrenmede Yargı ve Etik",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Yakutiye",
-   "mekan": "Atatürk Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/kim-dusundu-kim-sorumlu-yapay-zeka-ile-ogrenmede-yargi-ve-etik/",
-   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Kim-Dusundu-Kim-Sorumlu-762x1024.jpeg"
-  },
-  {
    "id": "a3c831f3e008",
    "baslik": "Yalancının Mumu",
    "tarih": "2026-12-10",
@@ -71,6 +39,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-mumu",
    "gorsel": "veri/gorsel/dt-yalancinin-mumu.jpg"
+  },
+  {
+   "id": "9588fb6c7e05",
+   "baslik": "Şans mı? Bağımlılık mı?",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Yakutiye",
+   "mekan": "Çevrim İçi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/sans-mi-bagimlilik-mi/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Sans-mi-Bagimlilik-mi-731x1024.jpg"
   },
   {
    "id": "11981c543160",
@@ -231,6 +215,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/savas-ve-baris",
    "gorsel": "veri/gorsel/dt-savas-ve-baris.webp"
+  },
+  {
+   "id": "14cd47d2e1b9",
+   "baslik": "Güncellenen TOEFL iBT® Sınavını Yakından Tanıyın!",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Yakutiye",
+   "mekan": "Çevrim İçi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/guncellenen-toefl-ibt-sinavini-yakindan-taniyin/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Guncellenen-Toefl-Ibt-Sinavini-Yakindan-Taniyin-819x1024.jpeg"
   },
   {
    "id": "fbfab13f8412",

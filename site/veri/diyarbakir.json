@@ -1,6 +1,6 @@
 {
  "il": "diyarbakir",
- "guncelleme": "2026-12-09T19:01+03:00",
+ "guncelleme": "2026-12-10T20:46+03:00",
  "ilceler": [
   "Bağlar",
   "Bismil",
@@ -21,22 +21,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "f96174e37b1e",
-   "baslik": "Borderline",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Yenişehir",
-   "mekan": "Oda Tiyatrosu Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/borderline",
-   "gorsel": "veri/gorsel/dt-borderline.webp"
-  },
   {
    "id": "94364508e47c",
    "baslik": "Midas'ın Kulakları",
@@ -523,7 +507,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {

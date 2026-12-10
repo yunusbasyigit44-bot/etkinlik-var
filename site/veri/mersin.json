@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-09T19:05+03:00",
+ "guncelleme": "2026-12-10T20:50+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -152,7 +152,7 @@
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Akdeniz, Mezitli, Yenişehir, Toroslar, Tarsus, Silifke belediyeleri",

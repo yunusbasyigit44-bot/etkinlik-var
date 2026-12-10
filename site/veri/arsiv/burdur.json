@@ -1,5 +1,21 @@
 [
  {
+  "id": "4761fe22367a",
+  "baslik": "Film Gösterimi Olağan Şüpheliler",
+  "tarih": "2026-12-09",
+  "bitis": null,
+  "saat": "17:45",
+  "ilce": "Merkez",
+  "mekan": "Avşar Han Sinema Salonu",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13765/1/film-gosterimi-olagan-supheliler",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13765/4_13765_2026-12-07-07-02-04-971309_thumb.webp"
+ },
+ {
   "id": "60b79d5c2f37",
   "baslik": "Medeniyetin Renkleri: Akşamüstü Çizim Buluşması",
   "tarih": "2026-12-08",

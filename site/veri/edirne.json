@@ -1,6 +1,6 @@
 {
  "il": "edirne",
- "guncelleme": "2026-12-09T19:01+03:00",
+ "guncelleme": "2026-12-10T20:46+03:00",
  "ilceler": [
   "Merkez",
   "Enez",
@@ -13,22 +13,6 @@
   "Uzunköprü"
  ],
  "etkinlikler": [
-  {
-   "id": "f8619a42c6fe",
-   "baslik": "Kendi Gök Kubbemiz (Yahya Kemal)",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Merkez",
-   "mekan": "Edirne DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kendi-gok-kubbemiz-yahya-kemal",
-   "gorsel": "veri/gorsel/dt-kendi-gok-kubbemiz-yahya-kemal.jpg"
-  },
   {
    "id": "45678a292e34",
    "baslik": "Kendi Gök Kubbemiz (Yahya Kemal)",
@@ -51,7 +35,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

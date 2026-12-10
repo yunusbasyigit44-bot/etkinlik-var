@@ -1,6 +1,6 @@
 {
  "il": "kahramanmaras",
- "guncelleme": "2026-12-09T19:11+03:00",
+ "guncelleme": "2026-12-10T20:56+03:00",
  "ilceler": [
   "Afşin",
   "Andırın",
@@ -15,70 +15,6 @@
   "Türkoğlu"
  ],
  "etkinlikler": [
-  {
-   "id": "aa0f1ad3047c",
-   "baslik": "Her Dem Sağlık Her Dem Huzur",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Onikişubat",
-   "mekan": "Şehit Hakan Duygal Huzurevi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": "Kahramanmaraş Sütçü İmam Üniversitesi ile Aile ve Sosyal Hizmetler İl Müdürlüğü",
-   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=156",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612011140372545.jpg"
-  },
-  {
-   "id": "2ef4cbdd4446",
-   "baslik": "İnsanlığın Ağırlık Merkezi: Gazze",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Onikişubat",
-   "mekan": "Yunus Emre Kongre ve Kültür Merkezi Kahverengi Salon",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "KSÜ, İnsan Hakları ve Özgür Gençlik Topluluğu, Sancaktar Öğrenci Topluluğu, Yedihilal, Akademi İlahiyat Öğrenci Topluluğ...",
-   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=158",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612070921223630.jpg"
-  },
-  {
-   "id": "512e04944681",
-   "baslik": "KSÜ Edem Söyleşileri \"Anlatı İçinde Geçen Bir Ömür\"",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Onikişubat",
-   "mekan": "KSÜ Gençlik Otağı",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "KSÜ Edem - Genç KSÜ",
-   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=140",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611131457018682.jpg"
-  },
-  {
-   "id": "ebc60b681479",
-   "baslik": "Nabız \"Hayatın Nabzı, Müziğin Nefesi\"",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Onikişubat",
-   "mekan": "Yunus Emre Kongre ve Kültür Merkezi Sezai Karakoç Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "KSÜ Tıp Fakültesi ve Güzel Sanatlar Fakültesi",
-   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=147",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611251514085707.jpeg"
-  },
   {
    "id": "301473884973",
    "baslik": "Türk Tasavvuf Musikisi Konseri ve Sema Töreni",
@@ -117,7 +53,7 @@
    "ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "tur": "universite",
    "url": "https://www.ksu.edu.tr/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

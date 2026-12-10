@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-09T18:59+03:00",
+ "guncelleme": "2026-12-10T20:43+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,22 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "1a5732815c6d",
-   "baslik": "Edremit Körfezi’nden Girişimcilik Örnekleri",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Altıeylül",
-   "mekan": "Derslik 302",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Edremit_K%C3%B6rfezi%E2%80%99nden_Giri%C5%9Fimcilik_%C3%96rnekleri_1796200359.png"
-  },
   {
    "id": "db858322c295",
    "baslik": "Bir Çocuğun Hayatına Dokunmak – Koruyucu Aile Modeli",
@@ -119,6 +103,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Ak%C4%B1l_ve_Zeka_Oyunlar%C4%B1_Aral%C4%B1k_1791892389.png"
+  },
+  {
+   "id": "725cd4d93d76",
+   "baslik": "Koçluk Yaklaşımıyla Liderlik Becerilerinin Geliştirilmesi",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Altıeylül",
+   "mekan": "Sağlık Bilimleri Fakültesi Amfi 3",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sağlik Bilimleri Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Ko%C3%A7luk_Yakla%C5%9F%C4%B1m%C4%B1yla_Liderlik_Geli%C5%9Fimi_1796909550.png"
+  },
+  {
+   "id": "f32784e20f20",
+   "baslik": "Deniz Dikkaya ile Hadi Turizm Konuşalım!",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "22:00",
+   "ilce": "Altıeylül",
+   "mekan": "Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi, Şehit Fethi Sekin Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Turi̇zm Fakültesi̇",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_IMG-20261210-WA0001_1796889803.jpg"
   },
   {
    "id": "f0a17eed615d",
@@ -206,7 +222,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-09",
+ "guncelleme": "2026-12-10",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,52 +9,52 @@
    "elle": true
   },
   {
-   "id": "1e6512004a9c",
-   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "255c0c0df14c",
-   "not": "İzmir'de opera ve bale sahnesinden bir akşam."
-  },
-  {
    "id": "500c2297b19f",
    "not": "Antalya'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "fb0457ea39a4",
-   "not": "Ankara'da geleneksel ezgiler."
+   "id": "5990cda18047",
+   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "6cb8979d125d",
-   "not": "Eskişehir'de canlı müzik keyfi."
-  },
-  {
-   "id": "2761518dccbd",
-   "not": "Hakkari'de canlı müzik keyfi."
+   "id": "184851767b8d",
+   "not": "İzmir'de opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "4f70193959b9",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "35dfb62446ba",
-   "not": "Konya'da geleneksel ezgiler."
+   "id": "b3868c450dfd",
+   "not": "Samsun'da canlı müzik keyfi."
+  },
+  {
+   "id": "1c525fc12350",
+   "not": "Sivas'ta canlı müzik keyfi."
   },
   {
    "id": "301473884973",
    "not": "Kahramanmaraş'ta geleneksel ezgiler."
   },
   {
-   "id": "4761fe22367a",
+   "id": "9fe1dbd73eb2",
+   "not": "Konya'da geleneksel ezgiler."
+  },
+  {
+   "id": "871fe3ec2d9b",
+   "not": "Bursa'da perde açılıyor."
+  },
+  {
+   "id": "df4233c3f961",
+   "not": "İstanbul'da perde açılıyor."
+  },
+  {
+   "id": "a4ccb2f417d2",
    "not": "Burdur'da perde açılıyor."
   },
   {
-   "id": "783aacb265e7",
-   "not": "Adana'da perde açılıyor."
-  },
-  {
-   "id": "5039fdcbacb4",
-   "not": "İstanbul'da perde açılıyor."
+   "id": "5243bc0ecaa9",
+   "not": "Eskişehir'de geleneksel ezgiler."
   },
   {
    "id": "761b6994ae3c",

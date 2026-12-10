@@ -1,6 +1,6 @@
 {
  "il": "manisa",
- "guncelleme": "2026-12-09T19:10+03:00",
+ "guncelleme": "2026-12-10T20:55+03:00",
  "ilceler": [
   "Ahmetli",
   "Akhisar",
@@ -38,22 +38,6 @@
    "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261027112426373-65CXL.png"
   },
   {
-   "id": "733c09fcbb4b",
-   "baslik": "Sürdürülebilir Gelecek ve Kaynak Yönetimi",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Yunusemre",
-   "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/surdurulebilir-gelecek-ve-kaynak-yonetimi#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261208190235108-VYT7P.jpg"
-  },
-  {
    "id": "fafab307dec2",
    "baslik": "Pusula: Hayat ve Geleceğe Hazırlık İçin Çoklu Okuryazarlık Akademisi",
    "tarih": "2026-12-10",
@@ -70,36 +54,20 @@
    "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261207162158893-CVCUJ.jpg"
   },
   {
-   "id": "e370acfbe8e5",
-   "baslik": "Gıda Güvenliği İlkeleri ve Standartları, Gıda Denetimleri ve Kontrolü",
-   "tarih": "2026-12-10",
+   "id": "8199c56aed0d",
+   "baslik": "From Manuscript to Publication: A Practical Guide to Publishing in International Academic Journals",
+   "tarih": "2026-12-22",
    "bitis": null,
-   "saat": "14:00",
-   "ilce": "Saruhanlı",
-   "mekan": "Saruhanlı Muharrem Ekici Gençlik Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/gida-guvenligi-ilkeleri-ve-standartlari-gida-denetimleri-ve-kontrolu#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261123142007419-M6E55.jpg"
-  },
-  {
-   "id": "e4017a6fa8d4",
-   "baslik": "Ekranın Arkasındaki Haklarım",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "14:00",
+   "saat": "10:30",
    "ilce": "Yunusemre",
-   "mekan": "Manisa Dündar Çiloğlu Anadolu Lisesi",
+   "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
    "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/ekranin-arkasindaki-haklarim#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261208084112512-VQPDV.jpg"
+   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/from-manuscript-to-publication-a-practical-guide-to-publishing-in-international-academic-journals#baslangic",
+   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261210110101348-PZEST.jpg"
   }
  ],
  "kaynaklar": [
@@ -107,7 +75,7 @@
    "ad": "Manisa Celal Bayar Üniversitesi",
    "tur": "universite",
    "url": "https://www.mcbu.edu.tr",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

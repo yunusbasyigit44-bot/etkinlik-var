@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-09T19:15+03:00",
+ "guncelleme": "2026-12-10T20:59+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -158,6 +158,22 @@
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/4theisedir-1.webp"
   },
   {
+   "id": "70165eaddd05",
+   "baslik": "COST Aksiyonları Bilgilendirme ve Kabul Sonrası Süreçleri Eğitimi",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": "09:30",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/cost-aksiyonlari-bilgilendirme-ve-kabul-sonrasi-surecleri-egitimi/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/afis-1.jpeg"
+  },
+  {
    "id": "fe42011ccbde",
    "baslik": "TÜBİTAK Bilim Söyleşisi \"Yolun Öğrettikleri\"",
    "tarih": "2026-12-25",
@@ -179,7 +195,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 11,
    "durum": "çalışıyor"
   },
   {

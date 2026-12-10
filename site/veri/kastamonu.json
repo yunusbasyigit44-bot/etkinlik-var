@@ -1,6 +1,6 @@
 {
  "il": "kastamonu",
- "guncelleme": "2026-12-09T19:08+03:00",
+ "guncelleme": "2026-12-10T20:53+03:00",
  "ilceler": [
   "Merkez",
   "Abana",
@@ -23,8 +23,32 @@
   "Taşköprü",
   "Tosya"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "59f35a786304",
+   "baslik": "Ulusal Staj Programı Bilgilendirme Toplantısı",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "KÜ Merkezi Kütüphane - Cemil Meriç Salonu",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kastamonu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://kastamonu.edu.tr/tr/etkinlikler/ulusal-staj-programi-bilgilendirme-toplantisi-187",
+   "gorsel": "https://files.kastamonu.edu.tr/Ortam/2026/Aral%C4%B1k/Etkinlik/af71189f-2158-4729-b80d-44f6e6d9e435.jpg"
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Kastamonu Üniversitesi",
+   "tur": "universite",
+   "url": "https://kastamonu.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -52,13 +76,6 @@
    "url": "https://www.kastamonu.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
-  },
-  {
-   "ad": "Kastamonu Üniversitesi",
-   "tur": "universite",
-   "url": "https://kastamonu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Kastamonu İl Kültür ve Turizm Müdürlüğü",

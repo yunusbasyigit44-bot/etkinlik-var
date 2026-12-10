@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-09T18:58+03:00",
+ "guncelleme": "2026-12-10T20:43+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,54 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "2c32e3ed506d",
-   "baslik": "Taziye",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/taziye",
-   "gorsel": "veri/gorsel/dt-taziye.webp"
-  },
-  {
-   "id": "132ed4321e13",
-   "baslik": "Akademik ve İdari Personeller Türk Halk Müziği Korosu Konseri",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Atatürk Konferans Salonu",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/akademik_ve_idari_personeller_turk_halk_muzigi_korosu_konseri-5868",
-   "gorsel": null
-  },
-  {
-   "id": "7ff179292ac7",
-   "baslik": "Kumluca Meslek Yüksekokulu, Söyleşi “Seralarda Akıllı Tarım Teknolojileri”",
-   "tarih": "2026-12-09",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Kumluca Meslek Yüksekokulu Konferans Salonu",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/kumluca_meslek_yuksekokulu_soylesi_%E2%80%9Cseralarda_akilli_tarim_teknolojileri%E2%80%9D-5864",
-   "gorsel": null
-  },
   {
    "id": "d741f695b66a",
    "baslik": "Bilim, Teknoloji ve Yükseköğretimde Türkiye Dünyanın Neresinde? Türkiye için Bir Gelecek Hikayesi",
@@ -136,6 +88,38 @@
    "gorsel": "veri/gorsel/dt-taziye.webp"
   },
   {
+   "id": "d7bae002c71c",
+   "baslik": "Fen Fakültesi \"Konuştuğun Her Kelime Sanat Olsun; Diksiyon Atölyesi\"",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Fen Fakültesi, B Blok Konferans Salonu",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/fen_fakultesi_konustugun_her_kelime_sanat_olsun%3B_diksiyon_atolyesi-5875",
+   "gorsel": null
+  },
+  {
+   "id": "ca5fcb8f3eda",
+   "baslik": "Antalya Devlet Konservatuvarı \"Türk Halk Müziği Konseri\"",
+   "tarih": "2026-12-10",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Antalya Devlet Konservatuvarı Konser Salonu",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/antalya_devlet_konservatuvari_turk_halk_muzigi_konseri-5872",
+   "gorsel": null
+  },
+  {
    "id": "6736b682cfe6",
    "baslik": "Turizm Fakültesi, Söyleşi \"Ben Mezunum Bana Sor\"",
    "tarih": "2026-12-10",
@@ -165,22 +149,6 @@
    "kaynak_ad": "Akdeniz Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/aupuam_ve_psikoloji_bolum_etkinligi%3A_ozgecmis_hazirlama_egitimi_-5869",
-   "gorsel": null
-  },
-  {
-   "id": "6cd311f6fe99",
-   "baslik": "Manavgat Turizm Fakültesi 'Kariyer Fırsatları ve Yetenek Geliştirme Programları' Hakkında Bilgilendirme",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Manavgat Turizm Fakültesi Konferans Salonu",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/manavgat_turizm_fakultesi_kariyer_firsatlari_ve_yetenek_gelistirme_programlari_hakkinda_bilgilendirme-5860",
    "gorsel": null
   },
   {
@@ -326,6 +294,38 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/okulumuz-orman-antalya-dob",
    "gorsel": "veri/gorsel/dob-5-3425.webp"
+  },
+  {
+   "id": "5050f0bc103d",
+   "baslik": "İlahiyat Fakültesi AGEK Etkinliği-8",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Hasan Hüsnü Erdem Amfisi -1. Kat",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/ilahiyat_fakultesi_agek_etkinligi8-5874",
+   "gorsel": null
+  },
+  {
+   "id": "2393fd54daec",
+   "baslik": "Turizm Fakültesi AGEK Etkinliği",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Turizm Fakültesi, Sabahat Özaltın Dersliği",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/turizm_fakultesi_agek_etkinligi-5873",
+   "gorsel": null
   },
   {
    "id": "7084ce1f6534",
@@ -781,14 +781,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 28,
+   "etkinlik_sayisi": 27,
    "durum": "çalışıyor"
   },
   {
    "ad": "Akdeniz Üniversitesi",
    "tur": "universite",
    "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {
@@ -796,7 +796,7 @@
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Antalya Bilim Üniversitesi",
