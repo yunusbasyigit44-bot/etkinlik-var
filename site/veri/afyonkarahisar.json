@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-10T20:40+03:00",
+ "guncelleme": "2026-12-11T22:00+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -55,38 +55,6 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261203013659_aysegul_turedi_ozen_afis.jpeg"
   },
   {
-   "id": "058f28fea2b2",
-   "baslik": "İnsan Hakları Gününde Gazze Soykırımı Paneline Konuşmacılarla Katılım",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Merkez",
-   "mekan": "Hukuk Fakültesi Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Panel · Sosyal Bi̇li̇mler Ensti̇tüsü",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": null
-  },
-  {
-   "id": "7634f5dab50f",
-   "baslik": "İnsan Hakları Günü Etkinlikleri",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Şuhut",
-   "mekan": "Şuhut MYO Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Konferans · Şuhut Meslek Yüksekokulu",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261208225433_insan_haklari_afiş.jpg"
-  },
-  {
    "id": "ae4fe49a0fd1",
    "baslik": "İnsan Hakları Günü Afiş Sergisi",
    "tarih": "2026-12-10",
@@ -101,54 +69,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261209115126_sergi_afişi.jpeg"
-  },
-  {
-   "id": "c5b72baa8b17",
-   "baslik": "Kütüphane Tanıtımı",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Merkez",
-   "mekan": "Abdullah Kaptan Konferans Salonu",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim Programı · Kütüphane Ve Dokümantasyon Dai̇re Başkanliği",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261209162435_ef.jpg"
-  },
-  {
-   "id": "e501402df0d9",
-   "baslik": "Kariyer Yolunda: Neleri Yapmalı? Neleri Yapmamalı?",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Prof. Dr. Sabri Bektöre Konferans Salonu",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Seminer · İkti̇sadi̇ Ve İdari̇ Bi̇li̇mler Fakültesi̇",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204101731_whatsapp_image_2026-12-04_at_09..jpg"
-  },
-  {
-   "id": "ef71cfe5ecac",
-   "baslik": "Filistin için Ses Ver",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "15:30",
-   "ilce": "Merkez",
-   "mekan": "Atatürk Kongre Merkezi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Yürüyüş - Konferans - Sergi · Uluslararasi Öğrenci̇ Topluluğu",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261208152236_filistin_icin_ses_ver_duzeltillmis.jpg"
   },
   {
    "id": "6853116ddee1",
@@ -268,8 +188,8 @@
    "ad": "Afyon Kocatepe Üniversitesi",
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 14,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 9,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Afyonkarahisar Belediyesi",

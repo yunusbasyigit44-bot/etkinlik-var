@@ -1,6 +1,6 @@
 {
  "il": "kayseri",
- "guncelleme": "2026-12-10T20:53+03:00",
+ "guncelleme": "2026-12-11T22:14+03:00",
  "ilceler": [
   "Akkışla",
   "Bünyan",
@@ -20,22 +20,6 @@
   "Yeşilhisar"
  ],
  "etkinlikler": [
-  {
-   "id": "d469906cb0f9",
-   "baslik": "Leenane'in Güzellik Kraliçesi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Melikgazi",
-   "mekan": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/leenanein-guzellik-kralicesi",
-   "gorsel": "veri/gorsel/dt-leenanein-guzellik-kralicesi.webp"
-  },
   {
    "id": "b2909d204367",
    "baslik": "Leenane'in Güzellik Kraliçesi",
@@ -275,6 +259,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/agustos-parki",
    "gorsel": "veri/gorsel/dt-agustos-parki.jpg"
+  },
+  {
+   "id": "97ce00361747",
+   "baslik": "Rektör Kulüp ve Topluluk Buluşması",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Melikgazi",
+   "mekan": "Erciyes Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Erciyes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/rektor-kulup-ve-topluluk-bulusmasi/10466",
+   "gorsel": "https://www.erciyes.edu.tr/images/Etkinlik/e1b7c924-88ed-47a6-b7fe-5b5a060bc05d.jpg"
   }
  ],
  "kaynaklar": [
@@ -282,14 +282,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 13,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {
    "ad": "Erciyes Üniversitesi",
    "tur": "universite",
    "url": "https://www.erciyes.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

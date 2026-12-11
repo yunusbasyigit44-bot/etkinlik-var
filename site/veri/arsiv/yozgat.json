@@ -1,5 +1,37 @@
 [
  {
+  "id": "eb44662a1e11",
+  "baslik": "Bilim İletişimi Ofisi - Kendi Kendine Meme Muayenesi: Fark Et, Tanı, Erken Önlem Al!",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Yozgat Bozok Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Yozgat Bozok Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4299",
+  "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/ee13bf09.png"
+ },
+ {
+  "id": "01f95f9ff8f2",
+  "baslik": "Çağhan Ağca İçsel Döngüler",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Yozgat Bozok Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Yozgat Bozok Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4305",
+  "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/d47b476c.jpg"
+ },
+ {
   "id": "1fda7ea4abe2",
   "baslik": "Matematik Bölümü Genel Seminerleri - 123",
   "tarih": "2026-12-09",

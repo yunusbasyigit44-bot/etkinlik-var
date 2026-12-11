@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-10T20:50+03:00",
+ "guncelleme": "2026-12-11T22:11+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "4f61c59e67be",
-   "baslik": "Lucıa Dı Lammermoor",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Yenişehir",
-   "mekan": "Mersin Opera Büyük Sahne",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/lucia-di-lammermoor-mersin-dob",
-   "gorsel": null
-  },
   {
    "id": "4a2822a9489a",
    "baslik": "Fransız Ezgileriyle Bir Akşam",
@@ -63,7 +47,7 @@
    "kaynak_ad": "Devlet Opera ve Balesi",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/la-boheme-mersin-dob",
-   "gorsel": null
+   "gorsel": "veri/gorsel/dob-4-203.webp"
   },
   {
    "id": "5c870734ecda",
@@ -144,6 +128,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-mersin-dob",
    "gorsel": "veri/gorsel/dob-4-1409.webp"
+  },
+  {
+   "id": "84e65331b3b6",
+   "baslik": "Yeni Yıl Konseri",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Yenişehir",
+   "mekan": "Mersin Opera Büyük Sahne",
+   "kategori": "Konser",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-mersin-dob",
+   "gorsel": "veri/gorsel/dob-4-183.webp"
   }
  ],
  "kaynaklar": [
@@ -152,7 +152,7 @@
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Akdeniz, Mezitli, Yenişehir, Toroslar, Tarsus, Silifke belediyeleri",

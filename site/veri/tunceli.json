@@ -1,6 +1,6 @@
 {
  "il": "tunceli",
- "guncelleme": "2026-12-10T21:01+03:00",
+ "guncelleme": "2026-12-11T22:22+03:00",
  "ilceler": [
   "Merkez",
   "Çemişgezek",
@@ -11,8 +11,32 @@
   "Pertek",
   "Pülümür"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "fd4cfad4f18f",
+   "baslik": "Gağan Şenliği",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Munzur Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Munzur Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.munzur.edu.tr/etkinlikler/gagan-senligii",
+   "gorsel": "https://cdn.munzur.edu.tr/www/media/gagan2026.jpg"
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Munzur Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.munzur.edu.tr/etkinlikler",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -26,13 +50,6 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi yok"
-  },
-  {
-   "ad": "Munzur Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.munzur.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

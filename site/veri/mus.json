@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-10T20:58+03:00",
+ "guncelleme": "2026-12-11T22:17+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -10,38 +10,6 @@
   "Varto"
  ],
  "etkinlikler": [
-  {
-   "id": "7d6bdd21f3f2",
-   "baslik": "Yapay Zeka Çağında Bilim ve Eğitim",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/yapay-zeka-caginda-bilim-ve-egitim-9825",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796821225.jpg"
-  },
-  {
-   "id": "80c5427a69bf",
-   "baslik": "İş Kulübü Eğitimi-2",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/is-kulubu-egitimi-2-9826",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1796821326.jpg"
-  },
   {
    "id": "4aaea89a22e3",
    "baslik": "Yapay Zekanın Derinliklerinde Gezinti",
@@ -91,6 +59,22 @@
    "gorsel": "https://www.alparslan.edu.tr/images/event/1796735846.jpg"
   },
   {
+   "id": "059ef683ea09",
+   "baslik": "Kalbine İyi Bak",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/kalbine-iyi-bak-9836",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1796988461.jpg"
+  },
+  {
    "id": "dad407ef6b99",
    "baslik": "Satranç",
    "tarih": "2026-12-16",
@@ -128,7 +112,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

@@ -1,5 +1,37 @@
 [
  {
+  "id": "f65ce3250526",
+  "baslik": "Türk Kanunu Medenisi’nin Kabulünün 100. Yılı Sempozyumu",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": "09:00",
+  "ilce": "Atakum",
+  "mekan": "Ondokuz Mayıs Üniversitesi",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": "Sempozyum",
+  "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/sempozyum/turk-kanunu-medenisinin-kabulunun-100-yili-sempozyumu",
+  "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/afis_62.jpg"
+ },
+ {
+  "id": "b3868c450dfd",
+  "baslik": "Ondokuz Mayıs Üniversitesi Akademik ve İdari Personel Solistler Geçidi Konseri",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Atakum",
+  "mekan": "Ondokuz Mayıs Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser",
+  "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/konser/ondokuz-mayis-universitesi-akademik-ve-idari-personel-solistler",
+  "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/akademik_ve_idari_personel_solistler_gecidi_konseri.jpeg"
+ },
+ {
   "id": "6b89637fecb5",
   "baslik": "Turizm Sektörünü Yakından Tanımak: Sektör Profesyonelleriyle Öğrenciler Buluşuyor",
   "tarih": "2026-12-09",

@@ -16,6 +16,22 @@
   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261208190235108-VYT7P.jpg"
  },
  {
+  "id": "87cd5e759703",
+  "baslik": "VII. Ulusal Üniversite Sanayi İş Birliği Ar-Ge ve İnovasyon Kongresi",
+  "tarih": "2026-12-09",
+  "bitis": "2026-12-10",
+  "saat": "09:30",
+  "ilce": "Yunusemre",
+  "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://argeinv.mcbu.edu.tr/",
+  "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261027112426373-65CXL.png"
+ },
+ {
   "id": "246c117cbba7",
   "baslik": "Değişen Dünyada İnsan Onuru",
   "tarih": "2026-12-08",

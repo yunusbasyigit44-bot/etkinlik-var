@@ -1,6 +1,6 @@
 {
  "il": "mardin",
- "guncelleme": "2026-12-10T20:57+03:00",
+ "guncelleme": "2026-12-11T22:16+03:00",
  "ilceler": [
   "Artuklu",
   "Dargeçit",
@@ -48,7 +48,7 @@
    "tur": "universite",
    "url": "https://www.artuklu.edu.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "ad": "Mardin Büyükşehir Belediyesi",

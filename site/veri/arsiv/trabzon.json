@@ -1,5 +1,37 @@
 [
  {
+  "id": "d7344743c60d",
+  "baslik": "“10 Aralık İnsan Hakları Günü’nde Gazze ve Filistin” Paneli",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Ortahisar",
+  "mekan": "Trabzon Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Trabzon Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3682",
+  "gorsel": "https://www.trabzon.edu.tr/storage/2026/12/5/97737ceb-7058-41b3-a8b4-7a43179597d1.jpeg"
+ },
+ {
+  "id": "325327465c78",
+  "baslik": "Sessizlik! Kayıttayız!",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Ortahisar",
+  "mekan": "Haluk Ongan Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
+  "gorsel": null
+ },
+ {
   "id": "63e939ee21f4",
   "baslik": "Sıradan Kasabası",
   "tarih": "2026-12-09",

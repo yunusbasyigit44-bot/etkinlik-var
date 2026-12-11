@@ -1,5 +1,37 @@
 [
  {
+  "id": "26630eeea39c",
+  "baslik": "Bağımlılıkla Mücadelede Eğitimi",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Merkez",
+  "mekan": "Çevrim içi",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Aksaray Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.aksaray.edu.tr/bagimlilikla-mucadelede-egitimi",
+  "gorsel": null
+ },
+ {
+  "id": "d2dcf05d9a82",
+  "baslik": "ASÜ Sahnede Müzik Yetenek Yarışması Eleme Sonuçları",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": "17:00",
+  "ilce": "Merkez",
+  "mekan": "Aksaray Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Aksaray Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.aksaray.edu.tr/asu-sahnede-muzik-yetenek-yarismasi-eleme-sonuclari",
+  "gorsel": null
+ },
+ {
   "id": "c2eccfb4b3db",
   "baslik": "Bağımlılıklarla Mücadelede Eğitimi",
   "tarih": "2026-12-04",

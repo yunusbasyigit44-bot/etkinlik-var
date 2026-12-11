@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-10T20:49+03:00",
+ "guncelleme": "2026-12-11T22:10+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -9,38 +9,6 @@
   "Yüksekova"
  ],
  "etkinlikler": [
-  {
-   "id": "b52bd11404fa",
-   "baslik": "Kütüphaneler İçin Bir Kitap da Senden",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "08:00",
-   "ilce": "Yüksekova",
-   "mekan": "(10 Aralık 2026) TOBB İlkokulu ve Yüksekova Fen Lisesi Hakkari/ Yüksekova – (11 Aralık 2026) Gelişen Serhatkale İlk/Ortaokulu Hakkari/Derecik",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": "Diğer",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/565/kutuphaneler-icin-bir-kitap-da-senden",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/565/cover/thumb/b79c85c8fbee48e4b3e4419adeba6475.webp"
-  },
-  {
-   "id": "97593fca2355",
-   "baslik": "\"Akıl ve Zeka Oyunları\" Etkinliği",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Zeynelbey Yerleşkesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Diğer",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/567/%22akil-ve-zeka-oyunlari%22-etkinligi",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/567/cover/thumb/a2a4e0c2fc464691b27e3deea46d309c.webp"
-  },
   {
    "id": "3862b45e7ffb",
    "baslik": "\"Film Gösterimi ve Müzik Dinletisi\" Etkinliği",
@@ -56,6 +24,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/569/%22film-gosterimi-ve-muzik-dinletisi%22-etkinligi",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/569/cover/thumb/e785d944c6a24d8689e29f4b8a857ba6.webp"
+  },
+  {
+   "id": "eeffa0ba0663",
+   "baslik": "Hakkari Üniversitesi - DAKA Akademik İş Birliği Çalıştayı",
+   "tarih": "2026-12-12",
+   "bitis": null,
+   "saat": "09:30",
+   "ilce": "Merkez",
+   "mekan": "Açılış: 12 Aralık 2026 Rektörlük Konferans Salonu - Oturumlar: 13 Aralık 2026 Zeynelbey Yerleşkesi Merkezi Derslikler Binası",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": "Araştırma",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/573/hakkari-universitesi-daka-akademik-is-birligi-calistayi",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/573/cover/thumb/2fb942f890e040b2ae71da1c434d1c8a.webp"
   },
   {
    "id": "0115a9367774",
@@ -111,7 +95,7 @@
    "ad": "Hakkari Üniversitesi",
    "tur": "universite",
    "url": "https://www.hakkari.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

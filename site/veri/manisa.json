@@ -1,6 +1,6 @@
 {
  "il": "manisa",
- "guncelleme": "2026-12-10T20:55+03:00",
+ "guncelleme": "2026-12-11T22:16+03:00",
  "ilceler": [
   "Ahmetli",
   "Akhisar",
@@ -21,22 +21,6 @@
   "Yunusemre"
  ],
  "etkinlikler": [
-  {
-   "id": "87cd5e759703",
-   "baslik": "VII. Ulusal Üniversite Sanayi İş Birliği Ar-Ge ve İnovasyon Kongresi",
-   "tarih": "2026-12-09",
-   "bitis": "2026-12-10",
-   "saat": "09:30",
-   "ilce": "Yunusemre",
-   "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://argeinv.mcbu.edu.tr/",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261027112426373-65CXL.png"
-  },
   {
    "id": "fafab307dec2",
    "baslik": "Pusula: Hayat ve Geleceğe Hazırlık İçin Çoklu Okuryazarlık Akademisi",
@@ -75,7 +59,7 @@
    "ad": "Manisa Celal Bayar Üniversitesi",
    "tur": "universite",
    "url": "https://www.mcbu.edu.tr",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

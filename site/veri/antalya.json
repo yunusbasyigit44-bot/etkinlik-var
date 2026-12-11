@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-10T20:43+03:00",
+ "guncelleme": "2026-12-11T22:02+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,134 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "d741f695b66a",
-   "baslik": "Bilim, Teknoloji ve Yükseköğretimde Türkiye Dünyanın Neresinde? Türkiye için Bir Gelecek Hikayesi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Döşemealtı",
-   "mekan": "Antalya Bilim Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Antalya Bilim Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.antalya.edu.tr/tr/etkinlikler/bilim-teknoloji-ve-yuksekogretimde-turkiye-dunyanin-neresinde-turkiye-icin-bir-gelecek-hikayesi",
-   "gorsel": null
-  },
-  {
-   "id": "3857904f0d17",
-   "baslik": "10 Aralık İnsan Hakları Günü Film ve Söyleyişi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Döşemealtı",
-   "mekan": "Antalya Bilim Üniversitesi",
-   "kategori": "Sinema",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Antalya Bilim Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.antalya.edu.tr/tr/etkinlikler/10-aralik-insan-haklari-gunu-film-ve-soyleyisi",
-   "gorsel": null
-  },
-  {
-   "id": "500c2297b19f",
-   "baslik": "Carmına Burana",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/carmina-burana-antalya-dob",
-   "gorsel": "veri/gorsel/dob-5-3389.webp"
-  },
-  {
-   "id": "a4180c0c7829",
-   "baslik": "Taziye",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/taziye",
-   "gorsel": "veri/gorsel/dt-taziye.webp"
-  },
-  {
-   "id": "d7bae002c71c",
-   "baslik": "Fen Fakültesi \"Konuştuğun Her Kelime Sanat Olsun; Diksiyon Atölyesi\"",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Fen Fakültesi, B Blok Konferans Salonu",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/fen_fakultesi_konustugun_her_kelime_sanat_olsun%3B_diksiyon_atolyesi-5875",
-   "gorsel": null
-  },
-  {
-   "id": "ca5fcb8f3eda",
-   "baslik": "Antalya Devlet Konservatuvarı \"Türk Halk Müziği Konseri\"",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Antalya Devlet Konservatuvarı Konser Salonu",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/antalya_devlet_konservatuvari_turk_halk_muzigi_konseri-5872",
-   "gorsel": null
-  },
-  {
-   "id": "6736b682cfe6",
-   "baslik": "Turizm Fakültesi, Söyleşi \"Ben Mezunum Bana Sor\"",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Turizm Fakültesi Z-06 Nolu Derslik",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/turizm_fakultesi_soylesi_ben_mezunum_bana_sor-5871",
-   "gorsel": null
-  },
-  {
-   "id": "7a183e2c6e17",
-   "baslik": "AÜPUAM ve Psikoloji Bölüm Etkinliği: Özgeçmiş Hazırlama Eğitimi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Edebiyat Fakültesi, Bumin Kağan Konferans Salonu",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/aupuam_ve_psikoloji_bolum_etkinligi%3A_ozgecmis_hazirlama_egitimi_-5869",
-   "gorsel": null
-  },
   {
    "id": "4ba5e0ec45a3",
    "baslik": "Taziye",
@@ -181,22 +53,6 @@
    "kaynak_ad": "Akdeniz Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/manavgat_meslek_yuksekokulu_soylesi_ben_mezunum_bana_sor-5865",
-   "gorsel": null
-  },
-  {
-   "id": "792b7bc45af7",
-   "baslik": "Antalya Teknokent Akdeniz Bilişim Zirvesi 2026",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Mimar Sinan Kongre Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/antalya_teknokent_akdeniz_bilisim_zirvesi_2026-5870",
    "gorsel": null
   },
   {
@@ -328,6 +184,38 @@
    "gorsel": null
   },
   {
+   "id": "660ad8471b44",
+   "baslik": "PDRUAM 'Öz Şefkat Atölyesi - Yeni Yıla Özel'",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, PDRUAM Seminer Odası",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/pdruam_oz_sefkat_atolyesi__yeni_yila_ozel-5881",
+   "gorsel": null
+  },
+  {
+   "id": "e906ca467d74",
+   "baslik": "Sağlık Bilimleri Enstitüsü, Webinar “Denge Bozulunca: Mikrobiyota ve Sağlık”",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Online",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/saglik_bilimleri_enstitusu_webinar_%E2%80%9Cdenge_bozulunca%3A_mikrobiyota_ve_saglik%E2%80%9D-5880",
+   "gorsel": null
+  },
+  {
    "id": "7084ce1f6534",
    "baslik": "Üç Kedi Bir Dilek",
    "tarih": "2026-12-15",
@@ -374,6 +262,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-antdob",
    "gorsel": "veri/gorsel/dob-5-280.jpg"
+  },
+  {
+   "id": "e650d5a6ca00",
+   "baslik": "Konferans 'Neyi Gösterirseniz o Görünür Olur: Antalya’nın Cumhuriyet Dönemi Mirası'",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Turizm Fakültesi 2. Kat, Nuri Özaltın Konferans Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/konferans_neyi_gosterirseniz_o_gorunur_olur%3A_antalya%E2%80%99nin_cumhuriyet_donemi_mirasi-5877",
+   "gorsel": null
   },
   {
    "id": "8fc05a9ef693",
@@ -440,6 +344,22 @@
    "gorsel": null
   },
   {
+   "id": "4a6d06dca21d",
+   "baslik": "Hemşirelik Fakültesi, Etkinlik 'Ben Mezunum, Bana Sor-Akademik Yolculuğa Hazır mısınız ?'",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Leman Birol Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/hemsirelik_fakultesi_etkinlik_ben_mezunum_bana_sorakademik_yolculuga_hazir_misiniz_-5878",
+   "gorsel": null
+  },
+  {
    "id": "621994041511",
    "baslik": "Fındıkkıran",
    "tarih": "2026-12-17",
@@ -470,6 +390,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
    "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
+  },
+  {
+   "id": "93521cb90353",
+   "baslik": "Eğitici Eğitimi \"Yükseköğretimde Kapsayıcılık ve Kapsayıcı Öğrenme Ortamları\"",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Enstitüler Binası 3. Kat Konferans Salonu",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/egitici_egitimi_yuksekogretimde_kapsayicilik_ve_kapsayici_ogrenme_ortamlari-5879",
+   "gorsel": null
   },
   {
    "id": "ee0a2e474a38",
@@ -614,6 +550,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
    "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
+  },
+  {
+   "id": "b799e0e90e27",
+   "baslik": "Attila",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/attila-antalya-dob",
+   "gorsel": "veri/gorsel/dob-5-3298.webp"
   },
   {
    "id": "ee2446b4e78f",
@@ -781,7 +733,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 27,
+   "etkinlik_sayisi": 26,
    "durum": "çalışıyor"
   },
   {
@@ -796,13 +748,6 @@
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
-  {
-   "ad": "Antalya Bilim Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.antalya.edu.tr/tr/etkinlik-takvimi",
-   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {
@@ -832,6 +777,13 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "yıllık; 2027 programları henüz yayımlanmamış"
+  },
+  {
+   "ad": "Antalya Bilim Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.antalya.edu.tr/tr/etkinlik-takvimi",
+   "etkinlik_sayisi": 0,
+   "durum": "hata: <urlopen error timed out>"
   },
   {
    "ad": "Antalya Büyükşehir Belediyesi (kültür-sanat, şehir tiyatrosu)",

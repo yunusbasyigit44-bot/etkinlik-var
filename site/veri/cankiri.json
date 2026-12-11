@@ -1,6 +1,6 @@
 {
  "il": "cankiri",
- "guncelleme": "2026-12-10T20:45+03:00",
+ "guncelleme": "2026-12-11T22:04+03:00",
  "ilceler": [
   "Merkez",
   "Atkaracalar",
@@ -16,102 +16,6 @@
   "Yapraklı"
  ],
  "etkinlikler": [
-  {
-   "id": "4c462fe6c84a",
-   "baslik": "The Voice of Nature (VoN) – Doğanın Sesi, Yeraltından Yerüstüne: Çankırı’da İklim Farkındalığı (Horizon Europe Marie Skłodowska-Curie Actions (MSCA) and Citizens)",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-9901",
-   "gorsel": null
-  },
-  {
-   "id": "f0f65da34d71",
-   "baslik": "Uygulamalı Hastane Bilgi Yönetim Sistemleri Eğitimi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8905",
-   "gorsel": "https://medya.karatekin.edu.tr/users/eminedoganculha/etkinlik/20261208_092436_36bdd37a080a401a83dfdb1197f74868.png"
-  },
-  {
-   "id": "0628c36e7ef5",
-   "baslik": "Zehirli Hayvanlar ve İlkyardım",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8893",
-   "gorsel": null
-  },
-  {
-   "id": "0517f66f5c08",
-   "baslik": "Elektronik Haberleşme Teknolojisi Programı İşletmede Mesleki Eğitim (İME) bilgilendirme toplantısı",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8875",
-   "gorsel": null
-  },
-  {
-   "id": "8416b8979c9b",
-   "baslik": "Yükseköğretimde 7+1 Uygulaması",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8848",
-   "gorsel": null
-  },
-  {
-   "id": "2848d1af21be",
-   "baslik": "İş Sağlığı ve Güvenliğinde Temel Saha Uygulamaları",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8766",
-   "gorsel": "https://medya.karatekin.edu.tr/users/fahrioluk/etkinlik/20261112_110630_ec6f9f90fe8f4d2fa18f9e63449b4afd.jpeg"
-  },
   {
    "id": "4e373cbb4959",
    "baslik": "İşkur ve Hizmetleri",
@@ -257,6 +161,22 @@
    "gorsel": "https://medya.karatekin.edu.tr/users/elvankarakoc/etkinlik/20261123_111426_3fa2a4ba1b6d4666ae64f2de41b2fe3a.jpeg"
   },
   {
+   "id": "3ebdcbf7ca4c",
+   "baslik": "Bankacılıkta Kariyer Fırsatları",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-9892",
+   "gorsel": null
+  },
+  {
    "id": "6b2baa935838",
    "baslik": "\"Gerçeğin ötesinde\" Kolaj sergisi",
    "tarih": "2026-12-15",
@@ -337,6 +257,22 @@
    "gorsel": "https://medya.karatekin.edu.tr/users/semihkuter/etkinlik/20261118_112826_43ba8d4e6a3a45a5b218b8e0ea3f30cd.png"
   },
   {
+   "id": "079d466a78a8",
+   "baslik": "Ek Ders ve Yolluk Ödemeleri",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8850",
+   "gorsel": null
+  },
+  {
    "id": "7a70f8f4ce60",
    "baslik": "T.c. Çankırı Belediyesi Güneş Enerji Santrali Tesisleri Teknik Gezisi",
    "tarih": "2026-12-16",
@@ -349,8 +285,8 @@
    "ozet": null,
    "kaynak_ad": "Çankırı Karatekin Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8902",
-   "gorsel": "https://medya.karatekin.edu.tr/users/fserceoglu/etkinlik/20261207_140434_0d5780a754b247c59bd57de521f158af.jpg"
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8903",
+   "gorsel": "https://medya.karatekin.edu.tr/users/hurifirdevsfurkan/etkinlik/20261207_141511_9a67930754fb4d9aa09a98cca41cdad6.jpg"
   },
   {
    "id": "0067cd02663b",
@@ -511,6 +447,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8650",
    "gorsel": "https://medya.karatekin.edu.tr/users/elifpacal/etkinlik/20261020_075357_2a2d86fd581b4fa8a2fdff066f71e701.png"
+  },
+  {
+   "id": "4b7ce4e6f28d",
+   "baslik": "18 Aralık Sağlık İdarecileri Günü",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-9889",
+   "gorsel": "https://medya.karatekin.edu.tr/users/sinanbulut/etkinlik/20261209_192854_a1dbd3d288c543de8f5ee21f5d361427.jpeg"
   },
   {
    "id": "1c2c06948244",
@@ -783,6 +735,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8770",
    "gorsel": "https://medya.karatekin.edu.tr/users/gulsumconoglu/etkinlik/20261113_070038_4bd21835725843539d3fab1c895c6285.jpeg"
+  },
+  {
+   "id": "f587d7d42670",
+   "baslik": "Kütüphanecilik Tarihi",
+   "tarih": "2027-02-26",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Çankırı Karatekin Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/-8815",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -790,7 +758,7 @@
    "ad": "Çankırı Karatekin Üniversitesi",
    "tur": "universite",
    "url": "https://www.karatekin.edu.tr/tum-etkinlikler",
-   "etkinlik_sayisi": 48,
+   "etkinlik_sayisi": 47,
    "durum": "çalışıyor"
   },
   {

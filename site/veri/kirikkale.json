@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-10T21:02+03:00",
+ "guncelleme": "2026-12-11T22:24+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -13,54 +13,6 @@
   "Yahşihan"
  ],
  "etkinlikler": [
-  {
-   "id": "7fab93f257ad",
-   "baslik": "AR-GE, İnovasyon, Yapay Zeka ve Dijitalleşmenin Geleceği",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10152",
-   "gorsel": null
-  },
-  {
-   "id": "a141998888bc",
-   "baslik": "10 Aralık Dünya İnsan Hakları Günü",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10151",
-   "gorsel": null
-  },
-  {
-   "id": "c39636ce7f4e",
-   "baslik": "Engeller Engel Değil \"Engelli Bireylerin İstihdamında Uzaktan Çalışma Modeli\"",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10150",
-   "gorsel": null
-  },
   {
    "id": "e6ed579f180e",
    "baslik": "Tatar Aydınlarının Türk Düşüncesine Etkisi",
@@ -142,6 +94,22 @@
    "gorsel": null
   },
   {
+   "id": "bb44dad2c791",
+   "baslik": "Doğu Türkistan",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10157",
+   "gorsel": null
+  },
+  {
    "id": "b014441b28f5",
    "baslik": "Geleceğe Hazırlık Konferans Serisi-IV",
    "tarih": "2026-12-24",
@@ -179,7 +147,7 @@
    "ad": "Kırıkkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

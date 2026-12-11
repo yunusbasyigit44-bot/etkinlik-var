@@ -1,5 +1,37 @@
 [
  {
+  "id": "db858322c295",
+  "baslik": "Bir Çocuğun Hayatına Dokunmak – Koruyucu Aile Modeli",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Karesi",
+  "mekan": "Balıkesir Üniversitesi Necatibey Eğitim Fakültesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "60+Tazelenme Üniversitesi Koordi̇natörlüğü",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_60%2B_Tazelenme_koruyucu_aile_konferans%C4%B1_1796674759.png"
+ },
+ {
+  "id": "17ec5d2cf5d5",
+  "baslik": "Turizm Sektöründe Kariyer Olanakları Söyleşisi",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": "15:00",
+  "ilce": "Altıeylül",
+  "mekan": "Kırmızı Salon",
+  "kategori": "Kariyer",
+  "ucretsiz": true,
+  "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Turizm_Sekt%C3%B6r%C3%BCnde_Kariyer_Olanaklar%C4%B1_S%C3%B6yle%C5%9Fisi_1796733325.jpeg"
+ },
+ {
   "id": "1a5732815c6d",
   "baslik": "Edremit Körfezi’nden Girişimcilik Örnekleri",
   "tarih": "2026-12-09",

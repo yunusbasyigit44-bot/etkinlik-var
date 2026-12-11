@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-10T20:54+03:00",
+ "guncelleme": "2026-12-11T22:15+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -35,54 +35,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "32d22f8a6cdd",
-   "baslik": "Mevlâna'nın Düşüncesinde İnsan Paneli",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Meram",
-   "mekan": "Necmettin Erbakan Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Sosyo-Kültürel",
-   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/mevlana-nin-dusuncesinde-insan-paneli-2594",
-   "gorsel": null
-  },
-  {
-   "id": "04857aca6cf9",
-   "baslik": "Yunus Benem (Kumdan Şehir)",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yunus-benem-kumdan-sehir",
-   "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
-  },
-  {
-   "id": "aa397772061e",
-   "baslik": "Konya Okulu - Prof. Dr. Ömer Özpınar",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-omer-ozpinar/1212",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/D0JfVX30v_QV6zHMCiLrLbEeJJUhCC60.jpeg"
-  },
-  {
    "id": "e546ec0caa3f",
    "baslik": "Mesnevi'den Tuvale Yansıyanlar Sergisi",
    "tarih": "2026-12-11",
@@ -115,22 +67,6 @@
    "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
   },
   {
-   "id": "8e9dbe464f30",
-   "baslik": "Şehir Konferansları - Saliha ERDİM",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-saliha-erdim/1345",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/o9BzeIWoh1ZU81csWK4OGblgLj0NiXaS.jpeg"
-  },
-  {
    "id": "e176f3650e7e",
    "baslik": "Konya Okulu - Prof. Dr. İbrahim Işıtan",
    "tarih": "2026-12-11",
@@ -145,6 +81,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ibrahim-isitan/1213",
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/oET8lUtuoOMCDVGMfJLHfOT2Bg4F3FHY.jpeg"
+  },
+  {
+   "id": "8e9dbe464f30",
+   "baslik": "Şehir Konferansları - Saliha ERDİM",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-saliha-erdim/1345",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/o9BzeIWoh1ZU81csWK4OGblgLj0NiXaS.jpeg"
   },
   {
    "id": "d5995ac93b26",
@@ -401,6 +353,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yunus-benem-kumdan-sehir",
    "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
+  },
+  {
+   "id": "6f776ea68085",
+   "baslik": "Konya Okulu - Prof. Dr. Ömer Özpınar",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-omer-ozpinar/1212",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/D0JfVX30v_QV6zHMCiLrLbEeJJUhCC60.jpeg"
   },
   {
    "id": "b4ce1a5f547a",
@@ -744,7 +712,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 21,
+   "etkinlik_sayisi": 20,
    "durum": "çalışıyor"
   },
   {
@@ -758,7 +726,7 @@
    "ad": "Necmettin Erbakan Üniversitesi",
    "tur": "universite",
    "url": "https://erbakan.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 6,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {

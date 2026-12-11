@@ -1,6 +1,6 @@
 {
  "il": "ordu",
- "guncelleme": "2026-12-10T20:58+03:00",
+ "guncelleme": "2026-12-11T22:18+03:00",
  "ilceler": [
   "Altınordu",
   "Akkuş",
@@ -22,32 +22,8 @@
   "Ulubey",
   "Ünye"
  ],
- "etkinlikler": [
-  {
-   "id": "acc9dedae43b",
-   "baslik": "\"Bir Alimin Ardından\" Prof. Dr. Sadık KILIÇ'ı Anma Programı",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Altınordu",
-   "mekan": "Morfoloji Binası Konferans Salonu",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Ordu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://odu.edu.tr/Etkinlikler/415/bir-alimin-ardindan-prof-dr-sadik-kilic-i-anma-programi",
-   "gorsel": null
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Ordu Üniversitesi",
-   "tur": "universite",
-   "url": "https://odu.edu.tr/TumEtkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Altınordu Belediyesi",
    "tur": "belediye",
@@ -89,6 +65,13 @@
    "url": "https://www.ordu.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
+  },
+  {
+   "ad": "Ordu Üniversitesi",
+   "tur": "universite",
+   "url": "https://odu.edu.tr/TumEtkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Ordu İl Kültür ve Turizm Müdürlüğü",

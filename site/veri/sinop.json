@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-10T20:59+03:00",
+ "guncelleme": "2026-12-11T22:20+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -28,38 +28,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/iskur-cv-hazirlama-ve-is-arama-becerileri-egitimi-2/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/iskurcvhazirlama.webp"
-  },
-  {
-   "id": "dac34ba32180",
-   "baslik": "III. Uluslararası Siyaset, Ekonomi ve İşletme Bilimleri Kongresi 2026 \"Küresel Düzeni Yeniden Düşünmek\"",
-   "tarih": "2026-12-09",
-   "bitis": "2026-12-11",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Sempozyum",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/iii-uluslararasi-siyaset-ekonomi-ve-isletme-bilimleri-kongresi-2026-kuresel-duzeni-yeniden-dusunmek/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/11/PEB1.webp"
-  },
-  {
-   "id": "13c56a20def8",
-   "baslik": "Regaip; Neye Rağbet Ediyoruz",
-   "tarih": "2026-12-10",
-   "bitis": "2026-12-11",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Sosyal Etkinlik",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/regaip-neye-ragbet-ediyoruz/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/reagaip.png"
   },
   {
    "id": "0fb11224553c",
@@ -108,6 +76,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/mavi-ekonomide-kadin-guclendirme-vizyonu/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/projesemineri.jpg"
+  },
+  {
+   "id": "524759c5838e",
+   "baslik": "Teknoloji Yarışmaları AR-GE Kampı",
+   "tarih": "2026-12-11",
+   "bitis": "2026-12-15",
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/teknoloji-yarismalari-ar-ge-kampi/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/arge.webp"
   },
   {
    "id": "de530ae8ed91",
@@ -195,7 +179,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {

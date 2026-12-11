@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-10T20:43+03:00",
+ "guncelleme": "2026-12-11T22:03+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -21,22 +21,6 @@
   "Yenipazar"
  ],
  "etkinlikler": [
-  {
-   "id": "05097fb7617c",
-   "baslik": "Batı Anadolu Beylikler Çağı ve Osmanlılar",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Efeler",
-   "mekan": "Atatürk Kongre Merkezi Aydın Bey Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Konferans",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/bati-anadolu-beylikler-cagi-ve-osmanlilar-2000148858",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261202133325-Z23UVYOJP5EPC0ZSY0P1-000055077461608715606913.jpeg"
-  },
   {
    "id": "7bf0af490bde",
    "baslik": "Kalite Yönetim Sistemi Dokümantasyonu Dokümante Edilmiş Bilginin Oluşturulması, Yönetimi ve Kontrolü Eğitimi",
@@ -84,6 +68,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://haber.adu.edu.tr/etkinlik/para-yonetimi-ve-ileri-duzey-borsa--trade-teknikleri-2000148690",
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103161403-VSILD7TF23OHC5VY17S4-000024810402441686762721.png"
+  },
+  {
+   "id": "f08321c1e403",
+   "baslik": "Uluslararası Akademik Dergicilik",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Efeler",
+   "mekan": "ADÜ Turizm Fakültesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferans",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/uluslararasi-akademik-dergicilik-2000148893",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261211145707-496K9BU8MIG5085UN111-000035368061042789553099.jpeg"
   },
   {
    "id": "92348494f4d6",

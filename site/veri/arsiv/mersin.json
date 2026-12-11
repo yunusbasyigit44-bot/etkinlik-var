@@ -1,5 +1,21 @@
 [
  {
+  "id": "4f61c59e67be",
+  "baslik": "Lucıa Dı Lammermoor",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Yenişehir",
+  "mekan": "Mersin Opera Büyük Sahne",
+  "kategori": "Opera & Bale",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/lucia-di-lammermoor-mersin-dob",
+  "gorsel": null
+ },
+ {
   "id": "37dc71887cc5",
   "baslik": "IEEE Mersin Kariyer Günleri Semineri",
   "tarih": "2026-12-07",

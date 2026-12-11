@@ -1,6 +1,6 @@
 {
  "il": "nevsehir",
- "guncelleme": "2026-12-10T20:58+03:00",
+ "guncelleme": "2026-12-11T22:17+03:00",
  "ilceler": [
   "Merkez",
   "Acıgöl",
@@ -27,6 +27,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.nevsehir.edu.tr/tr/59990",
    "gorsel": null
+  },
+  {
+   "id": "013eda658bdb",
+   "baslik": "NEVÜ’de Avrupa’nın Savunma Politikaları ve Stratejik Özerklik Arayışı Ele Alınacak",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Nevşehir Hacı Bektaş Veli Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Kültürel Etkinlik",
+   "kaynak_ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.nevsehir.edu.tr/tr/60107",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -34,7 +50,7 @@
    "ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
    "tur": "universite",
    "url": "https://www.nevsehir.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

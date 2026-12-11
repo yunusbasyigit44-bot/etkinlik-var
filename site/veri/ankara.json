@@ -1,6 +1,6 @@
 {
  "il": "ankara",
- "guncelleme": "2026-12-10T20:42+03:00",
+ "guncelleme": "2026-12-11T22:02+03:00",
  "ilceler": [
   "Akyurt",
   "Altındağ",
@@ -30,150 +30,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "dfe0c4724d30",
-   "baslik": "Kontrabas",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "18:30",
-   "ilce": "Çankaya",
-   "mekan": "Oda Tiyatrosu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
-   "gorsel": "veri/gorsel/dt-kontrabas.jpg"
-  },
-  {
-   "id": "2bb796d17b4d",
-   "baslik": "Edmond",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Cüneyt Gökçer Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/edmond",
-   "gorsel": "veri/gorsel/dt-edmond.jpg"
-  },
-  {
-   "id": "b12746122f43",
-   "baslik": "Gökyüzü",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Şinasi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
-   "gorsel": "veri/gorsel/dt-gokyuzu.jpg"
-  },
-  {
-   "id": "e542f3897ab2",
-   "baslik": "Tavşan Tavşanoğlu (Lapın Lapın)",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Küçük Tiyatro",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
-   "gorsel": "veri/gorsel/dt-tavsan-tavsanoglu-lapin-lapin.webp"
-  },
-  {
-   "id": "9e4b7f9374b3",
-   "baslik": "İki Efendinin Uşağı",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Akün Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
-   "gorsel": "veri/gorsel/dt-iki-efendinin-usagi.webp"
-  },
-  {
-   "id": "8548bbf40869",
-   "baslik": "Gün Eksilmesin Penceremden",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "CSO Ada Ankara Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
-   "gorsel": "veri/gorsel/dt-gun-eksilmesin-penceremden.jpg"
-  },
-  {
-   "id": "b080ab90466b",
-   "baslik": "Dosya: Kelebek",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-   "gorsel": "veri/gorsel/dt-dosya-kelebek-2.webp"
-  },
-  {
-   "id": "df2d545bd82d",
-   "baslik": "Kan Kardeşler",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Çankaya Atatürk Sanat Merkezi Kırmızı Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
-   "gorsel": "veri/gorsel/dt-kan-kardesler.jpg"
-  },
-  {
-   "id": "2738a9c397ac",
-   "baslik": "Doğa Yazınında Ekolojik Restorasyon: Tarboo'dan Ankara'ya",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "12:40",
-   "ilce": "Çankaya",
-   "mekan": "Hacettepe Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Hacettepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlikler.hacettepe.edu.tr/tr/doga_yazininda_ekolojik_restor-3526",
-   "gorsel": "https://fs.hacettepe.edu.tr/etkinlik/2026/12-aralik/cevher_vitrin.jpg"
-  },
-  {
    "id": "5b445f568288",
    "baslik": "Kontrabas",
    "tarih": "2026-12-11",
@@ -188,22 +44,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
    "gorsel": "veri/gorsel/dt-kontrabas.jpg"
-  },
-  {
-   "id": "9e8177f1b583",
-   "baslik": "Liszt & Lıed Konseri",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "CSO Ada Ankara Mavi Salon",
-   "kategori": "Konser",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/11-aralik-konseri-ankara-dob",
-   "gorsel": "veri/gorsel/dob-1-3420.webp"
   },
   {
    "id": "fe56cab28d2a",
@@ -270,22 +110,6 @@
    "gorsel": "veri/gorsel/dt-iki-efendinin-usagi.webp"
   },
   {
-   "id": "c0a6465f3ce3",
-   "baslik": "Kan Kardeşler",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Çankaya Atatürk Sanat Merkezi Kırmızı Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
-   "gorsel": "veri/gorsel/dt-kan-kardesler.jpg"
-  },
-  {
    "id": "5ca4348baf24",
    "baslik": "Frankenstein (32 Kısım Tekmili Birden)",
    "tarih": "2026-12-11",
@@ -300,6 +124,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
    "gorsel": "veri/gorsel/dt-frankenstein-32-kisim-tekmili-birden.jpg"
+  },
+  {
+   "id": "c0a6465f3ce3",
+   "baslik": "Kan Kardeşler",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Çankaya Atatürk Sanat Merkezi Kırmızı Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
+   "gorsel": "veri/gorsel/dt-kan-kardesler.jpg"
   },
   {
    "id": "fc501f9fcd08",
@@ -670,22 +510,6 @@
    "gorsel": "veri/gorsel/dt-esaretin-bedeli.jpg"
   },
   {
-   "id": "cde07ef432ac",
-   "baslik": "Komşu Köyün Delisi",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
-   "gorsel": "veri/gorsel/dt-komsu-koyun-delisi.jpg"
-  },
-  {
    "id": "133a50fb6a26",
    "baslik": "Sefiller",
    "tarih": "2026-12-15",
@@ -716,6 +540,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
    "gorsel": "veri/gorsel/dt-siyahli-kadin-bir-hayalet-oyunu.jpg"
+  },
+  {
+   "id": "cde07ef432ac",
+   "baslik": "Komşu Köyün Delisi",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+   "gorsel": "veri/gorsel/dt-komsu-koyun-delisi.jpg"
   },
   {
    "id": "0d56ebe1b18a",
@@ -814,22 +654,6 @@
    "gorsel": "veri/gorsel/dt-esaretin-bedeli.jpg"
   },
   {
-   "id": "1a1cb73e0e8b",
-   "baslik": "Komşu Köyün Delisi",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
-   "gorsel": "veri/gorsel/dt-komsu-koyun-delisi.jpg"
-  },
-  {
    "id": "63bb2071331c",
    "baslik": "Siyahlı Kadın (Bir Hayalet Oyunu)",
    "tarih": "2026-12-16",
@@ -846,6 +670,22 @@
    "gorsel": "veri/gorsel/dt-siyahli-kadin-bir-hayalet-oyunu.jpg"
   },
   {
+   "id": "1a1cb73e0e8b",
+   "baslik": "Komşu Köyün Delisi",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+   "gorsel": "veri/gorsel/dt-komsu-koyun-delisi.jpg"
+  },
+  {
    "id": "0bf9d578305a",
    "baslik": "Ölüme Mahkûm Seyirci",
    "tarih": "2026-12-16",
@@ -860,6 +700,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/olume-mahkum-seyirci",
    "gorsel": "veri/gorsel/dt-olume-mahkum-seyirci.jpg"
+  },
+  {
+   "id": "8b2ebf7da8be",
+   "baslik": "II. Uluslararası Katılımlı Görme Rehabilitasyonunda Güncel Paradigmalar Kongresi",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Çankaya",
+   "mekan": "Hacettepe Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Hacettepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlikler.hacettepe.edu.tr/tr/ii_uluslararasi_katilimli_gorm-3532",
+   "gorsel": "https://fs.hacettepe.edu.tr/etkinlik/2026/12-aralik/Rehabilitasyon_vitrin.png"
   },
   {
    "id": "22e4c8989419",
@@ -958,22 +814,6 @@
    "gorsel": "veri/gorsel/dt-esaretin-bedeli.jpg"
   },
   {
-   "id": "07192069c597",
-   "baslik": "Cephede Piknik",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "CSO Ada Ankara Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-   "gorsel": "veri/gorsel/dt-cephede-piknik.jpg"
-  },
-  {
    "id": "37e95f8cb1bd",
    "baslik": "Komşu Köyün Delisi",
    "tarih": "2026-12-17",
@@ -988,6 +828,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
    "gorsel": "veri/gorsel/dt-komsu-koyun-delisi.jpg"
+  },
+  {
+   "id": "07192069c597",
+   "baslik": "Cephede Piknik",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "CSO Ada Ankara Mavi Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+   "gorsel": "veri/gorsel/dt-cephede-piknik.jpg"
   },
   {
    "id": "76731e980de7",
@@ -1020,6 +876,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
    "gorsel": "veri/gorsel/dt-iki-kisilik-hirgur.jpg"
+  },
+  {
+   "id": "557b8a3351dd",
+   "baslik": "Selva Erdener & Turkuvaz Beşlisi",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "CSO Ada Ankara Mavi Salon",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/18-aralik-konseri-ankara-dob",
+   "gorsel": "veri/gorsel/dob-1-1123.webp"
   },
   {
    "id": "741bf01277f2",
@@ -1390,22 +1262,6 @@
    "gorsel": "veri/gorsel/dt-kan-kardesler.jpg"
   },
   {
-   "id": "9b03d61f0bd7",
-   "baslik": "Lena, Leyla ve Diğerleri",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
-   "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
-  },
-  {
    "id": "d04de9023636",
    "baslik": "Siyahlı Kadın (Bir Hayalet Oyunu)",
    "tarih": "2026-12-22",
@@ -1436,6 +1292,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
    "gorsel": "veri/gorsel/dt-sefiller.jpg"
+  },
+  {
+   "id": "9b03d61f0bd7",
+   "baslik": "Lena, Leyla ve Diğerleri",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+   "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
   },
   {
    "id": "0f746d6b3b27",
@@ -1518,22 +1390,6 @@
    "gorsel": "veri/gorsel/dt-kan-kardesler.jpg"
   },
   {
-   "id": "b0a7d9e1c766",
-   "baslik": "Lena, Leyla ve Diğerleri",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
-   "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
-  },
-  {
    "id": "e795988444ef",
    "baslik": "Sefiller",
    "tarih": "2026-12-23",
@@ -1548,6 +1404,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
    "gorsel": "veri/gorsel/dt-sefiller.jpg"
+  },
+  {
+   "id": "b0a7d9e1c766",
+   "baslik": "Lena, Leyla ve Diğerleri",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+   "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
   },
   {
    "id": "0ec1587db884",
@@ -1646,22 +1518,6 @@
    "gorsel": "veri/gorsel/dt-kan-kardesler.jpg"
   },
   {
-   "id": "8747507734c8",
-   "baslik": "Gişe",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "CSO Ada Ankara Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gise",
-   "gorsel": "veri/gorsel/dt-gise.jpg"
-  },
-  {
    "id": "676e649b9291",
    "baslik": "Lena, Leyla ve Diğerleri",
    "tarih": "2026-12-24",
@@ -1676,6 +1532,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
    "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
+  },
+  {
+   "id": "8747507734c8",
+   "baslik": "Gişe",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "CSO Ada Ankara Mavi Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gise",
+   "gorsel": "veri/gorsel/dt-gise.jpg"
   },
   {
    "id": "2c5960cc1e76",
@@ -2339,7 +2211,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 137,
+   "etkinlik_sayisi": 129,
    "durum": "çalışıyor"
   },
   {
@@ -2347,7 +2219,7 @@
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Hacettepe Üniversitesi",

@@ -1,6 +1,6 @@
 {
  "il": "sivas",
- "guncelleme": "2026-12-10T21:00+03:00",
+ "guncelleme": "2026-12-11T22:21+03:00",
  "ilceler": [
   "Merkez",
   "Akıncılar",
@@ -21,54 +21,6 @@
   "Zara"
  ],
  "etkinlikler": [
-  {
-   "id": "6a448f8e3586",
-   "baslik": "Şark Dişçisi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Merkez",
-   "mekan": "Atatürk Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sark-discisi",
-   "gorsel": "veri/gorsel/dt-sark-discisi.jpg"
-  },
-  {
-   "id": "1c525fc12350",
-   "baslik": "8. Hazan Şiir Dinletisi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "8. Hazan Şiir Dinletisi",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19741-8-hazan-siir-dinletisi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/197/8-Hazan-siir-Dinletisi-42545.jpg"
-  },
-  {
-   "id": "753f07e00bd8",
-   "baslik": "Erasmus+ Bilgilendirme Toplantısı- Fen Fakültesi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Erasmus+ Bilgilendirme Toplantısı- Fen Fakültesi",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19430-erasmus-bilgilendirme-toplantisi-fen-fakultesi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/194/Erasmus-Bilgilendirme-Toplantisi--Fen-Fakultesi-68491.jpg"
-  },
   {
    "id": "4b9b917c0180",
    "baslik": "Şark Dişçisi",
@@ -667,14 +619,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 20,
+   "etkinlik_sayisi": 19,
    "durum": "çalışıyor"
   },
   {
    "ad": "Sivas Cumhuriyet Üniversitesi",
    "tur": "universite",
    "url": "https://www.cumhuriyet.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 20,
+   "etkinlik_sayisi": 18,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {

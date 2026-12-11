@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-10",
+ "guncelleme": "2026-12-11",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,64 +9,64 @@
    "elle": true
   },
   {
-   "id": "500c2297b19f",
-   "not": "Antalya'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "5990cda18047",
+   "id": "8bb4000358e5",
    "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "184851767b8d",
+   "id": "159324dc519f",
    "not": "İzmir'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "4f70193959b9",
-   "not": "Eskişehir'de canlı müzik keyfi."
+   "id": "29d747db6aa8",
+   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "b3868c450dfd",
-   "not": "Samsun'da canlı müzik keyfi."
-  },
-  {
-   "id": "1c525fc12350",
-   "not": "Sivas'ta canlı müzik keyfi."
+   "id": "3862b45e7ffb",
+   "not": "Hakkari'de canlı müzik keyfi."
   },
   {
    "id": "301473884973",
    "not": "Kahramanmaraş'ta geleneksel ezgiler."
   },
   {
+   "id": "0115a9367774",
+   "not": "Hakkari'de canlı müzik keyfi."
+  },
+  {
+   "id": "7d89597c0cf0",
+   "not": "Eskişehir'de canlı müzik keyfi."
+  },
+  {
    "id": "9fe1dbd73eb2",
    "not": "Konya'da geleneksel ezgiler."
   },
   {
-   "id": "871fe3ec2d9b",
-   "not": "Bursa'da perde açılıyor."
+   "id": "15d3a28d232c",
+   "not": "Denizli'de perde açılıyor."
   },
   {
-   "id": "df4233c3f961",
-   "not": "İstanbul'da perde açılıyor."
+   "id": "43dd16740211",
+   "not": "İstanbul'da ritim ve dans dolu bir gösteri."
   },
   {
-   "id": "a4ccb2f417d2",
-   "not": "Burdur'da perde açılıyor."
+   "id": "a87ddc3e2795",
+   "not": "Adana'da ritim ve dans dolu bir gösteri."
   },
   {
    "id": "5243bc0ecaa9",
    "not": "Eskişehir'de geleneksel ezgiler."
   },
   {
+   "id": "4bf3e3d94acb",
+   "not": "Diyarbakır'da perde açılıyor."
+  },
+  {
+   "id": "c19ccee9e13c",
+   "not": "Diyarbakır'da perde açılıyor."
+  },
+  {
    "id": "761b6994ae3c",
    "not": "Muğla'da festival havası."
-  },
-  {
-   "id": "c215d4b42385",
-   "not": "Muğla'da festival havası."
-  },
-  {
-   "id": "a00303c71871",
-   "not": "Gaziantep'te gezip görülecek bir sergi."
   }
  ]
 }

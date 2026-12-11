@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-10T20:43+03:00",
+ "guncelleme": "2026-12-11T22:03+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,38 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "db858322c295",
-   "baslik": "Bir Çocuğun Hayatına Dokunmak – Koruyucu Aile Modeli",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Karesi",
-   "mekan": "Balıkesir Üniversitesi Necatibey Eğitim Fakültesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "60+Tazelenme Üniversitesi Koordi̇natörlüğü",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_60%2B_Tazelenme_koruyucu_aile_konferans%C4%B1_1796674759.png"
-  },
-  {
-   "id": "17ec5d2cf5d5",
-   "baslik": "Turizm Sektöründe Kariyer Olanakları Söyleşisi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Altıeylül",
-   "mekan": "Kırmızı Salon",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Turizm_Sekt%C3%B6r%C3%BCnde_Kariyer_Olanaklar%C4%B1_S%C3%B6yle%C5%9Fisi_1796733325.jpeg"
-  },
   {
    "id": "f13d05ddcbe0",
    "baslik": "PC Gümrük Külliyatı ile Teoriden Pratiğe Uluslararası Ticaret",
@@ -105,6 +73,38 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Ak%C4%B1l_ve_Zeka_Oyunlar%C4%B1_Aral%C4%B1k_1791892389.png"
   },
   {
+   "id": "df4505ed0ede",
+   "baslik": "Teknoloji Yarışmaları Ar-Ge Kampı",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Altıeylül",
+   "mekan": "MTA",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Basin",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-11_at_15.15.32_1796991398.jpeg"
+  },
+  {
+   "id": "9a85779fe7d7",
+   "baslik": "Zeytinyağı Tadım Eğitimi",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Altıeylül",
+   "mekan": "303 Nolu Derslik",
+   "kategori": "Yemek",
+   "ucretsiz": true,
+   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Zeytinya%C4%9F%C4%B1_Tad%C4%B1m_E%C4%9Fitimi_1796971366.jpeg"
+  },
+  {
    "id": "725cd4d93d76",
    "baslik": "Koçluk Yaklaşımıyla Liderlik Becerilerinin Geliştirilmesi",
    "tarih": "2026-12-14",
@@ -135,6 +135,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_IMG-20261210-WA0001_1796889803.jpg"
+  },
+  {
+   "id": "246773b368e5",
+   "baslik": "Face2Face",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": "22:30",
+   "ilce": "Kepsut",
+   "mekan": "Kepsut MYO",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Kepsut Myo",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-11_at_15.17.37_1796991982.jpeg"
+  },
+  {
+   "id": "d2a33b382a81",
+   "baslik": "Türk Dili Dünyası; Çeşitlilik, Ortak Alfabe ve Gelecek",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Altıeylül",
+   "mekan": "NEF YERLEŞKESİ",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Basin",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Ekran_g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_2026-12-11_163807_1796996296.png"
   },
   {
    "id": "f0a17eed615d",
@@ -222,7 +254,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 14,
    "durum": "çalışıyor"
   },
   {

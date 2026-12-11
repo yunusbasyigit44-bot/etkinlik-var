@@ -1,5 +1,21 @@
 [
  {
+  "id": "d663d610f16c",
+  "baslik": "İbiş'in Rüyası",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "İpekyolu",
+  "mekan": "Van Kültür Merkezi Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/ibisin-ruyasi",
+  "gorsel": null
+ },
+ {
   "id": "caa61ab38cd0",
   "baslik": "Çorap Gonzo",
   "tarih": "2026-12-06",

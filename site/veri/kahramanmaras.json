@@ -1,6 +1,6 @@
 {
  "il": "kahramanmaras",
- "guncelleme": "2026-12-10T20:56+03:00",
+ "guncelleme": "2026-12-11T22:16+03:00",
  "ilceler": [
   "Afşin",
   "Andırın",
@@ -32,6 +32,22 @@
    "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612081017203332.jpg"
   },
   {
+   "id": "3c3c07e46c51",
+   "baslik": "\"Kırılma Noktası\" Kişisel Sergisi ve Workshop",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Onikişubat",
+   "mekan": "Güzel Sanatlar Fakültesi Zemin Kat Sergi Alanı",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "KSÜ Güzel Sanatlar Fakültesi",
+   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=160",
+   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612111354182683.jpg"
+  },
+  {
    "id": "fa79491c9b80",
    "baslik": "Üniversite Tanıtım Günleri",
    "tarih": "2026-12-18",
@@ -53,7 +69,7 @@
    "ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "tur": "universite",
    "url": "https://www.ksu.edu.tr/",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

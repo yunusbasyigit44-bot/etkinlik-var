@@ -1,6 +1,6 @@
 {
  "il": "aksaray",
- "guncelleme": "2026-12-10T21:02+03:00",
+ "guncelleme": "2026-12-11T22:24+03:00",
  "ilceler": [
   "Merkez",
   "Ağaçören",
@@ -45,22 +45,6 @@
    "gorsel": null
   },
   {
-   "id": "26630eeea39c",
-   "baslik": "Bağımlılıkla Mücadelede Eğitimi",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Merkez",
-   "mekan": "Çevrim içi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Aksaray Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.aksaray.edu.tr/bagimlilikla-mucadelede-egitimi",
-   "gorsel": null
-  },
-  {
    "id": "d3f9f02873e3",
    "baslik": "Teknoloji Yarışmaları AR-GE Kampı",
    "tarih": "2026-12-10",
@@ -74,22 +58,6 @@
    "kaynak_ad": "Aksaray Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.aksaray.edu.tr/teknoloji-yarismalari-ar-ge-kampi",
-   "gorsel": null
-  },
-  {
-   "id": "d2dcf05d9a82",
-   "baslik": "ASÜ Sahnede Müzik Yetenek Yarışması Eleme Sonuçları",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Merkez",
-   "mekan": "Aksaray Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Aksaray Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.aksaray.edu.tr/asu-sahnede-muzik-yetenek-yarismasi-eleme-sonuclari",
    "gorsel": null
   },
   {
@@ -146,8 +114,8 @@
    "ad": "Aksaray Üniversitesi",
    "tur": "universite",
    "url": "https://www.aksaray.edu.tr/Etkinlik-takvimi",
-   "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 6,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Aksaray Belediyesi",

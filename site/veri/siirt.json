@@ -1,6 +1,6 @@
 {
  "il": "siirt",
- "guncelleme": "2026-12-10T20:59+03:00",
+ "guncelleme": "2026-12-11T22:20+03:00",
  "ilceler": [
   "Merkez",
   "Aydınlar",
@@ -53,7 +53,7 @@
    "tur": "universite",
    "url": "https://www.siirt.edu.tr/etkinliktakvimi.html",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error [Errno -3] Temporary failure in name resolution>"
+   "durum": "hata: <urlopen error timed out>"
   },
   {
    "ad": "Siirt İl Kültür ve Turizm Müdürlüğü",

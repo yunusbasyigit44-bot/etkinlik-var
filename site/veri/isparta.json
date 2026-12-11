@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-10T20:49+03:00",
+ "guncelleme": "2026-12-11T22:10+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -18,70 +18,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "812417eae738",
-   "baslik": "Vision Board Workshop",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Marje Coffee",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Workshop",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=6238D529-DB8A-0E0E-4D52-3A2571BE584D"
-  },
-  {
-   "id": "09b10e761569",
-   "baslik": "Ellerin Dili Gönüllerin Sesi : İşaret Dili ve Toplumsal Farkındalık",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "İlahiyat Fakültesi 104 numaralı sınıf",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim Programı",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=CA4611EA-13E0-2ADC-B207-3A25242555EC"
-  },
-  {
-   "id": "ebfb06a2fdc2",
-   "baslik": "Kutu Oyunları Etkinliği",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Süleyman Demirel Üniversitesi Topluluk Odaları No:4",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Workshop",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=08F1B951-20EA-1F5F-0719-3A256C7F52C1"
-  },
-  {
-   "id": "02003d4f9bd8",
-   "baslik": "VR Etkinliği",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Süleyman Demirel Üniversitesi Metaverse Stüdyosu",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim Programı",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=BCEBAFE2-F2B8-5DE4-3645-3A2561BFDE4E"
-  },
-  {
    "id": "a94538a92da9",
    "baslik": "Rotamız Mavi Vatan: İnsansız Deniz Araçları",
    "tarih": "2026-12-11",
@@ -96,6 +32,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.iste.edu.tr/etkinlik-merkezi/2026/12/11/957",
    "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/957_event_1795784866.jpeg"
+  },
+  {
+   "id": "bdec51443bf1",
+   "baslik": "SDÜMAK 10. Ulusal Speleoloji Sempozyumuna Gidiyor",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Ege Üniversitesi Prof. Dr. Yusuf vardar - Mötbe Kültür Merkezi İzmir",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": "Sempozyum",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=C326700F-DAE7-38FE-3A65-3A25760C2C0B"
+  },
+  {
+   "id": "7995470abc12",
+   "baslik": "Akdeniz Bilişim Zirvesi",
+   "tarih": "2026-12-11",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Mimar Sinan Kongre Merkezi Yeşiltepe, 2683. Sk. No:12, 07025 Kepez/Antalya",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferans",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=AF362669-2A64-1CF0-1254-3A256CE58CF6"
   },
   {
    "id": "23b470ef56cc",
@@ -148,17 +116,17 @@
  ],
  "kaynaklar": [
   {
-   "ad": "Süleyman Demirel Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "etkinlik_sayisi": 5,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
    "tur": "universite",
    "url": "https://www.iste.edu.tr/etkinlik-merkezi",
    "etkinlik_sayisi": 4,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Süleyman Demirel Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

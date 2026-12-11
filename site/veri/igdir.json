@@ -1,6 +1,6 @@
 {
  "il": "igdir",
- "guncelleme": "2026-12-10T21:03+03:00",
+ "guncelleme": "2026-12-11T22:25+03:00",
  "ilceler": [
   "Merkez",
   "Aralık",
@@ -9,20 +9,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "5689329e5c00",
-   "baslik": "\"Haydar Aliyev’in Mirasıyla: Kardeşliğimiz Tuvalde!\" Konulu Resim Yarışması",
-   "tarih": "2026-12-10",
+   "id": "0a036df974ce",
+   "baslik": "\"2. Geleneksel Mezun Söyleşileri\" Programı",
+   "tarih": "2026-12-16",
    "bitis": null,
-   "saat": "14:30",
+   "saat": "13:00",
    "ilce": "Merkez",
    "mekan": "Iğdır Üniversitesi",
-   "kategori": "Sergi",
+   "kategori": "Söyleşi",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Iğdır Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/haydar-aliyevin-mirasyla-kardesligimiz-tuvalde-konulu-resim-yarsmas-50/register",
-   "gorsel": "https://www.igdir.edu.tr/web/image/58147-dc56435b/1.jfif"
+   "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/2-geleneksel-mezun-soylesileri-program-51/register",
+   "gorsel": "https://www.igdir.edu.tr/web/image/58257-f5887484/1.jfif"
   }
  ],
  "kaynaklar": [

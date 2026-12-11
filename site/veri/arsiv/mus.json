@@ -1,5 +1,37 @@
 [
  {
+  "id": "7d6bdd21f3f2",
+  "baslik": "Yapay Zeka Çağında Bilim ve Eğitim",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Muş Alparslan Üniversitesi",
+  "kategori": "Bilim & Teknoloji",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Muş Alparslan Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.alparslan.edu.tr/page/event/yapay-zeka-caginda-bilim-ve-egitim-9825",
+  "gorsel": "https://www.alparslan.edu.tr/images/event/1796821225.jpg"
+ },
+ {
+  "id": "80c5427a69bf",
+  "baslik": "İş Kulübü Eğitimi-2",
+  "tarih": "2026-12-10",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Muş Alparslan Üniversitesi",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Muş Alparslan Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.alparslan.edu.tr/page/event/is-kulubu-egitimi-2-9826",
+  "gorsel": "https://www.alparslan.edu.tr/images/event/1796821326.jpg"
+ },
+ {
   "id": "81264283a3eb",
   "baslik": "Nasreddin Hoca ve Yapay Zeka",
   "tarih": "2026-12-09",

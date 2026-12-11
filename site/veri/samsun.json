@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-10T20:59+03:00",
+ "guncelleme": "2026-12-11T22:19+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,38 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "f65ce3250526",
-   "baslik": "Türk Kanunu Medenisi’nin Kabulünün 100. Yılı Sempozyumu",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Sempozyum",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/sempozyum/turk-kanunu-medenisinin-kabulunun-100-yili-sempozyumu",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/afis_62.jpg"
-  },
-  {
-   "id": "b3868c450dfd",
-   "baslik": "Ondokuz Mayıs Üniversitesi Akademik ve İdari Personel Solistler Geçidi Konseri",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/konser/ondokuz-mayis-universitesi-akademik-ve-idari-personel-solistler",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/akademik_ve_idari_personel_solistler_gecidi_konseri.jpeg"
-  },
   {
    "id": "f96733351c4e",
    "baslik": "La Boheme (2026)",
@@ -148,6 +116,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/hanim-olan-hizmetci-samsun-dob",
    "gorsel": "veri/gorsel/dob-samsun-3306.webp"
+  },
+  {
+   "id": "866046c806da",
+   "baslik": "Dünya Eğitim Sistemleri Sergisi",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "Sergi",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/sergi/dunya-egitim-sistemleri-sergisi",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/ke_ig_sergi_afis_11-12-2026.jpeg"
   },
   {
    "id": "466c5169ff94",
@@ -260,22 +244,38 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/pinokyo-samsun-dob",
    "gorsel": null
+  },
+  {
+   "id": "0d0229797162",
+   "baslik": "Yeni Yıl Konseri",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "İlkadım",
+   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-samdob",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
   {
-   "ad": "Ondokuz Mayıs Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.omu.edu.tr/tr/etkinlikler",
+   "ad": "Samsun Devlet Opera ve Balesi",
+   "tur": "kultur",
+   "url": "https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/6",
    "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {
-   "ad": "Samsun Devlet Opera ve Balesi",
-   "tur": "kultur",
-   "url": "https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/6",
+   "ad": "Ondokuz Mayıs Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.omu.edu.tr/tr/etkinlikler",
    "etkinlik_sayisi": 7,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Canik, İlkadım, Atakum, Tekkeköy belediyeleri",

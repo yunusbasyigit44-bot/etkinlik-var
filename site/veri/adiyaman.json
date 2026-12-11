@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-12-10T20:40+03:00",
+ "guncelleme": "2026-12-11T21:58+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -13,22 +13,6 @@
   "Tut"
  ],
  "etkinlikler": [
-  {
-   "id": "9cc2871dab10",
-   "baslik": "10 Aralık Dünya İnsan Hakları Günü",
-   "tarih": "2026-12-10",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "Merkez",
-   "mekan": "Mustafa V. Koç Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/10/10-aralik-dunya-insan-haklari-gunu",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/10/10-aralik-dunya-insan-haklari-gunu/thumb/whatsapp%20%C4%B1mage%202026-12-09%20at%2009.12.06.jpeg"
-  },
   {
    "id": "f743ec831b77",
    "baslik": "Erasmus+Talks: Bosnia and Herzegovina",
@@ -60,6 +44,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/16/kabaran-umutlar-pasta-yapim-etkinligi",
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/16/kabaran-umutlar-pasta-yapim-etkinligi/thumb/kabaran%20umutlar.jpg"
+  },
+  {
+   "id": "8035e375a170",
+   "baslik": "Geleceğin Şifreleri",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "Mustafa V. Koç Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/16/gelecegin-sifreleri",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/16/gelecegin-sifreleri/thumb/whatsapp%20%C4%B1mage%202026-12-11%20at%2009.57.35.jpeg"
   },
   {
    "id": "403485e64314",
