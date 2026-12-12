@@ -1,5 +1,21 @@
 [
  {
+  "id": "3862b45e7ffb",
+  "baslik": "\"Film Gösterimi ve Müzik Dinletisi\" Etkinliği",
+  "tarih": "2026-12-11",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Merkez",
+  "mekan": "KYK Afife Kız Yurdu Konferans Salonu",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Diğer",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/569/%22film-gosterimi-ve-muzik-dinletisi%22-etkinligi",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/569/cover/thumb/e785d944c6a24d8689e29f4b8a857ba6.webp"
+ },
+ {
   "id": "b52bd11404fa",
   "baslik": "Kütüphaneler İçin Bir Kitap da Senden",
   "tarih": "2026-12-10",

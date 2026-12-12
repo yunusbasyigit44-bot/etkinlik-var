@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-11T22:07+03:00",
+ "guncelleme": "2026-12-12T20:53+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -24,54 +24,6 @@
   "Uzundere"
  ],
  "etkinlikler": [
-  {
-   "id": "9588fb6c7e05",
-   "baslik": "Şans mı? Bağımlılık mı?",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yakutiye",
-   "mekan": "Çevrim İçi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/sans-mi-bagimlilik-mi/",
-   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Sans-mi-Bagimlilik-mi-731x1024.jpg"
-  },
-  {
-   "id": "11981c543160",
-   "baslik": "Yalancının Mumu",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-mumu",
-   "gorsel": "veri/gorsel/dt-yalancinin-mumu.jpg"
-  },
-  {
-   "id": "6ef13a89c213",
-   "baslik": "Kardeşlik Buluşması",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum Teknik Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Erzurum Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erzurum.edu.tr/etkinlik/kardeslik-bulusmas1",
-   "gorsel": "https://erzurum.edu.tr/Content/etkinlik/image/d72164ed-76c5-4ba2-8224-db4ce9d3e1b7.webp?width=600&height=749&mode=carve"
-  },
   {
    "id": "0a02b16b8282",
    "baslik": "Yalancının Mumu",
@@ -462,21 +414,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 20,
+   "etkinlik_sayisi": 19,
    "durum": "çalışıyor"
   },
   {
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 6,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Erzurum Teknik Üniversitesi",
-   "tur": "universite",
-   "url": "https://erzurum.edu.tr/",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {
@@ -485,6 +430,13 @@
    "url": "https://www.erzurum.bel.tr",
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi sayfası bulunamadı; kültür hizmetleri sayfası sabit bilgi"
+  },
+  {
+   "ad": "Erzurum Teknik Üniversitesi",
+   "tur": "universite",
+   "url": "https://erzurum.edu.tr/",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Erzurum Valiliği ve 19 ilçe kaymakamlığı",

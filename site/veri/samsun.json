@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-11T22:19+03:00",
+ "guncelleme": "2026-12-12T21:05+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,22 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "f96733351c4e",
-   "baslik": "La Boheme (2026)",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "İlkadım",
-   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/la-boheme-samsun-dob",
-   "gorsel": "veri/gorsel/dob-samsun-3402.webp"
-  },
   {
    "id": "2d60916e4566",
    "baslik": "La Boheme (2026)",
@@ -259,7 +243,23 @@
    "kaynak_ad": "Samsun Devlet Opera ve Balesi",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-samdob",
-   "gorsel": null
+   "gorsel": "veri/gorsel/dob-samsun-659.webp"
+  },
+  {
+   "id": "607d6059800a",
+   "baslik": "Yeni Yıl Konseri",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "İlkadım",
+   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-samdob",
+   "gorsel": "veri/gorsel/dob-samsun-659.webp"
   }
  ],
  "kaynaklar": [
@@ -338,7 +338,7 @@
    "tur": "kultur",
    "url": "https://samsun.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: The read operation timed out"
   },
   {
    "ad": "Yıllık festivaller (Samsun Kültür Yolu, Uluslararası Samsun Tiyatro, Bafra Balık…)",

@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-11T22:04+03:00",
+ "guncelleme": "2026-12-12T20:49+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -16,20 +16,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "1dad509437e4",
-   "baslik": "Çizgilerle Japonya: Japon Kültürü ve Yaratıcı Çizim Atölyesi",
-   "tarih": "2026-12-12",
+   "id": "4ae86f0d3705",
+   "baslik": "Otizm Spektrum Bozukluğunda Dil Öncesi İletişim ve Öğretimi",
+   "tarih": "2026-12-14",
    "bitis": null,
-   "saat": "14:00",
+   "saat": "11:00",
    "ilce": "Merkez",
-   "mekan": "Nago Kafe",
-   "kategori": "Atölye",
+   "mekan": "Eğitim Fakültesi A Blok Konferans Salonu",
+   "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13776/1/cizgilerle-japonya-japon-kulturu-ve-yaratici-cizim-atolyesi",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13776/4_13776_2026-12-09-06-58-00-12674_thumb.webp"
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13775/1/otizm-spektrum-bozuklugunda-dil-oncesi-iletisim-ve-ogretimi",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13775/4_13775_2026-12-09-06-53-59-728488_thumb.webp"
   },
   {
    "id": "3a20011ae9b6",
@@ -46,22 +46,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13701/1/prof-dr-deniz-say-sahin-ile-gelecegimizi-simdiden-planlayalim-nasil-yaslanacagiz",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13701/4_13701_2026-11-25-11-33-13-277214_thumb.webp"
-  },
-  {
-   "id": "4ae86f0d3705",
-   "baslik": "Otizm Spektrum Bozukluğunda Dil Öncesi İletişim ve Öğretimi",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Merkez",
-   "mekan": "Eğitim Fakültesi A Blok Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13775/1/otizm-spektrum-bozuklugunda-dil-oncesi-iletisim-ve-ogretimi",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13775/4_13775_2026-12-09-06-53-59-728488_thumb.webp"
   },
   {
    "id": "007cb35149a3",
@@ -110,6 +94,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13788/1/bir-cay-bir-tatli-bir-paylasim-etkili-sosyal-medya-kullanimi",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13788/4_13788_2026-12-10-10-53-27-173774_thumb.webp"
+  },
+  {
+   "id": "c8712f93d120",
+   "baslik": "Motosiklet ve Sürüş Teknikleri Söyleşisi",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "18:30",
+   "ilce": "Merkez",
+   "mekan": "MAKÜ Konferans ve Sergi Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13773/1/motosiklet-ve-surus-teknikleri-soylesisi",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13773/4_13773_2026-12-08-12-54-58-730499_thumb.webp"
   }
  ],
  "kaynaklar": [

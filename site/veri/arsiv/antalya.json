@@ -1,5 +1,37 @@
 [
  {
+  "id": "4ba5e0ec45a3",
+  "baslik": "Taziye",
+  "tarih": "2026-12-11",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Muratpaşa",
+  "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/taziye",
+  "gorsel": null
+ },
+ {
+  "id": "b7ac394f387e",
+  "baslik": "Manavgat Meslek Yüksekokulu, Söyleşi 'Ben Mezunum Bana Sor'",
+  "tarih": "2026-12-11",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Konyaaltı",
+  "mekan": "Akdeniz Üniversitesi, Manavgat Meslek Yüksekokulu Konferans Salonu",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Akdeniz Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/manavgat_meslek_yuksekokulu_soylesi_ben_mezunum_bana_sor-5865",
+  "gorsel": null
+ },
+ {
   "id": "d741f695b66a",
   "baslik": "Bilim, Teknoloji ve Yükseköğretimde Türkiye Dünyanın Neresinde? Türkiye için Bir Gelecek Hikayesi",
   "tarih": "2026-12-10",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "15d3a28d232c",
+  "baslik": "Sessizlik (+16)",
+  "tarih": "2026-12-11",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Merkezefendi",
+  "mekan": "Merkezefendi Kültür Merkezi",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Merkezefendi Belediyesi Kültür-Sanat",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlik.aspx?etkinlik=5GC6Y-2026-12-6-sessizlik-16",
+  "gorsel": "https://www.merkezefendi.bel.tr/kultursanat/Content/yuklemeler/etkinlikler/9XS8I6-12-2026-1-WhatsAppImage2026-12-06at16.26.17.jpeg"
+ },
+ {
   "id": "8182150ab474",
   "baslik": "Zamanın Tohumları (+13)",
   "tarih": "2026-12-04",

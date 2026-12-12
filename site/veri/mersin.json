@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-11T22:11+03:00",
+ "guncelleme": "2026-12-12T20:56+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "4a2822a9489a",
-   "baslik": "Fransız Ezgileriyle Bir Akşam",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Akdeniz",
-   "mekan": "Mersin Kültür Merkezi Şeref Salonu",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/alman-ezgileriyle-bir-aksam-mersin-dob",
-   "gorsel": "veri/gorsel/dob-4-3387.webp"
-  },
   {
    "id": "b13ba2b7764f",
    "baslik": "La Boheme",
@@ -144,6 +128,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-mersin-dob",
    "gorsel": "veri/gorsel/dob-4-183.webp"
+  },
+  {
+   "id": "2581419d8e6e",
+   "baslik": "Akdeniz’de Uyanış 1922",
+   "tarih": "2027-01-03",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Yenişehir",
+   "mekan": "Mersin Opera Büyük Sahne",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/akdenizde-uyanis-3-ocak-1922-mersin-dob",
+   "gorsel": null
   }
  ],
  "kaynaklar": [

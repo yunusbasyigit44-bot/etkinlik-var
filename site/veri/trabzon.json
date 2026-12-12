@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-11T22:22+03:00",
+ "guncelleme": "2026-12-12T21:09+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,22 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "64639c36fa67",
-   "baslik": "Sessizlik! Kayıttayız!",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
-   "gorsel": "veri/gorsel/dt-sessizlik-kayittayiz.jpg"
-  },
   {
    "id": "ad8fcb3da1dc",
    "baslik": "Sessizlik! Kayıttayız!",
@@ -572,7 +556,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {
@@ -636,7 +620,7 @@
    "tur": "kultur",
    "url": "https://trabzon.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: Remote end closed connection without response"
   },
   {
    "ad": "Yıllık festivaller (Uluslararası Trabzon Film Festivali, Kadırga Yaylası Şenlikleri, Sera Gölü…)",

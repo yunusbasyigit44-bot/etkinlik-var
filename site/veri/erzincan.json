@@ -1,6 +1,6 @@
 {
  "il": "erzincan",
- "guncelleme": "2026-12-11T22:07+03:00",
+ "guncelleme": "2026-12-12T20:52+03:00",
  "ilceler": [
   "Merkez",
   "Çayırlı",
@@ -12,32 +12,8 @@
   "Tercan",
   "Üzümlü"
  ],
- "etkinlikler": [
-  {
-   "id": "4f60ae0d5f7c",
-   "baslik": "Raylı Sistemler İşletmeciliği / Teknik Gezi",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "08:00",
-   "ilce": "Merkez",
-   "mekan": "Erzincan Binali Yıldırım Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://ebyu.edu.tr/etkinlik/rayli-sistemler-isletmeciligi-teknik-gezi/",
-   "gorsel": null
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Erzincan Binali Yıldırım Üniversitesi",
-   "tur": "universite",
-   "url": "https://ebyu.edu.tr/etkinlik/?ical=1",
-   "etkinlik_sayisi": 1,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
   {
    "ad": "8 ilçe kaymakamlığı",
    "tur": "kaymakamlik",
@@ -56,6 +32,13 @@
    "ad": "Erzincan Belediyesi",
    "tur": "belediye",
    "url": "https://erzincan.bel.tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+  },
+  {
+   "ad": "Erzincan Binali Yıldırım Üniversitesi",
+   "tur": "universite",
+   "url": "https://ebyu.edu.tr/etkinlik/?ical=1",
    "etkinlik_sayisi": 0,
    "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },

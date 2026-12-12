@@ -1,6 +1,6 @@
 {
  "il": "kirklareli",
- "guncelleme": "2026-12-11T22:14+03:00",
+ "guncelleme": "2026-12-12T20:59+03:00",
  "ilceler": [
   "Merkez",
   "Babaeski",
@@ -12,22 +12,6 @@
   "Vize"
  ],
  "etkinlikler": [
-  {
-   "id": "26731fa5e85d",
-   "baslik": "Grup Burgaz Türk Halk Müziği Konseri",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Lüleburgaz",
-   "mekan": "LYSA",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Lüleburgaz Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://etkinlik.luleburgaz.bel.tr/etkinlik/451",
-   "gorsel": null
-  },
   {
    "id": "33856051b59c",
    "baslik": "Türk Sanat Müziği Topluluğu Konseri - Hoş Sada",
@@ -66,7 +50,7 @@
    "ad": "Lüleburgaz Belediyesi",
    "tur": "belediye",
    "url": "https://etkinlik.luleburgaz.bel.tr/",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

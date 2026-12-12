@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-11T22:02+03:00",
+ "guncelleme": "2026-12-12T20:48+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -24,38 +24,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "4ba5e0ec45a3",
-   "baslik": "Taziye",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/taziye",
-   "gorsel": "veri/gorsel/dt-taziye.webp"
-  },
-  {
-   "id": "b7ac394f387e",
-   "baslik": "Manavgat Meslek Yüksekokulu, Söyleşi 'Ben Mezunum Bana Sor'",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Manavgat Meslek Yüksekokulu Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/manavgat_meslek_yuksekokulu_soylesi_ben_mezunum_bana_sor-5865",
-   "gorsel": null
-  },
-  {
    "id": "da00f15f5e04",
    "baslik": "Taziye",
    "tarih": "2026-12-12",
@@ -70,22 +38,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/taziye",
    "gorsel": "veri/gorsel/dt-taziye.webp"
-  },
-  {
-   "id": "a7b99634ccea",
-   "baslik": "Carmına Burana",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/carmina-burana-antalya-dob",
-   "gorsel": "veri/gorsel/dob-5-3389.webp"
   },
   {
    "id": "e7319befcdbb",
@@ -568,6 +520,22 @@
    "gorsel": "veri/gorsel/dob-5-3298.webp"
   },
   {
+   "id": "2434750b65b1",
+   "baslik": "Okulumuz Orman",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/okulumuz-orman-antalya-dob",
+   "gorsel": "veri/gorsel/dob-5-3425.webp"
+  },
+  {
    "id": "ee2446b4e78f",
    "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
    "tarih": "2026-12-23",
@@ -733,14 +701,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 26,
+   "etkinlik_sayisi": 25,
    "durum": "çalışıyor"
   },
   {
    "ad": "Akdeniz Üniversitesi",
    "tur": "universite",
    "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {

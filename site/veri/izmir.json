@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-11T22:13+03:00",
+ "guncelleme": "2026-12-12T20:58+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -259,70 +259,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/b410c82f-7c58-43f7-ab64-e970313bdf8a-2s24on2x.jpeg"
   },
   {
-   "id": "6bca3587f9d2",
-   "baslik": "İzmir Yeni Yıl Festivali",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "17:30",
-   "ilce": "Konak",
-   "mekan": "Kültürpark Kaskatlı Havuz",
-   "kategori": "Festival",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-09/20bf2c66-4717-4d1a-aa2e-56e3a1e57117-xch1mswd.jpg"
-  },
-  {
-   "id": "4d15e392135f",
-   "baslik": "Kurtlar Sofrası",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
-   "gorsel": "veri/gorsel/dt-kurtlar-sofrasi-.webp"
-  },
-  {
-   "id": "098e71dcd0e0",
-   "baslik": "Radyo-yu Hümayun",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
-   "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
-  },
-  {
-   "id": "caa70c3c2142",
-   "baslik": "Bir Düş Gibi (Cahide Sonku)",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Devlet Tiyatroları Urla AKM Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bir-dus-gibi-cahide-sonku",
-   "gorsel": "veri/gorsel/dt-bir-dus-gibi-cahide-sonku.jpg"
-  },
-  {
    "id": "2625450d8b3e",
    "baslik": "İzmir Yeni Yıl Festivali",
    "tarih": "2026-12-12",
@@ -369,22 +305,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/radyo-yu-humayun",
    "gorsel": "veri/gorsel/dt-radyo-yu-humayun.jpg"
-  },
-  {
-   "id": "159324dc519f",
-   "baslik": "Tosca",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/tosca-izmir-dob",
-   "gorsel": "veri/gorsel/dob-3-88.webp"
   },
   {
    "id": "c71dbbfec265",
@@ -1459,6 +1379,22 @@
    "gorsel": "veri/gorsel/dt-sessizlik.jpg"
   },
   {
+   "id": "bce6cf39c30c",
+   "baslik": "Figaro'nun Düğünü",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/figaronun-dugunu-izmir-dob",
+   "gorsel": "veri/gorsel/dob-3-252.webp"
+  },
+  {
    "id": "b8a0403fcf3a",
    "baslik": "İzmir Tiyatro Günleri / Şairin Kayığı",
    "tarih": "2026-12-26",
@@ -1736,14 +1672,14 @@
    "ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "tur": "belediye",
    "url": "https://kultursanat.izmir.bel.tr/",
-   "etkinlik_sayisi": 52,
+   "etkinlik_sayisi": 51,
    "durum": "çalışıyor"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 46,
+   "etkinlik_sayisi": 43,
    "durum": "çalışıyor"
   },
   {
@@ -1828,7 +1764,7 @@
    "tur": "kultur",
    "url": "https://izmir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: The read operation timed out"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   }
  ]
 }

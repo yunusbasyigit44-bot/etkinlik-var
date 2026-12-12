@@ -1,5 +1,21 @@
 [
  {
+  "id": "4f60ae0d5f7c",
+  "baslik": "Raylı Sistemler İşletmeciliği / Teknik Gezi",
+  "tarih": "2026-12-11",
+  "bitis": null,
+  "saat": "08:00",
+  "ilce": "Merkez",
+  "mekan": "Erzincan Binali Yıldırım Üniversitesi",
+  "kategori": "Doğa & Gezi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://ebyu.edu.tr/etkinlik/rayli-sistemler-isletmeciligi-teknik-gezi/",
+  "gorsel": null
+ },
+ {
   "id": "2fa88a6ff1cc",
   "baslik": "7 Aralık Sivil Havacılık Günü \"Gökyüzünün Arka Planı\"",
   "tarih": "2026-12-07",

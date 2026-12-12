@@ -1,5 +1,37 @@
 [
  {
+  "id": "c361aa59c318",
+  "baslik": "Slow Food Toprak Ana Etkinlikleri ve Yerli Malı Haftası",
+  "tarih": "2026-12-11",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Bodrum",
+  "mekan": "Bodrum Merkez Pazaryeri",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bodrum Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2842/Etkinlik-Slow_Food_Toprak_Ana_Etkinlikleri_ve_Yerli_Mali_Haftasi",
+  "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+ },
+ {
+  "id": "6f1444b17a19",
+  "baslik": "Halkbank Türkiye Kadınlar Basketbol Ligi Bodrum Basketbol – Emlak Konut Gelişim",
+  "tarih": "2026-12-11",
+  "bitis": null,
+  "saat": "17:00",
+  "ilce": "Bodrum",
+  "mekan": "Bodrum Spor Salonu / Bitez",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bodrum Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2849/Mac-Halkbank_Turkiye_Kadinlar_Basketbol_Ligi_Bodrum_Basketbol_%E2%80%93_Emlak_Konut_Gelisim",
+  "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+ },
+ {
   "id": "d734e3de9f72",
   "baslik": "Bodrum Belediyesi Ev Sahipliğinde “Zülfü Livaneli’ye Saygı Gecesi”",
   "tarih": "2026-12-06",

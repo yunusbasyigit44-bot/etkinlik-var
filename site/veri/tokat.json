@@ -1,6 +1,6 @@
 {
  "il": "tokat",
- "guncelleme": "2026-12-11T22:21+03:00",
+ "guncelleme": "2026-12-12T21:08+03:00",
  "ilceler": [
   "Merkez",
   "Almus",
@@ -88,7 +88,7 @@
    "tur": "kultur",
    "url": "https://tokat.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: Remote end closed connection without response"
   },
   {
    "ad": "Yıllık festivaller (Tokat Yaz Festivali, Niksar Kültür ve Turizm, Zile Pekmez…)",

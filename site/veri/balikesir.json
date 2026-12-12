@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-11T22:03+03:00",
+ "guncelleme": "2026-12-12T20:48+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,38 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "f13d05ddcbe0",
-   "baslik": "PC Gümrük Külliyatı ile Teoriden Pratiğe Uluslararası Ticaret",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Altıeylül",
-   "mekan": "Şehit Savcı Mehmet Selim Kiraz Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_UAT_G%C3%BCmr%C3%BCk_K%C3%BClliyat%C4%B1_1796735607.png"
-  },
-  {
-   "id": "d13d8929c5e9",
-   "baslik": "Saygılı Yaşam ve Güvenli İlişkiler Eğitimi",
-   "tarih": "2026-12-11",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Altıeylül",
-   "mekan": "Kırmızı Salon",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Sa%C4%9Fl%C4%B1kl%C4%B1_Ya%C5%9Fam_ve_G%C3%BCvenli_%C4%B0li%C5%9Fkiler_1796382811.jpeg"
-  },
   {
    "id": "08f638781fb8",
    "baslik": "Akıl ve Zeka Oyunları Eğitici Eğitimi Sertifika Programı",
@@ -254,7 +222,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 14,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {
