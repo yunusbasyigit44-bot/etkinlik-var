@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-12T21:06+03:00",
+ "guncelleme": "2026-12-13T20:17+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -46,22 +46,6 @@
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/arge.webp"
   },
   {
-   "id": "de530ae8ed91",
-   "baslik": "Mavi Ekonomide Kadın Emeği",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/mavi-ekonomide-kadin-emegi/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/maviekonomidekadinemegi.jpg"
-  },
-  {
    "id": "a9a37df7597a",
    "baslik": "Uluslararası Güvenlik ve İstihbarat Çalışmaları",
    "tarih": "2026-12-14",
@@ -92,6 +76,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/4th-isedir-2026/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/4theisedir-1.webp"
+  },
+  {
+   "id": "6e80be356ba2",
+   "baslik": "Öğrenci Öğrenim ve Staj Hareketliliği Bilgilendirme Toplantısı",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/ogrenci-ogrenim-ve-staj-hareketliligi-bilgilendirme-toplantisi/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/erasmus17aralik.png"
   },
   {
    "id": "70165eaddd05",
@@ -181,7 +181,7 @@
    "tur": "kultur",
    "url": "https://sinop.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: Remote end closed connection without response"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Sinop Uluslararası Kültür ve Sanat Festivali, Gerze Hamsi Festivali…)",

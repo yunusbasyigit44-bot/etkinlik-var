@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-12T21:00+03:00",
+ "guncelleme": "2026-12-13T20:13+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -34,54 +34,6 @@
   "Yunak"
  ],
  "etkinlikler": [
-  {
-   "id": "d5995ac93b26",
-   "baslik": "Yunus Benem (Kumdan Şehir)",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yunus-benem-kumdan-sehir",
-   "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
-  },
-  {
-   "id": "b067a69d6c16",
-   "baslik": "Yunus Benem (Kumdan Şehir)",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yunus-benem-kumdan-sehir",
-   "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
-  },
-  {
-   "id": "d04eaf7d43e2",
-   "baslik": "Konya Okulu - Ahmet Özkan",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-ahmet-ozkan/1214",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/rDq9Q0TPY6VfiNgCpIQW7D8nJ2a-fvLC.jpeg"
-  },
   {
    "id": "9fe1dbd73eb2",
    "baslik": "Bando ve Mehteran Takımı",
@@ -419,6 +371,22 @@
    "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
   },
   {
+   "id": "9aaef08e5cb0",
+   "baslik": "Konya Okulu - Ahmet Özkan",
+   "tarih": "2026-12-19",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-ahmet-ozkan/1214",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/rDq9Q0TPY6VfiNgCpIQW7D8nJ2a-fvLC.jpeg"
+  },
+  {
    "id": "7d3466f59609",
    "baslik": "Klasik Kemençe - Müzik Atölyesi",
    "tarih": "2026-12-20",
@@ -664,7 +632,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 19,
+   "etkinlik_sayisi": 17,
    "durum": "çalışıyor"
   },
   {

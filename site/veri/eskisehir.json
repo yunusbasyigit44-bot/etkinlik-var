@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-12T20:54+03:00",
+ "guncelleme": "2026-12-13T20:08+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -49,22 +49,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/comweek11-1781008112",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee74f9d348.jpg"
-  },
-  {
-   "id": "0daf388a6d85",
-   "baslik": "Karakaya Eğitim Kampı",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Geziler ve Turlar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899505",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee72bb6056.jpg"
   },
   {
    "id": "4e63f44c03b7",
@@ -728,8 +712,8 @@
    "ad": "Anadolu Üniversitesi",
    "tur": "universite",
    "url": "https://www.anadolu.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 44,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 43,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Devlet Tiyatroları",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "08f638781fb8",
+  "baslik": "Akıl ve Zeka Oyunları Eğitici Eğitimi Sertifika Programı",
+  "tarih": "2026-12-12",
+  "bitis": null,
+  "saat": "05:00",
+  "ilce": "Karesi",
+  "mekan": "Necatibey Eğitim Fakültesi",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": "Sürekli̇ Eği̇ti̇m Uygulama Ve Araştirma Merkezi̇ Müdürlüğü",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Ak%C4%B1l_ve_Zeka_Oyunlar%C4%B1_Aral%C4%B1k_1791892389.png"
+ },
+ {
   "id": "f13d05ddcbe0",
   "baslik": "PC Gümrük Külliyatı ile Teoriden Pratiğe Uluslararası Ticaret",
   "tarih": "2026-12-11",

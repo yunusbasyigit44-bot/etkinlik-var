@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-12",
+ "guncelleme": "2026-12-13",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,52 +9,44 @@
    "elle": true
   },
   {
-   "id": "be8bdbc89388",
+   "id": "352cf45b8be2",
    "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "aedae2947d2f",
+   "id": "90954fb00e6a",
    "not": "Ankara'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "fd2f9e86d661",
+   "id": "1d58a3429e2e",
    "not": "İzmir'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "0115a9367774",
-   "not": "Hakkari'de canlı müzik keyfi."
+   "id": "bac6b3d8cc54",
+   "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "6853116ddee1",
-   "not": "Afyonkarahisar'da canlı müzik keyfi."
-  },
-  {
-   "id": "cd48d9d6fac2",
-   "not": "İstanbul'da canlı müzik keyfi."
+   "id": "0f2479fc2526",
+   "not": "Kırşehir'de canlı müzik keyfi."
   },
   {
    "id": "9fe1dbd73eb2",
    "not": "Konya'da geleneksel ezgiler."
   },
   {
-   "id": "5243bc0ecaa9",
-   "not": "Eskişehir'de geleneksel ezgiler."
+   "id": "dfbea7f54c9d",
+   "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "4bf3e3d94acb",
+   "id": "d7e1cb21df31",
    "not": "Diyarbakır'da perde açılıyor."
   },
   {
-   "id": "c19ccee9e13c",
+   "id": "343662888af1",
    "not": "Diyarbakır'da perde açılıyor."
   },
   {
-   "id": "8a59cc374859",
-   "not": "Adana'da perde açılıyor."
-  },
-  {
-   "id": "725ff622aa37",
-   "not": "Eskişehir'de geleneksel ezgiler."
+   "id": "68df5c3aeb17",
+   "not": "İstanbul'da perde açılıyor."
   },
   {
    "id": "761b6994ae3c",
@@ -67,6 +59,14 @@
   {
    "id": "a00303c71871",
    "not": "Gaziantep'te gezip görülecek bir sergi."
+  },
+  {
+   "id": "edb0e6a5c78e",
+   "not": "Afyonkarahisar'da gezip görülecek bir sergi."
+  },
+  {
+   "id": "ae4fe49a0fd1",
+   "not": "Afyonkarahisar'da gezip görülecek bir sergi."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-12T21:09+03:00",
+ "guncelleme": "2026-12-13T20:20+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,38 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "ad8fcb3da1dc",
-   "baslik": "Sessizlik! Kayıttayız!",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
-   "gorsel": "veri/gorsel/dt-sessizlik-kayittayiz.jpg"
-  },
-  {
-   "id": "22cc57fb2129",
-   "baslik": "Sessizlik! Kayıttayız!",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
-   "gorsel": "veri/gorsel/dt-sessizlik-kayittayiz.jpg"
-  },
   {
    "id": "3b06113c1899",
    "baslik": "Sıradan Kasabası",
@@ -556,7 +524,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 23,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {
@@ -620,7 +588,7 @@
    "tur": "kultur",
    "url": "https://trabzon.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: Remote end closed connection without response"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Uluslararası Trabzon Film Festivali, Kadırga Yaylası Şenlikleri, Sera Gölü…)",

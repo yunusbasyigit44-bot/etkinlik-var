@@ -1,6 +1,6 @@
 {
  "il": "kocaeli",
- "guncelleme": "2026-12-12T21:00+03:00",
+ "guncelleme": "2026-12-13T20:12+03:00",
  "ilceler": [
   "Başiskele",
   "Çayırova",
@@ -16,22 +16,6 @@
   "Körfez"
  ],
  "etkinlikler": [
-  {
-   "id": "4e4b56b40054",
-   "baslik": "Filistinin Sesi Direniş Kültürü - Konuşmacı Tülay Gökçimen",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Gebze",
-   "mekan": "Gebze Kültür Merkezi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/filistinin-sesi-direnis-kulturu-konusmaci-tulay-gokcimen_1065.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129111844.jpg"
-  },
   {
    "id": "567890e20705",
    "baslik": "Dile Benden Ne Dilersen",
@@ -182,7 +166,7 @@
    "ad": "Gebze Belediyesi",
    "tur": "belediye",
    "url": "https://www.gebze.bel.tr/json/etkinlik.json",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {

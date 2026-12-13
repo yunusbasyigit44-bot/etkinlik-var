@@ -1,6 +1,6 @@
 {
  "il": "sivas",
- "guncelleme": "2026-12-12T21:07+03:00",
+ "guncelleme": "2026-12-13T20:19+03:00",
  "ilceler": [
   "Merkez",
   "Akıncılar",
@@ -21,54 +21,6 @@
   "Zara"
  ],
  "etkinlikler": [
-  {
-   "id": "69e5b61f807e",
-   "baslik": "Şark Dişçisi",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Atatürk Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sark-discisi",
-   "gorsel": "veri/gorsel/dt-sark-discisi.jpg"
-  },
-  {
-   "id": "c40fd0bdde31",
-   "baslik": "Şark Dişçisi",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Merkez",
-   "mekan": "Atatürk Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sark-discisi",
-   "gorsel": "veri/gorsel/dt-sark-discisi.jpg"
-  },
-  {
-   "id": "76198059f956",
-   "baslik": "Türk Dünyasında Entegrasyon ve Ortak Gelecek Çalıştayı",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Türk Dünyasında Entegrasyon ve Ortak Gelecek Çalıştayı",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19724-turk-dunyasinda-entegrasyon-ve-ortak-gelecek-calistayi",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/197/Turk-Dunyasinda-Entegrasyon-ve-Ortak-Gelecek-calistayi-31595.jpg"
-  },
   {
    "id": "5fbe964a9d1a",
    "baslik": "Ders Kitabında Yazmayanlar- Sigortacılıkta Sınavlar, Acentelik ve Kariyer Yolculuğu",
@@ -555,14 +507,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 18,
+   "etkinlik_sayisi": 16,
    "durum": "çalışıyor"
   },
   {
    "ad": "Sivas Cumhuriyet Üniversitesi",
    "tur": "universite",
    "url": "https://www.cumhuriyet.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 15,
+   "etkinlik_sayisi": 14,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
@@ -605,7 +557,7 @@
    "tur": "kultur",
    "url": "https://sivas.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: Remote end closed connection without response"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Sivas Kültür Yolu, Divriği Ulu Camii anma günleri, Kangal Balıklı Kaplıca…)",

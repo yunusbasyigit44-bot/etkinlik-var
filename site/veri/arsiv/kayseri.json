@@ -1,5 +1,37 @@
 [
  {
+  "id": "d1f4df5d3b56",
+  "baslik": "Leenane'in Güzellik Kraliçesi",
+  "tarih": "2026-12-12",
+  "bitis": null,
+  "saat": "15:00",
+  "ilce": "Melikgazi",
+  "mekan": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/leenanein-guzellik-kralicesi",
+  "gorsel": null
+ },
+ {
+  "id": "da8d8ed41f2b",
+  "baslik": "Leenane'in Güzellik Kraliçesi",
+  "tarih": "2026-12-12",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Melikgazi",
+  "mekan": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/leenanein-guzellik-kralicesi",
+  "gorsel": null
+ },
+ {
   "id": "b2909d204367",
   "baslik": "Leenane'in Güzellik Kraliçesi",
   "tarih": "2026-12-11",

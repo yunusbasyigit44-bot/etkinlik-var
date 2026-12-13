@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-12T21:05+03:00",
+ "guncelleme": "2026-12-13T20:17+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -338,7 +338,7 @@
    "tur": "kultur",
    "url": "https://samsun.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: The read operation timed out"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Samsun Kültür Yolu, Uluslararası Samsun Tiyatro, Bafra Balık…)",

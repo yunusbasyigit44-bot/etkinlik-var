@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-12T20:44+03:00",
+ "guncelleme": "2026-12-13T20:00+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -69,22 +69,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261209115126_sergi_afişi.jpeg"
-  },
-  {
-   "id": "6853116ddee1",
-   "baslik": "Zelişah \\u0026 Mustafa Konseri",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Merkez",
-   "mekan": "Afyonkarahisar Belediyesi Şehir Tiyatrosu",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Afyonkarahisar Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.afyon.bel.tr/guncel/etkinlikler/zelisah-mustafa-konseri",
-   "gorsel": "https://www.afyon.bel.tr/uploads/etkinlik/78ad65ee-05e9-4b25-af60-b278ffe7cab2/gorsel/2026/12/9ec12d9f-b597-47d9-8a07-ad0a5c5d573c-zelişah web sitesi-medium.webp"
   },
   {
    "id": "6b2a72a7aef0",
@@ -192,18 +176,18 @@
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
-   "ad": "Afyonkarahisar Belediyesi",
-   "tur": "belediye",
-   "url": "https://www.afyon.bel.tr/guncel/etkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "17 ilçe kaymakamlığı",
    "tur": "kaymakamlik",
    "url": "https://www.sandikli.gov.tr/duyurular",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari (ihale vb.); etkinlik yok"
+  },
+  {
+   "ad": "Afyonkarahisar Belediyesi",
+   "tur": "belediye",
+   "url": "https://www.afyon.bel.tr/guncel/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
@@ -259,7 +243,7 @@
    "tur": "belediye",
    "url": "https://www.emirdag.bel.tr/etkinlikler",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: The read operation timed out"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

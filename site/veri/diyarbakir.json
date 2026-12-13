@@ -1,6 +1,6 @@
 {
  "il": "diyarbakir",
- "guncelleme": "2026-12-12T20:52+03:00",
+ "guncelleme": "2026-12-13T20:06+03:00",
  "ilceler": [
   "Bağlar",
   "Bismil",
@@ -21,86 +21,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "94c8d3e90f56",
-   "baslik": "İslam Mantık Geleneğinin Teşekkülünde Helenistik Mirasın Katkısı",
-   "tarih": "2026-12-11",
-   "bitis": "2026-12-12",
-   "saat": null,
-   "ilce": "Sur",
-   "mekan": "Dicle Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Dicle Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.dicle.edu.tr/etkinlikler/islam-mantik-geleneginin-tesekkulunde-helenistik-mirasin-katkisi-12885",
-   "gorsel": "https://www.dicle.edu.tr/contents/events/photos/aa07de3b-c8f5-472f-948d-2ad3667ad60a/ss_thumb_7424f44a763e43dfb9fdeb9113553712_WhatsApp%20Image%202026-09-15%20at%2012.54.09.jpeg"
-  },
-  {
-   "id": "773b05f5a054",
-   "baslik": "Midas'ın Kulakları",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Yenişehir",
-   "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/midasin-kulaklari",
-   "gorsel": "veri/gorsel/dt-midasin-kulaklari.jpg"
-  },
-  {
-   "id": "4bf3e3d94acb",
-   "baslik": "Hekim; Yaşam, Ölüm, İnsanlık",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Yenişehir",
-   "mekan": "Çandamed/Sezai̇ Karakoç Kültür Ve Kongre Merkezi̇",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Diyarbakır Büyükşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.diyarbakir.bel.tr/etkinlikler/hekim-yasam-olum-insanlik",
-   "gorsel": "https://www.diyarbakir.bel.tr/uploads/medium_Hekim_Tuerkce_afis_7868af00b3.png"
-  },
-  {
-   "id": "c19ccee9e13c",
-   "baslik": "Hawa'yi Yazmak",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Yenişehir",
-   "mekan": "Çandamed/Sezai̇ Karakoç Kültür Ve Kongre Merkezi̇",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Diyarbakır Büyükşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.diyarbakir.bel.tr/etkinlikler/hawayi-yazmak",
-   "gorsel": "https://www.diyarbakir.bel.tr/uploads/medium_Hawa_yi_Yazmak_Writin_Hawa_POSTER_9a2dd7155e.jpg"
-  },
-  {
-   "id": "fac76cdcf9d0",
-   "baslik": "Midas'ın Kulakları",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Yenişehir",
-   "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/midasin-kulaklari",
-   "gorsel": "veri/gorsel/dt-midasin-kulaklari.jpg"
-  },
   {
    "id": "d2583cbe8794",
    "baslik": "Alacalı Şemsiye",
@@ -475,22 +395,15 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 21,
+   "etkinlik_sayisi": 19,
    "durum": "çalışıyor"
   },
   {
    "ad": "Diyarbakır Büyükşehir Belediyesi",
    "tur": "belediye",
    "url": "https://www.diyarbakir.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
-  },
-  {
-   "ad": "Dicle Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.dicle.edu.tr/etkinlikler/tumu",
-   "etkinlik_sayisi": 1,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "16 ilçe kaymakamlığı",
@@ -505,6 +418,13 @@
    "url": "https://www.bagliar.bel.tr",
    "etkinlik_sayisi": 0,
    "durum": "site açılmıyor"
+  },
+  {
+   "ad": "Dicle Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.dicle.edu.tr/etkinlikler/tumu",
+   "etkinlik_sayisi": 0,
+   "durum": "hata: <urlopen error timed out>"
   },
   {
    "ad": "Diyarbakır Valiliği",

@@ -1,5 +1,37 @@
 [
  {
+  "id": "eeffa0ba0663",
+  "baslik": "Hakkari Üniversitesi - DAKA Akademik İş Birliği Çalıştayı",
+  "tarih": "2026-12-12",
+  "bitis": null,
+  "saat": "09:30",
+  "ilce": "Merkez",
+  "mekan": "Açılış: 12 Aralık 2026 Rektörlük Konferans Salonu - Oturumlar: 13 Aralık 2026 Zeynelbey Yerleşkesi Merkezi Derslikler Binası",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": "Araştırma",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/573/hakkari-universitesi-daka-akademik-is-birligi-calistayi",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/573/cover/thumb/2fb942f890e040b2ae71da1c434d1c8a.webp"
+ },
+ {
+  "id": "0115a9367774",
+  "baslik": "\"Sıra Gecesi ve Müzik Dinletisi\" Etkinliği",
+  "tarih": "2026-12-12",
+  "bitis": null,
+  "saat": "17:00",
+  "ilce": "Merkez",
+  "mekan": "KYK Afife Kız Yurdu Konferans Salonu",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Diğer",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/568/%22sira-gecesi-ve-muzik-dinletisi%22-etkinligi",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/568/cover/thumb/46fd25df641843d999c71bdfe34f2a8b.webp"
+ },
+ {
   "id": "3862b45e7ffb",
   "baslik": "\"Film Gösterimi ve Müzik Dinletisi\" Etkinliği",
   "tarih": "2026-12-11",

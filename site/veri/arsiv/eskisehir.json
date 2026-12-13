@@ -1,5 +1,21 @@
 [
  {
+  "id": "0daf388a6d85",
+  "baslik": "Karakaya Eğitim Kampı",
+  "tarih": "2026-12-12",
+  "bitis": null,
+  "saat": "17:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Doğa & Gezi",
+  "ucretsiz": true,
+  "ozet": "Geziler ve Turlar",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899505",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee72bb6056.jpg"
+ },
+ {
   "id": "23da0e93a2fc",
   "baslik": "Resmi Burslu Öğrencilere Yönelik Uyum Programı",
   "tarih": "2026-12-10",

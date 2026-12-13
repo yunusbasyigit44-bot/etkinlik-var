@@ -1,5 +1,21 @@
 [
  {
+  "id": "4e4b56b40054",
+  "baslik": "Filistinin Sesi Direniş Kültürü - Konuşmacı Tülay Gökçimen",
+  "tarih": "2026-12-12",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Gebze",
+  "mekan": "Gebze Kültür Merkezi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Söyleşi",
+  "kaynak_ad": "Gebze Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.gebze.bel.tr/etkinlik/filistinin-sesi-direnis-kulturu-konusmaci-tulay-gokcimen_1065.html",
+  "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129111844.jpg"
+ },
+ {
   "id": "0bd7dd24b0ef",
   "baslik": "Küçük Mamut Dünyanın Bir Ucuna Macera Dolu Bir Yolculuk",
   "tarih": "2026-12-06",

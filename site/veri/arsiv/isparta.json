@@ -1,5 +1,21 @@
 [
  {
+  "id": "c295dbb21fe1",
+  "baslik": "Meydan AVM Hızlı Satranç Turnuvası",
+  "tarih": "2026-12-12",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Meydan AVM Yemek Katı",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": "Yarışma",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=22FB509F-4D4D-D7CB-F0A7-3A2561CB7118"
+ },
+ {
   "id": "a94538a92da9",
   "baslik": "Rotamız Mavi Vatan: İnsansız Deniz Araçları",
   "tarih": "2026-12-11",

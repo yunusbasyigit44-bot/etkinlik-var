@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-12T20:48+03:00",
+ "guncelleme": "2026-12-13T20:03+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,38 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "da00f15f5e04",
-   "baslik": "Taziye",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/taziye",
-   "gorsel": "veri/gorsel/dt-taziye.webp"
-  },
-  {
-   "id": "e7319befcdbb",
-   "baslik": "Taziye",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/taziye",
-   "gorsel": "veri/gorsel/dt-taziye.webp"
-  },
   {
    "id": "727db7ff5f8b",
    "baslik": "Üç Kedi Bir Dilek",
@@ -701,7 +669,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 25,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {

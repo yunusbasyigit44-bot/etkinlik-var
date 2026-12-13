@@ -1,5 +1,21 @@
 [
  {
+  "id": "de530ae8ed91",
+  "baslik": "Mavi Ekonomide Kadın Emeği",
+  "tarih": "2026-12-12",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "Bilimsel Etkinlikler",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/mavi-ekonomide-kadin-emegi/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/maviekonomidekadinemegi.jpg"
+ },
+ {
   "id": "0fb11224553c",
   "baslik": "Eğiticiler İçin Etkili Öğretim Sertifika Programı III",
   "tarih": "2026-12-11",

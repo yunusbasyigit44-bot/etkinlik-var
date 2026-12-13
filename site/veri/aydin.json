@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-12T20:48+03:00",
+ "guncelleme": "2026-12-13T20:03+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -21,54 +21,6 @@
   "Yenipazar"
  ],
  "etkinlikler": [
-  {
-   "id": "7bf0af490bde",
-   "baslik": "Kalite Yönetim Sistemi Dokümantasyonu Dokümante Edilmiş Bilginin Oluşturulması, Yönetimi ve Kontrolü Eğitimi",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Efeler",
-   "mekan": "https://adusem.adu.edu.tr/?",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/kalite-yonetim-sistemi-dokumantasyonu-dokumante-edilmis-bilginin-olusturulmasi-yonetimi-ve-kontrolu-egitimi-2000148669",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103160800-JO32K21F1159JYBAZ722-000023792597851430292476.jpeg"
-  },
-  {
-   "id": "6a4033be7350",
-   "baslik": "Bilirkişi Temel Eğitimi",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Efeler",
-   "mekan": "https://adusem.adu.edu.tr/?",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/bilirkisi-temel-egitimi-2000148683",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103161209-7HK33PEBJ7GRJ507CUX3-000025762430021664046262.jpeg"
-  },
-  {
-   "id": "5625a261c76f",
-   "baslik": "Para Yönetimi ve İleri Düzey Borsa - Trade Teknikleri",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Efeler",
-   "mekan": "https://adusem.adu.edu.tr/?",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/para-yonetimi-ve-ileri-duzey-borsa--trade-teknikleri-2000148690",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103161403-VSILD7TF23OHC5VY17S4-000024810402441686762721.png"
-  },
   {
    "id": "f08321c1e403",
    "baslik": "Uluslararası Akademik Dergicilik",
@@ -315,7 +267,7 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 18,
+   "etkinlik_sayisi": 15,
    "durum": "çalışıyor"
   },
   {

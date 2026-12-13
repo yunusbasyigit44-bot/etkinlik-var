@@ -1,6 +1,6 @@
 {
  "il": "tekirdag",
- "guncelleme": "2026-12-12T21:08+03:00",
+ "guncelleme": "2026-12-13T20:19+03:00",
  "ilceler": [
   "Süleymanpaşa",
   "Çerkezköy",
@@ -15,22 +15,6 @@
   "Şarköy"
  ],
  "etkinlikler": [
-  {
-   "id": "42c9792684f9",
-   "baslik": "Tıp Fakültesi \"Türkiye Psikiyatri Derneği Mesleğe İlk Adım Programı\"",
-   "tarih": "2026-12-12",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Rektörlük Konf. Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/tip-fakultesi-turkiye-psikiyatri-dernegi-meslege-ilk-adim-programi/s/69813",
-   "gorsel": null
-  },
   {
    "id": "7951193b7e53",
    "baslik": "Tıp Fakültesi \"Türkiye Psikiyatri Derneği Mesleğe İlk Adım Programı\"",
@@ -496,22 +480,6 @@
    "gorsel": null
   },
   {
-   "id": "cb4f8623a3e1",
-   "baslik": "Akademik Bakış Topluluğu \"Anıtkabir ve TBMM Ziyareti\"",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "08:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Tekirdağ Namık Kemal Üniversitesi",
-   "kategori": "Gençlik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/akademik-bakis-toplulugu-anitkabir-ve-tbmm-ziyareti/s/72912",
-   "gorsel": null
-  },
-  {
    "id": "2c368e62e3a3",
    "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
    "tarih": "2026-12-22",
@@ -544,22 +512,6 @@
    "gorsel": null
   },
   {
-   "id": "62f0ab636421",
-   "baslik": "Francofolie Topluluğu Tiyatro Gösterimi: \"UBU ROI\"",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Rektörlük Konf. Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/francofolie-toplulugu-tiyatro-gosterimi-ubu-roi/s/72884",
-   "gorsel": null
-  },
-  {
    "id": "8c6037f527f4",
    "baslik": "Baskı Resim Topluluğu \"Yılbaşı Gravür Sergisi 6\"",
    "tarih": "2026-12-22",
@@ -576,9 +528,89 @@
    "gorsel": null
   },
   {
-   "id": "7344ee692655",
-   "baslik": "Gençlik Hizmetleri Genel Müdürlüğü \" 5. Faz Deneyap Takımlar Dönemi Final Sergisi\"",
+   "id": "cf4c3ab4fc9b",
+   "baslik": "Kültür, Sahne ve Sanat Topluluğu \"Tiyatro Çalışmaları\"",
    "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Rektörlük Konf. Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/kultur-sahne-ve-sanat-toplulugu-tiyatro-calismalari/s/72505",
+   "gorsel": null
+  },
+  {
+   "id": "cf1a88695c74",
+   "baslik": "Akademik Bakış Topluluğu \"Anıtkabir ve TBMM Ziyareti\"",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "08:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Tekirdağ Namık Kemal Üniversitesi",
+   "kategori": "Gençlik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/akademik-bakis-toplulugu-anitkabir-ve-tbmm-ziyareti/s/72912",
+   "gorsel": null
+  },
+  {
+   "id": "16ddd9c0c3de",
+   "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Ziraat Konferans Salonu",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-ders/s/69413",
+   "gorsel": null
+  },
+  {
+   "id": "be1eef6c5363",
+   "baslik": "Francofolie Topluluğu Tiyatro Gösterimi: \"UBU ROI\"",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Rektörlük Konf. Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/francofolie-toplulugu-tiyatro-gosterimi-ubu-roi/s/72884",
+   "gorsel": null
+  },
+  {
+   "id": "3182e8a61c6b",
+   "baslik": "Baskı Resim Topluluğu \"Yılbaşı Gravür Sergisi 6\"",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Yaşam Merkezi (Yemekhane) Girişi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/baski-resim-toplulugu-yilbasi-gravur-sergisi-6/s/72526",
+   "gorsel": null
+  },
+  {
+   "id": "5083b52a899f",
+   "baslik": "Gençlik Hizmetleri Genel Müdürlüğü \" 5. Faz Deneyap Takımlar Dönemi Final Sergisi\"",
+   "tarih": "2026-12-23",
    "bitis": null,
    "saat": "10:00",
    "ilce": "Süleymanpaşa",
@@ -592,9 +624,9 @@
    "gorsel": null
   },
   {
-   "id": "16c41444d4ec",
+   "id": "e396e0998428",
    "baslik": "Biyosistem Mühendisliği Bölümü \"Kariyer Günü\"",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "bitis": null,
    "saat": "13:30",
    "ilce": "Süleymanpaşa",
@@ -608,9 +640,9 @@
    "gorsel": null
   },
   {
-   "id": "f69732f0245b",
+   "id": "06e8f8187ccf",
    "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "bitis": null,
    "saat": "14:30",
    "ilce": "Süleymanpaşa",
@@ -624,9 +656,9 @@
    "gorsel": null
   },
   {
-   "id": "cf4c3ab4fc9b",
+   "id": "b2f611cffa72",
    "baslik": "Kültür, Sahne ve Sanat Topluluğu \"Tiyatro Çalışmaları\"",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "bitis": null,
    "saat": "18:00",
    "ilce": "Süleymanpaşa",
@@ -645,7 +677,7 @@
    "ad": "Tekirdağ Namık Kemal Üniversitesi",
    "tur": "universite",
    "url": "https://bhi.nku.edu.tr/etkinlik",
-   "etkinlik_sayisi": 49,
+   "etkinlik_sayisi": 48,
    "durum": "çalışıyor"
   },
   {
@@ -695,7 +727,7 @@
    "tur": "kultur",
    "url": "https://tekirdag.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: Remote end closed connection without response"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Tekirdağ Kiraz, Şarköy, Rakı Festivali…)",
