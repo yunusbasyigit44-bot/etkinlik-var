@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-13T20:03+03:00",
+ "guncelleme": "2026-12-14T21:31+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -73,11 +73,11 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Ko%C3%A7luk_Yakla%C5%9F%C4%B1m%C4%B1yla_Liderlik_Geli%C5%9Fimi_1796909550.png"
   },
   {
-   "id": "f32784e20f20",
+   "id": "10e8c8c290c1",
    "baslik": "Deniz Dikkaya ile Hadi Turizm Konuşalım!",
-   "tarih": "2026-12-14",
+   "tarih": "2026-12-15",
    "bitis": null,
-   "saat": "22:00",
+   "saat": "13:00",
    "ilce": "Altıeylül",
    "mekan": "Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi, Şehit Fethi Sekin Konferans Salonu",
    "kategori": "Diğer",
@@ -119,6 +119,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Ekran_g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_2026-12-11_163807_1796996296.png"
+  },
+  {
+   "id": "b0cb16baec92",
+   "baslik": "Kahve Workshop – Kahve Atölyesi",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Altıeylül",
+   "mekan": "BUBYO Otel Restoran",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_MOTTO_1797250561.jpeg"
+  },
+  {
+   "id": "7023d7e9f055",
+   "baslik": "Temel İlk Yardım Eğitimi",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "15:30",
+   "ilce": "Altıeylül",
+   "mekan": "Kırmızı Salon",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Temel_%C4%B0LK_YARDIM_1797251116.png"
   },
   {
    "id": "f0a17eed615d",
@@ -169,6 +201,22 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_KAR%C4%B0YER_FUARI_BALIKES%C4%B0R_AF%C4%B0%C5%9E_web_1793692539.jpg"
   },
   {
+   "id": "258ebec8231e",
+   "baslik": "Kimyanın Genç Sesleri Araştırma Semineri Sunumları",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "09:30",
+   "ilce": "Altıeylül",
+   "mekan": "FEF",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Fef-Ki̇mya Bölümü",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_kimya-24.12.2026_1797247772.jpeg"
+  },
+  {
    "id": "8cb81454d4bf",
    "baslik": "P1 Ticari Pilot Eğitimi",
    "tarih": "2027-01-07",
@@ -206,7 +254,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 14,
    "durum": "çalışıyor"
   },
   {

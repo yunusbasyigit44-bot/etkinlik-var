@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-13T20:09+03:00",
+ "guncelleme": "2026-12-14T21:37+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -18,52 +18,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "efdfc816cc6e",
-   "baslik": "Zirh'26",
-   "tarih": "2026-12-13",
+   "id": "771c72401fd5",
+   "baslik": "RİT TEKNOFEST: Yarışma Şartnameleri ve Başvuru Koşulları Analizi",
+   "tarih": "2026-12-14",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
-   "mekan": "Lütfü Çakmakçı Kongre Merkezi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Konferans",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=3B780288-14EF-0889-D204-3A2576259044"
-  },
-  {
-   "id": "f78e04de33dc",
-   "baslik": "Meydan AVM Yıldırım Satranç Turnuvası",
-   "tarih": "2026-12-13",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Meydan AVM Yemek Katı",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Sportif Faaliyet",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=C3455EC3-5A38-1D97-C376-3A2561C9C857"
-  },
-  {
-   "id": "ba09e3079570",
-   "baslik": "Geleneksel FRP Etkinliği",
-   "tarih": "2026-12-13",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Fatih Mahallesi Tworoutes Coffee & Shop",
-   "kategori": "Atölye",
+   "mekan": "Topluluk Atölyesi (Batı Spor Salonu Eski Kantini)",
+   "kategori": "Bilim & Teknoloji",
    "ucretsiz": true,
    "ozet": "Workshop",
    "kaynak_ad": "Süleyman Demirel Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=86B667FA-E765-7D26-6F55-3A25721E71E6"
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=386A5554-C3D7-1325-8769-3A256CC7DF0F"
   },
   {
    "id": "23b470ef56cc",
@@ -126,7 +94,7 @@
    "ad": "Süleyman Demirel Üniversitesi",
    "tur": "universite",
    "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

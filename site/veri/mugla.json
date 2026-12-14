@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-13T20:15+03:00",
+ "guncelleme": "2026-12-14T21:43+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -34,11 +34,11 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
   },
   {
-   "id": "9caac6373d79",
-   "baslik": "Bölüm Başkanı & Öğrenci Buluşması",
-   "tarih": "2026-12-14",
+   "id": "0cb0202022fe",
+   "baslik": "Müdür - Öğrenci Buluşması",
+   "tarih": "2026-12-15",
    "bitis": null,
-   "saat": "12:30",
+   "saat": "11:00",
    "ilce": "Menteşe",
    "mekan": "Muğla Sıtkı Koçman Üniversitesi",
    "kategori": "Söyleşi",
@@ -46,7 +46,7 @@
    "ozet": null,
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/bolum-baskani--ogrenci-bulusmasi-4773",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mudur--ogrenci-bulusmasi-4783",
    "gorsel": null
   },
   {
@@ -127,6 +127,22 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/cocuk-gelisiminde-kariyer-nasil-baslar-4775",
+   "gorsel": null
+  },
+  {
+   "id": "1405ce172100",
+   "baslik": "Bağımlılıkla Mücadele, Kadına Yönelik Şiddetle Mücadele ve Çocuk İhmal ve İstismar Eğitimi",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "11:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Çocuk",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/bagimlilikla-mucadele-kadina-yonelik-siddetle-mucadele-ve-cocuk-ihmal-ve-istismar-egitimi-4781",
    "gorsel": null
   },
   {
@@ -354,6 +370,54 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
+   "id": "81d8f680c283",
+   "baslik": "Piyano Sınıf Konseri",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "12:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/piyano-sinif-konseri-4785",
+   "gorsel": null
+  },
+  {
+   "id": "2be1f41cd0e6",
+   "baslik": "Halk Eğitimi Merkezi ve Hemba Faaliyetleri",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/halk-egitimi-merkezi-ve-hemba-faaliyetleri-4782",
+   "gorsel": null
+  },
+  {
+   "id": "5c6ad3268a09",
+   "baslik": "Senaryolaştırılmış İş Görüşmesi",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "11:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/senaryolastirilmis-is-gorusmesi-4784",
+   "gorsel": null
+  },
+  {
    "id": "dafaf32aa814",
    "baslik": "Bağımlı mısın, Özgür müsün?",
    "tarih": "2026-12-22",
@@ -367,6 +431,22 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/bagimli-misin-ozgur-musun-4718",
+   "gorsel": null
+  },
+  {
+   "id": "ceba3d5dd1c7",
+   "baslik": "Yapay Zeka: Risk mi, Fırsat mı?",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "11:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/yapay-zeka--risk-mi-firsat-mi-4780",
    "gorsel": null
   },
   {
@@ -455,7 +535,7 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 17,
+   "etkinlik_sayisi": 22,
    "durum": "çalışıyor"
   },
   {

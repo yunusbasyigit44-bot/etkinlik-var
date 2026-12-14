@@ -1,6 +1,6 @@
 {
  "il": "diyarbakir",
- "guncelleme": "2026-12-13T20:06+03:00",
+ "guncelleme": "2026-12-14T21:34+03:00",
  "ilceler": [
   "Bağlar",
   "Bismil",
@@ -21,70 +21,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "d2583cbe8794",
-   "baslik": "Alacalı Şemsiye",
-   "tarih": "2026-12-13",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Kayapınar",
-   "mekan": "Kayapınar Kültür Merkezi Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/alacali-semsiye",
-   "gorsel": "veri/gorsel/dt-alacali-semsiye.webp"
-  },
-  {
-   "id": "d7e1cb21df31",
-   "baslik": "Gökyüzüne Uzanan Dallar",
-   "tarih": "2026-12-13",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Yenişehir",
-   "mekan": "Çandamed/Sezai̇ Karakoç Kültür Ve Kongre Merkezi̇",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Diyarbakır Büyükşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.diyarbakir.bel.tr/etkinlikler/gokyuzune-uzanan-dallar",
-   "gorsel": "https://www.diyarbakir.bel.tr/uploads/goekyuezuene_uzzanan_dallar_Branches_Reaching_Up_to_the_Sky_Poster_b640d67b19.jpg"
-  },
-  {
-   "id": "343662888af1",
-   "baslik": "Foka",
-   "tarih": "2026-12-13",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Yenişehir",
-   "mekan": "Çandamed/Sezai̇ Karakoç Kültür Ve Kongre Merkezi̇",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Diyarbakır Büyükşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.diyarbakir.bel.tr/etkinlikler/foka",
-   "gorsel": "https://www.diyarbakir.bel.tr/uploads/medium_FOKA_Film_Poster_f8f32a93bd.png"
-  },
-  {
-   "id": "85ef0ff562ed",
-   "baslik": "Yağmur",
-   "tarih": "2026-12-13",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Yenişehir",
-   "mekan": "Çandamed/Sezai̇ Karakoç Kültür Ve Kongre Merkezi̇",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Diyarbakır Büyükşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.diyarbakir.bel.tr/etkinlikler/yagmur",
-   "gorsel": "https://www.diyarbakir.bel.tr/uploads/Rain_Yagmur_3b9332dd43.jpeg"
-  },
   {
    "id": "a3c4dddbeee5",
    "baslik": "Borderline",
@@ -395,14 +331,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 19,
+   "etkinlik_sayisi": 18,
    "durum": "çalışıyor"
   },
   {
    "ad": "Diyarbakır Büyükşehir Belediyesi",
    "tur": "belediye",
    "url": "https://www.diyarbakir.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

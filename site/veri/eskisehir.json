@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-13T20:08+03:00",
+ "guncelleme": "2026-12-14T21:36+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -33,54 +33,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/dunya-gozuyle-yunus-emre-1791186999",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afea1e852dd1.jpg"
-  },
-  {
-   "id": "ab44b294c1bf",
-   "baslik": "Com.Week'11",
-   "tarih": "2026-12-12",
-   "bitis": "2026-12-13",
-   "saat": "10:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminerler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/comweek11-1781008112",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee74f9d348.jpg"
-  },
-  {
-   "id": "4e63f44c03b7",
-   "baslik": "Evlilik Öncesi Eğitim ve Aile Eğitim Programı",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminerler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/evlilik-oncesi-egitim-ve-aile-egitim-programi-1796382380",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12ba53c4ce7.jpg"
-  },
-  {
-   "id": "bac6b3d8cc54",
-   "baslik": "Sabriye Özkan ''Fagot ve Oda Müziği Sınıf Konseri''",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/sabriye-ozkan-fagot-ve-oda-muzigi-sinif-konseri-1795163251",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0048a972391.jpg"
   },
   {
    "id": "4b117fcf3b28",
@@ -144,7 +96,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/pelin-bedir-sinif-konseri-1795163334",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0048662503b.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1f9fc6c635e.jpg"
   },
   {
    "id": "4f2ceb4f91d6",
@@ -161,22 +113,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ucmayi-unutanlar-1794295237",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee76d8f96a.jpg"
-  },
-  {
-   "id": "37b48be0d5b4",
-   "baslik": "Kabul Et, Yaşa, Harekete Geç! (Kabul ve Kararlılık Terapisi ile Psikolojik Esneklik)",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminerler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/kabul-et-yasa-harekete-gec-kabul-ve-kararlilik-terapisi-ile-psikolojik-esneklik-1789564166",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6aff012d64a28.jpg"
   },
   {
    "id": "5243bc0ecaa9",
@@ -208,7 +144,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/bozkir-ritminden-modern-kampuslere-kazakistanda-yuksekogretim-sanat-ve-yasam-1796716285",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b17b6e545527.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1fa0250f51f.jpg"
   },
   {
    "id": "8d8dd912278d",
@@ -224,7 +160,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/t-ufuk-serter-korno-sinif-konseri-1795163379",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004841191ad.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1fa00203ecf.jpg"
   },
   {
    "id": "a5b6ce50b620",
@@ -260,7 +196,7 @@
   },
   {
    "id": "d2c30e212933",
-   "baslik": "Ab Destekli Projeler Türkiye'deki Günlük Hayatta Ne İfade Ediyor? Eskişehir'in AB Projeleri, Deneyimler ve Yeni Ortaklıklar",
+   "baslik": "AB Destekli Projeler Türkiye'deki Günlük Hayatta Ne İfade Ediyor? Eskişehir'in AB Projeleri, Deneyimler ve Yeni Ortaklıklar",
    "tarih": "2026-12-17",
    "bitis": null,
    "saat": "14:00",
@@ -272,7 +208,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ab-destekli-projeler-turkiyedeki-gunluk-hayatta-ne-ifade-ediyor-eskisehirin-ab-1796984111",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1bcd0728dc3.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1fa04b09735.jpg"
   },
   {
    "id": "b0bc60676c8b",
@@ -611,11 +547,11 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00468126974.jpg"
   },
   {
-   "id": "4fa7bf0369c8",
+   "id": "bc75ed59ddfe",
    "baslik": "Yeni Yıl Konseri",
    "tarih": "2026-12-24",
    "bitis": null,
-   "saat": "19:00",
+   "saat": "20:00",
    "ilce": "Tepebaşı",
    "mekan": "Anadolu Üniversitesi",
    "kategori": "Konser",
@@ -625,6 +561,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/yeni-yil-konseri-1785393843",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0004605f15f.jpg"
+  },
+  {
+   "id": "9e052f74563e",
+   "baslik": "Floortime Eğitimi",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/floortime-egitimi-1794211997",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0005992dd57.jpg"
   },
   {
    "id": "5fd39f8a4202",
@@ -705,6 +657,70 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/piyano-ana-sanat-dali-bolum-konserleri-1-1795159783",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00463b7a9c3.jpg"
+  },
+  {
+   "id": "a46ce2a4453c",
+   "baslik": "Piyano Ana Sanat Dalı Bölüm Konserleri 2",
+   "tarih": "2026-12-27",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/piyano-ana-sanat-dali-bolum-konserleri-2-1795159832",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0045d13f761.jpg"
+  },
+  {
+   "id": "df2a2ff6f525",
+   "baslik": "Temel İş Sağlığı ve Güvenliği Eğitimi",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/temel-is-sagligi-ve-guvenligi-egitimi-1796984162",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1fa081efc20.jpg"
+  },
+  {
+   "id": "4cf0725832d7",
+   "baslik": "Gitar Sanat Dalı \"Konseri",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-konseri-1795159886",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00456e2025d.jpg"
+  },
+  {
+   "id": "22e88fe348df",
+   "baslik": "Gitar Sanat Dalı \"Tarık Çodri Gitar Resitali",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "16:30",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-tarik-codri-gitar-resitali-1795159666",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004543190bb.jpg"
   }
  ],
  "kaynaklar": [
@@ -712,8 +728,8 @@
    "ad": "Anadolu Üniversitesi",
    "tur": "universite",
    "url": "https://www.anadolu.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 43,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 44,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Devlet Tiyatroları",

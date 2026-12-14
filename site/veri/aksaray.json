@@ -1,6 +1,6 @@
 {
  "il": "aksaray",
- "guncelleme": "2026-12-13T20:21+03:00",
+ "guncelleme": "2026-12-14T21:50+03:00",
  "ilceler": [
   "Merkez",
   "Ağaçören",
@@ -77,6 +77,22 @@
    "gorsel": null
   },
   {
+   "id": "dd371b94f11b",
+   "baslik": "Evrensel Yasalar mı, Bağlama Özgü Açıklamalar mı: Bilim Felsefesinin Sosyal Bilimler Serüveni",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Merkez",
+   "mekan": "ASÜ SBE Toplantı Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Aksaray Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.aksaray.edu.tr/evrensel-yasalar-mi--baglama-ozgu-aciklamalar-mi--bilim-felsefesinin-sosyal-bilimler-seruveni",
+   "gorsel": null
+  },
+  {
    "id": "927cd0757371",
    "baslik": "Yapay Zeka Kullanım, Üretim ve Geliştirme Eğitimi",
    "tarih": "2026-12-17",
@@ -114,8 +130,8 @@
    "ad": "Aksaray Üniversitesi",
    "tur": "universite",
    "url": "https://www.aksaray.edu.tr/Etkinlik-takvimi",
-   "etkinlik_sayisi": 6,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 7,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Aksaray Belediyesi",

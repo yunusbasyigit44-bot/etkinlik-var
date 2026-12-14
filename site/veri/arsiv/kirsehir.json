@@ -1,5 +1,21 @@
 [
  {
+  "id": "6fd267517b0d",
+  "baslik": "Kırşehir Geminid Meteor Yağmuru Gözlem Etkinliği",
+  "tarih": "2026-12-13",
+  "bitis": null,
+  "saat": "21:00",
+  "ilce": "Merkez",
+  "mekan": "Kırşehir Belediyesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Kırşehir Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/1-kirsehir-geminid-meteor-yagmuru-goezlem-etkinligi",
+  "gorsel": "https://www.kirsehir.bel.tr/storage/events/IsPdJlSx38xHTMtyREtquwTgZkrArtGpxow9QJE1.jpg"
+ },
+ {
   "id": "a77370b64e6e",
   "baslik": "Söyleşi \"Ali Koç\"",
   "tarih": "2026-11-28",

@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-13T20:17+03:00",
+ "guncelleme": "2026-12-14T21:46+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -22,20 +22,36 @@
  ],
  "etkinlikler": [
   {
-   "id": "2d60916e4566",
-   "baslik": "La Boheme (2026)",
-   "tarih": "2026-12-14",
+   "id": "94c5cb61bf80",
+   "baslik": "Savunma Sanayi ve Teknolojileri",
+   "tarih": "2026-12-15",
    "bitis": null,
-   "saat": "20:00",
-   "ilce": "İlkadım",
-   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/la-boheme-samsun-dob",
-   "gorsel": "veri/gorsel/dob-samsun-3402.webp"
+   "saat": "10:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Program",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/program/savunma-sanayi-ve-teknolojileri",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/afis_13.png"
+  },
+  {
+   "id": "0afbe37f41de",
+   "baslik": "Turizm Fakültesi Mezun-Öğrenci Buluşması: Turizm İşletmeciliği Bölümü",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Söyleşi",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/turizm-fakultesi-mezun-ogrenci-bulusmasi-turizm-isletmeciligi",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/whatsapp_image_2026-12-14_at_10.25.58.jpeg"
   },
   {
    "id": "0b0d3e641d4d",
@@ -260,21 +276,37 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-samdob",
    "gorsel": "veri/gorsel/dob-samsun-659.webp"
+  },
+  {
+   "id": "c23028a6bd7a",
+   "baslik": "Fındıkkıran",
+   "tarih": "2027-01-09",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "İlkadım",
+   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-samsun-dob",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
+  {
+   "ad": "Ondokuz Mayıs Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.omu.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 9,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Samsun Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/6",
    "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Ondokuz Mayıs Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

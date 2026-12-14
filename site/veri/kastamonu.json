@@ -1,6 +1,6 @@
 {
  "il": "kastamonu",
- "guncelleme": "2026-12-13T20:12+03:00",
+ "guncelleme": "2026-12-14T21:40+03:00",
  "ilceler": [
   "Merkez",
   "Abana",
@@ -58,7 +58,7 @@
    "tur": "universite",
    "url": "https://kastamonu.edu.tr/tr/etkinlikler",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error timed out>"
   },
   {
    "ad": "Kastamonu İl Kültür ve Turizm Müdürlüğü",

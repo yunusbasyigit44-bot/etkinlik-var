@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-13T20:22+03:00",
+ "guncelleme": "2026-12-14T21:50+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -14,35 +14,35 @@
  ],
  "etkinlikler": [
   {
-   "id": "e6ed579f180e",
-   "baslik": "Tatar Aydınlarının Türk Düşüncesine Etkisi",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10114",
-   "gorsel": null
-  },
-  {
-   "id": "ca6df920170e",
-   "baslik": "Gençler İçin Avrpa Fırsatları",
+   "id": "2f73ad461f17",
+   "baslik": "Bağımlılıkla Mücadele ve Farkındalık Atölyesi",
    "tarih": "2026-12-15",
    "bitis": null,
    "saat": null,
    "ilce": "Yahşihan",
    "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10161",
+   "gorsel": null
+  },
+  {
+   "id": "ffc07b138b60",
+   "baslik": "Arapça Mütercim ve Tercümanlık Bölümü Dönem Sonu Etkinliği",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
    "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Kırıkkale Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10154",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10159",
    "gorsel": null
   },
   {
@@ -91,6 +91,38 @@
    "kaynak_ad": "Kırıkkale Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10147",
+   "gorsel": null
+  },
+  {
+   "id": "8ab2e5f86e0f",
+   "baslik": "Postmenopozal Dönemde Sağlıklı Yaşam ve Kronik Hastalıkların Önlenmesi",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10162",
+   "gorsel": null
+  },
+  {
+   "id": "1bfbe80fbc33",
+   "baslik": "Bilim Kafe Etkinlikleri - \"Neden Alıyoruz?\" Nöropazarlama ve Bilinçaltımızın Satın Alma Şifreleri",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10160",
    "gorsel": null
   },
   {
@@ -147,7 +179,7 @@
    "ad": "Kırıkkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {

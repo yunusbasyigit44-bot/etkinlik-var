@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-13",
+ "guncelleme": "2026-12-14",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -13,40 +13,32 @@
    "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "90954fb00e6a",
-   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "1d58a3429e2e",
+   "id": "3839a04f5f4c",
    "not": "İzmir'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "bac6b3d8cc54",
-   "not": "Eskişehir'de canlı müzik keyfi."
+   "id": "98534c794af7",
+   "not": "Antalya'da opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "0f2479fc2526",
    "not": "Kırşehir'de canlı müzik keyfi."
   },
   {
-   "id": "9fe1dbd73eb2",
-   "not": "Konya'da geleneksel ezgiler."
-  },
-  {
    "id": "dfbea7f54c9d",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "d7e1cb21df31",
-   "not": "Diyarbakır'da perde açılıyor."
+   "id": "328d4139071a",
+   "not": "Elazığ'da geleneksel ezgiler."
   },
   {
-   "id": "343662888af1",
-   "not": "Diyarbakır'da perde açılıyor."
+   "id": "d98546e5ffff",
+   "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "68df5c3aeb17",
-   "not": "İstanbul'da perde açılıyor."
+   "id": "a0e206853dc0",
+   "not": "Konya'da geleneksel ezgiler."
   },
   {
    "id": "761b6994ae3c",
@@ -57,15 +49,23 @@
    "not": "Muğla'da festival havası."
   },
   {
+   "id": "1b2678479ffa",
+   "not": "Adana'da perde açılıyor."
+  },
+  {
+   "id": "67a88cb60c24",
+   "not": "İstanbul'da perde açılıyor."
+  },
+  {
+   "id": "45cb8733a009",
+   "not": "Yozgat'ta perde açılıyor."
+  },
+  {
    "id": "a00303c71871",
    "not": "Gaziantep'te gezip görülecek bir sergi."
   },
   {
    "id": "edb0e6a5c78e",
-   "not": "Afyonkarahisar'da gezip görülecek bir sergi."
-  },
-  {
-   "id": "ae4fe49a0fd1",
    "not": "Afyonkarahisar'da gezip görülecek bir sergi."
   }
  ]

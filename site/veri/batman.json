@@ -1,6 +1,6 @@
 {
  "il": "batman",
- "guncelleme": "2026-12-13T20:22+03:00",
+ "guncelleme": "2026-12-14T21:50+03:00",
  "ilceler": [
   "Merkez",
   "Beşiri",
@@ -9,8 +9,48 @@
   "Kozluk",
   "Sason"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "0ddc30baa629",
+   "baslik": "Borderline",
+   "tarih": "2027-01-04",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Merkez",
+   "mekan": "Batman DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/borderline",
+   "gorsel": "veri/gorsel/dt-borderline.webp"
+  },
+  {
+   "id": "54ab82087d14",
+   "baslik": "Borderline",
+   "tarih": "2027-01-05",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Merkez",
+   "mekan": "Batman DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/borderline",
+   "gorsel": "veri/gorsel/dt-borderline.webp"
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Devlet Tiyatroları",
+   "tur": "kultur",
+   "url": "https://devtiyatro.gov.tr",
+   "etkinlik_sayisi": 2,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Batman Belediyesi",
    "tur": "belediye",
@@ -36,13 +76,6 @@
    "ad": "Batman İl Kültür ve Turizm Müdürlüğü",
    "tur": "kultur",
    "url": "https://batman.ktb.gov.tr",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
-  },
-  {
-   "ad": "Devlet Tiyatroları",
-   "tur": "kultur",
-   "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },

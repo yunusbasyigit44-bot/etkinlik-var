@@ -1,6 +1,6 @@
 {
  "il": "kocaeli",
- "guncelleme": "2026-12-13T20:12+03:00",
+ "guncelleme": "2026-12-14T21:41+03:00",
  "ilceler": [
   "Başiskele",
   "Çayırova",
@@ -16,22 +16,6 @@
   "Körfez"
  ],
  "etkinlikler": [
-  {
-   "id": "567890e20705",
-   "baslik": "Dile Benden Ne Dilersen",
-   "tarih": "2026-12-13",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Gebze",
-   "mekan": "Gebze Kültür Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Çocuk Tiyatrosu",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/dile-benden-ne-dilersen_1066.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129112038.jpg"
-  },
   {
    "id": "cc7905c77697",
    "baslik": "Kendini Tüketmeden Yaşa - Klinik Psikolog Beyhan Budak",
@@ -166,7 +150,7 @@
    "ad": "Gebze Belediyesi",
    "tur": "belediye",
    "url": "https://www.gebze.bel.tr/json/etkinlik.json",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

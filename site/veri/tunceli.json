@@ -1,6 +1,6 @@
 {
  "il": "tunceli",
- "guncelleme": "2026-12-13T20:20+03:00",
+ "guncelleme": "2026-12-14T21:49+03:00",
  "ilceler": [
   "Merkez",
   "Çemişgezek",
@@ -12,6 +12,22 @@
   "Pülümür"
  ],
  "etkinlikler": [
+  {
+   "id": "dc67e5729562",
+   "baslik": "Türk Dilinin Geleceğini Yazmak: Eğitimci Yazarlık ve Türkçenin İnovasyonu Paneli",
+   "tarih": "2026-12-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Munzur Üniversitesi",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Munzur Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.munzur.edu.tr/etkinlikler/turk-dilinin-gelecegini-yazmak-egitimci-yazarlik-ve-turkcenin-i-novasyonu-paneli",
+   "gorsel": "https://cdn.munzur.edu.tr/www/media/turkdiliningelecegi.jpeg"
+  },
   {
    "id": "fd4cfad4f18f",
    "baslik": "Gağan Şenliği",
@@ -34,7 +50,7 @@
    "ad": "Munzur Üniversitesi",
    "tur": "universite",
    "url": "https://www.munzur.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

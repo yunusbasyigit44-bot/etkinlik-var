@@ -1,6 +1,6 @@
 {
  "il": "istanbul",
- "guncelleme": "2026-12-13T20:10+03:00",
+ "guncelleme": "2026-12-14T21:38+03:00",
  "ilceler": [
   "Adalar",
   "Arnavutköy",
@@ -60,54 +60,6 @@
    "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/doganin-bin-rengi-236a271d-3b0d-465b-b954-5b2d306c0d2f.jpg"
   },
   {
-   "id": "b09b9b87223f",
-   "baslik": "Misafir",
-   "tarih": "2026-12-13",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Bahçelievler",
-   "mekan": "Bahçelievler Belediyesi Nurettin Topçu Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/misafir-",
-   "gorsel": "veri/gorsel/dt-misafir-.webp"
-  },
-  {
-   "id": "af9c7fe972fc",
-   "baslik": "Şüphe",
-   "tarih": "2026-12-13",
-   "bitis": null,
-   "saat": "20:30",
-   "ilce": "Kadıköy",
-   "mekan": "Alan Kadıköy",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Okul müdiresi Rahibe Agnes'ın keskin bakışları; karizmatik, reformcu Peder Flynn'in davranışlarına odaklanır. Peder Flynn'in okulun ilk siyahî öğrencisiyle kurduğu beklenmedik yakınlık, rahibenin zihninde yıkıcı bir ihti…",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/suphe-13-12-26",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/suphe-5a20dcb6-7788-47c0-95da-e37b1c976b48.jpg"
-  },
-  {
-   "id": "68df5c3aeb17",
-   "baslik": "Özgür Turhan - Yepyenisi",
-   "tarih": "2026-12-13",
-   "bitis": null,
-   "saat": "20:30",
-   "ilce": "Kadıköy",
-   "mekan": "Caddebostan Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": "Özgür Turhan, “Aynısı” ve “Yenisi” gösterilerinin ardından “Yepyenisi” ile sezona başlıyor, Türkiye turnesine hız kesmeden devam ediyor.",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/ozgur-turhan-yepyenisi-13-12-26",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/ozgur-turhan-yepyenisi-d0c690e7-50fe-4c7b-817c-e40d8ebc2c22.jpg"
-  },
-  {
    "id": "207747fcbee5",
    "baslik": "Yeni Yılda Umutlar",
    "tarih": "2026-12-14",
@@ -130,14 +82,14 @@
    "bitis": null,
    "saat": "20:00",
    "ilce": "Kadıköy",
-   "mekan": "Kadıköy Belediyesi Süreyya Operası",
+   "mekan": "Süreyya Operası",
    "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/pinokyo-istanbul-dob",
-   "gorsel": "veri/gorsel/dob-2-3257.jpg"
+   "ucretsiz": true,
+   "ozet": "Erika Silgoner'ın koreografisini yaptığı 'Pinokyo.exe. Çarpık Zamanlar için Bir Kukla', Carlo Collodi'nin klasik hikâyesini teknolojik, gölgeli ve çağdaş bir dünyada yeniden kurguluyor.",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/pinokyoexe-14-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/pinokyoexe-8bbab0c8-6906-4975-aca9-ba06f60eea85.jpg"
   },
   {
    "id": "7bd731bbafab",
@@ -284,6 +236,22 @@
    "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/ejder-sever-bizi-7e3b859a-208e-458f-ab81-d0f156017a7e.jpg"
   },
   {
+   "id": "ecb585114920",
+   "baslik": "MSGSÜ Genç Yetenekleriyle Yeni Ufuklar",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Kadıköy",
+   "mekan": "Yeldeğirmeni Sanat",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Genç müzisyenlerin titizlikle hazırladıkları geniş repertuarda dönemlerin karakteristik özellikleri derinlikli biçimde yansıtılıyor. Dört farklı dönemi aynı sahnede buluşturan bu konser izleyicilere zengin bir klasik müz…",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/msgsu-genc-yetenekleriyle-yeni-ufuklar-16-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/msgsu-genc-yetenekleriyle-yeni-ufuklar-57b5ceae-f1bc-4e9a-a845-ad2e09d87d39.jpg"
+  },
+  {
    "id": "5badca016c37",
    "baslik": "Matematik Mühendisliği Bölüm Semineri",
    "tarih": "2026-12-16",
@@ -314,22 +282,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/gecmisin-golgesi",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/33e2c6ad16e54ea7812d49e5c3216eac.jpg"
-  },
-  {
-   "id": "60c3fe97d20f",
-   "baslik": "Öylece Durur Zaman",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Kadıköy",
-   "mekan": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/oylece-durur-zaman",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5016d82e4a244a00ac1bc829773d0c29.jpg"
   },
   {
    "id": "fa3b391dbb12",
@@ -364,6 +316,22 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/9f88e8aa8d5c4dcaba860a9ed8ff0547.jpg"
   },
   {
+   "id": "a7a178ad087b",
+   "baslik": "Papazın Çayırından Fenerbahçe Stadı'na 1900-1935",
+   "tarih": "2026-12-16",
+   "bitis": "2027-01-13",
+   "saat": "18:00",
+   "ilce": "Kadıköy",
+   "mekan": "Caddebostan Kültür Merkezi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "Papazın çayırında başlayan bir Kadıköy hikayesi... Seyhun Binzet’in koleksiyonundan seçilen kartpostal ve fotoğraflardan oluşan serginin hazırlığını Dr. Ayşe Köse, Dr. Seyhun Binzet, Barış Eymen, Kübra Kara ve Engin Özde…",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/papazin-cayirindan-fenerbahce-stadina-1900-1935-16-12-26-13-1-27",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/papazin-cayirindan-fenerbahce-stadina-1900-1935-de4d56dd-96dc-475a-ab25-cae7c09eeb49.jpg"
+  },
+  {
    "id": "7f48e9798776",
    "baslik": "Tehlikeli Saplantı",
    "tarih": "2026-12-16",
@@ -394,22 +362,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/gecmisin-golgesi",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/33e2c6ad16e54ea7812d49e5c3216eac.jpg"
-  },
-  {
-   "id": "56c654752442",
-   "baslik": "Öylece Durur Zaman",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Kadıköy",
-   "mekan": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/oylece-durur-zaman",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5016d82e4a244a00ac1bc829773d0c29.jpg"
   },
   {
    "id": "0d54e4f51d76",
@@ -538,22 +490,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/gecmisin-golgesi",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/33e2c6ad16e54ea7812d49e5c3216eac.jpg"
-  },
-  {
-   "id": "57efd4f24fe7",
-   "baslik": "Öylece Durur Zaman",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Kadıköy",
-   "mekan": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/oylece-durur-zaman",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5016d82e4a244a00ac1bc829773d0c29.jpg"
   },
   {
    "id": "98d0ce93f351",
@@ -716,22 +652,6 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/33e2c6ad16e54ea7812d49e5c3216eac.jpg"
   },
   {
-   "id": "a75314291bcf",
-   "baslik": "Öylece Durur Zaman",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Kadıköy",
-   "mekan": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/oylece-durur-zaman",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5016d82e4a244a00ac1bc829773d0c29.jpg"
-  },
-  {
    "id": "49b36435ebf3",
    "baslik": "Savaş ve Barış",
    "tarih": "2026-12-18",
@@ -858,22 +778,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/gecmisin-golgesi",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/33e2c6ad16e54ea7812d49e5c3216eac.jpg"
-  },
-  {
-   "id": "f85d48262528",
-   "baslik": "Öylece Durur Zaman",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Kadıköy",
-   "mekan": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/oylece-durur-zaman",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5016d82e4a244a00ac1bc829773d0c29.jpg"
   },
   {
    "id": "a9bb49e33eba",
@@ -1020,22 +924,6 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/33e2c6ad16e54ea7812d49e5c3216eac.jpg"
   },
   {
-   "id": "2504281ffa6a",
-   "baslik": "Öylece Durur Zaman",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Kadıköy",
-   "mekan": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/oylece-durur-zaman",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5016d82e4a244a00ac1bc829773d0c29.jpg"
-  },
-  {
    "id": "0a13595cd070",
    "baslik": "Savaş ve Barış",
    "tarih": "2026-12-19",
@@ -1180,6 +1068,22 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
   },
   {
+   "id": "ba1161750c88",
+   "baslik": "Masal",
+   "tarih": "2026-12-20",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Üsküdar",
+   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/masal",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fd4a810b6d064e90af2843e4f7db807e.jpg"
+  },
+  {
    "id": "6aa9a80ee9b5",
    "baslik": "Leyla ile Mecnun",
    "tarih": "2026-12-20",
@@ -1226,6 +1130,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/ketcapli-spagetti",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
+  },
+  {
+   "id": "1870562e0cb4",
+   "baslik": "Masal",
+   "tarih": "2026-12-20",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Üsküdar",
+   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/masal",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fd4a810b6d064e90af2843e4f7db807e.jpg"
   },
   {
    "id": "64a1b643dd3b",
@@ -1420,6 +1340,22 @@
    "gorsel": "veri/gorsel/dt-callback.jpg"
   },
   {
+   "id": "6cd7e2881067",
+   "baslik": "Deliriyum",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Kadıköy",
+   "mekan": "Kadıköy Belediyesi Süreyya Operası",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/deliriyum-istanbul-dob",
+   "gorsel": "veri/gorsel/dob-2-3142.webp"
+  },
+  {
    "id": "c29e0c4b0bb4",
    "baslik": "Bence Katil Öldürdü",
    "tarih": "2026-12-25",
@@ -1612,6 +1548,22 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
   },
   {
+   "id": "e2b9bc0ecf43",
+   "baslik": "Masal",
+   "tarih": "2026-12-27",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Üsküdar",
+   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/masal",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fd4a810b6d064e90af2843e4f7db807e.jpg"
+  },
+  {
    "id": "0162e9dccb50",
    "baslik": "Park",
    "tarih": "2026-12-27",
@@ -1658,6 +1610,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/ketcapli-spagetti",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
+  },
+  {
+   "id": "951856fd88aa",
+   "baslik": "Masal",
+   "tarih": "2026-12-27",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Üsküdar",
+   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/masal",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fd4a810b6d064e90af2843e4f7db807e.jpg"
   },
   {
    "id": "0189660b5b73",
@@ -1740,6 +1708,22 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
   },
   {
+   "id": "149c79f5e562",
+   "baslik": "Masal",
+   "tarih": "2027-01-03",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Üsküdar",
+   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/masal",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fd4a810b6d064e90af2843e4f7db807e.jpg"
+  },
+  {
    "id": "45e439072e2f",
    "baslik": "Ketçaplı Spagetti",
    "tarih": "2027-01-03",
@@ -1754,6 +1738,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/ketcapli-spagetti",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
+  },
+  {
+   "id": "5a4380269ad8",
+   "baslik": "Masal",
+   "tarih": "2027-01-03",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Üsküdar",
+   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/masal",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fd4a810b6d064e90af2843e4f7db807e.jpg"
   }
  ],
  "kaynaklar": [
@@ -1768,7 +1768,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 41,
+   "etkinlik_sayisi": 40,
    "durum": "çalışıyor"
   },
   {

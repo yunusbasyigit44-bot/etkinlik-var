@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-13T20:17+03:00",
+ "guncelleme": "2026-12-14T21:46+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -46,6 +46,22 @@
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/arge.webp"
   },
   {
+   "id": "57da3788f65f",
+   "baslik": "Mühendislikte ve Nükleer Teknolojide Kariyer Yolculuğu",
+   "tarih": "2026-12-14",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/muhendislikte-ve-nukleer-teknolojide-kariyer-yolculugu/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/nukleer2.jpg"
+  },
+  {
    "id": "a9a37df7597a",
    "baslik": "Uluslararası Güvenlik ve İstihbarat Çalışmaları",
    "tarih": "2026-12-14",
@@ -78,6 +94,22 @@
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/4theisedir-1.webp"
   },
   {
+   "id": "8776f18f2db4",
+   "baslik": "Sağlık Sektöründe Kariyer Planlama ve Mesleki Gelişim",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/saglik-sektorunde-kariyer-planlama-ve-mesleki-gelisim/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/sagliksektorundekariyerplanlama.png"
+  },
+  {
    "id": "6e80be356ba2",
    "baslik": "Öğrenci Öğrenim ve Staj Hareketliliği Bilgilendirme Toplantısı",
    "tarih": "2026-12-17",
@@ -92,6 +124,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/ogrenci-ogrenim-ve-staj-hareketliligi-bilgilendirme-toplantisi/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/erasmus17aralik.png"
+  },
+  {
+   "id": "43222819e4e3",
+   "baslik": "Akademik Etkinin Ölçülmesi Dünyanın En Etkili Bilim İnsanları Listesinin Anatomisi",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/akademik-etkinin-olculmesi-dunyanin-en-etkili-bilim-insanlari-listesinin-anatomisi/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/akademiketkininolculmesi.png"
   },
   {
    "id": "70165eaddd05",
@@ -131,7 +179,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {

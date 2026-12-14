@@ -1,5 +1,21 @@
 [
  {
+  "id": "cde2ce37b327",
+  "baslik": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+  "tarih": "2026-12-13",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Seyhan",
+  "mekan": "Ramazanoğlu Kültür Merkezi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları Adana",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+  "gorsel": null
+ },
+ {
   "id": "8a59cc374859",
   "baslik": "39 Basamak",
   "tarih": "2026-12-12",

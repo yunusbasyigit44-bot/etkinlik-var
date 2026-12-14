@@ -1,5 +1,21 @@
 [
  {
+  "id": "d7c78acc7ade",
+  "baslik": "Çorap Gonzo",
+  "tarih": "2026-12-13",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "İpekyolu",
+  "mekan": "Erhan Gökgücü DT Genç Sahne",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/corap-gonzo",
+  "gorsel": null
+ },
+ {
   "id": "f124aeb9213b",
   "baslik": "İbiş'in Rüyası",
   "tarih": "2026-12-12",

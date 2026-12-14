@@ -1,5 +1,37 @@
 [
  {
+  "id": "281be48d1a48",
+  "baslik": "Bencil Dev",
+  "tarih": "2026-12-13",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Osmangazi",
+  "mekan": "Ahmet Vefik Paşa Sahnesi",
+  "kategori": "Çocuk",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+  "gorsel": null
+ },
+ {
+  "id": "20d571c72e34",
+  "baslik": "Sarıyer - Bursaspor",
+  "tarih": "2026-12-13",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Nilüfer",
+  "mekan": "Nilüfer",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Nilüfer Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/sariyer-bursaspor",
+  "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5219.jpg"
+ },
+ {
   "id": "67bd7ec4c7bd",
   "baslik": "Bu da Geçer ya Hu",
   "tarih": "2026-12-12",
@@ -2493,6 +2525,22 @@
   "kaynak_ad": "Devlet Tiyatroları",
   "kaynak_tur": "kultur",
   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kahvalti-dahil",
+  "gorsel": null
+ },
+ {
+  "id": "df66d6934e63",
+  "baslik": "Bursa’nın Cumhuriyet Albümü: Bir Kentin Ortak Hafızası” fotoğraf sergisi",
+  "tarih": "2026-10-28",
+  "bitis": "2026-12-13",
+  "saat": null,
+  "ilce": "Osmangazi",
+  "mekan": "Unesco Meydanı",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bursa Büyükşehir Belediyesi (kültür-sanat, sergiler)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bursanin-cumhuriyet-albumu-bir-kentin-ortak-hafizasi-fotograf-sergisi",
   "gorsel": null
  },
  {

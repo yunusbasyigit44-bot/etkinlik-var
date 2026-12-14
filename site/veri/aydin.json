@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-13T20:03+03:00",
+ "guncelleme": "2026-12-14T21:31+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -214,22 +214,6 @@
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261031111211-MAGE20261031AT104458-000076049461711739511053.jpeg"
   },
   {
-   "id": "40b194e28bff",
-   "baslik": "Çağrışım Tekniği ile Yaratıcı Yazarlık Eğitimi",
-   "tarih": "2027-01-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Efeler",
-   "mekan": "https://adusem.adu.edu.tr/?",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/cagrisim-teknigi-ile-yaratici-yazarlik-egitimi-2000148760",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103163721-VI73JYX5Z1QR1AT1UFZ2-000069224968357232951342.jpeg"
-  },
-  {
    "id": "13339618420c",
    "baslik": "Bağlam Temelli Soru Yazarlığı Eğitimi",
    "tarih": "2027-01-08",
@@ -267,7 +251,7 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 15,
+   "etkinlik_sayisi": 14,
    "durum": "çalışıyor"
   },
   {

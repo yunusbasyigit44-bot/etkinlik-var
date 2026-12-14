@@ -1,6 +1,6 @@
 {
  "il": "denizli",
- "guncelleme": "2026-12-13T20:05+03:00",
+ "guncelleme": "2026-12-14T21:33+03:00",
  "ilceler": [
   "Pamukkale",
   "Merkezefendi",
@@ -67,7 +67,7 @@
    "tur": "kultur",
    "url": "https://denizlikultur.com",
    "etkinlik_sayisi": 0,
-   "durum": "hata: SSL hatası (sertifika doğrulanamadı): https://denizlikultur.com/service.ashx?islem=dataTiyatroEtkinlikler"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Denizli Valiliği",

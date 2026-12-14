@@ -16,6 +16,22 @@
   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee72bb6056.jpg"
  },
  {
+  "id": "ab44b294c1bf",
+  "baslik": "Com.Week'11",
+  "tarih": "2026-12-12",
+  "bitis": "2026-12-13",
+  "saat": "10:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Seminerler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/comweek11-1781008112",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee74f9d348.jpg"
+ },
+ {
   "id": "23da0e93a2fc",
   "baslik": "Resmi Burslu Öğrencilere Yönelik Uyum Programı",
   "tarih": "2026-12-10",
