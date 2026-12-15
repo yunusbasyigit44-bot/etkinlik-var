@@ -1,5 +1,21 @@
 [
  {
+  "id": "94c5cb61bf80",
+  "baslik": "Savunma Sanayi ve Teknolojileri",
+  "tarih": "2026-12-15",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Atakum",
+  "mekan": "Ondokuz Mayıs Üniversitesi",
+  "kategori": "Bilim & Teknoloji",
+  "ucretsiz": true,
+  "ozet": "Program",
+  "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/program/savunma-sanayi-ve-teknolojileri",
+  "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/afis_13.png"
+ },
+ {
   "id": "f65ce3250526",
   "baslik": "Türk Kanunu Medenisi’nin Kabulünün 100. Yılı Sempozyumu",
   "tarih": "2026-12-10",

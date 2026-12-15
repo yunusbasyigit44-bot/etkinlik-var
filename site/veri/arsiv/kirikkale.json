@@ -1,5 +1,21 @@
 [
  {
+  "id": "2f73ad461f17",
+  "baslik": "Bağımlılıkla Mücadele ve Farkındalık Atölyesi",
+  "tarih": "2026-12-15",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Yahşihan",
+  "mekan": "Kırıkkale Üniversitesi",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Kırıkkale Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10161",
+  "gorsel": null
+ },
+ {
   "id": "7fab93f257ad",
   "baslik": "AR-GE, İnovasyon, Yapay Zeka ve Dijitalleşmenin Geleceği",
   "tarih": "2026-12-10",

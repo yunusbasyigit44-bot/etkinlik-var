@@ -1,6 +1,6 @@
 {
  "il": "tunceli",
- "guncelleme": "2026-12-14T21:49+03:00",
+ "guncelleme": "2026-12-16T01:57+03:00",
  "ilceler": [
   "Merkez",
   "Çemişgezek",
@@ -13,20 +13,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "dc67e5729562",
-   "baslik": "Türk Dilinin Geleceğini Yazmak: Eğitimci Yazarlık ve Türkçenin İnovasyonu Paneli",
-   "tarih": "2026-12-15",
+   "id": "732420ab3124",
+   "baslik": "Bilim İletişimi Ofisi Bilim Kafe Etkinlikleri (Herkes İçin Yapay Zeka)",
+   "tarih": "2026-12-17",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
    "mekan": "Munzur Üniversitesi",
-   "kategori": "Edebiyat",
+   "kategori": "Bilim & Teknoloji",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Munzur Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.munzur.edu.tr/etkinlikler/turk-dilinin-gelecegini-yazmak-egitimci-yazarlik-ve-turkcenin-i-novasyonu-paneli",
-   "gorsel": "https://cdn.munzur.edu.tr/www/media/turkdiliningelecegi.jpeg"
+   "kaynak_url": "https://www.munzur.edu.tr/etkinlikler/bilim-i-letisimi-ofisi-bilim-kafe-etkinlikleri-herkes-i-cin-yapay-zeka",
+   "gorsel": "https://cdn.munzur.edu.tr/www/media/herkesicinyapay-zeka.jpeg"
   },
   {
    "id": "fd4cfad4f18f",
@@ -42,7 +42,7 @@
    "kaynak_ad": "Munzur Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.munzur.edu.tr/etkinlikler/gagan-senligii",
-   "gorsel": "https://cdn.munzur.edu.tr/www/media/gagan2026.jpg"
+   "gorsel": "https://cdn.munzur.edu.tr/www/media/gagan2026.jpeg"
   }
  ],
  "kaynaklar": [

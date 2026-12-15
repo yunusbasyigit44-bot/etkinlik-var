@@ -1,6 +1,6 @@
 {
  "il": "nevsehir",
- "guncelleme": "2026-12-14T21:44+03:00",
+ "guncelleme": "2026-12-16T01:53+03:00",
  "ilceler": [
   "Merkez",
   "Acıgöl",
@@ -12,22 +12,6 @@
   "Ürgüp"
  ],
  "etkinlikler": [
-  {
-   "id": "6e211c223493",
-   "baslik": "NEVÜ’de Kültürel Diplomasi, Türk Dizileri ve Gastrodiplomasi Ele Alınacak",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Nevşehir Hacı Bektaş Veli Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Kültürel Etkinlik",
-   "kaynak_ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.nevsehir.edu.tr/tr/60165",
-   "gorsel": null
-  },
   {
    "id": "1dcaf4ce6f54",
    "baslik": "NEVÜ’de Sektör Kampüste Kariyer Buluşması ve İlk Türk Astronot Alper Gezeravcı Konferansı Düzenleniyor",
@@ -42,6 +26,22 @@
    "kaynak_ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.nevsehir.edu.tr/tr/60169",
+   "gorsel": null
+  },
+  {
+   "id": "f7c1dd98348b",
+   "baslik": "\"Dostoyevski ve Suç ve Ceza'nın 160. Yılı\" Etkinliği",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Nevşehir Hacı Bektaş Veli Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.nevsehir.edu.tr/tr/60200",
    "gorsel": null
   }
  ],

@@ -1,6 +1,6 @@
 {
  "il": "kirsehir",
- "guncelleme": "2026-12-14T21:40+03:00",
+ "guncelleme": "2026-12-16T01:49+03:00",
  "ilceler": [
   "Merkez",
   "Akçakent",
@@ -11,22 +11,6 @@
   "Mucur"
  ],
  "etkinlikler": [
-  {
-   "id": "0f2479fc2526",
-   "baslik": "Muazzez Abacı Anma Konseri",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Kırşehir Belediyesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/muazzez-abaci-anma-konseri",
-   "gorsel": "https://www.kirsehir.bel.tr/storage/events/P1kwL19GVnaSnZYudhPrzz31IHqVhAO3fn91oq4Q.jpg"
-  },
   {
    "id": "257239ecf50a",
    "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"N'ayır N'olamaz\"",
@@ -90,6 +74,54 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-gec-kalanlar",
    "gorsel": "https://www.kirsehir.bel.tr/storage/events/0DNm9lYpaaSiEOuehnCsmmzu8jHyCa9nMgroUF02.jpg"
+  },
+  {
+   "id": "f246e8070448",
+   "baslik": "Atatürk'ün Kırşehir'e Gelişi",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Merkez",
+   "mekan": "Kırşehir Belediyesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/atatuerk-uen-kirsehir-e-gelisi",
+   "gorsel": "https://www.kirsehir.bel.tr/storage/events/4gSEWlqyE6Tr2vkMwa0C9PEXXkqVzgegF4PfcRns.jpg"
+  },
+  {
+   "id": "2a6faefb16a1",
+   "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"Hisse-i Şaiya\"",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Merkez",
+   "mekan": "Kırşehir Belediyesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-hisse-i-saiya",
+   "gorsel": "https://www.kirsehir.bel.tr/storage/events/tJZtQmpQfoLkkbGukmTC3CUojvZqfujgPMR4klWX.jpg"
+  },
+  {
+   "id": "b691dca02ae6",
+   "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"Biz Aşık Değiliz\"",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Merkez",
+   "mekan": "Kırşehir Belediyesi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-biz-asik-degiliz",
+   "gorsel": "https://www.kirsehir.bel.tr/storage/events/Jc5NI5BIdpDO2eutY6vTkEHSwkiAa0nT7IoDKIVX.jpg"
   }
  ],
  "kaynaklar": [
@@ -97,7 +129,7 @@
    "ad": "Kırşehir Belediyesi",
    "tur": "belediye",
    "url": "https://www.kirsehir.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

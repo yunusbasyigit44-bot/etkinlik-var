@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-14T21:49+03:00",
+ "guncelleme": "2026-12-16T01:57+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,70 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "dd3d42a4a048",
-   "baslik": "Erasmus+ Programı 2027 Yılı Başvuru Dönemi Merkezi Projeler Mentörlük Günleri",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Ortahisar",
-   "mekan": "KTÜ TTM/Çevrim içi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/tto/etkinlik/erasmus-programi-2027-yili-basvuru-donemi-merkezi-projeler-mentorluk-gunleri",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/tto_00c5d15dee85.jpg"
-  },
-  {
-   "id": "c17ee933ed41",
-   "baslik": "Eldivenlerimi Kim Aldı?",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
-   "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
-  },
-  {
-   "id": "30bf446ad570",
-   "baslik": "Eldivenlerimi Kim Aldı?",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
-   "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
-  },
-  {
-   "id": "ed512b90fdf9",
-   "baslik": "Türk Kültür Havzası ve Türkçemiz",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Ortahisar",
-   "mekan": "Hikmet Öksüz Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/tdedebiyat/etkinlik/turk-kultur-havzasi-ve-turkcemiz",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/tdedebiyat_21e504c3be2c.jpg"
-  },
   {
    "id": "47b83c4f6739",
    "baslik": "Eldivenlerimi Kim Aldı?",
@@ -149,6 +85,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ktu.edu.tr/akademi/etkinlik/uretken-yapay-zeka-ile-sunum-hazirlama",
    "gorsel": "https://www.ktu.edu.tr/slayt/etk/akademi_0f9e9a03c705.jpg"
+  },
+  {
+   "id": "2722e35f9756",
+   "baslik": "Tüketimin Çevresel Maliyeti: Karbon ve Su Ayak İzi",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Ortahisar",
+   "mekan": "Online",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/ofteknoloji/etkinlik/tuketimin-cevresel-maliyeti-karbon-ve-su-ayak-izi",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/I9KyzU.jpg"
   },
   {
    "id": "dc01e071fd28",
@@ -356,7 +308,7 @@
    "kaynak_ad": "Trabzon Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3713",
-   "gorsel": "https://www.trabzon.edu.tr/storage/2026/12/14/e7316ae0-1ca8-4e95-b21d-d8a4f3e60c84.jpeg"
+   "gorsel": "https://www.trabzon.edu.tr/storage/2026/12/15/e1ffe214-db11-41cb-9955-da9931e40b72.jpeg"
   },
   {
    "id": "d7ef1bd3145c",
@@ -652,14 +604,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 28,
+   "etkinlik_sayisi": 26,
    "durum": "çalışıyor"
   },
   {
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

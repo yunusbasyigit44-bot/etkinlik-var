@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-14T21:37+03:00",
+ "guncelleme": "2026-12-16T01:45+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "771c72401fd5",
-   "baslik": "RİT TEKNOFEST: Yarışma Şartnameleri ve Başvuru Koşulları Analizi",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Topluluk Atölyesi (Batı Spor Salonu Eski Kantini)",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Workshop",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=386A5554-C3D7-1325-8769-3A256CC7DF0F"
-  },
   {
    "id": "23b470ef56cc",
    "baslik": "Samet Aybaba ile Spor Söyleşisi",
@@ -66,6 +50,70 @@
    "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/963_event_1796896555.jpeg"
   },
   {
+   "id": "5a30bba0aeea",
+   "baslik": "Huzurevi Ziyareti",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Isparta Merkez Huzurevi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sosyal Sorumluluk",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=44CEF281-015A-0EE0-5BD1-3A2576105A2F"
+  },
+  {
+   "id": "f953b54e6f25",
+   "baslik": "SDÜBES Yılsonu Atölyesi",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sağlık Bilimleri Fakültesi Beslenme İlkeleri Laboratuvarı",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Workshop",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=AEED6584-F7C6-A3CF-8875-3A25760D87FA"
+  },
+  {
+   "id": "f14c19d98e54",
+   "baslik": "Cv hazırlama ve Mülakat eğitimi",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Mühendislik ve Doğa Bilimleri Fakültesi E-8 Şehit Astsubay Ekrem Çelik Konferans Salonu",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Çalıştay",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=AB72C5E4-0A0A-5525-61F9-3A258B708551"
+  },
+  {
+   "id": "8278b974cfce",
+   "baslik": "Hatay'ın Değerleri",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.iste.edu.tr/etkinlik-merkezi/2026/12/17/966",
+   "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/966_event_1797339492.jpeg"
+  },
+  {
    "id": "6966b1fe63e6",
    "baslik": "Basketbol Yetenek Yarışması",
    "tarih": "2026-12-18",
@@ -87,14 +135,14 @@
    "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
    "tur": "universite",
    "url": "https://www.iste.edu.tr/etkinlik-merkezi",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {
    "ad": "Süleyman Demirel Üniversitesi",
    "tur": "universite",
    "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

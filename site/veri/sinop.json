@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-14T21:46+03:00",
+ "guncelleme": "2026-12-16T01:55+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -13,54 +13,6 @@
   "Türkeli"
  ],
  "etkinlikler": [
-  {
-   "id": "8a419c000e75",
-   "baslik": "İŞKUR CV Hazırlama ve İş Arama Becerileri Eğitimi",
-   "tarih": "2026-12-01",
-   "bitis": "2026-12-16",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Bilgilendirme",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/iskur-cv-hazirlama-ve-is-arama-becerileri-egitimi-2/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/iskurcvhazirlama.webp"
-  },
-  {
-   "id": "524759c5838e",
-   "baslik": "Teknoloji Yarışmaları AR-GE Kampı",
-   "tarih": "2026-12-11",
-   "bitis": "2026-12-15",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/teknoloji-yarismalari-ar-ge-kampi/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/arge.webp"
-  },
-  {
-   "id": "57da3788f65f",
-   "baslik": "Mühendislikte ve Nükleer Teknolojide Kariyer Yolculuğu",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/muhendislikte-ve-nukleer-teknolojide-kariyer-yolculugu/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/nukleer2.jpg"
-  },
   {
    "id": "a9a37df7597a",
    "baslik": "Uluslararası Güvenlik ve İstihbarat Çalışmaları",
@@ -126,11 +78,11 @@
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/erasmus17aralik.png"
   },
   {
-   "id": "43222819e4e3",
+   "id": "3ca093ecbf6d",
    "baslik": "Akademik Etkinin Ölçülmesi Dünyanın En Etkili Bilim İnsanları Listesinin Anatomisi",
    "tarih": "2026-12-17",
    "bitis": null,
-   "saat": "14:00",
+   "saat": "13:00",
    "ilce": "Merkez",
    "mekan": "Sinop Üniversitesi",
    "kategori": "Diğer",
@@ -139,7 +91,7 @@
    "kaynak_ad": "Sinop Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/akademik-etkinin-olculmesi-dunyanin-en-etkili-bilim-insanlari-listesinin-anatomisi/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/akademiketkininolculmesi.png"
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/dunyaninenetkilibiliminsanlari.jpeg"
   },
   {
    "id": "70165eaddd05",
@@ -179,7 +131,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

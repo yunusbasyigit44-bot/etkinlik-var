@@ -1,5 +1,37 @@
 [
  {
+  "id": "b13ba2b7764f",
+  "baslik": "La Boheme",
+  "tarih": "2026-12-15",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Yenişehir",
+  "mekan": "Mersin Opera Büyük Sahne",
+  "kategori": "Opera & Bale",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/la-boheme-mersin-dob",
+  "gorsel": null
+ },
+ {
+  "id": "59f3e13e3a99",
+  "baslik": "Akdeniz Bölge ve Garnizon Komutanlığı'nın Yeni Yıl Konseri",
+  "tarih": "2026-12-15",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Akdeniz",
+  "mekan": "Akdeniz Kültür Merkezi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser",
+  "kaynak_ad": "Mersin Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/akdeniz-bolge-ve-garnizon-komutanliginin-yeni-yil-konseri-n-10002446",
+  "gorsel": "https://cdn.mersin.edu.tr/public/renditions/90effce3-6754-4fee-a26e-ade358335833/3a262998-4325-433d-946f-c4cc3e492ef9/542d8e69-34a9-402b-98a5-a53999aff000/1280-780b96c172678ef6937c5055be1864cf81903068b535702262b5bd0e807eebbf.webp"
+ },
+ {
   "id": "4f61c59e67be",
   "baslik": "Lucıa Dı Lammermoor",
   "tarih": "2026-12-10",

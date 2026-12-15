@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-14T21:46+03:00",
+ "guncelleme": "2026-12-16T01:54+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,22 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "94c5cb61bf80",
-   "baslik": "Savunma Sanayi ve Teknolojileri",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Program",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/program/savunma-sanayi-ve-teknolojileri",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/afis_13.png"
-  },
   {
    "id": "0afbe37f41de",
    "baslik": "Turizm Fakültesi Mezun-Öğrenci Buluşması: Turizm İşletmeciliği Bölümü",
@@ -100,6 +84,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/web-semineri-webinar/erken-cocuklukta-adim-adim-tuvalet-egitimi",
    "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/webinar_afis.png"
+  },
+  {
+   "id": "f27fbc082cdd",
+   "baslik": "Bilim Kafe: Yaşam Boyu Öğrenme Yolculuğu",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Söyleşi",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/bilim-kafe-yasam-boyu-ogrenme-yolculugu",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/yasboyu_ogrenme_yolculugu.jpeg"
   },
   {
    "id": "ee0abf0f9783",

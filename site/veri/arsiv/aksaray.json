@@ -1,5 +1,21 @@
 [
  {
+  "id": "8fdd31d30117",
+  "baslik": "Akademide Yapay Zekanın Etik Kullanımı",
+  "tarih": "2026-12-14",
+  "bitis": null,
+  "saat": "14:30",
+  "ilce": "Merkez",
+  "mekan": "ASÜ Fen Edebiyat Fakültesi Mine Nur Uysal Konferans Salonu",
+  "kategori": "Bilim & Teknoloji",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Aksaray Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.aksaray.edu.tr/akademide-yapay-zekanin-etik-kullanimi",
+  "gorsel": null
+ },
+ {
   "id": "26630eeea39c",
   "baslik": "Bağımlılıkla Mücadelede Eğitimi",
   "tarih": "2026-12-10",
@@ -29,6 +45,22 @@
   "kaynak_ad": "Aksaray Üniversitesi",
   "kaynak_tur": "universite",
   "kaynak_url": "https://www.aksaray.edu.tr/asu-sahnede-muzik-yetenek-yarismasi-eleme-sonuclari",
+  "gorsel": null
+ },
+ {
+  "id": "d3f9f02873e3",
+  "baslik": "Teknoloji Yarışmaları AR-GE Kampı",
+  "tarih": "2026-12-10",
+  "bitis": "2026-12-14",
+  "saat": "14:44",
+  "ilce": "Merkez",
+  "mekan": "Aksaray Üniversitesi",
+  "kategori": "Bilim & Teknoloji",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Aksaray Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.aksaray.edu.tr/teknoloji-yarismalari-ar-ge-kampi",
   "gorsel": null
  },
  {

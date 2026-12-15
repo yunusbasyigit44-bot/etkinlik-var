@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-14T21:26+03:00",
+ "guncelleme": "2026-12-16T01:35+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -19,102 +19,6 @@
   "Yüreğir"
  ],
  "etkinlikler": [
-  {
-   "id": "f4337d33793b",
-   "baslik": "Tütün Bağımlılığıyla Mücadele Eğitimi",
-   "tarih": "2026-12-14",
-   "bitis": "2026-12-15",
-   "saat": "13:00",
-   "ilce": "Sarıçam",
-   "mekan": "M1 Blok Konferans Salonu",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/111220261500_K_1_3b82daef-e6bc-4e3a-a7af-4e0802ff00c9.jpg"
-  },
-  {
-   "id": "f23a28c5cc78",
-   "baslik": "Afetler ve Korunma Bilinci, İklim Değişiklği Eğitimi",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "Çukurova Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çukurova Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cu.edu.tr/haber-detay/afetler-ve-korunma-bilinci-ıklim-degisiklgi-egitimi/",
-   "gorsel": "https://www.cu.edu.tr/media/evhbxg24/aosb.jpeg"
-  },
-  {
-   "id": "12c4bffaf09d",
-   "baslik": "Peyzaj Planlamada Mekansal Veri Envanteri",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "Çukurova Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çukurova Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cu.edu.tr/haber-detay/peyzaj-planlamada-mekansal-veri-envanteri/",
-   "gorsel": "https://www.cu.edu.tr/media/wujloaya/mekansal_veri_envanteri.jpg"
-  },
-  {
-   "id": "a4956bb95cfe",
-   "baslik": "Şekerpare",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Ramazanoğlu Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları Adana",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
-   "gorsel": "veri/gorsel/dt-sekerpare.jpg"
-  },
-  {
-   "id": "1b2678479ffa",
-   "baslik": "39 Basamak",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
-   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791805830_47d3f205c8da2f0947a7.jpeg"
-  },
-  {
-   "id": "38c0b4f9469f",
-   "baslik": "Engelsiz Hareketlilik ve Proje Fırsatları",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "Çukurova Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çukurova Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cu.edu.tr/haber-detay/engelsiz-hareketlilik-ve-proje-firsatlari/",
-   "gorsel": "https://www.cu.edu.tr/media/bpsczsja/engelsiz-erasmus-toplantı-posteri.jpg"
-  },
   {
    "id": "f2ca6105f0f3",
    "baslik": "Umudunu Yitirmeyen Sığırcık",
@@ -146,6 +50,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
    "gorsel": "veri/gorsel/dt-sekerpare.jpg"
+  },
+  {
+   "id": "657bd4f284f5",
+   "baslik": "Sigortacılık Sektörüne Genel Bakış",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/sigortacilik-sektorune-genel-bakis/",
+   "gorsel": "https://www.cu.edu.tr/media/jegkyph3/sigortacilik-sekt&#246;r-20.jpg"
   },
   {
    "id": "b5f3f25b8f78",
@@ -194,6 +114,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
    "gorsel": "veri/gorsel/dt-sekerpare.jpg"
+  },
+  {
+   "id": "36c4668f9287",
+   "baslik": "Bir Satır Kod, Bir Dünya",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/bir-satir-kod-bir-dunya/",
+   "gorsel": "https://www.cu.edu.tr/media/dhdihw34/bilgisayar-bilimleri-afiş.jpeg"
   },
   {
    "id": "cd25ec4ab4d5",
@@ -273,7 +209,23 @@
    "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": null
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/151220261117_K_306_7a6e95eb-338a-438b-8c75-e4d30fe23153.jpeg"
+  },
+  {
+   "id": "0e7b7659cf7e",
+   "baslik": "Bilgilendirme Toplantısı",
+   "tarih": "2026-12-21",
+   "bitis": "2026-12-22",
+   "saat": "16:30",
+   "ilce": "Sarıçam",
+   "mekan": "Yusuf Has Hacib Kütüphanesi Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminer",
+   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.atu.edu.tr",
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/151220260913_K_1_77e86615-ba7a-4be7-a382-78af767501da.jpeg"
   },
   {
    "id": "edae66021d55",
@@ -452,22 +404,6 @@
    "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
-   "id": "7b8661f3edda",
-   "baslik": "Karanlıkta Komedi",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
-   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
-  },
-  {
    "id": "40718bb40f1d",
    "baslik": "Geçmem Gerek",
    "tarih": "2026-12-26",
@@ -484,8 +420,24 @@
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/gecmem_gerek.jpg"
   },
   {
-   "id": "1615c3bacb4f",
-   "baslik": "Komik Para",
+   "id": "7b8661f3edda",
+   "baslik": "Karanlıkta Komedi",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
+   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
+  },
+  {
+   "id": "b885a2bbf290",
+   "baslik": "Şekerpare",
    "tarih": "2026-12-29",
    "bitis": null,
    "saat": "20:00",
@@ -496,8 +448,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları Adana",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komik-para",
-   "gorsel": "veri/gorsel/dt-komik-para.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
+   "gorsel": "veri/gorsel/dt-sekerpare.jpg"
   },
   {
    "id": "d76879f68fb7",
@@ -516,8 +468,8 @@
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
   },
   {
-   "id": "93c49e6c7d34",
-   "baslik": "Komik Para",
+   "id": "34d99fbeaec6",
+   "baslik": "Şekerpare",
    "tarih": "2026-12-30",
    "bitis": null,
    "saat": "20:00",
@@ -528,8 +480,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları Adana",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komik-para",
-   "gorsel": "veri/gorsel/dt-komik-para.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
+   "gorsel": "veri/gorsel/dt-sekerpare.jpg"
   },
   {
    "id": "0d04763fec91",
@@ -564,8 +516,8 @@
    "gorsel": "https://www.cu.edu.tr/media/veplyd3z/cilt1_sayfa_4.jpg"
   },
   {
-   "id": "271f5c8c56b8",
-   "baslik": "Komik Para",
+   "id": "3b91ab7685fd",
+   "baslik": "Şekerpare",
    "tarih": "2027-01-02",
    "bitis": null,
    "saat": "15:00",
@@ -576,12 +528,12 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları Adana",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komik-para",
-   "gorsel": "veri/gorsel/dt-komik-para.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
+   "gorsel": "veri/gorsel/dt-sekerpare.jpg"
   },
   {
-   "id": "e8a710b8a038",
-   "baslik": "Komik Para",
+   "id": "a5a41ea37a3a",
+   "baslik": "Şekerpare",
    "tarih": "2027-01-02",
    "bitis": null,
    "saat": "20:00",
@@ -592,8 +544,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları Adana",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komik-para",
-   "gorsel": "veri/gorsel/dt-komik-para.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
+   "gorsel": "veri/gorsel/dt-sekerpare.jpg"
   },
   {
    "id": "23f8d4fa84a3",
@@ -729,21 +681,21 @@
    "ad": "Devlet Tiyatroları Adana",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {
    "ad": "Adana Büyükşehir Şehir Tiyatrosu",
    "tur": "belediye",
    "url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {
    "ad": "Çukurova Üniversitesi",
    "tur": "universite",
    "url": "https://www.cu.edu.tr",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {
@@ -779,7 +731,7 @@
    "tur": "kultur",
    "url": "https://adana.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: Remote end closed connection without response"
   },
   {
    "ad": "Altın Koza Film Festivali",

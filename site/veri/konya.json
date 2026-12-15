@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-14T21:42+03:00",
+ "guncelleme": "2026-12-16T01:50+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -34,118 +34,6 @@
   "Yunak"
  ],
  "etkinlikler": [
-  {
-   "id": "763d588744b6",
-   "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ali-akpinar/1209",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/yGQGIOJfI79AnIe5ZXoRLPI9Q5MHkGaB.jpeg"
-  },
-  {
-   "id": "3ebe07f9fc53",
-   "baslik": "Boğaç Han",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
-   "gorsel": "veri/gorsel/dt-bogac-han.jpg"
-  },
-  {
-   "id": "ba190f8b56e8",
-   "baslik": "Mevlana Düşüncesinde İnsan ve İnsan-ı Kamil-Prof. Dr. Bilal Kuşpınar",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Meram",
-   "mekan": "Necmettin Erbakan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Sosyo-Kültürel",
-   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/mevlana-dusuncesinde-insan-ve-insan-i-kamil-prof-dr-bilal-kuspinar-2590",
-   "gorsel": null
-  },
-  {
-   "id": "9de725350ed3",
-   "baslik": "Boğaç Han",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
-   "gorsel": "veri/gorsel/dt-bogac-han.jpg"
-  },
-  {
-   "id": "ae10bd5a7223",
-   "baslik": "Tarihin Kadrajından Tv Programı",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "21:30",
-   "ilce": "Meram",
-   "mekan": "Necmettin Erbakan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Sosyo-Kültürel",
-   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/tarihin-kadrajindan-tv-programi-2598",
-   "gorsel": null
-  },
-  {
-   "id": "a0e206853dc0",
-   "baslik": "Bando ve Mehteran Takımı",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/bando-ve-mehteran-takimi/1023",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/eAyBilmjccQ296naROtXR3SHNgU-hwjQ.jpeg"
-  },
-  {
-   "id": "9704e3447977",
-   "baslik": "Konya Okulu - Rıfat Oral",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-rifat-oral/1210",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/SApHSIWb-TuZ-BJe80RLqrN0XUkZix2x.jpeg"
-  },
   {
    "id": "8205b8321673",
    "baslik": "Boğaç Han",
@@ -195,22 +83,6 @@
    "gorsel": null
   },
   {
-   "id": "bb603a503376",
-   "baslik": "Konya Okulu - Prof. Dr. Orhan Çeker",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-orhan-ceker/1211",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/K8nMMKXeFONI784oSgYVXphYL02Olrrl.jpeg"
-  },
-  {
    "id": "fe401446daf1",
    "baslik": "Şehir Konferansları - Derbent",
    "tarih": "2026-12-16",
@@ -225,6 +97,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-derbent/1347",
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/ADoN5n9PvVWP-RA4fPTRWqfMmatqeM7c.jpeg"
+  },
+  {
+   "id": "bb603a503376",
+   "baslik": "Konya Okulu - Prof. Dr. Orhan Çeker",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-orhan-ceker/1211",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/K8nMMKXeFONI784oSgYVXphYL02Olrrl.jpeg"
   },
   {
    "id": "fd02dcd35708",
@@ -243,20 +131,20 @@
    "gorsel": "veri/gorsel/dt-yunus-benem-kumdan-sehir.webp"
   },
   {
-   "id": "b4ce1a5f547a",
-   "baslik": "Şehir Konferansları - Mustafa KARATAŞ",
+   "id": "524bdd48ab33",
+   "baslik": "Bando ve Mehteran Takımı",
    "tarih": "2026-12-17",
    "bitis": null,
    "saat": null,
    "ilce": "Selçuklu",
    "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
+   "kategori": "Geleneksel Müzik",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
    "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-mustafa-karatas/1348",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/HdcQMwjv6rQiCD-DoRWm7f1w1h9Dutv2.jpeg"
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/bando-ve-mehteran-takimi/1023",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/eAyBilmjccQ296naROtXR3SHNgU-hwjQ.jpeg"
   },
   {
    "id": "6f776ea68085",
@@ -273,6 +161,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-omer-ozpinar/1212",
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/D0JfVX30v_QV6zHMCiLrLbEeJJUhCC60.jpeg"
+  },
+  {
+   "id": "b4ce1a5f547a",
+   "baslik": "Şehir Konferansları - Mustafa KARATAŞ",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-mustafa-karatas/1348",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/HdcQMwjv6rQiCD-DoRWm7f1w1h9Dutv2.jpeg"
   },
   {
    "id": "2e3ca5fc917d",
@@ -403,6 +307,22 @@
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/zohcZw_olGJhBvek746-1xMbxntc9ewc.jpeg"
   },
   {
+   "id": "10e4c66dfbab",
+   "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ali-akpinar/1209",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/yGQGIOJfI79AnIe5ZXoRLPI9Q5MHkGaB.jpeg"
+  },
+  {
    "id": "0bf135bcd1d8",
    "baslik": "Boğaç Han",
    "tarih": "2026-12-22",
@@ -449,6 +369,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanatkonya.com/etkinlikler/hicuda-yolculuk/831",
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/xvHGUPW18WakKy4UlO5hPdKajgpC1Cn3.jpeg"
+  },
+  {
+   "id": "37bdddba7da5",
+   "baslik": "Konya Okulu - Rıfat Oral",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-rifat-oral/1210",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/SApHSIWb-TuZ-BJe80RLqrN0XUkZix2x.jpeg"
   },
   {
    "id": "6fdee9926b6d",
@@ -776,7 +712,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 26,
+   "etkinlik_sayisi": 24,
    "durum": "çalışıyor"
   },
   {
@@ -790,7 +726,7 @@
    "ad": "Necmettin Erbakan Üniversitesi",
    "tur": "universite",
    "url": "https://erbakan.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 3,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {

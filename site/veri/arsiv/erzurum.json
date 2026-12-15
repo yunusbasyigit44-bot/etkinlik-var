@@ -1,5 +1,21 @@
 [
  {
+  "id": "c0a08d4471b6",
+  "baslik": "İbiş'in Uzay Macerası",
+  "tarih": "2026-12-15",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Yakutiye",
+  "mekan": "Erzurum DT Sahnesi",
+  "kategori": "Çocuk",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/ibisin-uzay-macerasi",
+  "gorsel": null
+ },
+ {
   "id": "344a92370840",
   "baslik": "TÜBİTAK 1001 Proje Yazma Eğitimi",
   "tarih": "2026-12-13",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "6b2a72a7aef0",
+  "baslik": "İntihal.net ve Plagix.Ai Bilgilendirme Toplantısı",
+  "tarih": "2026-12-14",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Merkez",
+  "mekan": "Çevrimiçi (Zoom)",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Eğitim Programı · Kütüphane Ve Dokümantasyon Dai̇re Başkanliği",
+  "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://aku.edu.tr/etkinlikler",
+  "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261208091651_intihalnet_ve_plagixai.jpg"
+ },
+ {
   "id": "6853116ddee1",
   "baslik": "Zelişah \\u0026 Mustafa Konseri",
   "tarih": "2026-12-12",
@@ -94,6 +110,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://aku.edu.tr/etkinlikler",
   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261208152236_filistin_icin_ses_ver_duzeltillmis.jpg"
+ },
+ {
+  "id": "ae4fe49a0fd1",
+  "baslik": "İnsan Hakları Günü Afiş Sergisi",
+  "tarih": "2026-12-10",
+  "bitis": "2026-12-15",
+  "saat": "11:00",
+  "ilce": "Şuhut",
+  "mekan": "Şuhut MYO",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": "Karma Sergi · Şuhut Meslek Yüksekokulu",
+  "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://aku.edu.tr/etkinlikler",
+  "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261209115126_sergi_afişi.jpeg"
  },
  {
   "id": "86f4b916b013",

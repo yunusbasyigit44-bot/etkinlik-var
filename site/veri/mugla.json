@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-14T21:43+03:00",
+ "guncelleme": "2026-12-16T01:52+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -32,54 +32,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2852/Sergi-%E2%80%9CBodrum_Mavisi%E2%80%9D_Karma_Sergi",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
-  },
-  {
-   "id": "0cb0202022fe",
-   "baslik": "Müdür - Öğrenci Buluşması",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mudur--ogrenci-bulusmasi-4783",
-   "gorsel": null
-  },
-  {
-   "id": "973570ad84b8",
-   "baslik": "Mezun - Öğrenci Buluşması",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mezun--ogrenci-bulusmasi-4774",
-   "gorsel": null
-  },
-  {
-   "id": "5a4c78bab342",
-   "baslik": "Kadın Sağlığını Konuşuyoruz",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/kadin-sagligini-konusuyoruz-4776",
-   "gorsel": null
   },
   {
    "id": "245646f39b96",
@@ -175,6 +127,22 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/erasmus--yuksekogretim-alaninda-kapasite-gelistirme-cevrimici-bilgilendirme-sistemi-4759",
+   "gorsel": null
+  },
+  {
+   "id": "317f776a5e0e",
+   "baslik": "MSKÜ Öğrenci Toplulukları Toplumsal Katkı ve Gönüllülük Çalıştayı",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/msku-ogrenci-topluluklari-toplumsal-katki-ve-gonulluluk-calistayi-4786",
    "gorsel": null
   },
   {
@@ -434,6 +402,22 @@
    "gorsel": null
   },
   {
+   "id": "556ae5afb900",
+   "baslik": "Gökkubbe",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/gokkubbe-4787",
+   "gorsel": null
+  },
+  {
    "id": "ceba3d5dd1c7",
    "baslik": "Yapay Zeka: Risk mi, Fırsat mı?",
    "tarih": "2026-12-23",
@@ -535,7 +519,7 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 22,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {

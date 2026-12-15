@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-14T21:37+03:00",
+ "guncelleme": "2026-12-16T01:45+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -9,6 +9,22 @@
   "Yüksekova"
  ],
  "etkinlikler": [
+  {
+   "id": "4084250f2427",
+   "baslik": "Okul Gezisi ve Ormanlarımız Konulu Seminer",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Merkez",
+   "mekan": "Köprülü Mükerrem Akhanlı Yatılı Bölge Ortaokulu Gündeş Köyü / Hakkari",
+   "kategori": "Doğa & Gezi",
+   "ucretsiz": true,
+   "ozet": "Öğrenci",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/584/okul-gezisi-ve-ormanlarimiz-konulu-seminer",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/584/cover/thumb/bcf43f2d28ea48c494428f051ccdfad4.webp"
+  },
   {
    "id": "9e119cb94b68",
    "baslik": "\"Kil Tasarımı Atölyesi\" Etkinliği",
@@ -22,7 +38,7 @@
    "ozet": "Öğrenci",
    "kaynak_ad": "Hakkari Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/582/%22kil-tasarimi-atolyesi%22-etkinligi",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/582/kil-tasarimi-atolyesi-etkinligi",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/582/cover/thumb/81eb0a4a41934c4f8e3a2913710a9248.webp"
   },
   {
@@ -38,7 +54,7 @@
    "ozet": "Konferans",
    "kaynak_ad": "Hakkari Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/581/seyh-ubeydullah-i-nehri-ve-tuhfetul-ahbab-adli-eseri%22-konferansi",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/581/seyh-ubeydullah-i-nehri-ve-tuhfetul-ahbab-adli-eseri-konferansi",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/581/cover/thumb/175f2e25fe8c479db0c34820d7779f5d.webp"
   },
   {
@@ -54,7 +70,7 @@
    "ozet": "Diğer",
    "kaynak_ad": "Hakkari Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/580/%22akademik-munazara%22-etkinligi",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/580/akademik-munazara-etkinligi",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/580/cover/thumb/4768acf6550b4929a91447a423572ba3.webp"
   },
   {
@@ -72,22 +88,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/574/konser",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/574/cover/thumb/0227c23092174160b68059e1e7eff79d.webp"
-  },
-  {
-   "id": "a1444604ad66",
-   "baslik": "\"Aynı Ekranda Farklı Kuşaklar\" Semineri",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Esma Bnt El-Hakkari Konferans Salonu (1. Kat)",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminer",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/579/%22ayni-ekranda-farkli-kusaklar%22-semineri",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/579/cover/thumb/c2e3a5e5433e4eaa807e77fea9b843c4.webp"
   }
  ],
  "kaynaklar": [

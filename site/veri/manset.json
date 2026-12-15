@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-14",
+ "guncelleme": "2026-12-15",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,35 +9,39 @@
    "elle": true
   },
   {
-   "id": "352cf45b8be2",
-   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
+   "id": "21b52cfc7a03",
+   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "3839a04f5f4c",
+   "id": "822865ccfd7a",
    "not": "İzmir'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "98534c794af7",
-   "not": "Antalya'da opera ve bale sahnesinden bir akşam."
+   "id": "5c870734ecda",
+   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "0f2479fc2526",
-   "not": "Kırşehir'de canlı müzik keyfi."
+   "id": "ecb585114920",
+   "not": "İstanbul'da canlı müzik keyfi."
   },
   {
-   "id": "dfbea7f54c9d",
+   "id": "5243bc0ecaa9",
+   "not": "Eskişehir'de geleneksel ezgiler."
+  },
+  {
+   "id": "8d8dd912278d",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "328d4139071a",
-   "not": "Elazığ'da geleneksel ezgiler."
+   "id": "de46ab00c25c",
+   "not": "Kahramanmaraş'ta canlı müzik keyfi."
   },
   {
-   "id": "d98546e5ffff",
-   "not": "Eskişehir'de canlı müzik keyfi."
+   "id": "8e1b254bd76d",
+   "not": "Kastamonu'da geleneksel ezgiler."
   },
   {
-   "id": "a0e206853dc0",
+   "id": "524bdd48ab33",
    "not": "Konya'da geleneksel ezgiler."
   },
   {
@@ -49,24 +53,20 @@
    "not": "Muğla'da festival havası."
   },
   {
-   "id": "1b2678479ffa",
-   "not": "Adana'da perde açılıyor."
+   "id": "04c267fa1e09",
+   "not": "İstanbul'da kahkaha garantili bir akşam."
   },
   {
-   "id": "67a88cb60c24",
-   "not": "İstanbul'da perde açılıyor."
+   "id": "257239ecf50a",
+   "not": "Kırşehir'de perde açılıyor."
   },
   {
-   "id": "45cb8733a009",
-   "not": "Yozgat'ta perde açılıyor."
+   "id": "984c376df55b",
+   "not": "Kırşehir'de perde açılıyor."
   },
   {
-   "id": "a00303c71871",
-   "not": "Gaziantep'te gezip görülecek bir sergi."
-  },
-  {
-   "id": "edb0e6a5c78e",
-   "not": "Afyonkarahisar'da gezip görülecek bir sergi."
+   "id": "0d56ebe1b18a",
+   "not": "Ankara'da perde açılıyor."
   }
  ]
 }

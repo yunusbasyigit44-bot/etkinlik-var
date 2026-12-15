@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-14T21:28+03:00",
+ "guncelleme": "2026-12-16T01:37+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -53,38 +53,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261203013659_aysegul_turedi_ozen_afis.jpeg"
-  },
-  {
-   "id": "ae4fe49a0fd1",
-   "baslik": "İnsan Hakları Günü Afiş Sergisi",
-   "tarih": "2026-12-10",
-   "bitis": "2026-12-15",
-   "saat": "11:00",
-   "ilce": "Şuhut",
-   "mekan": "Şuhut MYO",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Karma Sergi · Şuhut Meslek Yüksekokulu",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261209115126_sergi_afişi.jpeg"
-  },
-  {
-   "id": "6b2a72a7aef0",
-   "baslik": "İntihal.net ve Plagix.Ai Bilgilendirme Toplantısı",
-   "tarih": "2026-12-14",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Çevrimiçi (Zoom)",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim Programı · Kütüphane Ve Dokümantasyon Dai̇re Başkanliği",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261208091651_intihalnet_ve_plagixai.jpg"
   },
   {
    "id": "7bd8306da1f1",
@@ -172,7 +140,7 @@
    "ad": "Afyon Kocatepe Üniversitesi",
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 7,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
@@ -208,7 +176,7 @@
    "tur": "kultur",
    "url": "https://afyon.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: Remote end closed connection without response"
   },
   {
    "ad": "Belediye Şehir Tiyatrosu",

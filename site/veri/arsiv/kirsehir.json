@@ -1,5 +1,21 @@
 [
  {
+  "id": "0f2479fc2526",
+  "baslik": "Muazzez Abacı Anma Konseri",
+  "tarih": "2026-12-14",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Kırşehir Belediyesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Kırşehir Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/muazzez-abaci-anma-konseri",
+  "gorsel": "https://www.kirsehir.bel.tr/storage/events/P1kwL19GVnaSnZYudhPrzz31IHqVhAO3fn91oq4Q.jpg"
+ },
+ {
   "id": "6fd267517b0d",
   "baslik": "Kırşehir Geminid Meteor Yağmuru Gözlem Etkinliği",
   "tarih": "2026-12-13",

@@ -1,6 +1,6 @@
 {
  "il": "kastamonu",
- "guncelleme": "2026-12-14T21:40+03:00",
+ "guncelleme": "2026-12-16T01:48+03:00",
  "ilceler": [
   "Merkez",
   "Abana",
@@ -23,8 +23,32 @@
   "Taşköprü",
   "Tosya"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "8e1b254bd76d",
+   "baslik": "Şehr-i Dilara Türk Müziği Topluluğu Konseri",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Hoca Ahmet Yesevi Kültür Merkezi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kastamonu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://kastamonu.edu.tr/tr/etkinlikler/sehr-i-dilara-turk-muzigi-toplulugu-konseri-188",
+   "gorsel": "https://files.kastamonu.edu.tr/Ortam/2026/Aral%C4%B1k/Etkinlik/b1c8a9f9-cdfa-48e0-a714-94df2fe7a151.jpg"
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Kastamonu Üniversitesi",
+   "tur": "universite",
+   "url": "https://kastamonu.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -52,13 +76,6 @@
    "url": "https://www.kastamonu.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
-  },
-  {
-   "ad": "Kastamonu Üniversitesi",
-   "tur": "universite",
-   "url": "https://kastamonu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error timed out>"
   },
   {
    "ad": "Kastamonu İl Kültür ve Turizm Müdürlüğü",

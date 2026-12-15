@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-14T21:32+03:00",
+ "guncelleme": "2026-12-16T01:40+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -16,22 +16,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "7463f5f38c8c",
-   "baslik": "Çin Düğümü Workshop",
-   "tarih": "2026-12-15",
-   "bitis": null,
-   "saat": "18:30",
-   "ilce": "Merkez",
-   "mekan": "Burdur Hamam Kafe",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13784/1/cin-dugumu-workshop",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13784/4_13784_2026-12-09-13-49-14-329509_thumb.webp"
-  },
-  {
    "id": "c363e36269fe",
    "baslik": "Bir Çay, Bir Tatlı, Bir Paylaşım: Etkili Sosyal Medya Kullanımı",
    "tarih": "2026-12-16",
@@ -46,6 +30,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13788/1/bir-cay-bir-tatli-bir-paylasim-etkili-sosyal-medya-kullanimi",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13788/4_13788_2026-12-10-10-53-27-173774_thumb.webp"
+  },
+  {
+   "id": "07c1dca6b0f6",
+   "baslik": "18 Aralık Sağlık Yöneticileri Günü / Farklı Perspektiflerle Sağlık ve Hastane Yönetimi",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "İktisadi ve İdari Bilimler Fakültesi Konferans Salonu",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13811/1/18-aralik-saglik-yoneticileri-gunu-farkli-perspektiflerle-saglik-ve-hastane-yonetimi",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13811/4_13811_2026-12-15-07-00-04-732186_thumb.webp"
   },
   {
    "id": "c8712f93d120",

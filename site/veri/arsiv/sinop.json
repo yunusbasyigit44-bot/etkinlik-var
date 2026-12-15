@@ -1,5 +1,21 @@
 [
  {
+  "id": "57da3788f65f",
+  "baslik": "Mühendislikte ve Nükleer Teknolojide Kariyer Yolculuğu",
+  "tarih": "2026-12-14",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Bilim & Teknoloji",
+  "ucretsiz": true,
+  "ozet": "Bilimsel Etkinlikler",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/muhendislikte-ve-nukleer-teknolojide-kariyer-yolculugu/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/nukleer2.jpg"
+ },
+ {
   "id": "de530ae8ed91",
   "baslik": "Mavi Ekonomide Kadın Emeği",
   "tarih": "2026-12-12",
@@ -62,6 +78,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/mavi-ekonomide-kadin-guclendirme-vizyonu/",
   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/projesemineri.jpg"
+ },
+ {
+  "id": "524759c5838e",
+  "baslik": "Teknoloji Yarışmaları AR-GE Kampı",
+  "tarih": "2026-12-11",
+  "bitis": "2026-12-15",
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Bilim & Teknoloji",
+  "ucretsiz": true,
+  "ozet": "Bilimsel Etkinlikler",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/teknoloji-yarismalari-ar-ge-kampi/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/arge.webp"
  },
  {
   "id": "821c454b2894",

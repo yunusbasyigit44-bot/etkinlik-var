@@ -1,5 +1,21 @@
 [
  {
+  "id": "7463f5f38c8c",
+  "baslik": "Çin Düğümü Workshop",
+  "tarih": "2026-12-15",
+  "bitis": null,
+  "saat": "18:30",
+  "ilce": "Merkez",
+  "mekan": "Burdur Hamam Kafe",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13784/1/cin-dugumu-workshop",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13784/4_13784_2026-12-09-13-49-14-329509_thumb.webp"
+ },
+ {
   "id": "03bb0c238190",
   "baslik": "ADEM Masasında Vampir Köylü: Strateji ve İkna Gecesi",
   "tarih": "2026-12-10",
