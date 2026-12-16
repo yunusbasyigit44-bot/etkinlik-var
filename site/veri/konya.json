@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-16T01:50+03:00",
+ "guncelleme": "2026-12-16T17:12+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -595,8 +595,8 @@
    "gorsel": "veri/gorsel/dt-woyzeck.webp"
   },
   {
-   "id": "3b8f0ae04876",
-   "baslik": "Yuan Huan'ın Kulübesi",
+   "id": "c8c134f10a18",
+   "baslik": "Eğlence Dünyası",
    "tarih": "2027-01-05",
    "bitis": null,
    "saat": "11:00",
@@ -607,12 +607,12 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yuan-huanin-kulubesi",
-   "gorsel": "veri/gorsel/dt-yuan-huanin-kulubesi.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eglence-dunyasi",
+   "gorsel": "veri/gorsel/dt-eglence-dunyasi.webp"
   },
   {
-   "id": "853a9de8b593",
-   "baslik": "Yuan Huan'ın Kulübesi",
+   "id": "4ead1ea9cab3",
+   "baslik": "Eğlence Dünyası",
    "tarih": "2027-01-05",
    "bitis": null,
    "saat": "14:00",
@@ -623,12 +623,12 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yuan-huanin-kulubesi",
-   "gorsel": "veri/gorsel/dt-yuan-huanin-kulubesi.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eglence-dunyasi",
+   "gorsel": "veri/gorsel/dt-eglence-dunyasi.webp"
   },
   {
-   "id": "1baa39e29d0e",
-   "baslik": "Yuan Huan'ın Kulübesi",
+   "id": "376a0356baa6",
+   "baslik": "Eğlence Dünyası",
    "tarih": "2027-01-06",
    "bitis": null,
    "saat": "11:00",
@@ -639,8 +639,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yuan-huanin-kulubesi",
-   "gorsel": "veri/gorsel/dt-yuan-huanin-kulubesi.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eglence-dunyasi",
+   "gorsel": "veri/gorsel/dt-eglence-dunyasi.webp"
   },
   {
    "id": "d665afaefcdf",

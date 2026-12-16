@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-16T01:43+03:00",
+ "guncelleme": "2026-12-16T17:04+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -393,6 +393,22 @@
    "gorsel": "veri/gorsel/dt-harika-bir-fikir.jpg"
   },
   {
+   "id": "993ae4cca4a0",
+   "baslik": "Toefl Ibt Eğitimi",
+   "tarih": "2027-01-04",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Yakutiye",
+   "mekan": "Atatürk Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/toefl-ibt-egitimi-2/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Toefl-Ibt-Egitimi-819x1024.jpeg"
+  },
+  {
    "id": "761b3e9d7411",
    "baslik": "Delikburunlular Kabilesi",
    "tarih": "2027-01-05",
@@ -487,6 +503,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/savas-ve-baris",
    "gorsel": "veri/gorsel/dt-savas-ve-baris.webp"
+  },
+  {
+   "id": "5c2efdda6680",
+   "baslik": "Deney Hayvanları Kullanım Sertifikası Eğitim Programı",
+   "tarih": "2027-01-11",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Yakutiye",
+   "mekan": "Atatürk Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/deney-hayvanlari-kullanim-sertifikasi-egitim-programi-3/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Deney-Hayvanlari-Kullanim-Sertifikasi-Egitim-Programi-819x1024.jpeg"
   }
  ],
  "kaynaklar": [
@@ -501,7 +533,7 @@
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

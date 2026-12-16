@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-15",
+ "guncelleme": "2026-12-16",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -21,14 +21,6 @@
    "not": "Mersin'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "ecb585114920",
-   "not": "İstanbul'da canlı müzik keyfi."
-  },
-  {
-   "id": "5243bc0ecaa9",
-   "not": "Eskişehir'de geleneksel ezgiler."
-  },
-  {
    "id": "8d8dd912278d",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
@@ -37,8 +29,16 @@
    "not": "Kahramanmaraş'ta canlı müzik keyfi."
   },
   {
+   "id": "b3c35e90881b",
+   "not": "İstanbul'da canlı müzik keyfi."
+  },
+  {
    "id": "8e1b254bd76d",
    "not": "Kastamonu'da geleneksel ezgiler."
+  },
+  {
+   "id": "725ff622aa37",
+   "not": "Eskişehir'de geleneksel ezgiler."
   },
   {
    "id": "524bdd48ab33",

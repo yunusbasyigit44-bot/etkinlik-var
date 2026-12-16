@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-16T01:45+03:00",
+ "guncelleme": "2026-12-16T17:07+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -50,6 +50,22 @@
    "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/963_event_1796896555.jpeg"
   },
   {
+   "id": "94550bfdcd55",
+   "baslik": "Derslikten Meslek Hayatına",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "İktisadi ve İdari Bilimler Fakültesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Mezun Öğrenci Buluşması",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": null
+  },
+  {
    "id": "5a30bba0aeea",
    "baslik": "Huzurevi Ziyareti",
    "tarih": "2026-12-16",
@@ -80,22 +96,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
    "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=AEED6584-F7C6-A3CF-8875-3A25760D87FA"
-  },
-  {
-   "id": "f14c19d98e54",
-   "baslik": "Cv hazırlama ve Mülakat eğitimi",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Mühendislik ve Doğa Bilimleri Fakültesi E-8 Şehit Astsubay Ekrem Çelik Konferans Salonu",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Çalıştay",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=AB72C5E4-0A0A-5525-61F9-3A258B708551"
   },
   {
    "id": "8278b974cfce",

@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-16T01:48+03:00",
+ "guncelleme": "2026-12-16T17:10+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -435,22 +435,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-14/19647418-f427-4a29-81b1-3eea8b5eb398-o1hpttro.jpg"
   },
   {
-   "id": "fb0b914afd5e",
-   "baslik": "İzmir Tiyatro Günleri/Dersaadet Yokuşu",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karabağlar",
-   "mekan": "Karabağlar Belediyesi Yıldız Kenter Kültür ve Sanat Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-11/5bc3b0f8-99b2-4653-b8e4-ee8b0dafb621-gmfmynxi.jpeg"
-  },
-  {
    "id": "835f877ddd6f",
    "baslik": "Mum Işığında Barok Masallar Barok Aryalardan Günümüz Müziğine Şekillenen Bir Mum Işığı Konseri",
    "tarih": "2026-12-18",
@@ -465,6 +449,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-01/620a2034-bbbc-48d3-8331-833a7bc1c18d-zgnc0kw3.jpg"
+  },
+  {
+   "id": "fb0b914afd5e",
+   "baslik": "İzmir Tiyatro Günleri/Dersaadet Yokuşu",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karabağlar",
+   "mekan": "Karabağlar Belediyesi Yıldız Kenter Kültür ve Sanat Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-11/5bc3b0f8-99b2-4653-b8e4-ee8b0dafb621-gmfmynxi.jpeg"
   },
   {
    "id": "b869cf7d5e72",

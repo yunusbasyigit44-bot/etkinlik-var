@@ -1,6 +1,6 @@
 {
  "il": "denizli",
- "guncelleme": "2026-12-16T01:41+03:00",
+ "guncelleme": "2026-12-16T17:03+03:00",
  "ilceler": [
   "Pamukkale",
   "Merkezefendi",
@@ -38,9 +38,80 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.pau.edu.tr/pau/tr/etkinlik/3paydea-seminerikore-atasozlerinde-cocuk-algisi",
    "gorsel": "https://bukalemun.pusula.pau.edu.tr/upload/BIYS/siteler/paydea/editor/2026-2027/3.PAYDEA.jpeg"
+  },
+  {
+   "id": "b580b41ff12b",
+   "baslik": "Bavulbaz",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Merkezefendi",
+   "mekan": "Merkezefendi Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Merkezefendi Belediyesi Kültür-Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlik.aspx?etkinlik=9J27J-2026-12-16-bavulbaz",
+   "gorsel": "https://www.merkezefendi.bel.tr/kultursanat/Content/yuklemeler/etkinlikler/5UH4L16-12-2026-35-BAVULBAZ.jpg"
+  },
+  {
+   "id": "a1ab81edffd2",
+   "baslik": "Bavulbaz",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Merkezefendi",
+   "mekan": "Merkezefendi Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Merkezefendi Belediyesi Kültür-Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlik.aspx?etkinlik=YAZZZ-2026-12-16-bavulbaz",
+   "gorsel": "https://www.merkezefendi.bel.tr/kultursanat/Content/yuklemeler/etkinlikler/AL7UD16-12-2026-55-BAVULBAZ.jpg"
+  },
+  {
+   "id": "0636d1998885",
+   "baslik": "80 Günde Dünya Gezisi",
+   "tarih": "2026-12-19",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkezefendi",
+   "mekan": "Merkezefendi Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Merkezefendi Belediyesi Kültür-Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlik.aspx?etkinlik=BEVOX-2026-12-16-80-gunde-dunya-gezisi",
+   "gorsel": "https://www.merkezefendi.bel.tr/kultursanat/Content/yuklemeler/etkinlikler/BQF7Y16-12-2026-32-8OAF%C4%B0%C5%9E.jpg"
+  },
+  {
+   "id": "c9034aa88a5a",
+   "baslik": "80 Günde Dünya Gezisi",
+   "tarih": "2026-12-19",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Merkezefendi",
+   "mekan": "Merkezefendi Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Merkezefendi Belediyesi Kültür-Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlik.aspx?etkinlik=OJF9J-2026-12-16-80-gunde-dunya-gezisi",
+   "gorsel": "https://www.merkezefendi.bel.tr/kultursanat/Content/yuklemeler/etkinlikler/FRGC%2A%2A%2A%2A%2A%2A%2A2026-49-8OAF%C4%B0%C5%9E.jpg"
   }
  ],
  "kaynaklar": [
+  {
+   "ad": "Merkezefendi Belediyesi Kültür-Sanat",
+   "tur": "belediye",
+   "url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlikler.aspx",
+   "etkinlik_sayisi": 4,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Pamukkale Üniversitesi",
    "tur": "universite",
@@ -96,13 +167,6 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi yok"
-  },
-  {
-   "ad": "Merkezefendi Belediyesi Kültür-Sanat",
-   "tur": "belediye",
-   "url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlikler.aspx",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Pamukkale Belediyesi",

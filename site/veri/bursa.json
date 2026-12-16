@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-12-16T01:41+03:00",
+ "guncelleme": "2026-12-16T17:02+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -422,13 +422,13 @@
    "gorsel": "veri/gorsel/dt-cinarin-golgesinde.jpg"
   },
   {
-   "id": "ba7296fc3631",
+   "id": "51b17f3305c5",
    "baslik": "Tüberküloz Hastalığı Farkındalık ve Bilgilendirme Eğitimi",
    "tarih": "2026-12-23",
    "bitis": null,
-   "saat": "11:45",
+   "saat": "12:00",
    "ilce": "Yıldırım",
-   "mekan": "Mimar Sinan Yerleşkesi Ali Sürmen Salon (G Blok Zemin Kat)",
+   "mekan": "Mimar Sinan Yerleşkesi Turkuaz Salon (B Blok 1. Kat)",
    "kategori": "Atölye",
    "ucretsiz": true,
    "ozet": null,

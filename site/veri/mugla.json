@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-16T01:52+03:00",
+ "guncelleme": "2026-12-16T17:13+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -34,70 +34,6 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
   },
   {
-   "id": "245646f39b96",
-   "baslik": "Marmaris Kalesi ve Arkeoloji Müze Müdürlüğü Eğitim Gezisi",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/marmaris-kalesi-ve-arkeoloji-muze-mudurlugu-egitim-gezisi-4763",
-   "gorsel": null
-  },
-  {
-   "id": "7d293c53f9e9",
-   "baslik": "Perge Stadiumu (2020-2025) Yeni Bulgular",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/perge-stadiumu-20202025-yeni-bulgular-4771",
-   "gorsel": null
-  },
-  {
-   "id": "9f106ad4258d",
-   "baslik": "Çocuk Gelişiminde Kariyer Nasıl Başlar?",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/cocuk-gelisiminde-kariyer-nasil-baslar-4775",
-   "gorsel": null
-  },
-  {
-   "id": "1405ce172100",
-   "baslik": "Bağımlılıkla Mücadele, Kadına Yönelik Şiddetle Mücadele ve Çocuk İhmal ve İstismar Eğitimi",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "11:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/bagimlilikla-mucadele-kadina-yonelik-siddetle-mucadele-ve-cocuk-ihmal-ve-istismar-egitimi-4781",
-   "gorsel": null
-  },
-  {
    "id": "8636e08cbd68",
    "baslik": "Gurmet Zincir Yapım Teknikleri",
    "tarih": "2026-12-16",
@@ -111,22 +47,6 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/gurmet-zincir-yapim-teknikleri-4764",
-   "gorsel": null
-  },
-  {
-   "id": "b9422072d3f6",
-   "baslik": "Erasmus + Yükseköğretim Alanında Kapasite Geliştirme Çevrimiçi Bilgilendirme Sistemi",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/erasmus--yuksekogretim-alaninda-kapasite-gelistirme-cevrimici-bilgilendirme-sistemi-4759",
    "gorsel": null
   },
   {
@@ -258,22 +178,6 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
-   "id": "7595a4f1e66b",
-   "baslik": "Akademik Personele Yönelik Öğretimsel Uyarlamalar",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "14:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/akademik-personele-yonelik-ogretimsel-uyarlamalar-4765",
-   "gorsel": null
-  },
-  {
    "id": "2002c07ba38c",
    "baslik": "Akademik Personele Yönelik Öğretimsel Uyarlamalar Semineri",
    "tarih": "2026-12-18",
@@ -287,6 +191,22 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/akademik-personele-yonelik-ogretimsel-uyarlamalar-semineri-4777",
+   "gorsel": null
+  },
+  {
+   "id": "7595a4f1e66b",
+   "baslik": "Akademik Personele Yönelik Öğretimsel Uyarlamalar",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/akademik-personele-yonelik-ogretimsel-uyarlamalar-4765",
    "gorsel": null
   },
   {
@@ -434,6 +354,22 @@
    "gorsel": null
   },
   {
+   "id": "4d1396fe2066",
+   "baslik": "Okul & Sektör Buluşmaları",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/okul--sektor-bulusmalari-4788",
+   "gorsel": null
+  },
+  {
    "id": "f465bfb8b353",
    "baslik": "“Büyük Atatürk Koşusu”",
    "tarih": "2026-12-24",
@@ -519,7 +455,7 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 21,
+   "etkinlik_sayisi": 17,
    "durum": "çalışıyor"
   },
   {

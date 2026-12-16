@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-16T01:45+03:00",
+ "guncelleme": "2026-12-16T17:06+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -33,38 +33,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/dunya-gozuyle-yunus-emre-1791186999",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afea1e852dd1.jpg"
-  },
-  {
-   "id": "5243bc0ecaa9",
-   "baslik": "Deli Kızın Türküsü (Ruh Sağlığı)",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": "Seminerler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/deli-kizin-turkusu-ruh-sagligi-1791188099",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6aff014727dcf.jpg"
-  },
-  {
-   "id": "04f26425e37b",
-   "baslik": "Bozkır Ritminden Modern Kampüslere: Kazakistan'da Yükseköğretim, Sanat ve Yaşam",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Seminerler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/bozkir-ritminden-modern-kampuslere-kazakistanda-yuksekogretim-sanat-ve-yasam-1796716285",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1fa0250f51f.jpg"
   },
   {
    "id": "8d8dd912278d",
@@ -256,7 +224,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/efe-cankal-berkin-bayrak-keman-resitali-1795163091",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0047dfaaa23.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2287097a3da.jpg"
   },
   {
    "id": "f3d967d89fe9",
@@ -288,7 +256,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-resitali-1795163023",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0047b681558.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2287b23a171.jpg"
   },
   {
    "id": "ae9d7681c41f",
@@ -304,7 +272,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-sinif-konseri-1795162935",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00477b9b227.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2287cfe80fd.jpg"
   },
   {
    "id": "9faaf6f2bddc",
@@ -721,6 +689,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/cocuk-haklarini-savunan-projeler-1796984516",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1fa1477f511.jpg"
+  },
+  {
+   "id": "fd3fe3e82aba",
+   "baslik": "Yaylı Çalgılar ve Piyano Ana Sanat Dalı Öğrencileri Oda Müziği Konseri 1",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-1-1795159534",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00451601c30.jpg"
+  },
+  {
+   "id": "7273759b5293",
+   "baslik": "Türk Halk Müziği Öğrenci Korosu Konseri",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ogrenci-turk-halk-muzigi-konseri-1790075082",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00057c4b899.jpg"
   }
  ],
  "kaynaklar": [

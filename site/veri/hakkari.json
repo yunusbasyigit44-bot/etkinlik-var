@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-16T01:45+03:00",
+ "guncelleme": "2026-12-16T17:06+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -9,54 +9,6 @@
   "Yüksekova"
  ],
  "etkinlikler": [
-  {
-   "id": "4084250f2427",
-   "baslik": "Okul Gezisi ve Ormanlarımız Konulu Seminer",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Köprülü Mükerrem Akhanlı Yatılı Bölge Ortaokulu Gündeş Köyü / Hakkari",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Öğrenci",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/584/okul-gezisi-ve-ormanlarimiz-konulu-seminer",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/584/cover/thumb/bcf43f2d28ea48c494428f051ccdfad4.webp"
-  },
-  {
-   "id": "9e119cb94b68",
-   "baslik": "\"Kil Tasarımı Atölyesi\" Etkinliği",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Zeynelbey Yerleşkesi Güzel Sanatlar Fakültesi Heykel Atölyesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Öğrenci",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/582/kil-tasarimi-atolyesi-etkinligi",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/582/cover/thumb/81eb0a4a41934c4f8e3a2913710a9248.webp"
-  },
-  {
-   "id": "beb7b47736c3",
-   "baslik": "'Şeyh Ubeydullah-ı Nehri ve Tuhfetu'l-Ahbab Adlı Eseri\" Konferansı",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Merkez",
-   "mekan": "Çevrim içi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Konferans",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/581/seyh-ubeydullah-i-nehri-ve-tuhfetul-ahbab-adli-eseri-konferansi",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/581/cover/thumb/175f2e25fe8c479db0c34820d7779f5d.webp"
-  },
   {
    "id": "4dee14f6512b",
    "baslik": "\"Akademik Münazara\" Etkinliği",
@@ -74,6 +26,22 @@
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/580/cover/thumb/4768acf6550b4929a91447a423572ba3.webp"
   },
   {
+   "id": "358739a09fce",
+   "baslik": "\"Yeni Yıl Esintileriyle Dönem Sonu Konseri\"",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Merkez",
+   "mekan": "Rektörlük Konferans Salonu",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/588/yeni-yil-esintileriyle-donem-sonu-konseri",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/588/cover/thumb/20acfa69d26f42fcbc30612cc05ec1a3.webp"
+  },
+  {
    "id": "c5789c11927d",
    "baslik": "Konser",
    "tarih": "2026-12-22",
@@ -88,6 +56,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/574/konser",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/574/cover/thumb/0227c23092174160b68059e1e7eff79d.webp"
+  },
+  {
+   "id": "ab1b25630a52",
+   "baslik": "\"Osmanlı'da Günlük Hayat\" Konferansı",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "Abdürrahim Zapsu Konferans Salonu (2. Kat)",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferans",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/589/osmanlida-gunluk-hayat-konferansi",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/589/cover/thumb/42c3608524e14556b78249d7a08ec258.webp"
+  },
+  {
+   "id": "5480e38c0139",
+   "baslik": "“El Sanatları Atölyesi” Etkinliği",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "Zeynelbey Yerleşkesi Çölemerik Meslek Yüksekokulu El Sanatları Atölyesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Öğrenci",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/583/el-sanatlari-atolyesi-etkinligi",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/583/cover/thumb/142e58bcd3784696be07830812b7cc41.webp"
   }
  ],
  "kaynaklar": [

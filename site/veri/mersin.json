@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-16T01:46+03:00",
+ "guncelleme": "2026-12-16T17:07+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "114d0d921fe9",
-   "baslik": "BİDEM Değerlendirici Eğitimi – Dijital Kalite Atölyesi",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yenişehir",
-   "mekan": "Çevrim İçi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Atölye",
-   "kaynak_ad": "Mersin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/bidem-degerlendirici-egitimi-dijital-kalite-atolyesi-n-10002448",
-   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/b8af1d31-7492-498c-8985-707f448acbec/3d9206cb-c021-4194-8384-c9da09b203d8/d006673e-0f69-43ee-989d-75a6e0cdd52d/960-69d9760ed1220c420d662b53748b2763f6ea876df4b270f35b45cc659e4e4c95.webp"
-  },
   {
    "id": "5c870734ecda",
    "baslik": "Çöplük Kralı ve İcatçı",
@@ -53,7 +37,7 @@
    "id": "b27c2c9a923b",
    "baslik": "3 Piyanist 1 Piyano Konseri",
    "tarih": "2026-12-18",
-   "bitis": "2026-12-19",
+   "bitis": null,
    "saat": "19:00",
    "ilce": "Yenişehir",
    "mekan": "Nevit Kodallı Konser Salonu",
@@ -162,6 +146,22 @@
    "gorsel": "veri/gorsel/dob-4-183.webp"
   },
   {
+   "id": "29cd1a1f643c",
+   "baslik": "Mersin’in Kurtuluşunun 105. Yılı Konferansı: Millî Mücadelede Güney Cephesi ve Mersin’in Kurtuluşu",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Akdeniz",
+   "mekan": "Prof. Dr. Uğur Oral Kültür Merkezi B Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferans",
+   "kaynak_ad": "Mersin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/mersinin-kurtulusunun-105-yili-konferansi-milli-mucadelede-guney-cephesi-ve-mersinin-kurtulusu-n-10002512",
+   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/19ae06dd-7b92-4b97-af47-d4814ceb75c0/ff6a4ade-550e-4f99-b5c6-dd0e433c115a/515a887f-affd-4803-a587-897864a72f38/1280-ce954a82955779a15b708e5c5aab87c976a89e371f53557dfaff8313044bcea4.webp"
+  },
+  {
    "id": "2581419d8e6e",
    "baslik": "Akdeniz’de Uyanış 1922",
    "tarih": "2027-01-03",
@@ -175,7 +175,7 @@
    "kaynak_ad": "Devlet Opera ve Balesi",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/akdenizde-uyanis-3-ocak-1922-mersin-dob",
-   "gorsel": null
+   "gorsel": "veri/gorsel/dob-4-3265.webp"
   },
   {
    "id": "011515b901f1",

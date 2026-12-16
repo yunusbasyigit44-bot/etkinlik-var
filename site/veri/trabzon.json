@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-16T01:57+03:00",
+ "guncelleme": "2026-12-16T17:19+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -37,22 +37,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
    "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
-  },
-  {
-   "id": "b71562def175",
-   "baslik": "Turizmde Yeni Dönem: Deneyim Odaklı Turizm ve Değişen Turist Beklentileri",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Ortahisar",
-   "mekan": "Radyo/TV",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/turizmde-yeni-donem-deneyim-odakli-turizm-ve-degisen-turist-beklentileri",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_e9aa597d82ff.jpg"
   },
   {
    "id": "5fdcb290528d",
@@ -101,6 +85,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ktu.edu.tr/ofteknoloji/etkinlik/tuketimin-cevresel-maliyeti-karbon-ve-su-ayak-izi",
    "gorsel": "https://www.ktu.edu.tr/slayt/etk/I9KyzU.jpg"
+  },
+  {
+   "id": "49361374c6e7",
+   "baslik": "Aile Sohbetleri",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/aile-sohbetleri-yZ",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_3db995bffc9d.jpeg"
+  },
+  {
+   "id": "c880e61f3ee7",
+   "baslik": "Kötülük Algoritması ve Bilişsel Direniş Kodları",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/kotuluk-algoritmasi-ve-bilissel-direnis-kodlari",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_a93e1971f04d.jpeg"
   },
   {
    "id": "dc01e071fd28",
@@ -245,6 +261,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
    "gorsel": "veri/gorsel/dt-siradan-kasabasi.webp"
+  },
+  {
+   "id": "ca6db71b6c3c",
+   "baslik": "İş Akışlarında Excel",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Ortahisar",
+   "mekan": "Çevrimiçi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/kariyer/etkinlik/is-akislarinda-excel",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/3qJKOp.jpg"
   },
   {
    "id": "a347f6de2fa4",
@@ -405,6 +437,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
    "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
+  },
+  {
+   "id": "a3310906da7c",
+   "baslik": "Mehmet Âkif Ersoy, Vefatının 90. Yılında Trabzon Üniversitesinde Düzenlenecek Panelle Anılacak",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Ortahisar",
+   "mekan": "Mahmut Goloğlu Kültür Merkezi Tüm akademik ve idari personelimiz ile öğrencileri",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Trabzon Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3725",
+   "gorsel": "https://www.trabzon.edu.tr/storage/2026/12/16/67c2ad13-15e6-4b72-bfcf-714564eba83e.jpeg"
   },
   {
    "id": "fb092474ba89",
@@ -611,14 +659,14 @@
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {
    "ad": "Trabzon Üniversitesi",
    "tur": "universite",
    "url": "https://www.trabzon.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

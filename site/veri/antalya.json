@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-16T01:40+03:00",
+ "guncelleme": "2026-12-16T17:00+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -38,22 +38,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.antalya.edu.tr/tr/etkinlikler/staj-ve-golge-yoneticiligi-is-gorusmeleri-haftasi",
    "gorsel": null
-  },
-  {
-   "id": "1cef0e98f2e3",
-   "baslik": "Okulumuz Orman",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/okulumuz-orman-antalya-dob",
-   "gorsel": "veri/gorsel/dob-5-3425.webp"
   },
   {
    "id": "313dadd60531",
@@ -566,6 +550,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
    "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
+  },
+  {
+   "id": "fcad69b68a9a",
+   "baslik": "Yılbaşı Konseri",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
+   "kategori": "Konser",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/yilbasi-konseri-antalya-dob",
+   "gorsel": "veri/gorsel/dob-5-3247.webp"
   },
   {
    "id": "b2f50bbb9130",

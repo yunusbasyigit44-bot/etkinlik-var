@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-16T01:40+03:00",
+ "guncelleme": "2026-12-16T17:01+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -25,6 +25,22 @@
  ],
  "etkinlikler": [
   {
+   "id": "e353b2f2ec84",
+   "baslik": "Pazarlama Buluşmaları 2026-ııı",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Altıeylül",
+   "mekan": "Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi Malazgirt Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Balikesi̇r Myo",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_son_1797374305.jpeg"
+  },
+  {
    "id": "d2a33b382a81",
    "baslik": "Türk Dili Dünyası; Çeşitlilik, Ortak Alfabe ve Gelecek",
    "tarih": "2026-12-16",
@@ -47,14 +63,14 @@
    "bitis": null,
    "saat": "14:00",
    "ilce": "Altıeylül",
-   "mekan": "BUBYO Otel Restoran",
+   "mekan": "Şehit Savcı Mehmet Selim Kiraz Konferans Salonu",
    "kategori": "Atölye",
    "ucretsiz": true,
    "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_MOTTO_1797250561.jpeg"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_MOTTO_1797402185.jpeg"
   },
   {
    "id": "7023d7e9f055",
@@ -73,6 +89,22 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Temel_%C4%B0LK_YARDIM_1797251116.png"
   },
   {
+   "id": "b48e3522ee35",
+   "baslik": "Teoride ve Pratikte Spor Hukuku Paneli",
+   "tarih": "2026-12-17",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Altıeylül",
+   "mekan": "Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi Dumlupınar Salonu",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": "Hukuk Fakültesi̇",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Spor_Hukuku_Paneli_Afi%C5%9F_1797418595.jpeg"
+  },
+  {
    "id": "a49dbc5b2501",
    "baslik": "Odoo ERP Geliştirme Atölyesi (Advanced)",
    "tarih": "2026-12-17",
@@ -87,22 +119,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-15_at_19.52.46_1797355842.jpeg"
-  },
-  {
-   "id": "f0a17eed615d",
-   "baslik": "Teoride ve Pratikte Spor Hukuku Paneli",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Altıeylül",
-   "mekan": "Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi Dumlupınar Salonu",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Hukuk Fakültesi̇",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Teoride_ve_Pratikte_Spor_Hukuku_Paneli_1794553410.jpg"
   },
   {
    "id": "28a708ab98da",
@@ -190,7 +206,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 11,
    "durum": "çalışıyor"
   },
   {

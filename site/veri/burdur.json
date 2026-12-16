@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-16T01:40+03:00",
+ "guncelleme": "2026-12-16T17:01+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,38 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "c363e36269fe",
-   "baslik": "Bir Çay, Bir Tatlı, Bir Paylaşım: Etkili Sosyal Medya Kullanımı",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Merkez",
-   "mekan": "MAKÜ Kütüphane",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13788/1/bir-cay-bir-tatli-bir-paylasim-etkili-sosyal-medya-kullanimi",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13788/4_13788_2026-12-10-10-53-27-173774_thumb.webp"
-  },
-  {
-   "id": "07c1dca6b0f6",
-   "baslik": "18 Aralık Sağlık Yöneticileri Günü / Farklı Perspektiflerle Sağlık ve Hastane Yönetimi",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "İktisadi ve İdari Bilimler Fakültesi Konferans Salonu",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13811/1/18-aralik-saglik-yoneticileri-gunu-farkli-perspektiflerle-saglik-ve-hastane-yonetimi",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13811/4_13811_2026-12-15-07-00-04-732186_thumb.webp"
-  },
   {
    "id": "c8712f93d120",
    "baslik": "Motosiklet ve Sürüş Teknikleri Söyleşisi",
@@ -110,6 +78,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13804/1/sylvia-plath-hayati-ve-eserleri",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13804/4_13804_2026-12-14-07-20-05-349271_thumb.webp"
+  },
+  {
+   "id": "175f9617409d",
+   "baslik": "Temsili Geleneksel Kına Gecesi",
+   "tarih": "2026-12-19",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Merkez",
+   "mekan": "Burdur Gençlik Merkezi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13810/1/temsili-geleneksel-kina-gecesi",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13810/4_13810_2026-12-15-05-45-01-785686_thumb.webp"
+  },
+  {
+   "id": "eb8811b9bb54",
+   "baslik": "Çizgiden Renge Mandala Boyama Etkinliği",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "Yaşlılık Çalışmaları Uygulama Araştırma Merkezi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13803/1/cizgiden-renge-mandala-boyama-etkinligi",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13803/4_13803_2026-12-14-07-16-44-923553_thumb.webp"
   }
  ],
  "kaynaklar": [

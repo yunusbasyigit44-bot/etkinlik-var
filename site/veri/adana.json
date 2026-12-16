@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-16T01:35+03:00",
+ "guncelleme": "2026-12-16T16:56+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -52,22 +52,6 @@
    "gorsel": "veri/gorsel/dt-sekerpare.jpg"
   },
   {
-   "id": "657bd4f284f5",
-   "baslik": "Sigortacılık Sektörüne Genel Bakış",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "Çukurova Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çukurova Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cu.edu.tr/haber-detay/sigortacilik-sektorune-genel-bakis/",
-   "gorsel": "https://www.cu.edu.tr/media/jegkyph3/sigortacilik-sekt&#246;r-20.jpg"
-  },
-  {
    "id": "b5f3f25b8f78",
    "baslik": "Türk Edebiyatında Bohemin İzini Sürmek",
    "tarih": "2026-12-16",
@@ -82,6 +66,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.cu.edu.tr/haber-detay/turk-edebiyatinda-bohemin-ızini-surmek/",
    "gorsel": "https://www.cu.edu.tr/media/tuulmswx/cilt1_sayfa_1.jpg"
+  },
+  {
+   "id": "657bd4f284f5",
+   "baslik": "Sigortacılık Sektörüne Genel Bakış",
+   "tarih": "2026-12-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/sigortacilik-sektorune-genel-bakis/",
+   "gorsel": "https://www.cu.edu.tr/media/jegkyph3/sigortacilik-sekt&#246;r-20.jpg"
   },
   {
    "id": "fb967bb5482b",
@@ -146,6 +146,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.atu.edu.tr",
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/141220261323_K_269_4988fd51-56d1-43fd-b1cb-73a75d15ac3e.jpg"
+  },
+  {
+   "id": "c607891f0d95",
+   "baslik": "İş Hukuku Eğitimi",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": "Seminer",
+   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.atu.edu.tr",
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/161220261002_K_68_edf46dae-1bdc-494e-9088-6d71e1fba9b1.jpeg"
   },
   {
    "id": "90fa325f8eed",
@@ -404,22 +420,6 @@
    "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
-   "id": "40718bb40f1d",
-   "baslik": "Geçmem Gerek",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
-   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/gecmem_gerek.jpg"
-  },
-  {
    "id": "7b8661f3edda",
    "baslik": "Karanlıkta Komedi",
    "tarih": "2026-12-26",
@@ -434,6 +434,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
+  },
+  {
+   "id": "40718bb40f1d",
+   "baslik": "Geçmem Gerek",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
+   "kategori": "Çocuk",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
+   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/gecmem_gerek.jpg"
   },
   {
    "id": "b885a2bbf290",
@@ -702,7 +718,7 @@
    "ad": "Adana Alparslan Türkeş BTÜ",
    "tur": "universite",
    "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {
@@ -731,7 +747,7 @@
    "tur": "kultur",
    "url": "https://adana.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: Remote end closed connection without response"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Altın Koza Film Festivali",
