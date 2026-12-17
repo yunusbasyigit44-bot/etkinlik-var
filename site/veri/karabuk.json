@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-16T17:21+03:00",
+ "guncelleme": "2026-12-17T12:48+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -11,9 +11,9 @@
  ],
  "etkinlikler": [
   {
-   "id": "68eb455bba36",
-   "baslik": "Gelenekten Geleceğe Türk Kültür Şöleni",
-   "tarih": "2026-12-16",
+   "id": "0bc96e6d28b5",
+   "baslik": "Dönem Sonu Kültür Şenliği",
+   "tarih": "2026-12-17",
    "bitis": null,
    "saat": null,
    "ilce": "Safranbolu",
@@ -23,55 +23,7 @@
    "ozet": "Kültür ve Sanat Etkinlikleri",
    "kaynak_ad": "Karabük Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/16-12-2026-gelenekten-gelecege-turk-kultur-soleni-etkinlik-1086",
-   "gorsel": null
-  },
-  {
-   "id": "61438a33eab8",
-   "baslik": "Üç Aylar Sohbetleri(Hanımefendilere Yönelik)",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/16-12-2026-uc-aylar-sohbetlerihanimefendilere-yonelik-etkinlik-1129",
-   "gorsel": null
-  },
-  {
-   "id": "4ad18c559205",
-   "baslik": "KBÜ- Okur Yazar Buluşmalar: Üç Aylar İçin On Nasihat Söyleşisi Programı",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/16-12-2026-kbu--okur-yazar-bulusmalar-uc-aylar-icin-on-nasihat-soylesisi-programi-etkinlik-1130",
-   "gorsel": null
-  },
-  {
-   "id": "9f2ac0d7a519",
-   "baslik": "ÜNİDES Belge Takdim Töreni",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/16-12-2026-unides-belge-takdim-toreni-etkinlik-1150",
+   "kaynak_url": "https://takvim.karabuk.edu.tr/17-12-2026-donem-sonu-kultur-senligi-etkinlik-1086",
    "gorsel": null
   },
   {
@@ -384,7 +336,7 @@
    "ad": "Karabük Üniversitesi",
    "tur": "universite",
    "url": "https://takvim.karabuk.edu.tr/",
-   "etkinlik_sayisi": 23,
+   "etkinlik_sayisi": 20,
    "durum": "çalışıyor"
   },
   {

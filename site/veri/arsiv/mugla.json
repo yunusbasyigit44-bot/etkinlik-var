@@ -1,5 +1,21 @@
 [
  {
+  "id": "8636e08cbd68",
+  "baslik": "Gurmet Zincir Yapım Teknikleri",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": "11:30",
+  "ilce": "Menteşe",
+  "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/gurmet-zincir-yapim-teknikleri-4764",
+  "gorsel": null
+ },
+ {
   "id": "0cb0202022fe",
   "baslik": "Müdür - Öğrenci Buluşması",
   "tarih": "2026-12-15",

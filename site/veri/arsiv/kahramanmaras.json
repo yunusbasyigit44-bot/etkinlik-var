@@ -1,5 +1,37 @@
 [
  {
+  "id": "4c967de3c8fe",
+  "baslik": "KKTC 5. Cumhurbaşkanı Ersin TATAR \"Mavi Vatan ve Kıbrıs\"",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Onikişubat",
+  "mekan": "Yunus Emre Kongre ve Kültür Merkezi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "KSÜ Rektörlüğü",
+  "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=162",
+  "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612151638100300.jpg"
+ },
+ {
+  "id": "de46ab00c25c",
+  "baslik": "DISSONANS Rock Konseri",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Onikişubat",
+  "mekan": "Yunus Emre Kongre ve Kültür Merkezi Sezai Karakoç Konferans Salonu",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Rezonans Müzik Öğrenci Topluluğu",
+  "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=161",
+  "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612141523055247.jpg"
+ },
+ {
   "id": "3c3c07e46c51",
   "baslik": "\"Kırılma Noktası\" Kişisel Sergisi ve Workshop",
   "tarih": "2026-12-14",

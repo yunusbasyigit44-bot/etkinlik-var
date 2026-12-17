@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-16",
+ "guncelleme": "2026-12-17",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,36 +9,32 @@
    "elle": true
   },
   {
-   "id": "21b52cfc7a03",
-   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "822865ccfd7a",
-   "not": "İzmir'de opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "5c870734ecda",
+   "id": "0d3e1c36cdf6",
    "not": "Mersin'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "8d8dd912278d",
-   "not": "Eskişehir'de canlı müzik keyfi."
+   "id": "621994041511",
+   "not": "Antalya'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "de46ab00c25c",
-   "not": "Kahramanmaraş'ta canlı müzik keyfi."
-  },
-  {
-   "id": "b3c35e90881b",
-   "not": "İstanbul'da canlı müzik keyfi."
-  },
-  {
-   "id": "8e1b254bd76d",
-   "not": "Kastamonu'da geleneksel ezgiler."
+   "id": "b632998b2619",
+   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "725ff622aa37",
    "not": "Eskişehir'de geleneksel ezgiler."
+  },
+  {
+   "id": "819317ad4552",
+   "not": "Eskişehir'de canlı müzik keyfi."
+  },
+  {
+   "id": "d538584f8c48",
+   "not": "Sinop'ta canlı müzik keyfi."
+  },
+  {
+   "id": "729a8ea14b9a",
+   "not": "İstanbul'da canlı müzik keyfi."
   },
   {
    "id": "524bdd48ab33",
@@ -53,8 +49,12 @@
    "not": "Muğla'da festival havası."
   },
   {
-   "id": "04c267fa1e09",
-   "not": "İstanbul'da kahkaha garantili bir akşam."
+   "id": "97d390d77140",
+   "not": "İzmir'de festival havası."
+  },
+  {
+   "id": "9ff7f49a45cc",
+   "not": "Bursa'da geleneksel ezgiler."
   },
   {
    "id": "257239ecf50a",
@@ -65,8 +65,8 @@
    "not": "Kırşehir'de perde açılıyor."
   },
   {
-   "id": "0d56ebe1b18a",
-   "not": "Ankara'da perde açılıyor."
+   "id": "b580b41ff12b",
+   "not": "Denizli'de perde açılıyor."
   }
  ]
 }

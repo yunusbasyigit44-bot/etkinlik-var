@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-16T17:16+03:00",
+ "guncelleme": "2026-12-17T12:41+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,70 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "0afbe37f41de",
-   "baslik": "Turizm Fakültesi Mezun-Öğrenci Buluşması: Turizm İşletmeciliği Bölümü",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/turizm-fakultesi-mezun-ogrenci-bulusmasi-turizm-isletmeciligi",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/whatsapp_image_2026-12-14_at_10.25.58.jpeg"
-  },
-  {
-   "id": "0b0d3e641d4d",
-   "baslik": "Turizm Fakültesi – Dekan-Öğrenci Buluşması",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/turizm-fakultesi-dekan-ogrenci-bulusmasi",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/chatgpt_gorseli_9_ara_2026_13_41_51.jpg"
-  },
-  {
-   "id": "88f203d4e2e8",
-   "baslik": "Mühendislik Fakültesi – Gıda Mühendisliği Bölümü Mezun-Öğrenci Buluşması",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/muhendislik-fakultesi-gida-muhendisligi-bolumu-mezun-ogrenci",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/chatgpt_gorseli_9_ara_2026_13_35_57.jpg"
-  },
-  {
-   "id": "3a50c6d21d8e",
-   "baslik": "Erken Çocuklukta Adım Adım Tuvalet Eğitimi",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Web Semineri (Webinar)",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/web-semineri-webinar/erken-cocuklukta-adim-adim-tuvalet-egitimi",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/webinar_afis.png"
-  },
   {
    "id": "f27fbc082cdd",
    "baslik": "Bilim Kafe: Yaşam Boyu Öğrenme Yolculuğu",
@@ -296,17 +232,17 @@
  ],
  "kaynaklar": [
   {
-   "ad": "Ondokuz Mayıs Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 9,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Samsun Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/6",
    "etkinlik_sayisi": 8,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Ondokuz Mayıs Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.omu.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "manisa",
- "guncelleme": "2026-12-16T17:12+03:00",
+ "guncelleme": "2026-12-17T12:37+03:00",
  "ilceler": [
   "Ahmetli",
   "Akhisar",
@@ -36,22 +36,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/pusula-hayat-ve-gelecege-hazirlik-icin-coklu-okuryazarlik-akademisi#baslangic",
    "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261207162158893-CVCUJ.jpg"
-  },
-  {
-   "id": "bf6c5afe85f5",
-   "baslik": "Sektörünü Tanı Kariyerini Planla",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "09:30",
-   "ilce": "Yunusemre",
-   "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/sektorunu-tani-kariyerini-planla#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261215161401946-7L4CB.jpg"
   },
   {
    "id": "423d08adf358",
@@ -91,7 +75,7 @@
    "ad": "Manisa Celal Bayar Üniversitesi",
    "tur": "universite",
    "url": "https://www.mcbu.edu.tr",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

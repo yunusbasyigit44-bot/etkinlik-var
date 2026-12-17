@@ -1,5 +1,21 @@
 [
  {
+  "id": "8776f18f2db4",
+  "baslik": "Sağlık Sektöründe Kariyer Planlama ve Mesleki Gelişim",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": "10:30",
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Kariyer",
+  "ucretsiz": true,
+  "ozet": "Bilimsel Etkinlikler",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/saglik-sektorunde-kariyer-planlama-ve-mesleki-gelisim/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/sagliksektorundekariyerplanlama.png"
+ },
+ {
   "id": "57da3788f65f",
   "baslik": "Mühendislikte ve Nükleer Teknolojide Kariyer Yolculuğu",
   "tarih": "2026-12-14",

@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-16T17:01+03:00",
+ "guncelleme": "2026-12-17T12:22+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,38 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "c8712f93d120",
-   "baslik": "Motosiklet ve Sürüş Teknikleri Söyleşisi",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "18:30",
-   "ilce": "Merkez",
-   "mekan": "MAKÜ Konferans ve Sergi Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13773/1/motosiklet-ve-surus-teknikleri-soylesisi",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13773/4_13773_2026-12-08-12-54-58-730499_thumb.webp"
-  },
-  {
-   "id": "b11da987ab37",
-   "baslik": "Uluslararası Öğrenciler İçin Antalya Sosyokültürel Tanıtım Faaliyeti",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "00:00",
-   "ilce": "Merkez",
-   "mekan": "Antalya",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13792/1/uluslararasi-ogrenciler-icin-antalya-sosyokulturel-tanitim-faaliyeti",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13792/4_13792_2026-12-12-10-38-36-235079_thumb.webp"
-  },
   {
    "id": "7521eb862d01",
    "baslik": "ReaDebate: The Tell Tale Heart",
@@ -110,6 +78,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13803/1/cizgiden-renge-mandala-boyama-etkinligi",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13803/4_13803_2026-12-14-07-16-44-923553_thumb.webp"
+  },
+  {
+   "id": "d8d623ae71d5",
+   "baslik": "Akif'ten ve Türk Şiirinden Seçmeler",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Merkez",
+   "mekan": "Avşar Han Konferans Salonu",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13791/1/akiften-ve-turk-siirinden-secmeler",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13791/4_13791_2026-12-11-13-55-18-479124_thumb.webp"
+  },
+  {
+   "id": "4a920031e92e",
+   "baslik": "Yeni Yıla Merhaba Buluşması",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "12:00",
+   "ilce": "Çavdır",
+   "mekan": "Çavdır Meslek Yüksekokulu Sağlıklı Yaş Alma Atölyesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13790/1/yeni-yila-merhaba-bulusmasi",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13790/4_13790_2026-12-11-06-15-25-576448_thumb.webp"
   }
  ],
  "kaynaklar": [

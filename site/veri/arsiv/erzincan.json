@@ -1,5 +1,21 @@
 [
  {
+  "id": "f479184df223",
+  "baslik": "Sahadaki Güç: Tabakta Başlar",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Merkez",
+  "mekan": "Erzincan Spor Lisesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "KONFERANS",
+  "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://ebyu.edu.tr/etkinlik/sahadaki-guc-tabakta-baslar/",
+  "gorsel": null
+ },
+ {
   "id": "4f60ae0d5f7c",
   "baslik": "Raylı Sistemler İşletmeciliği / Teknik Gezi",
   "tarih": "2026-12-11",

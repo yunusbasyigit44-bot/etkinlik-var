@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-16T17:20+03:00",
+ "guncelleme": "2026-12-17T12:47+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -13,38 +13,6 @@
   "Yahşihan"
  ],
  "etkinlikler": [
-  {
-   "id": "ffc07b138b60",
-   "baslik": "Arapça Mütercim ve Tercümanlık Bölümü Dönem Sonu Etkinliği",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10159",
-   "gorsel": null
-  },
-  {
-   "id": "e2c56b2705f1",
-   "baslik": "\"Topraktan Teknolojiye, Bilimden Geleceğe!\"",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10099",
-   "gorsel": null
-  },
   {
    "id": "89ddc79f1959",
    "baslik": "Mezuniyetten Sonra Hangi Yol?",
@@ -179,7 +147,7 @@
    "ad": "Kırıkkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

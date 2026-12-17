@@ -1,5 +1,21 @@
 [
  {
+  "id": "8d8dd912278d",
+  "baslik": "T. Ufuk Serter \"Korno Sınıf Konseri",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser ve Dinletiler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/t-ufuk-serter-korno-sinif-konseri-1795163379",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1fa00203ecf.jpg"
+ },
+ {
   "id": "4b117fcf3b28",
   "baslik": "GLP-1'den Spora: Yeni Nesil Eczacılık",
   "tarih": "2026-12-15",

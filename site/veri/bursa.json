@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-12-16T17:02+03:00",
+ "guncelleme": "2026-12-17T12:23+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -100,70 +100,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bakarsan-cumhuriyeti-gorursun",
    "gorsel": null
-  },
-  {
-   "id": "97e8c6d84bfd",
-   "baslik": "Harikalar Mutfağı",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Osmangazi",
-   "mekan": "Çeksanat Görükle Kültür Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/harikalar-mutfagi",
-   "gorsel": "veri/gorsel/dt-harikalar-mutfagi.jpg"
-  },
-  {
-   "id": "1962d895050a",
-   "baslik": "BOTAM Arp Projeleri Tanıtım ve Bilgilendirme Toplantısı",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Yıldırım",
-   "mekan": "Mimar Sinan Yerleşkesi Erguvan Salon (A Blok Zemin Kat)",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bursa Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13220/botam-arp-projeleri-tan%C4%B1t%C4%B1m-ve-bilgilendirme-toplant%C4%B1s%C4%B1",
-   "gorsel": null
-  },
-  {
-   "id": "ccc29a5f0145",
-   "baslik": "BTÜ Konuşmaları",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yıldırım",
-   "mekan": "Mimar Sinan Yerleşkesi Turkuaz Salon (B Blok 1. Kat)",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bursa Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11936/bt%C3%BC-konu%C5%9Fmalar%C4%B1",
-   "gorsel": null
-  },
-  {
-   "id": "3511408a8816",
-   "baslik": "Scapin ve Yeni Dolapları",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/scapin-ve-yeni-dolaplari",
-   "gorsel": "veri/gorsel/dt-scapin-ve-yeni-dolaplari.jpg"
   },
   {
    "id": "7840e384fd51",
@@ -342,6 +278,22 @@
    "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5220.jpg"
   },
   {
+   "id": "6a9957d4adb1",
+   "baslik": "Nilüfer Yeni Yıl Festivali",
+   "tarih": "2026-12-19",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliZXTQ3",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5222.jpg"
+  },
+  {
    "id": "f6059c9a649a",
    "baslik": "Scapin ve Yeni Dolapları",
    "tarih": "2026-12-19",
@@ -390,6 +342,22 @@
    "gorsel": "veri/gorsel/dt-scapin-ve-yeni-dolaplari.jpg"
   },
   {
+   "id": "31b7567506e1",
+   "baslik": "Nilüfer Yeni Yıl Festivali",
+   "tarih": "2026-12-20",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliJ3PU7",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5223.jpg"
+  },
+  {
    "id": "a280ffd3c5aa",
    "baslik": "Bencil Dev",
    "tarih": "2026-12-20",
@@ -404,6 +372,54 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
    "gorsel": "veri/gorsel/dt-bencil-dev.jpg"
+  },
+  {
+   "id": "9ff7f49a45cc",
+   "baslik": "Nilüfer Belediyesi Türk Halk Müziği Korosu Yeni Yıl Konseri",
+   "tarih": "2026-12-20",
+   "bitis": null,
+   "saat": "20:30",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-belediyesi-turk-halk-muzigi-korosu-yeni-yil-konseri",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5221.jpg"
+  },
+  {
+   "id": "c7ce072a5069",
+   "baslik": "Nilüfer Yeni Yıl Festivali",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliU9TVC",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5224.jpg"
+  },
+  {
+   "id": "aed5f14ed4e7",
+   "baslik": "Nilüfer Yeni Yıl Festivali",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliURFBQ",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5225.jpg"
   },
   {
    "id": "921494f8996d",
@@ -436,6 +452,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13171/t%C3%BCberk%C3%BCloz-hastal%C4%B1%C4%9F%C4%B1-fark%C4%B1ndal%C4%B1k-ve-bilgilendirme-e%C4%9Fitimi",
    "gorsel": null
+  },
+  {
+   "id": "efc8ef458aa9",
+   "baslik": "Nilüfer Yeni Yıl Festivali",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliQX7B5",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5226.jpg"
   },
   {
    "id": "03ee49cfe9de",
@@ -486,6 +518,22 @@
    "gorsel": "veri/gorsel/dt-mukemmel-partner.jpg"
   },
   {
+   "id": "996787b83423",
+   "baslik": "Nilüfer Yeni Yıl Festivali",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliBVK7C",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5227.jpg"
+  },
+  {
    "id": "faf59f0155a0",
    "baslik": "Çınarın Gölgesinde",
    "tarih": "2026-12-24",
@@ -532,6 +580,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mukemmel-partner",
    "gorsel": "veri/gorsel/dt-mukemmel-partner.jpg"
+  },
+  {
+   "id": "271191acff10",
+   "baslik": "Nilüfer Yeni Yıl Festivali",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivali9T3EH",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5228.jpg"
   },
   {
    "id": "252784690311",
@@ -758,6 +822,22 @@
    "gorsel": "veri/gorsel/dt-dorian-grayin-portresi.webp"
   },
   {
+   "id": "28dc94fb916b",
+   "baslik": "Üniversite Tanıtım Programı",
+   "tarih": "2027-01-07",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Yıldırım",
+   "mekan": "Mimar Sinan Yerleşkesi Erguvan Salon (A Blok Zemin Kat)",
+   "kategori": "Gençlik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bursa Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11959/%C3%BCniversite-tan%C4%B1t%C4%B1m-program%C4%B1",
+   "gorsel": null
+  },
+  {
    "id": "43f930a1df2e",
    "baslik": "Bir Yaşdönümü Rüyası",
    "tarih": "2027-01-07",
@@ -868,6 +948,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
    "gorsel": "veri/gorsel/dt-dorian-grayin-portresi.webp"
+  },
+  {
+   "id": "46ca8cc7c950",
+   "baslik": "Üniversite Tanıtım Programı",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Yıldırım",
+   "mekan": "Mimar Sinan Yerleşkesi Erguvan Salon (A Blok Zemin Kat)",
+   "kategori": "Gençlik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bursa Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11960/%C3%BCniversite-tan%C4%B1t%C4%B1m-program%C4%B1",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -875,7 +971,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 35,
+   "etkinlik_sayisi": 33,
    "durum": "çalışıyor"
   },
   {
@@ -886,18 +982,18 @@
    "durum": "çalışıyor"
   },
   {
+   "ad": "Nilüfer Belediyesi",
+   "tur": "belediye",
+   "url": "https://www.nilufer.bel.tr/etkinlikler",
+   "etkinlik_sayisi": 9,
+   "durum": "çalışıyor"
+  },
+  {
    "ad": "Bursa Büyükşehir Belediyesi (kültür-sanat, sergiler)",
    "tur": "belediye",
    "url": "https://www.bursa.bel.tr",
    "etkinlik_sayisi": 5,
    "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
-  {
-   "ad": "Nilüfer Belediyesi",
-   "tur": "belediye",
-   "url": "https://www.nilufer.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
   },
   {
    "ad": "Bursa Büyükşehir Şehir Tiyatrosu",

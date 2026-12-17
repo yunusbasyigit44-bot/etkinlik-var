@@ -1,38 +1,14 @@
 {
  "il": "igdir",
- "guncelleme": "2026-12-16T17:21+03:00",
+ "guncelleme": "2026-12-17T12:48+03:00",
  "ilceler": [
   "Merkez",
   "Aralık",
   "Karakoyunlu",
   "Tuzluca"
  ],
- "etkinlikler": [
-  {
-   "id": "0a036df974ce",
-   "baslik": "\"2. Geleneksel Mezun Söyleşileri\" Programı",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Iğdır Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Iğdır Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/2-geleneksel-mezun-soylesileri-program-51/register",
-   "gorsel": "https://www.igdir.edu.tr/web/image/58257-f5887484/1.jfif"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Iğdır Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.igdir.edu.tr/events/",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Aralık, Karakoyunlu, Tuzluca belediyeleri",
    "tur": "belediye",
@@ -67,6 +43,13 @@
    "url": "https://www.igdir.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
+  },
+  {
+   "ad": "Iğdır Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.igdir.edu.tr/events/",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Iğdır İl Kültür ve Turizm Müdürlüğü",

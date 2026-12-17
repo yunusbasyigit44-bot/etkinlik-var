@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-16T17:01+03:00",
+ "guncelleme": "2026-12-17T12:20+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -246,6 +246,22 @@
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261031111432-MAGE20261031AT104458-000025300661720881804858.jpeg"
   },
   {
+   "id": "1cca268102c9",
+   "baslik": "Onkoloji Hastalarında Ağız ve Diş Sağlığı Bakımı",
+   "tarih": "2027-01-08",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Efeler",
+   "mekan": "ADÜ Hastanesi 1.Kat Seminer Salonu",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/onkoloji-hastalarinda-agiz-ve-dis-sagligi-bakimi-2000148914",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261217083602-ZDISSAGLIGIAFISA3JPG-000002404619635490109606.jpeg"
+  },
+  {
    "id": "3b786f74f0ae",
    "baslik": "LGS Koçluk",
    "tarih": "2027-01-10",
@@ -267,7 +283,7 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 15,
+   "etkinlik_sayisi": 16,
    "durum": "çalışıyor"
   },
   {

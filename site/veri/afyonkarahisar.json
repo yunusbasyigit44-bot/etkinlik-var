@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-16T16:57+03:00",
+ "guncelleme": "2026-12-17T12:15+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -53,22 +53,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261203013659_aysegul_turedi_ozen_afis.jpeg"
-  },
-  {
-   "id": "7bd8306da1f1",
-   "baslik": "Dijital Toplumda Vicdanın Yeniden İnşası",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Merkez",
-   "mekan": "Diyanet Gençlik Merkezi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminer · İlahi̇yat Fakültesi̇",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261208175700_busra_kutluay_celik.jpg"
   },
   {
    "id": "5a4607271068",
@@ -140,7 +124,7 @@
    "ad": "Afyon Kocatepe Üniversitesi",
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 6,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
@@ -211,7 +195,7 @@
    "tur": "belediye",
    "url": "https://www.emirdag.bel.tr/etkinlikler",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: HTTP Error 404: Not Found"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

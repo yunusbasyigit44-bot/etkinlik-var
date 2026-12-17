@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-16T17:13+03:00",
+ "guncelleme": "2026-12-17T12:38+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -32,54 +32,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2852/Sergi-%E2%80%9CBodrum_Mavisi%E2%80%9D_Karma_Sergi",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
-  },
-  {
-   "id": "8636e08cbd68",
-   "baslik": "Gurmet Zincir Yapım Teknikleri",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "11:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/gurmet-zincir-yapim-teknikleri-4764",
-   "gorsel": null
-  },
-  {
-   "id": "317f776a5e0e",
-   "baslik": "MSKÜ Öğrenci Toplulukları Toplumsal Katkı ve Gönüllülük Çalıştayı",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/msku-ogrenci-topluluklari-toplumsal-katki-ve-gonulluluk-calistayi-4786",
-   "gorsel": null
-  },
-  {
-   "id": "242dee4f9e18",
-   "baslik": "Muğla Masalları Çocuklarla Buluşuyor",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/mugla-masallari-cocuklarla-bulusuyor-4778",
-   "gorsel": null
   },
   {
    "id": "cef6cea093e9",
@@ -127,22 +79,6 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/kampusten-girisimcilige--ipard-ile-kendi-projemi-hayata-gecir-4772",
-   "gorsel": null
-  },
-  {
-   "id": "b9b92dad9b9b",
-   "baslik": "Müzik Eğitiminde Bilimsel Araştırma: Temel Yaklaşımlar, Yönetimler ve Uygulamalar",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/muzik-egitiminde-bilimsel-arastirma--temel-yaklasimlar-yonetimler-ve-uygulamalar--4748",
    "gorsel": null
   },
   {
@@ -455,7 +391,7 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 17,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {

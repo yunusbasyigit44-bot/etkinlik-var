@@ -1,5 +1,37 @@
 [
  {
+  "id": "9ade2e54b6f6",
+  "baslik": "Çayırın En Tuhaf Yuvası",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": "10:30",
+  "ilce": "Merkez",
+  "mekan": "Sivas DT Fuaye",
+  "kategori": "Çocuk",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi",
+  "gorsel": null
+ },
+ {
+  "id": "2b001b0e88e5",
+  "baslik": "Rektörlük Kupası Erkek Voleybol Takımı Maçları",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Sivas Cumhuriyet Üniversitesi",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": "Rektörlük Kupası Erkek Voleybol Takımı Maçları",
+  "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19672-rektorluk-kupasi-erkek-voleybol-takimi-maclari",
+  "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Rektorluk-Kupasi-Erkek-Voleybol-Takimi-Maclari-83709.jpg"
+ },
+ {
   "id": "6b9b0b6814a5",
   "baslik": "Çayırın En Tuhaf Yuvası",
   "tarih": "2026-12-15",

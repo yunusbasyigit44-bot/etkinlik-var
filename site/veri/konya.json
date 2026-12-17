@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-16T17:12+03:00",
+ "guncelleme": "2026-12-17T12:36+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -34,86 +34,6 @@
   "Yunak"
  ],
  "etkinlikler": [
-  {
-   "id": "8205b8321673",
-   "baslik": "Boğaç Han",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
-   "gorsel": "veri/gorsel/dt-bogac-han.jpg"
-  },
-  {
-   "id": "ed2dba541693",
-   "baslik": "Sevakıb-ı Menakıp'tan Minyatür Örnekleri Sergisi",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Meram",
-   "mekan": "Necmettin Erbakan Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Sosyo-Kültürel",
-   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/sevakib-i-menakip-tan-minyatur-ornekleri-sergisi-2595",
-   "gorsel": null
-  },
-  {
-   "id": "e61e6f80fa97",
-   "baslik": "Mesnevî ve Mesnevî Okumalarının Önemi-Hasan Yaşar",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Meram",
-   "mekan": "Necmettin Erbakan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Sosyo-Kültürel",
-   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/mesnevi-ve-mesnevi-okumalarinin-onemi-hasan-yasar-2591",
-   "gorsel": null
-  },
-  {
-   "id": "fe401446daf1",
-   "baslik": "Şehir Konferansları - Derbent",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-derbent/1347",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/ADoN5n9PvVWP-RA4fPTRWqfMmatqeM7c.jpeg"
-  },
-  {
-   "id": "bb603a503376",
-   "baslik": "Konya Okulu - Prof. Dr. Orhan Çeker",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-orhan-ceker/1211",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/K8nMMKXeFONI784oSgYVXphYL02Olrrl.jpeg"
-  },
   {
    "id": "fd02dcd35708",
    "baslik": "Yunus Benem (Kumdan Şehir)",
@@ -401,6 +321,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
    "gorsel": "veri/gorsel/dt-bogac-han.jpg"
+  },
+  {
+   "id": "38d3e7dde03c",
+   "baslik": "Konya Okulu - Prof. Dr. Orhan Çeker",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-orhan-ceker/1211",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/K8nMMKXeFONI784oSgYVXphYL02Olrrl.jpeg"
   },
   {
    "id": "ec34602df845",
@@ -712,21 +648,21 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {
    "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
    "tur": "belediye",
    "url": "https://www.konya.bel.tr/etkinlik",
-   "etkinlik_sayisi": 15,
+   "etkinlik_sayisi": 14,
    "durum": "çalışıyor"
   },
   {
    "ad": "Necmettin Erbakan Üniversitesi",
    "tur": "universite",
    "url": "https://erbakan.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 1,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {

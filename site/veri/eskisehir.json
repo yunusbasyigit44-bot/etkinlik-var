@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-16T17:06+03:00",
+ "guncelleme": "2026-12-17T12:28+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -33,22 +33,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/dunya-gozuyle-yunus-emre-1791186999",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afea1e852dd1.jpg"
-  },
-  {
-   "id": "8d8dd912278d",
-   "baslik": "T. Ufuk Serter \"Korno Sınıf Konseri",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/t-ufuk-serter-korno-sinif-konseri-1795163379",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1fa00203ecf.jpg"
   },
   {
    "id": "a5b6ce50b620",
@@ -721,6 +705,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ogrenci-turk-halk-muzigi-konseri-1790075082",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00057c4b899.jpg"
+  },
+  {
+   "id": "4e047e36e790",
+   "baslik": "Yaylı Çalgılar ve Piyano Ana Sanat Dalı Öğrencileri Oda Müziği Konseri 2",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-2-1795159477",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b04455da6594.jpg"
   }
  ],
  "kaynaklar": [

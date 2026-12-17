@@ -1,5 +1,37 @@
 [
  {
+  "id": "c65a18929c57",
+  "baslik": "Kabaran Umutlar (Pasta Yapım Etkinliği)",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Merkez",
+  "mekan": "Gastronomi ve Mutfak Sanatları Atölyesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Adıyaman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/16/kabaran-umutlar-pasta-yapim-etkinligi",
+  "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/16/kabaran-umutlar-pasta-yapim-etkinligi/thumb/kabaran%20umutlar.jpg"
+ },
+ {
+  "id": "8035e375a170",
+  "baslik": "Geleceğin Şifreleri",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Merkez",
+  "mekan": "Mustafa V. Koç Konferans Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Adıyaman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/16/gelecegin-sifreleri",
+  "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/16/gelecegin-sifreleri/thumb/gelece%C4%9Fin%20%C5%9Fifreleri.jpg"
+ },
+ {
   "id": "f743ec831b77",
   "baslik": "Erasmus+Talks: Bosnia and Herzegovina",
   "tarih": "2026-12-15",

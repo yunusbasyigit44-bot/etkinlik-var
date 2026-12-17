@@ -1,6 +1,6 @@
 {
  "il": "kastamonu",
- "guncelleme": "2026-12-16T17:10+03:00",
+ "guncelleme": "2026-12-17T12:34+03:00",
  "ilceler": [
   "Merkez",
   "Abana",
@@ -25,22 +25,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "8e1b254bd76d",
-   "baslik": "Şehr-i Dilara Türk Müziği Topluluğu Konseri",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Hoca Ahmet Yesevi Kültür Merkezi",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kastamonu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://kastamonu.edu.tr/tr/etkinlikler/sehr-i-dilara-turk-muzigi-toplulugu-konseri-188",
-   "gorsel": "https://files.kastamonu.edu.tr/Ortam/2026/Aral%C4%B1k/Etkinlik/b1c8a9f9-cdfa-48e0-a714-94df2fe7a151.jpg"
-  },
-  {
    "id": "99cb0dfb48c2",
    "baslik": "Dumansız Kampüs: Sağlıklı Üniversite, Sürdürülebilir Gelecek",
    "tarih": "2026-12-21",
@@ -62,7 +46,7 @@
    "ad": "Kastamonu Üniversitesi",
    "tur": "universite",
    "url": "https://kastamonu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

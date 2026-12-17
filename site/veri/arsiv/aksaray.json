@@ -1,5 +1,37 @@
 [
  {
+  "id": "2b78d84d1a1a",
+  "baslik": "Üniversite Öğrencileri, Şehir ve Güvenlik",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Merkez",
+  "mekan": "SBMYO İletişim ve Tasarım Atölyesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Aksaray Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.aksaray.edu.tr/universite-ogrencileri--sehir-ve-guvenlik",
+  "gorsel": null
+ },
+ {
+  "id": "dd371b94f11b",
+  "baslik": "Evrensel Yasalar mı, Bağlama Özgü Açıklamalar mı: Bilim Felsefesinin Sosyal Bilimler Serüveni",
+  "tarih": "2026-12-16",
+  "bitis": null,
+  "saat": "15:00",
+  "ilce": "Merkez",
+  "mekan": "ASÜ SBE Toplantı Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Aksaray Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.aksaray.edu.tr/evrensel-yasalar-mi--baglama-ozgu-aciklamalar-mi--bilim-felsefesinin-sosyal-bilimler-seruveni",
+  "gorsel": null
+ },
+ {
   "id": "8fdd31d30117",
   "baslik": "Akademide Yapay Zekanın Etik Kullanımı",
   "tarih": "2026-12-14",

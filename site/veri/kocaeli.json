@@ -1,6 +1,6 @@
 {
  "il": "kocaeli",
- "guncelleme": "2026-12-16T17:11+03:00",
+ "guncelleme": "2026-12-17T12:35+03:00",
  "ilceler": [
   "Başiskele",
   "Çayırova",
@@ -16,22 +16,6 @@
   "Körfez"
  ],
  "etkinlikler": [
-  {
-   "id": "cc7905c77697",
-   "baslik": "Kendini Tüketmeden Yaşa - Klinik Psikolog Beyhan Budak",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Gebze",
-   "mekan": "Gebze Kültür Merkezi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/kendini-tuketmeden-yasa-klinik-psikolog-beyhan-budak_1067.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129113050.jpg"
-  },
   {
    "id": "2db6b0508ffc",
    "baslik": "Fortına Ekip Yollarda",
@@ -150,7 +134,7 @@
    "ad": "Gebze Belediyesi",
    "tur": "belediye",
    "url": "https://www.gebze.bel.tr/json/etkinlik.json",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

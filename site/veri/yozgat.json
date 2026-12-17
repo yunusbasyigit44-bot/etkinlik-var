@@ -1,6 +1,6 @@
 {
  "il": "yozgat",
- "guncelleme": "2026-12-16T17:20+03:00",
+ "guncelleme": "2026-12-17T12:46+03:00",
  "ilceler": [
   "Merkez",
   "Akdağmadeni",
@@ -18,70 +18,6 @@
   "Yerköy"
  ],
  "etkinlikler": [
-  {
-   "id": "a837035af7d6",
-   "baslik": "Şeb-i Arûs Töreni",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4301",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/33eb7e9b.jpg"
-  },
-  {
-   "id": "e4001f6a4864",
-   "baslik": "Konferans: \"Hz. Mevlana Bize Ne Söylüyor?\"",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4304",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/579d8ba2.png"
-  },
-  {
-   "id": "51ec364fa4b4",
-   "baslik": "Öğrenci - Akademisyen Paneli - Bağımlılık",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4316",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/727eded4.jpeg"
-  },
-  {
-   "id": "c1e70c141d9f",
-   "baslik": "Sektör Buluşmaları Ticaret Borsası ve Bölgesel Kalkınma",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4320",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/7250f5cd.jpeg"
-  },
   {
    "id": "6ebdb62fe6c1",
    "baslik": "3. Matematik Günleri - Polinomlar ve Sıfırları",
@@ -136,8 +72,8 @@
    "ad": "Yozgat Bozok Üniversitesi",
    "tur": "universite",
    "url": "https://www.bozok.edu.tr/",
-   "etkinlik_sayisi": 7,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 3,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Devlet Tiyatroları",

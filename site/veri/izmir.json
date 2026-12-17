@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-16T17:10+03:00",
+ "guncelleme": "2026-12-17T12:33+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -209,102 +209,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/b410c82f-7c58-43f7-ab64-e970313bdf8a-2s24on2x.jpeg"
-  },
-  {
-   "id": "997b3a053105",
-   "baslik": "İzmir Yeni Yıl Festivali",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "17:30",
-   "ilce": "Konak",
-   "mekan": "Kültürpark Kaskatlı Havuz",
-   "kategori": "Festival",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-14/e0e60cc7-0c27-4157-a348-7db2785ccb20-mdly0yiz.jpg"
-  },
-  {
-   "id": "1532b401d58d",
-   "baslik": "Yedi İklim Yedi Dans İzBB Türk Müziği Korosu",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Elhamra Sahnesi",
-   "kategori": "Dans",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-27/b073939e-7d9e-4b28-a8a6-ebe6f4bd9e10-uoasd2z4.jpg"
-  },
-  {
-   "id": "66bdfb9a2399",
-   "baslik": "İzmir Oda Orkestrası Konseri",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Ahmed Adnan Saygun Sanat Merkezi Büyük Salon",
-   "kategori": "Konser",
-   "ucretsiz": false,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-02/7e82e2ba-a173-4974-914b-735dc05b8e6a-g2wmfd21.jpg"
-  },
-  {
-   "id": "bb95ad17bdf8",
-   "baslik": "Nizamülmülk",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
-   "gorsel": "veri/gorsel/dt-nizamulmulk.webp"
-  },
-  {
-   "id": "7e9898bae8e5",
-   "baslik": "Hayâl-i Temsil",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/hayal-i-temsil",
-   "gorsel": "veri/gorsel/dt-hayal-i-temsil.jpg"
-  },
-  {
-   "id": "822865ccfd7a",
-   "baslik": "Tosca",
-   "tarih": "2026-12-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/tosca-izmir-dob",
-   "gorsel": "veri/gorsel/dob-3-88.webp"
   },
   {
    "id": "65171be2fa53",
@@ -1427,6 +1331,22 @@
    "gorsel": "veri/gorsel/dt-bocek-oteli.jpg"
   },
   {
+   "id": "514c06d14d95",
+   "baslik": "Figaro'nun Düğünü",
+   "tarih": "2027-01-04",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/figaronun-dugunu-izmir-dob",
+   "gorsel": "veri/gorsel/dob-3-252.webp"
+  },
+  {
    "id": "ed3db77b9453",
    "baslik": "Kafkas Tebeşir Dairesi",
    "tarih": "2027-01-05",
@@ -1704,14 +1624,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 50,
+   "etkinlik_sayisi": 48,
    "durum": "çalışıyor"
   },
   {
    "ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "tur": "belediye",
    "url": "https://kultursanat.izmir.bel.tr/",
-   "etkinlik_sayisi": 46,
+   "etkinlik_sayisi": 43,
    "durum": "çalışıyor"
   },
   {
@@ -1796,7 +1716,7 @@
    "tur": "kultur",
    "url": "https://izmir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: The read operation timed out"
   }
  ]
 }
