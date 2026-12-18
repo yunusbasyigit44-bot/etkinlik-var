@@ -1,5 +1,37 @@
 [
  {
+  "id": "b48e3522ee35",
+  "baslik": "Teoride ve Pratikte Spor Hukuku Paneli",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Altıeylül",
+  "mekan": "Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi Dumlupınar Salonu",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": "Hukuk Fakültesi̇",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Spor_Hukuku_Paneli_Afi%C5%9F_1797418595.jpeg"
+ },
+ {
+  "id": "a49dbc5b2501",
+  "baslik": "Odoo ERP Geliştirme Atölyesi (Advanced)",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Altıeylül",
+  "mekan": "BAÜN TTO",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Baün Tto",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-15_at_19.52.46_1797355842.jpeg"
+ },
+ {
   "id": "e353b2f2ec84",
   "baslik": "Pazarlama Buluşmaları 2026-ııı",
   "tarih": "2026-12-16",

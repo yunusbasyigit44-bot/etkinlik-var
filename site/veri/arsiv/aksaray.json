@@ -448,6 +448,22 @@
   "gorsel": null
  },
  {
+  "id": "16a19246e1b1",
+  "baslik": "CNC Torna Operatörlüğü Kursu",
+  "tarih": "2026-10-27",
+  "bitis": "2026-12-17",
+  "saat": "11:12",
+  "ilce": "Merkez",
+  "mekan": "Aksaray Üniversitesi",
+  "kategori": "Opera & Bale",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Aksaray Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.aksaray.edu.tr/cnc-torna-operatorlugu-kursu",
+  "gorsel": null
+ },
+ {
   "id": "7e032d6d3e91",
   "baslik": "Türkiye Sibervatan Programı 2027 Dönemi Başlıyor",
   "tarih": "2026-10-10",

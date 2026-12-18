@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-17T12:45+03:00",
+ "guncelleme": "2026-12-18T12:32+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,70 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "a7d7dfdcdecc",
-   "baslik": "Üretken Yapay Zekâ ile Sunum Hazırlama",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "08:00",
-   "ilce": "Ortahisar",
-   "mekan": "BTK Akademi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/akademi/etkinlik/uretken-yapay-zeka-ile-sunum-hazirlama",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/akademi_0f9e9a03c705.jpg"
-  },
-  {
-   "id": "c880e61f3ee7",
-   "baslik": "Kötülük Algoritması ve Bilişsel Direniş Kodları",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Ortahisar",
-   "mekan": "Radyo/TV",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/kotuluk-algoritmasi-ve-bilissel-direnis-kodlari",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_a93e1971f04d.jpeg"
-  },
-  {
-   "id": "dc01e071fd28",
-   "baslik": "Teknoloji Transfer Süreçlerinde İyi Uygulamalar Çalıştayı",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Ortahisar",
-   "mekan": "Çevrim içi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/tto/etkinlik/teknoloji-transfer-sureclerinde-iyi-uygulamalar-calistayi",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/tto_0669ca0a4349.jpg"
-  },
-  {
-   "id": "b0b4965859fb",
-   "baslik": "Sessizlik! Kayıttayız!",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
-   "gorsel": "veri/gorsel/dt-sessizlik-kayittayiz.jpg"
-  },
   {
    "id": "d5b038bbb907",
    "baslik": "Sessizlik! Kayıttayız!",
@@ -183,6 +119,22 @@
    "gorsel": "https://www.ktu.edu.tr/slayt/etk/ilafar_3593454adff7.jpg"
   },
   {
+   "id": "3ac016120466",
+   "baslik": "Dünden Bugüne Denizcilik: Küresel Dönüşüm, Türk Filosu ve Geleceğin Meslekleri",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/dunden-bugune-denizcilik-kuresel-donusum-turk-filosu-ve-gelecegin-meslekleri",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_f679441a49a7.jpg"
+  },
+  {
    "id": "e225a8c45821",
    "baslik": "Sıradan Kasabası",
    "tarih": "2026-12-22",
@@ -261,6 +213,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ktu.edu.tr/tto/etkinlik/fikri-ve-sinai-mulkiyet-haklari-ve-yazilim-patentleri-egitimi-ile-patent-randevu-gorusmeleri-etkinligi",
    "gorsel": "https://www.ktu.edu.tr/slayt/etk/r15g2T.jpg"
+  },
+  {
+   "id": "2df060c0e300",
+   "baslik": "STEIDA Projesi Çıktılarının Tanıtımı ve Yaygınlaştırılması Etkinliği",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Ortahisar",
+   "mekan": "KTÜ TTM",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/tto/etkinlik/steida-projesi-ciktilarinin-tanitimi-ve-yayginlastirilmasi-etkinligi",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/tto_e1424742b701.jpg"
   },
   {
    "id": "18daabd9b750",
@@ -604,14 +572,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

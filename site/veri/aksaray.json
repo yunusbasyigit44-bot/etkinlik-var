@@ -1,6 +1,6 @@
 {
  "il": "aksaray",
- "guncelleme": "2026-12-17T12:46+03:00",
+ "guncelleme": "2026-12-18T12:33+03:00",
  "ilceler": [
   "Merkez",
   "Ağaçören",
@@ -12,22 +12,6 @@
   "Sultanhanı"
  ],
  "etkinlikler": [
-  {
-   "id": "16a19246e1b1",
-   "baslik": "CNC Torna Operatörlüğü Kursu",
-   "tarih": "2026-10-27",
-   "bitis": "2026-12-17",
-   "saat": "11:12",
-   "ilce": "Merkez",
-   "mekan": "Aksaray Üniversitesi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Aksaray Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.aksaray.edu.tr/cnc-torna-operatorlugu-kursu",
-   "gorsel": null
-  },
   {
    "id": "7809a1fff8c8",
    "baslik": "Özel Yetenekli Öğrencilerimizin Dikkatine",
@@ -114,7 +98,7 @@
    "ad": "Aksaray Üniversitesi",
    "tur": "universite",
    "url": "https://www.aksaray.edu.tr/Etkinlik-takvimi",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

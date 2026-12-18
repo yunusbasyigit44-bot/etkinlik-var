@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-17T12:29+03:00",
+ "guncelleme": "2026-12-18T12:19+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -18,54 +18,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "8278b974cfce",
-   "baslik": "Hatay'ın Değerleri",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Isparta Uygulamalı Bilimler Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Isparta Uygulamalı Bilimler Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.iste.edu.tr/etkinlik-merkezi/2026/12/17/966",
-   "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/966_event_1797339492.jpeg"
-  },
-  {
-   "id": "ce9569d3c08a",
-   "baslik": "Dalış Malzemelerinin Bakımı",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Atatürk Spor Salonu Kulüp Odası",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Sportif",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=467A5AB2-9C9F-E9F7-97F2-3A258B880038"
-  },
-  {
-   "id": "36e050752fe3",
-   "baslik": "Gün Başlıyor",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Kanal 32 Südyosu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=E1A2FED6-286B-7AE1-D961-3A25910FB066"
-  },
-  {
    "id": "6966b1fe63e6",
    "baslik": "Basketbol Yetenek Yarışması",
    "tarih": "2026-12-18",
@@ -80,6 +32,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.iste.edu.tr/etkinlik-merkezi/2026/12/18/965",
    "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/965_event_1796896937.jpeg"
+  },
+  {
+   "id": "6652fb118a13",
+   "baslik": "13. Biyoloji Günü",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Türker TAŞALTIN Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferans",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=432557BB-61ED-B96D-274D-3A256CA21FAA"
   }
  ],
  "kaynaklar": [
@@ -87,14 +55,14 @@
    "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
    "tur": "universite",
    "url": "https://www.iste.edu.tr/etkinlik-merkezi",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
    "ad": "Süleyman Demirel Üniversitesi",
    "tur": "universite",
    "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

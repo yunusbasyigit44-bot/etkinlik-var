@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-17T12:20+03:00",
+ "guncelleme": "2026-12-18T12:11+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -40,166 +40,6 @@
    "gorsel": null
   },
   {
-   "id": "621994041511",
-   "baslik": "Fındıkkıran",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-antdob",
-   "gorsel": "veri/gorsel/dob-5-280.jpg"
-  },
-  {
-   "id": "097e336eef50",
-   "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
-   "gorsel": null
-  },
-  {
-   "id": "5b66009e75b7",
-   "baslik": "Turizm Fakültesi, Söyleşi Etkinliği \"Yapay Zekâ Çağında Turizmin Geleceği\"",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Turizm Fakültesi Z-06 Nolu Derslik",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/turizm_fakultesi_soylesi_etkinligi_yapay_zek%C3%A2_caginda_turizmin_gelecegi-5905",
-   "gorsel": null
-  },
-  {
-   "id": "6125233cafd4",
-   "baslik": "Edebiyat Fakültesi \"Bir Karakter Abidesi Olarak Mehmet Akif ERSOY\" Konferansı",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Edebiyat Fakültesi, Bumin Kağan Konferans Salonu",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/edebiyat_fakultesi_bir_karakter_abidesi_olarak_mehmet_akif_ersoy_konferansi_-5904",
-   "gorsel": null
-  },
-  {
-   "id": "ebfd264f6087",
-   "baslik": "Turizm Fakültesi 'Poster Sunumları'",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Turizm Fakültesi zemin kat",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/turizm_fakultesi_poster_sunumlari-5903",
-   "gorsel": null
-  },
-  {
-   "id": "faeec57ed523",
-   "baslik": "Atatürk İlkeleri ve İnkılap Tarihi Araştırma Uygulama Merkezi, Seminer ‘‘Bir Fotoğrafın İzinde Mehmet Akif Ersoy Hayatı Şahsiyeti ve Yakın Dostları’’",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Atatürk İlkeleri ve İnkılap Tarihi Araştırma Uygulama Merkezi, Kat: 2",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/ataturk_ilkeleri_ve_inkilap_tarihi_arastirma_uygulama_merkezi_seminer_%E2%80%98%E2%80%98bir_fotografin_izinde_mehmet_akif_ersoy_hayati_sahsiyeti_ve_yakin_dostlari%E2%80%99%E2%80%99-5902",
-   "gorsel": null
-  },
-  {
-   "id": "fe4ed0a67989",
-   "baslik": "Demre Dr. Hasan Ünal Meslek Yüksekokulu, Etkinlik \"Sektör ve Öğrenci Buluşması\"",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Demre Dr. Hasan Ünal Meslek Yüksekokulu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/demre_dr__hasan_unal_meslek_yuksekokulu_etkinlik_sektor_ve_ogrenci_bulusmasi_-5901",
-   "gorsel": null
-  },
-  {
-   "id": "93521cb90353",
-   "baslik": "Eğitici Eğitimi \"Yükseköğretimde Kapsayıcılık ve Kapsayıcı Öğrenme Ortamları\"",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Enstitüler Binası 3. Kat Konferans Salonu",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/egitici_egitimi_yuksekogretimde_kapsayicilik_ve_kapsayici_ogrenme_ortamlari-5879",
-   "gorsel": null
-  },
-  {
-   "id": "e5c2006d3f50",
-   "baslik": "Akdeniz İlahiyat Seminerleri-27",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, İlahiyat Fakültesi Toplantı Salonu",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/akdeniz_ilahiyat_seminerleri27-5885",
-   "gorsel": null
-  },
-  {
-   "id": "f9624bddc592",
-   "baslik": "Sosyal Politika ve Göç Çalışmaları Uygulama ve Araştırma Merkezi 'Geçmişin İzleri-Geleceğin Renkleri' konulu Etkinlik",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Konyaaltı",
-   "mekan": "Akdeniz Üniversitesi, Konyaaltı Belediyesi Feslikan Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Akdeniz Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/sosyal_politika_ve_goc_calismalari_uygulama_ve_arastirma_merkezi_gecmisin_izlerigelecegin_renkleri_konulu_etkinlik-5892",
-   "gorsel": null
-  },
-  {
    "id": "f1f3845bc338",
    "baslik": "Gelecek Nasıl Gelecek",
    "tarih": "2026-12-18",
@@ -229,7 +69,7 @@
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
-   "gorsel": null
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
   },
   {
    "id": "316231a4620b",
@@ -261,7 +101,7 @@
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
-   "gorsel": null
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
   },
   {
    "id": "8e4871d165e3",
@@ -277,7 +117,7 @@
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
-   "gorsel": null
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
   },
   {
    "id": "1c731ba1dab8",
@@ -421,7 +261,7 @@
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
-   "gorsel": null
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
   },
   {
    "id": "14ac7a2797aa",
@@ -453,7 +293,7 @@
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
-   "gorsel": null
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
   },
   {
    "id": "b658c6efe271",
@@ -469,7 +309,7 @@
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
-   "gorsel": null
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
   },
   {
    "id": "fe21026ec526",
@@ -485,7 +325,7 @@
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
-   "gorsel": null
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
   },
   {
    "id": "0f4db1b9b888",
@@ -517,7 +357,7 @@
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
-   "gorsel": null
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
   },
   {
    "id": "d90454dc6d91",
@@ -616,6 +456,22 @@
    "gorsel": "veri/gorsel/dt-kuslar.jpg"
   },
   {
+   "id": "d65acc62a5f3",
+   "baslik": "Spor Bilimleri Fakültesi \"Ben Mezunum Bana Sor\" Etkinliği",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Spor Bilimleri Fakültesi, Prof. Dr. M. Kamil Özer Konferans Salonu",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/spor_bilimleri_fakultesi_ben_mezunum_bana_sor_etkinligi-5910",
+   "gorsel": null
+  },
+  {
    "id": "eff947a53b06",
    "baslik": "Kuşlar",
    "tarih": "2027-01-02",
@@ -662,6 +518,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-cuce",
    "gorsel": "veri/gorsel/dt-kirmizi-cuce.jpg"
+  },
+  {
+   "id": "c5418f7e44d2",
+   "baslik": "Müze Konseri",
+   "tarih": "2027-01-04",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Suna & İnan Kıraç Kaleiçi Müzesi",
+   "kategori": "Konser",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/muze-konseri-ant-dob",
+   "gorsel": "veri/gorsel/dob-5-1164.jpg"
   },
   {
    "id": "1c72acd7c834",
@@ -813,14 +685,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 30,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Akdeniz Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 29,
    "durum": "çalışıyor"
   },
   {
@@ -835,6 +700,13 @@
    "tur": "universite",
    "url": "https://www.antalya.edu.tr/tr/etkinlik-takvimi",
    "etkinlik_sayisi": 3,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Akdeniz Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

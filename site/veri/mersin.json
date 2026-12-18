@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-17T12:30+03:00",
+ "guncelleme": "2026-12-18T12:19+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "0d3e1c36cdf6",
-   "baslik": "Çöplük Kralı ve İcatçı",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yenişehir",
-   "mekan": "Mersin Opera Büyük Sahne",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/copluk-krali-ve-icatci-mersin-dob",
-   "gorsel": "veri/gorsel/dob-4-3269.webp"
-  },
   {
    "id": "b27c2c9a923b",
    "baslik": "3 Piyanist 1 Piyano Konseri",
@@ -181,6 +165,22 @@
    "id": "011515b901f1",
    "baslik": "Fındıkkıran",
    "tarih": "2027-01-05",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Yenişehir",
+   "mekan": "Mersin Opera Büyük Sahne",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-mersin-dob",
+   "gorsel": "veri/gorsel/dob-4-1409.webp"
+  },
+  {
+   "id": "5afecf783b63",
+   "baslik": "Fındıkkıran",
+   "tarih": "2027-01-07",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Yenişehir",

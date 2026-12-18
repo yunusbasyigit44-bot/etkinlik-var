@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-17T12:48+03:00",
+ "guncelleme": "2026-12-18T12:35+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -10,70 +10,6 @@
   "Yenice"
  ],
  "etkinlikler": [
-  {
-   "id": "0bc96e6d28b5",
-   "baslik": "Dönem Sonu Kültür Şenliği",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Safranbolu",
-   "mekan": "Karabük Üniversitesi · Safranbolu Turizm Fakültesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/17-12-2026-donem-sonu-kultur-senligi-etkinlik-1086",
-   "gorsel": null
-  },
-  {
-   "id": "a4bc4c3c89a3",
-   "baslik": "Üç Aylar Sohbetleri(Beyefendilere Yönelik)",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/17-12-2026-uc-aylar-sohbetleribeyefendilere-yonelik-etkinlik-1131",
-   "gorsel": null
-  },
-  {
-   "id": "880e6e43b215",
-   "baslik": "Bir Gönül Yolculuğu: Şeb-i Arus",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/17-12-2026-bir-gonul-yolculugu-seb-i-arus-etkinlik-1132",
-   "gorsel": null
-  },
-  {
-   "id": "8da0ce27dde6",
-   "baslik": "Üniversite İçi Turnuva Etkinliği",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/17-12-2026-universite-ici-turnuva-etkinligi-etkinlik-1149",
-   "gorsel": null
-  },
   {
    "id": "b52607a5e024",
    "baslik": "Dünya Arapça Günü Etkinliği",
@@ -336,7 +272,7 @@
    "ad": "Karabük Üniversitesi",
    "tur": "universite",
    "url": "https://takvim.karabuk.edu.tr/",
-   "etkinlik_sayisi": 20,
+   "etkinlik_sayisi": 16,
    "durum": "çalışıyor"
   },
   {

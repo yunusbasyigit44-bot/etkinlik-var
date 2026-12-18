@@ -1,5 +1,21 @@
 [
  {
+  "id": "0d3e1c36cdf6",
+  "baslik": "Çöplük Kralı ve İcatçı",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Yenişehir",
+  "mekan": "Mersin Opera Büyük Sahne",
+  "kategori": "Opera & Bale",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/copluk-krali-ve-icatci-mersin-dob",
+  "gorsel": null
+ },
+ {
   "id": "b13ba2b7764f",
   "baslik": "La Boheme",
   "tarih": "2026-12-15",

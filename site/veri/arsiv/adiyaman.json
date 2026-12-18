@@ -1,5 +1,21 @@
 [
  {
+  "id": "403485e64314",
+  "baslik": "Yeşil Zekâ Destekli Mesleki Eğitim",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": "21:00",
+  "ilce": "Merkez",
+  "mekan": "Mustafa Vehbi Koç Konferans Salonu",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Adıyaman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/17/yesil-zeka-destekli-mesleki-egitim-",
+  "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/17/yesil-zeka-destekli-mesleki-egitim-/thumb/%C4%B1mg-20261130-wa0027.jpg"
+ },
+ {
   "id": "c65a18929c57",
   "baslik": "Kabaran Umutlar (Pasta Yapım Etkinliği)",
   "tarih": "2026-12-16",

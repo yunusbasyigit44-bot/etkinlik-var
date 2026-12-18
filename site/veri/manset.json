@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-17",
+ "guncelleme": "2026-12-18",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,36 +9,16 @@
    "elle": true
   },
   {
-   "id": "0d3e1c36cdf6",
-   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
+   "id": "557b8a3351dd",
+   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "621994041511",
-   "not": "Antalya'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "b632998b2619",
+   "id": "b2e1f3655ff8",
    "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "725ff622aa37",
-   "not": "Eskişehir'de geleneksel ezgiler."
-  },
-  {
-   "id": "819317ad4552",
-   "not": "Eskişehir'de canlı müzik keyfi."
-  },
-  {
-   "id": "d538584f8c48",
-   "not": "Sinop'ta canlı müzik keyfi."
-  },
-  {
-   "id": "729a8ea14b9a",
-   "not": "İstanbul'da canlı müzik keyfi."
-  },
-  {
-   "id": "524bdd48ab33",
-   "not": "Konya'da geleneksel ezgiler."
+   "id": "316231a4620b",
+   "not": "Antalya'da opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "761b6994ae3c",
@@ -49,24 +29,44 @@
    "not": "Muğla'da festival havası."
   },
   {
-   "id": "97d390d77140",
-   "not": "İzmir'de festival havası."
+   "id": "3b4058e80e80",
+   "not": "Eskişehir'de canlı müzik keyfi."
+  },
+  {
+   "id": "b27c2c9a923b",
+   "not": "Mersin'de canlı müzik keyfi."
+  },
+  {
+   "id": "6a9957d4adb1",
+   "not": "Bursa'da festival havası."
+  },
+  {
+   "id": "3a9f45014a53",
+   "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
    "id": "9ff7f49a45cc",
    "not": "Bursa'da geleneksel ezgiler."
   },
   {
-   "id": "257239ecf50a",
-   "not": "Kırşehir'de perde açılıyor."
-  },
-  {
-   "id": "984c376df55b",
-   "not": "Kırşehir'de perde açılıyor."
+   "id": "bf1819c9f289",
+   "not": "Konya'da geleneksel ezgiler."
   },
   {
    "id": "b580b41ff12b",
    "not": "Denizli'de perde açılıyor."
+  },
+  {
+   "id": "dd509c57302b",
+   "not": "Adana'da kahkaha garantili bir akşam."
+  },
+  {
+   "id": "a9a018f47ce9",
+   "not": "Konya'da perde açılıyor."
+  },
+  {
+   "id": "9593cab36ee1",
+   "not": "İzmir'de geleneksel ezgiler."
   }
  ]
 }

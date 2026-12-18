@@ -1,5 +1,21 @@
 [
  {
+  "id": "33856051b59c",
+  "baslik": "Türk Sanat Müziği Topluluğu Konseri - Hoş Sada",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Lüleburgaz",
+  "mekan": "lysa",
+  "kategori": "Geleneksel Müzik",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Lüleburgaz Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://etkinlik.luleburgaz.bel.tr/etkinlik/452",
+  "gorsel": null
+ },
+ {
   "id": "26731fa5e85d",
   "baslik": "Grup Burgaz Türk Halk Müziği Konseri",
   "tarih": "2026-12-11",

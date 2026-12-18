@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-17T12:20+03:00",
+ "guncelleme": "2026-12-18T12:12+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,38 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "b48e3522ee35",
-   "baslik": "Teoride ve Pratikte Spor Hukuku Paneli",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Altıeylül",
-   "mekan": "Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi Dumlupınar Salonu",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Hukuk Fakültesi̇",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Spor_Hukuku_Paneli_Afi%C5%9F_1797418595.jpeg"
-  },
-  {
-   "id": "a49dbc5b2501",
-   "baslik": "Odoo ERP Geliştirme Atölyesi (Advanced)",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Altıeylül",
-   "mekan": "BAÜN TTO",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Baün Tto",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-15_at_19.52.46_1797355842.jpeg"
-  },
   {
    "id": "28a708ab98da",
    "baslik": "Multidisipliner Behçet Sempozyumu",
@@ -89,6 +57,22 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Sirke_yap%C4%B1m_ve_tad%C4%B1m_1797498562.jpeg"
   },
   {
+   "id": "5e0cf03cb4a3",
+   "baslik": "Genç yetenekleri iş dünyasıyla buluşturan Marmara Balıkesir Bölgesel Kariyer Fuarı için kayıtlar başladı.",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Altıeylül",
+   "mekan": "Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Basin",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-17_at_15.51.19_1797512606.jpeg"
+  },
+  {
    "id": "791d5daf4eb2",
    "baslik": "Gençliğin Üretim Çağı Bölgesel Kariyer Fuarı Balıkesir",
    "tarih": "2026-12-23",
@@ -103,6 +87,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_KAR%C4%B0YER_FUARI_BALIKES%C4%B0R_AF%C4%B0%C5%9E_web_1793692539.jpg"
+  },
+  {
+   "id": "835f0f101281",
+   "baslik": "Bilmekle Başlar Her Şey” Etkinliği",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Bandırma",
+   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bandırma Onyedi Eylül Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste/Bilmekle-Baslar-Her-Sey-Etkinligi-2006?k=-1",
+   "gorsel": null
   },
   {
    "id": "258ebec8231e",
@@ -158,7 +158,14 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 7,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Bandırma Onyedi Eylül Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste?k=-1",
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -195,13 +202,6 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "oyun takvimi yayımlanmıyor"
-  },
-  {
-   "ad": "Bandırma Onyedi Eylül Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste?k=-1",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",

@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-17T12:22+03:00",
+ "guncelleme": "2026-12-18T12:12+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,22 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "7521eb862d01",
-   "baslik": "ReaDebate: The Tell Tale Heart",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Merkez",
-   "mekan": "Burdur Gençlik Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13785/1/readebate-the-tell-tale-heart",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13785/4_13785_2026-12-09-13-51-05-945988_thumb.webp"
-  },
   {
    "id": "4c5c12205ed5",
    "baslik": "Sylvia Plath Hayatı ve Eserleri",
@@ -110,6 +94,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13790/1/yeni-yila-merhaba-bulusmasi",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13790/4_13790_2026-12-11-06-15-25-576448_thumb.webp"
+  },
+  {
+   "id": "ff66a28ec08a",
+   "baslik": "Çizginin Dili-Karikatür, Edebiyat ve Toplum",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "Fen-Edebiyat Fakültesi A Blok Zemin Kat Konferans Salonu",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13814/1/cizginin-dili-karikatur-edebiyat-ve-toplum",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13814/4_13814_2026-12-16-10-20-10-951539_thumb.webp"
   }
  ],
  "kaynaklar": [

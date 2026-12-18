@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-17T12:39+03:00",
+ "guncelleme": "2026-12-18T12:27+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -11,9 +11,9 @@
  ],
  "etkinlikler": [
   {
-   "id": "133e5094b94e",
-   "baslik": "Fetih",
-   "tarih": "2026-12-17",
+   "id": "a2f0e0abaa1b",
+   "baslik": "Godot'yu Beklemek",
+   "tarih": "2026-12-18",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
@@ -23,40 +23,8 @@
    "ozet": null,
    "kaynak_ad": "Muş Alparslan Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/fetih-9844",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797254954.jpg"
-  },
-  {
-   "id": "8dfd5262ff92",
-   "baslik": "Başarının Ardındaki Hikaye",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/basarinin-ardindaki-hikaye-9840",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797237459.jpg"
-  },
-  {
-   "id": "f91a4919804f",
-   "baslik": "Dilin Ötesinde Bir Gelecek",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/dilin-otesinde-bir-gelecek-9848",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797323425.jpg"
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/godotyu-beklemek-9870",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797517884.jpg"
   },
   {
    "id": "c63f366d8fb3",
@@ -96,7 +64,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

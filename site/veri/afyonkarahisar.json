@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-17T12:15+03:00",
+ "guncelleme": "2026-12-18T12:08+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -195,7 +195,7 @@
    "tur": "belediye",
    "url": "https://www.emirdag.bel.tr/etkinlikler",
    "etkinlik_sayisi": 0,
-   "durum": "hata: HTTP Error 404: Not Found"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

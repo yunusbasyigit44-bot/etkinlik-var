@@ -1,6 +1,6 @@
 {
  "il": "kirklareli",
- "guncelleme": "2026-12-17T12:35+03:00",
+ "guncelleme": "2026-12-18T12:23+03:00",
  "ilceler": [
   "Merkez",
   "Babaeski",
@@ -12,22 +12,6 @@
   "Vize"
  ],
  "etkinlikler": [
-  {
-   "id": "33856051b59c",
-   "baslik": "Türk Sanat Müziği Topluluğu Konseri - Hoş Sada",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Lüleburgaz",
-   "mekan": "lysa",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Lüleburgaz Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://etkinlik.luleburgaz.bel.tr/etkinlik/452",
-   "gorsel": null
-  },
   {
    "id": "9200225b399e",
    "baslik": "Trockyablues Seyirci Koroları",
@@ -50,7 +34,7 @@
    "ad": "Lüleburgaz Belediyesi",
    "tur": "belediye",
    "url": "https://etkinlik.luleburgaz.bel.tr/",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

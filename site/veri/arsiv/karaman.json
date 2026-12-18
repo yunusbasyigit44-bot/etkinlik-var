@@ -1,5 +1,37 @@
 [
  {
+  "id": "c01116e6801f",
+  "baslik": "Keynes'ten Lucas'a Makroekonomik Modeller",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": "10:30",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4213",
+  "gorsel": null
+ },
+ {
+  "id": "cda9ceec572b",
+  "baslik": "Tiyatro",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4214",
+  "gorsel": null
+ },
+ {
   "id": "62fcbd186234",
   "baslik": "Egitim",
   "tarih": "2026-12-16",

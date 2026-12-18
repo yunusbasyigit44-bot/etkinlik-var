@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-17T12:42+03:00",
+ "guncelleme": "2026-12-18T12:30+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -44,70 +44,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/4th-isedir-2026/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/4theisedir-1.webp"
-  },
-  {
-   "id": "3d7a1a05b425",
-   "baslik": "Kalite Öğrenci Elçisi Olmak İster Misiniz?",
-   "tarih": "2026-12-16",
-   "bitis": "2026-12-17",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Bilgilendirme",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/kalite-ogrenci-elcisi-olmak-ister-misiniz/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/kaliteogrencisielcisi-1.png"
-  },
-  {
-   "id": "6e80be356ba2",
-   "baslik": "Öğrenci Öğrenim ve Staj Hareketliliği Bilgilendirme Toplantısı",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/ogrenci-ogrenim-ve-staj-hareketliligi-bilgilendirme-toplantisi/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/erasmus17aralik.png"
-  },
-  {
-   "id": "3ca093ecbf6d",
-   "baslik": "Akademik Etkinin Ölçülmesi Dünyanın En Etkili Bilim İnsanları Listesinin Anatomisi",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/akademik-etkinin-olculmesi-dunyanin-en-etkili-bilim-insanlari-listesinin-anatomisi/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/dunyaninenetkilibiliminsanlari.jpeg"
-  },
-  {
-   "id": "d538584f8c48",
-   "baslik": "Sinop'ta Edebiyat, Tarih ve Müzik Akşamları \"İnsan Olmaktan İnsan Kalmaya: Mevlana Çağrısı\"",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Sosyal Etkinlik",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/sinopta-edebiyat-tarih-ve-muzik-aksamlari-insan-olmaktan-insan-kalmaya-mevlana-cagrisi/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/sinoptaedebiyataksamlari.jpeg"
   },
   {
    "id": "70165eaddd05",
@@ -163,7 +99,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-12-17T12:23+03:00",
+ "guncelleme": "2026-12-18T12:13+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -100,86 +100,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bakarsan-cumhuriyeti-gorursun",
    "gorsel": null
-  },
-  {
-   "id": "7840e384fd51",
-   "baslik": "İŞKUR'un ve İUP türü olan İşkur Gençlik Programının Tanıtımına Yönelik Eğitim",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Yıldırım",
-   "mekan": "Mimar Sinan Yerleşkesi Ali Sürmen Salon (G Blok Zemin Kat)",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bursa Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13167/i%CC%87%C5%9Fkurun-ve-i%CC%87up-t%C3%BCr%C3%BC-olan-i%CC%87%C5%9Fkur-gen%C3%A7lik-program%C4%B1n%C4%B1n-tan%C4%B1t%C4%B1m%C4%B1na-y%C3%B6nelik-e%C4%9Fitim",
-   "gorsel": null
-  },
-  {
-   "id": "5d2edabe5a45",
-   "baslik": "Üniversite Tanıtım Programı",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Yıldırım",
-   "mekan": "Mimar Sinan Yerleşkesi Erguvan Salon (A Blok Zemin Kat)",
-   "kategori": "Gençlik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bursa Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11956/%C3%BCniversite-tan%C4%B1t%C4%B1m-program%C4%B1",
-   "gorsel": null
-  },
-  {
-   "id": "946ac93fdbea",
-   "baslik": "İŞKUR Gençlik Programı Eğitimi (YDYO)",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Yıldırım",
-   "mekan": "Yıldırım Bayezid Yerleşkesi Kırmızı Salon (A Blok Zemin Kat)",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bursa Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13217/i%CC%87%C5%9Fkur-gen%C3%A7lik-program%C4%B1-e%C4%9Fitimi-ydyo",
-   "gorsel": null
-  },
-  {
-   "id": "65eceda76fde",
-   "baslik": "Kaspar",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Osmangazi",
-   "mekan": "Feraizcizade Oda Tiyatrosu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kaspar",
-   "gorsel": "veri/gorsel/dt-kaspar.webp"
-  },
-  {
-   "id": "4a3c26401ef2",
-   "baslik": "Scapin ve Yeni Dolapları",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/scapin-ve-yeni-dolaplari",
-   "gorsel": "veri/gorsel/dt-scapin-ve-yeni-dolaplari.jpg"
   },
   {
    "id": "8bb08c301434",
@@ -390,6 +310,38 @@
    "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5221.jpg"
   },
   {
+   "id": "7ff535bdfec5",
+   "baslik": "Yapı Denetim Kuruluşları Birliği Personeli Deprem Eğitimi",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Yıldırım",
+   "mekan": "Yıldırım Bayezid Yerleşkesi Kırmızı Salon (A Blok Zemin Kat)",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bursa Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13249/yap%C4%B1-denetim-kurulu%C5%9Flar%C4%B1-birli%C4%9Fi-personeli-deprem-e%C4%9Fitimi",
+   "gorsel": null
+  },
+  {
+   "id": "5936b78bab02",
+   "baslik": "TÜBİTAK 1002 Programı kapsamında Belge Takdimi",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Yıldırım",
+   "mekan": "Mimar Sinan Yerleşkesi Turkuaz Salon (B Blok 1. Kat)",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bursa Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13248/t%C3%BCbi%CC%87tak-1002-program%C4%B1-kapsam%C4%B1nda-belge-takdimi",
+   "gorsel": null
+  },
+  {
    "id": "c7ce072a5069",
    "baslik": "Nilüfer Yeni Yıl Festivali",
    "tarih": "2026-12-21",
@@ -404,6 +356,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliU9TVC",
    "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5224.jpg"
+  },
+  {
+   "id": "4a0739c5bff2",
+   "baslik": "Yapı Denetim Kuruluşları Birliği Personeli Deprem Eğitimi",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Yıldırım",
+   "mekan": "Yıldırım Bayezid Yerleşkesi Kırmızı Salon (A Blok Zemin Kat)",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bursa Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13250/yap%C4%B1-denetim-kurulu%C5%9Flar%C4%B1-birli%C4%9Fi-personeli-deprem-e%C4%9Fitimi",
+   "gorsel": null
   },
   {
    "id": "aed5f14ed4e7",
@@ -499,6 +467,22 @@
    "kaynak_ad": "Bursa Teknik Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11957/%C3%BCniversite-tan%C4%B1t%C4%B1m-program%C4%B1",
+   "gorsel": null
+  },
+  {
+   "id": "0dcbc411c789",
+   "baslik": "Kooperatifçilik mevzuatı ve Yeni Kooperatif Türleri",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Yıldırım",
+   "mekan": "Yıldırım Bayezid Yerleşkesi Kırmızı Salon (A Blok Zemin Kat)",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bursa Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13247/kooperatif%C3%A7ilik-mevzuat%C4%B1-ve-yeni-kooperatif-t%C3%BCrleri",
    "gorsel": null
   },
   {
@@ -948,22 +932,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
    "gorsel": "veri/gorsel/dt-dorian-grayin-portresi.webp"
-  },
-  {
-   "id": "46ca8cc7c950",
-   "baslik": "Üniversite Tanıtım Programı",
-   "tarih": "2027-01-14",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Yıldırım",
-   "mekan": "Mimar Sinan Yerleşkesi Erguvan Salon (A Blok Zemin Kat)",
-   "kategori": "Gençlik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bursa Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11960/%C3%BCniversite-tan%C4%B1t%C4%B1m-program%C4%B1",
-   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -971,7 +939,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 33,
+   "etkinlik_sayisi": 31,
    "durum": "çalışıyor"
   },
   {

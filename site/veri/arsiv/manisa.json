@@ -1,5 +1,21 @@
 [
  {
+  "id": "423d08adf358",
+  "baslik": "Görme Engelli Bireylerle Etkili İletişim ve Farkındalık",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Yunusemre",
+  "mekan": "MCBÜ Spor Bilimleri Fakültesi Konferans Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/gorme-engelli-bireylerle-etkili-iletisim-ve-farkindalik#baslangic",
+  "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261215155454456-H4L8G.jpg"
+ },
+ {
   "id": "bf6c5afe85f5",
   "baslik": "Sektörünü Tanı Kariyerini Planla",
   "tarih": "2026-12-16",
@@ -14,6 +30,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/sektorunu-tani-kariyerini-planla#baslangic",
   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261215161401946-7L4CB.jpg"
+ },
+ {
+  "id": "fafab307dec2",
+  "baslik": "Pusula: Hayat ve Geleceğe Hazırlık İçin Çoklu Okuryazarlık Akademisi",
+  "tarih": "2026-12-10",
+  "bitis": "2026-12-17",
+  "saat": "14:00",
+  "ilce": "Yunusemre",
+  "mekan": "Manisa Bülent Koşmaz Fen Lisesi, Manisa Sosyal Bilimler Lisesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/pusula-hayat-ve-gelecege-hazirlik-icin-coklu-okuryazarlik-akademisi#baslangic",
+  "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261207162158893-CVCUJ.jpg"
  },
  {
   "id": "733c09fcbb4b",

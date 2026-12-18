@@ -1,6 +1,6 @@
 {
  "il": "kirsehir",
- "guncelleme": "2026-12-17T12:35+03:00",
+ "guncelleme": "2026-12-18T12:23+03:00",
  "ilceler": [
   "Merkez",
   "Akçakent",
@@ -11,38 +11,6 @@
   "Mucur"
  ],
  "etkinlikler": [
-  {
-   "id": "257239ecf50a",
-   "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"N'ayır N'olamaz\"",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Kırşehir Belediyesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-n-ayir-n-olamaz",
-   "gorsel": "https://www.kirsehir.bel.tr/storage/events/bYhI2Z2engdb7DnFiFvU202gomyW6xFjKVUXuYti.jpg"
-  },
-  {
-   "id": "984c376df55b",
-   "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Kırşehir Belediyesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali",
-   "gorsel": "https://www.kirsehir.bel.tr/storage/events/K3hSlFOIGTcKTn6Rsq2HPb3gEwoMTs9gElsqbGPv.jpg"
-  },
   {
    "id": "c5e72473e8d7",
    "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"Mikenden Kız Kaçırma ya da Troya Faciası\"",
@@ -129,7 +97,7 @@
    "ad": "Kırşehir Belediyesi",
    "tur": "belediye",
    "url": "https://www.kirsehir.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

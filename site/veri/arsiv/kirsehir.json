@@ -1,5 +1,37 @@
 [
  {
+  "id": "257239ecf50a",
+  "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"N'ayır N'olamaz\"",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Kırşehir Belediyesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Kırşehir Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-n-ayir-n-olamaz",
+  "gorsel": "https://www.kirsehir.bel.tr/storage/events/bYhI2Z2engdb7DnFiFvU202gomyW6xFjKVUXuYti.jpg"
+ },
+ {
+  "id": "984c376df55b",
+  "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Kırşehir Belediyesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Kırşehir Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali",
+  "gorsel": "https://www.kirsehir.bel.tr/storage/events/K3hSlFOIGTcKTn6Rsq2HPb3gEwoMTs9gElsqbGPv.jpg"
+ },
+ {
   "id": "0f2479fc2526",
   "baslik": "Muazzez Abacı Anma Konseri",
   "tarih": "2026-12-14",

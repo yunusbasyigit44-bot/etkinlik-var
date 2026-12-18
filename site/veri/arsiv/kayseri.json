@@ -1,5 +1,21 @@
 [
  {
+  "id": "348f557f7253",
+  "baslik": "Havacılık ve Uzay Bilimleri Fakültesi Öğrenci Sempozyumu",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": "09:30",
+  "ilce": "Melikgazi",
+  "mekan": "Erciyes Üniversitesi",
+  "kategori": "Bilim & Teknoloji",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Erciyes Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/havacilik-ve-uzay-bilimleri-fakultesi-ogrenci-sempozyumu/10461",
+  "gorsel": "https://www.erciyes.edu.tr/images/Etkinlik/c8789a79-aa58-487a-bcf8-188748173c22.png"
+ },
+ {
   "id": "89acbb47b2da",
   "baslik": "Kayıp Renkler",
   "tarih": "2026-12-16",

@@ -1,6 +1,6 @@
 {
  "il": "yozgat",
- "guncelleme": "2026-12-17T12:46+03:00",
+ "guncelleme": "2026-12-18T12:33+03:00",
  "ilceler": [
   "Merkez",
   "Akdağmadeni",
@@ -35,6 +35,54 @@
    "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/a7da5957.png"
   },
   {
+   "id": "655de5d72f51",
+   "baslik": "Yeni Bir Dilde Yeni Bir Hayat: Göç, Dil ve Uyum",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4322",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/f1624b69.jpeg"
+  },
+  {
+   "id": "c278555fc814",
+   "baslik": "Bilim İletişimi Ofisi - İletişim Üzerine Sohbetler",
+   "tarih": "2026-12-18",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4323",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/c9e208aa.jpeg"
+  },
+  {
+   "id": "0f823aedc729",
+   "baslik": "Mehmet Akif Ersoy: Bir Ömür, Bir Duruş, Bir İdeal",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4324",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/2c7166f1.jpeg"
+  },
+  {
    "id": "d1ccf736f264",
    "baslik": "Konferans: Tam Donanımlı Dijital Hastane ve Yönetişim",
    "tarih": "2026-12-22",
@@ -65,6 +113,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4314",
    "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/c8cf0ba9.png"
+  },
+  {
+   "id": "83411af180f8",
+   "baslik": "Yeni Yılda Tüketmiyoruz Birlikte Dayanışıyoruz!",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4321",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/9c16d029.jpg"
   }
  ],
  "kaynaklar": [
@@ -72,8 +136,8 @@
    "ad": "Yozgat Bozok Üniversitesi",
    "tur": "universite",
    "url": "https://www.bozok.edu.tr/",
-   "etkinlik_sayisi": 3,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 7,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Devlet Tiyatroları",

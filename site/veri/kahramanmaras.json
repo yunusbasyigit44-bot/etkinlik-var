@@ -1,6 +1,6 @@
 {
  "il": "kahramanmaras",
- "guncelleme": "2026-12-17T12:37+03:00",
+ "guncelleme": "2026-12-18T12:25+03:00",
  "ilceler": [
   "Afşin",
   "Andırın",
@@ -16,22 +16,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "24257ccba92a",
-   "baslik": "Konferans \"Türkşeker'in Faaliyetleri ve Ziraat Mühendislerinin İstihdamı\"",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Onikişubat",
-   "mekan": "KSÜ Ziraat Fakültesi Lale- Ercan EFE Konferans Salonu",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Kahramanmaraş Sütçü İmam Üniversitesi / KSÜ Ziraat Fakültesi /KSÜ Tarım ve İletişim Topluluğu/ Türkşeker",
-   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=163",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612161341039645.jpg"
-  },
-  {
    "id": "fa79491c9b80",
    "baslik": "Üniversite Tanıtım Günleri",
    "tarih": "2026-12-18",
@@ -46,6 +30,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=152",
    "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611271000576801.jpg"
+  },
+  {
+   "id": "9c638ce5aea8",
+   "baslik": "Ord. Prof. Dr. Mükrimin Halil Yinanç'ı Anma Programı",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Onikişubat",
+   "mekan": "Yunus Emre Kongre ve Kültür Merkezi Nizam-i Gencevi Konferans Salonu",
+   "kategori": "Anma / Tören",
+   "ucretsiz": true,
+   "ozet": "KSÜ İnsan ve Toplum Bilimleri Fakültesi",
+   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=165",
+   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612181113016591.jpg"
+  },
+  {
+   "id": "5a5042603842",
+   "baslik": "9. AFSAD Uluslararası Kısa Film Festivali",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Onikişubat",
+   "mekan": "Ziraat Fakültesi Lale-Ercan EFE Konferans Salonu",
+   "kategori": "Sinema",
+   "ucretsiz": true,
+   "ozet": "KSÜ İletişim Fakültesi",
+   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=164",
+   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612181107328154.jpg"
   }
  ],
  "kaynaklar": [
@@ -53,7 +69,7 @@
    "ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "tur": "universite",
    "url": "https://www.ksu.edu.tr/",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

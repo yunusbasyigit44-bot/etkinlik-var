@@ -1,5 +1,21 @@
 [
  {
+  "id": "4dee14f6512b",
+  "baslik": "\"Akademik Münazara\" Etkinliği",
+  "tarih": "2026-12-17",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Merkez",
+  "mekan": "Öğrenci Toplulukları Merkezi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "Diğer",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/580/akademik-munazara-etkinligi",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/580/cover/thumb/4768acf6550b4929a91447a423572ba3.webp"
+ },
+ {
   "id": "eeffa0ba0663",
   "baslik": "Hakkari Üniversitesi - DAKA Akademik İş Birliği Çalıştayı",
   "tarih": "2026-12-12",

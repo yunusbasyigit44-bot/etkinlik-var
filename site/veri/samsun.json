@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-17T12:41+03:00",
+ "guncelleme": "2026-12-18T12:29+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,38 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "f27fbc082cdd",
-   "baslik": "Bilim Kafe: Yaşam Boyu Öğrenme Yolculuğu",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/bilim-kafe-yasam-boyu-ogrenme-yolculugu",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/yasboyu_ogrenme_yolculugu.jpeg"
-  },
-  {
-   "id": "ee0abf0f9783",
-   "baslik": "Hanım Olan Hizmetçi",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "İlkadım",
-   "mekan": "Samsun Devlet Opera ve Balesi · Zehra Yıldız Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/hanim-olan-hizmetci-samsun-dob",
-   "gorsel": "veri/gorsel/dob-samsun-3306.webp"
-  },
   {
    "id": "866046c806da",
    "baslik": "Dünya Eğitim Sistemleri Sergisi",
@@ -214,6 +182,22 @@
    "gorsel": "veri/gorsel/dob-samsun-659.webp"
   },
   {
+   "id": "5274b330ae6c",
+   "baslik": "Hanım Olan Hizmetçi",
+   "tarih": "2027-01-08",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "İlkadım",
+   "mekan": "Samsun Devlet Opera ve Balesi · Zehra Yıldız Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/hanim-olan-hizmetci-samsun-dob",
+   "gorsel": "veri/gorsel/dob-samsun-3306.webp"
+  },
+  {
    "id": "c23028a6bd7a",
    "baslik": "Fındıkkıran",
    "tarih": "2027-01-09",
@@ -242,7 +226,7 @@
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

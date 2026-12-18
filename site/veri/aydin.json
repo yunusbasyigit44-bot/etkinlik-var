@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-17T12:20+03:00",
+ "guncelleme": "2026-12-18T12:12+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -21,22 +21,6 @@
   "Yenipazar"
  ],
  "etkinlikler": [
-  {
-   "id": "92348494f4d6",
-   "baslik": "Vefatının 915. Yılında İmam Gazâlî'nin Düşünce Mirası",
-   "tarih": "2026-12-17",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Efeler",
-   "mekan": "Atatürk Kongre Merkezi İsabey Salonu",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Sempozyum",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/vefatinin-915-yilinda-imam-gaz-l-nin-dusunce-mirasi-2000148879",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261209121247-MAGE20261209AT121127-000089727090178515805330.jpeg"
-  },
   {
    "id": "a5f4f4952af2",
    "baslik": "17. Uluslararası Eğitimde Yeni Yönelimler Kongresi (17.ICONTE'26)",
@@ -100,6 +84,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://haber.adu.edu.tr/etkinlik/saglikta-kalite-standartlari-sks-kalite-yonetimi-oz-degerlendirme-ve-iyilestirme-uygulamalari-2000148732",
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103162605-7FPP7DDE94RUCR5QPPE3-000070638957461106058421.jpeg"
+  },
+  {
+   "id": "78e9df781f62",
+   "baslik": "Mikro Yeterlilikler Öğrenci Oryantasyon Toplantıları",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Efeler",
+   "mekan": "Aydın Adnan Menderes Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Toplantı",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/mikro-yeterlilikler-ogrenci-oryantasyon-toplantilari-2000148921",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261218110756-MAGE20261218AT103734-000048600966170315191608.jpeg"
   },
   {
    "id": "d8c08878a90b",
