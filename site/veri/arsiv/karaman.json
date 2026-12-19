@@ -1,5 +1,37 @@
 [
  {
+  "id": "dd926f8cb3e8",
+  "baslik": "Arapça Konusma Kulübü",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "17:30",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4229",
+  "gorsel": null
+ },
+ {
+  "id": "826c411155b9",
+  "baslik": "Filistin Ben'im Projesi ve Gazze Farkindalik Etkinlikleri",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4228",
+  "gorsel": null
+ },
+ {
   "id": "c01116e6801f",
   "baslik": "Keynes'ten Lucas'a Makroekonomik Modeller",
   "tarih": "2026-12-17",

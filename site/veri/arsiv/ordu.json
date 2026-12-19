@@ -1,5 +1,21 @@
 [
  {
+  "id": "a51b852b10bd",
+  "baslik": "Sağlık Yöneticileri Günü",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Altınordu",
+  "mekan": "Sağlık Bilimleri Fakültesi Şahin Dere Konferans Salonu",
+  "kategori": "Sağlık",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Ordu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://odu.edu.tr/Etkinlikler/417/saglik-yoneticileri-gunu",
+  "gorsel": null
+ },
+ {
   "id": "acc9dedae43b",
   "baslik": "\"Bir Alimin Ardından\" Prof. Dr. Sadık KILIÇ'ı Anma Programı",
   "tarih": "2026-12-10",

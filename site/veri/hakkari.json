@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-18T12:19+03:00",
+ "guncelleme": "2026-12-19T12:02+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -88,6 +88,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/579/ayni-ekranda-farkli-kusaklar-semineri",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/579/cover/thumb/439c0d6a9a144132ba7322bdd32da180.webp"
+  },
+  {
+   "id": "990997d16230",
+   "baslik": "\"Müzikle Buluşma\" Etkinliği",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "Özel Beyaz Gelincik Özel Eğitim ve Rehabilitasyon Merkezi / Şehit Derviş Yalım İlköğretim Okulu",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Öğrenci",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/576/muzikle-bulusma-etkinligi",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/576/cover/thumb/be5fb727338c4ab3a455c4576ad3d9cc.webp"
   }
  ],
  "kaynaklar": [
@@ -95,7 +111,7 @@
    "ad": "Hakkari Üniversitesi",
    "tur": "universite",
    "url": "https://www.hakkari.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

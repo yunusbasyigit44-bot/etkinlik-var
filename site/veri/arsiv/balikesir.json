@@ -1,5 +1,21 @@
 [
  {
+  "id": "28a708ab98da",
+  "baslik": "Multidisipliner Behçet Sempozyumu",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "09:00",
+  "ilce": "Altıeylül",
+  "mekan": "Tıp Fakültesi Morfoloji Binası Şehit Fırat Yılmaz Çakıroğlu Konferans Salonu",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": "Tip Fakültesi̇",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Behcet_Multidisipliner_Sempozyum_1793605174.jpg"
+ },
+ {
   "id": "b48e3522ee35",
   "baslik": "Teoride ve Pratikte Spor Hukuku Paneli",
   "tarih": "2026-12-17",

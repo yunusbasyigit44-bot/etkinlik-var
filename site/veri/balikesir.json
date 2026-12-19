@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-18T12:12+03:00",
+ "guncelleme": "2026-12-19T11:57+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -25,22 +25,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "28a708ab98da",
-   "baslik": "Multidisipliner Behçet Sempozyumu",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Altıeylül",
-   "mekan": "Tıp Fakültesi Morfoloji Binası Şehit Fırat Yılmaz Çakıroğlu Konferans Salonu",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Tip Fakültesi̇",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Behcet_Multidisipliner_Sempozyum_1793605174.jpg"
-  },
-  {
    "id": "f2b9deedd88e",
    "baslik": "Sirke Yapım ve Tadım Etkinliği",
    "tarih": "2026-12-21",
@@ -55,6 +39,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Sirke_yap%C4%B1m_ve_tad%C4%B1m_1797498562.jpeg"
+  },
+  {
+   "id": "119cb7cfec16",
+   "baslik": "Kriz Masası: Uluslararası Ekonomik ve Jeopolitik Simülasyon",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Altıeylül",
+   "mekan": "Şehit Savcı Mehmet Selim Kiraz Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_UAT_Kriz_Masas%C4%B1_1797587678.jpeg"
   },
   {
    "id": "5e0cf03cb4a3",

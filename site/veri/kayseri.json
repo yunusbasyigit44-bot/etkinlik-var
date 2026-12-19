@@ -1,6 +1,6 @@
 {
  "il": "kayseri",
- "guncelleme": "2026-12-18T12:23+03:00",
+ "guncelleme": "2026-12-19T12:06+03:00",
  "ilceler": [
   "Akkışla",
   "Bünyan",
@@ -20,22 +20,6 @@
   "Yeşilhisar"
  ],
  "etkinlikler": [
-  {
-   "id": "dc05d040d0fb",
-   "baslik": "Kayseri'nin Yetiştirdiği Anadolu Hikayeciliğinin Önemli İsimlerinden Biri: Emir KALKAN\"",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Melikgazi",
-   "mekan": "Erciyes Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Erciyes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/kayserinin-yetistirdigi-anadolu-hikayeciliginin-onemli-isimlerinden-biri-emir-kalkan/10464",
-   "gorsel": "https://www.erciyes.edu.tr/images/Etkinlik/60f6efc1-cf06-448d-a86e-6461fed97792.jpg"
-  },
   {
    "id": "2f9540930058",
    "baslik": "Kafesten Bir Kuş Uçtu",
@@ -321,7 +305,7 @@
    "ad": "Erciyes Üniversitesi",
    "tur": "universite",
    "url": "https://www.erciyes.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

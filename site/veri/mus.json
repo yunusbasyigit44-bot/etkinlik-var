@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-18T12:27+03:00",
+ "guncelleme": "2026-12-19T12:10+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -11,41 +11,25 @@
  ],
  "etkinlikler": [
   {
-   "id": "a2f0e0abaa1b",
-   "baslik": "Godot'yu Beklemek",
-   "tarih": "2026-12-18",
+   "id": "22ad8e142db2",
+   "baslik": "Çay Kitap Simit",
+   "tarih": "2026-12-21",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
    "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
+   "kategori": "Edebiyat",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Muş Alparslan Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/godotyu-beklemek-9870",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797517884.jpg"
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/cay-kitap-simit-9872",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797589596.jpg"
   },
   {
-   "id": "c63f366d8fb3",
-   "baslik": "Rektörümüz Cevaplıyor",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/rektorumuz-cevapliyor-9854",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797340457.jpg"
-  },
-  {
-   "id": "730a024bd97e",
-   "baslik": "Öğrenci Buluşması",
-   "tarih": "2026-12-18",
+   "id": "4e98a2013963",
+   "baslik": "Düşünceler ve Sohbetler",
+   "tarih": "2026-12-25",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
@@ -55,8 +39,24 @@
    "ozet": null,
    "kaynak_ad": "Muş Alparslan Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/ogrenci-bulusmasi-9858",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797410353.jpg"
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/dusunceler-ve-sohbetler-9874",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797589843.jpg"
+  },
+  {
+   "id": "dd98a6e5dd4a",
+   "baslik": "3.Öykü Günleri",
+   "tarih": "2026-12-25",
+   "bitis": "2026-12-26",
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/3oyku-gunleri-9875",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797590151.jpg"
   }
  ],
  "kaynaklar": [
@@ -64,7 +64,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

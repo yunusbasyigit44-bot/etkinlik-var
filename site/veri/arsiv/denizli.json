@@ -1,5 +1,37 @@
 [
  {
+  "id": "b580b41ff12b",
+  "baslik": "Bavulbaz",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "18:00",
+  "ilce": "Merkezefendi",
+  "mekan": "Merkezefendi Kültür Merkezi",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Merkezefendi Belediyesi Kültür-Sanat",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlik.aspx?etkinlik=9J27J-2026-12-16-bavulbaz",
+  "gorsel": "https://www.merkezefendi.bel.tr/kultursanat/Content/yuklemeler/etkinlikler/5UH4L16-12-2026-35-BAVULBAZ.jpg"
+ },
+ {
+  "id": "a1ab81edffd2",
+  "baslik": "Bavulbaz",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Merkezefendi",
+  "mekan": "Merkezefendi Kültür Merkezi",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Merkezefendi Belediyesi Kültür-Sanat",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlik.aspx?etkinlik=YAZZZ-2026-12-16-bavulbaz",
+  "gorsel": "https://www.merkezefendi.bel.tr/kultursanat/Content/yuklemeler/etkinlikler/AL7UD16-12-2026-55-BAVULBAZ.jpg"
+ },
+ {
   "id": "cfafaf1e8654",
   "baslik": "3.PAYDEA Semineri- Kore Atasözlerinde Çocuk Algısı",
   "tarih": "2026-12-17",

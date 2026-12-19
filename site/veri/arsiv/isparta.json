@@ -1,5 +1,37 @@
 [
  {
+  "id": "6966b1fe63e6",
+  "baslik": "Basketbol Yetenek Yarışması",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Isparta Uygulamalı Bilimler Üniversitesi",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Isparta Uygulamalı Bilimler Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.iste.edu.tr/etkinlik-merkezi/2026/12/18/965",
+  "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/965_event_1796896937.jpeg"
+ },
+ {
+  "id": "6652fb118a13",
+  "baslik": "13. Biyoloji Günü",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Türker TAŞALTIN Konferans Salonu",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Konferans",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=432557BB-61ED-B96D-274D-3A256CA21FAA"
+ },
+ {
   "id": "8278b974cfce",
   "baslik": "Hatay'ın Değerleri",
   "tarih": "2026-12-17",

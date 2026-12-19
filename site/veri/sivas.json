@@ -1,6 +1,6 @@
 {
  "il": "sivas",
- "guncelleme": "2026-12-18T12:31+03:00",
+ "guncelleme": "2026-12-19T12:14+03:00",
  "ilceler": [
   "Merkez",
   "Akıncılar",
@@ -21,38 +21,6 @@
   "Zara"
  ],
  "etkinlikler": [
-  {
-   "id": "9183cfbd8a7b",
-   "baslik": "Beyaz",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Merkez",
-   "mekan": "Atatürk Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/beyaz",
-   "gorsel": "veri/gorsel/dt-beyaz.jpg"
-  },
-  {
-   "id": "a3bb58ebd1e5",
-   "baslik": "Evlilik Öncesi Eğitim Modül 4- Aile, Kadın ve Emek",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sivas Cumhuriyet Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Evlilik Öncesi Eğitim Modül 4- Aile, Kadın ve Emek",
-   "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19673-evlilik-oncesi-egitim-modul-4-aile-kadin-ve-emek",
-   "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Evlilik-oncesi-Egitim-Modul-4--Aile-Kadin-ve-Emek--14249.jpg"
-  },
   {
    "id": "898c8d211773",
    "baslik": "Beyaz",
@@ -443,14 +411,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 18,
+   "etkinlik_sayisi": 17,
    "durum": "çalışıyor"
   },
   {
    "ad": "Sivas Cumhuriyet Üniversitesi",
    "tur": "universite",
    "url": "https://www.cumhuriyet.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 7,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {

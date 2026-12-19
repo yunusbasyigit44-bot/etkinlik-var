@@ -1,5 +1,37 @@
 [
  {
+  "id": "14cd47d2e1b9",
+  "baslik": "Güncellenen TOEFL iBT® Sınavını Yakından Tanıyın!",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Yakutiye",
+  "mekan": "Çevrim İçi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Atatürk Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://atauni.edu.tr/etkinlik/guncellenen-toefl-ibt-sinavini-yakindan-taniyin/",
+  "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Guncellenen-Toefl-Ibt-Sinavini-Yakindan-Taniyin-819x1024.jpeg"
+ },
+ {
+  "id": "fbfab13f8412",
+  "baslik": "Savaş ve Barış",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Yakutiye",
+  "mekan": "Erzurum DT Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/savas-ve-baris",
+  "gorsel": null
+ },
+ {
   "id": "c3709f3c48df",
   "baslik": "Savaş ve Barış",
   "tarih": "2026-12-17",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "d5b038bbb907",
+  "baslik": "Sessizlik! Kayıttayız!",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Ortahisar",
+  "mekan": "Haluk Ongan Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
+  "gorsel": null
+ },
+ {
   "id": "a7d7dfdcdecc",
   "baslik": "Üretken Yapay Zekâ ile Sunum Hazırlama",
   "tarih": "2026-12-17",

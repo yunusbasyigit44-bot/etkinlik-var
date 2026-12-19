@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-18T12:34+03:00",
+ "guncelleme": "2026-12-19T12:17+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -13,22 +13,6 @@
   "Yahşihan"
  ],
  "etkinlikler": [
-  {
-   "id": "8ab2e5f86e0f",
-   "baslik": "Postmenopozal Dönemde Sağlıklı Yaşam ve Kronik Hastalıkların Önlenmesi",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10162",
-   "gorsel": null
-  },
   {
    "id": "1bfbe80fbc33",
    "baslik": "Bilim Kafe Etkinlikleri - \"Neden Alıyoruz?\" Nöropazarlama ve Bilinçaltımızın Satın Alma Şifreleri",
@@ -99,7 +83,7 @@
    "ad": "Kırıkkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

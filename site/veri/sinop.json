@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-18T12:30+03:00",
+ "guncelleme": "2026-12-19T12:13+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -30,36 +30,36 @@
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/09/susem1.jpg"
   },
   {
-   "id": "1fc8529ba719",
-   "baslik": "4th ISEDIR 2026",
-   "tarih": "2026-12-15",
-   "bitis": "2026-12-18",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Sempozyum",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/4th-isedir-2026/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/4theisedir-1.webp"
-  },
-  {
-   "id": "70165eaddd05",
-   "baslik": "COST Aksiyonları Bilgilendirme ve Kabul Sonrası Süreçleri Eğitimi",
-   "tarih": "2026-12-18",
+   "id": "c7b5edb1fea0",
+   "baslik": "Geleceğe Adım: Birebir Matematik ve Gönüllülük Ünides Açılış Programı",
+   "tarih": "2026-12-19",
    "bitis": null,
-   "saat": "09:30",
+   "saat": "11:00",
    "ilce": "Merkez",
    "mekan": "Sinop Üniversitesi",
-   "kategori": "Atölye",
+   "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": "Bilimsel Etkinlikler",
    "kaynak_ad": "Sinop Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/cost-aksiyonlari-bilgilendirme-ve-kabul-sonrasi-surecleri-egitimi/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/afis-1.jpeg"
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/gelecege-adim-birebir-matematik-ve-gonulluluk-unides-acilis-programi/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/unidesacilis.png"
+  },
+  {
+   "id": "578886dbb2ae",
+   "baslik": "8.Dönem Ünides Bilgilendirme Toplantısı",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/8-donem-unides-bilgilendirme-toplantisi/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/unides.jpg"
   },
   {
    "id": "348db0589753",

@@ -1,6 +1,6 @@
 {
  "il": "ordu",
- "guncelleme": "2026-12-18T12:27+03:00",
+ "guncelleme": "2026-12-19T12:11+03:00",
  "ilceler": [
   "Altınordu",
   "Akkuş",
@@ -24,22 +24,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "a51b852b10bd",
-   "baslik": "Sağlık Yöneticileri Günü",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Altınordu",
-   "mekan": "Sağlık Bilimleri Fakültesi Şahin Dere Konferans Salonu",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Ordu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://odu.edu.tr/Etkinlikler/417/saglik-yoneticileri-gunu",
-   "gorsel": null
-  },
-  {
    "id": "d2de5e704412",
    "baslik": "Solo Flüt Resitali",
    "tarih": "2026-12-23",
@@ -61,7 +45,7 @@
    "ad": "Ordu Üniversitesi",
    "tur": "universite",
    "url": "https://odu.edu.tr/TumEtkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-18T12:18+03:00",
+ "guncelleme": "2026-12-19T12:02+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -35,52 +35,20 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afea1e852dd1.jpg"
   },
   {
-   "id": "3b4058e80e80",
-   "baslik": "Esra Berkman \"Müzeyyen İlkim Duydukoğlu Resitali",
-   "tarih": "2026-12-18",
+   "id": "f3d967d89fe9",
+   "baslik": "Karakaya Eğitim Kampı",
+   "tarih": "2026-12-19",
    "bitis": null,
-   "saat": "15:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/esra-berkman-muzeyyen-ilkim-duydukoglu-resitali-1795163158",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0047fe5aa43.jpg"
-  },
-  {
-   "id": "2936a2d05929",
-   "baslik": "18 Aralık Dünya Arapça Günü",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/18-aralik-dunya-arapca-gunu-1797508140",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b23ccf04b112.jpg"
-  },
-  {
-   "id": "488955bc98ef",
-   "baslik": "Sıra Gecesi",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "18:00",
+   "saat": "17:00",
    "ilce": "Tepebaşı",
    "mekan": "Anadolu Üniversitesi",
    "kategori": "Doğa & Gezi",
    "ucretsiz": true,
-   "ozet": "Kampanyalar",
+   "ozet": "Geziler ve Turlar",
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/sira-gecesi-1794565117",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0003a47eaf3.jpg"
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899547",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0003f1c4de1.jpg"
   },
   {
    "id": "3a9f45014a53",
@@ -97,22 +65,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/efe-cankal-berkin-bayrak-keman-resitali-1795163091",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2287097a3da.jpg"
-  },
-  {
-   "id": "f3d967d89fe9",
-   "baslik": "Karakaya Eğitim Kampı",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Geziler ve Turlar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899547",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0003f1c4de1.jpg"
   },
   {
    "id": "9f865f1f561c",
@@ -721,6 +673,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/acikogretim-fakultesi-guz-donemi-donem-sonu-sinav-toplantisi-1790343930",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0534d32558e.jpg"
+  },
+  {
+   "id": "1ec0f6a28cc7",
+   "baslik": "Türk Halk Müziği Personel Korosu",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/turk-halk-muzigi-personel-korosu-1793961899",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0535099b04c.jpg"
+  },
+  {
+   "id": "f5ddf0df979d",
+   "baslik": "Türk Halk Müziği Personel Korosu",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/turk-halk-muzigi-personel-korosu-1796383227",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12ba6c0d0d5.jpg"
   }
  ],
  "kaynaklar": [
@@ -728,7 +712,7 @@
    "ad": "Anadolu Üniversitesi",
    "tur": "universite",
    "url": "https://www.anadolu.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 44,
+   "etkinlik_sayisi": 43,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-18T12:32+03:00",
+ "guncelleme": "2026-12-19T12:15+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,22 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "d5b038bbb907",
-   "baslik": "Sessizlik! Kayıttayız!",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
-   "gorsel": "veri/gorsel/dt-sessizlik-kayittayiz.jpg"
-  },
   {
    "id": "e499c21f3fa2",
    "baslik": "Sessizlik! Kayıttayız!",
@@ -149,6 +133,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
    "gorsel": "veri/gorsel/dt-siradan-kasabasi.webp"
+  },
+  {
+   "id": "b0a7c02cfd80",
+   "baslik": "İnsan Ticaretiyle Mücadele Farkındalığı",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Ortahisar",
+   "mekan": "Prof. Dr. Aydın İnal Amfisi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/shmyo/etkinlik/insan-ticaretiyle-mucadele-farkindaligi",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/shmyo_cdf0fcfdd24a.jpg"
   },
   {
    "id": "ca6db71b6c3c",
@@ -572,14 +572,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 23,
+   "etkinlik_sayisi": 22,
    "durum": "çalışıyor"
   },
   {
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {

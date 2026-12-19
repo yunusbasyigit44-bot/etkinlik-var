@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-18T12:19+03:00",
+ "guncelleme": "2026-12-19T12:03+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -18,51 +18,60 @@
  ],
  "etkinlikler": [
   {
-   "id": "6966b1fe63e6",
-   "baslik": "Basketbol Yetenek Yarışması",
-   "tarih": "2026-12-18",
+   "id": "5c689e7f7c54",
+   "baslik": "SDÜMAK Kondisyon Günleri: Kara Kış",
+   "tarih": "2026-12-19",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
-   "mekan": "Isparta Uygulamalı Bilimler Üniversitesi",
-   "kategori": "Spor",
+   "mekan": "SDÜ Batı kampüsün batısında kalan Hayvan barınağını ve Jandarma Hatıra Ormanını Barındıran Tepe ve Çevresi Kayıköy/Isparta",
+   "kategori": "Doğa & Gezi",
    "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "ozet": "Yürüyüş",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.iste.edu.tr/etkinlik-merkezi/2026/12/18/965",
-   "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/965_event_1796896937.jpeg"
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=52355C01-A060-EF09-161E-3A25962219FB"
   },
   {
-   "id": "6652fb118a13",
-   "baslik": "13. Biyoloji Günü",
-   "tarih": "2026-12-18",
+   "id": "14f1c6b1009d",
+   "baslik": "Kış Dönemi Toplantısı’26",
+   "tarih": "2026-12-19",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
-   "mekan": "Türker TAŞALTIN Konferans Salonu",
+   "mekan": "Batı Yerleşkesi Mühendislik ve Doğa Bilimleri Fakültesi",
    "kategori": "Söyleşi",
    "ucretsiz": true,
    "ozet": "Konferans",
    "kaynak_ad": "Süleyman Demirel Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=432557BB-61ED-B96D-274D-3A256CA21FAA"
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=2B2A6A0E-460F-1DE8-DF85-3A259A88C90E"
+  },
+  {
+   "id": "0a894f42afbe",
+   "baslik": "RİT TEKNOFEST: Yıllık Proje Takvimi ve Çalışma Planı Hazırlığı",
+   "tarih": "2026-12-19",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Isparta Uygulamalı Bilimler Üniversitesi Milli Teknoloji Atölyesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Workshop",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=B8D8DB3E-20E7-DACC-0548-3A258B9DBFE0"
   }
  ],
  "kaynaklar": [
   {
-   "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.iste.edu.tr/etkinlik-merkezi",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Süleyman Demirel Üniversitesi",
    "tur": "universite",
    "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {
@@ -92,6 +101,13 @@
    "url": "https://isparta.bel.tr/sosyal-ve-kulturel-etkinlikler",
    "etkinlik_sayisi": 0,
    "durum": "sayfa genel bilgi içeriyor; tarihli etkinlik takvimi yok"
+  },
+  {
+   "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.iste.edu.tr/etkinlik-merkezi",
+   "etkinlik_sayisi": 0,
+   "durum": "hata: The read operation timed out"
   },
   {
    "ad": "Isparta Valiliği ve ilçe kaymakamlıkları",

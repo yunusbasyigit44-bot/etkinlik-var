@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-12-18T12:06+03:00",
+ "guncelleme": "2026-12-19T11:52+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -14,20 +14,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "ef655d922fb8",
-   "baslik": "Topraktan Veriye: Arkeolojinin Dijital Yolculuğu",
-   "tarih": "2026-12-18",
+   "id": "a58895b93448",
+   "baslik": "Vatan ve Kahramanlık Buluşmaları",
+   "tarih": "2026-12-21",
    "bitis": null,
-   "saat": "13:30",
+   "saat": "15:00",
    "ilce": "Merkez",
-   "mekan": "ADYÜ ARKEOLOJİ LABORATUVARI",
-   "kategori": "Diğer",
+   "mekan": "Mediko Sosyal Konferans Salonu",
+   "kategori": "Söyleşi",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Adıyaman Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/18/topraktan-veriye-arkeolojinin-dijital-yolculugu",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/18/topraktan-veriye-arkeolojinin-dijital-yolculugu/thumb/topraktan%20veriye.jpg"
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/21/vatan-ve-kahramanlik-bulusmalari",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/21/vatan-ve-kahramanlik-bulusmalari/thumb/vatan%20ve%20kahramanl%C4%B1k.jpg"
   },
   {
    "id": "adffe6765ed2",
@@ -62,6 +62,22 @@
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/26/fikirden-makaleye/thumb/t%C4%B1p%20fak%C3%BCltesi%20panel%20afi%C5%9Fi.png"
   },
   {
+   "id": "27cb92986d96",
+   "baslik": "Rönesans'ta Bilim, Sanat ve Felsefe",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Mustafa V. Koç Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/28/ronesansta-bilim-sanat-ve-felsefe",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/28/ronesansta-bilim-sanat-ve-felsefe/thumb/r%C3%B6nasans.jpg"
+  },
+  {
    "id": "ddd31234d9b8",
    "baslik": "Deprem Sonrası Değerler ve Sosyal Sermaye Araştırması Proje Kapanış Çalıştayı",
    "tarih": "2026-12-29",
@@ -83,7 +99,7 @@
    "ad": "Adıyaman Üniversitesi",
    "tur": "universite",
    "url": "https://adiyaman.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

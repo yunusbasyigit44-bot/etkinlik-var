@@ -1,5 +1,37 @@
 [
  {
+  "id": "866046c806da",
+  "baslik": "Dünya Eğitim Sistemleri Sergisi",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Atakum",
+  "mekan": "Ondokuz Mayıs Üniversitesi",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": "Sergi",
+  "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/sergi/dunya-egitim-sistemleri-sergisi",
+  "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/ke_ig_sergi_afis_11-12-2026.jpeg"
+ },
+ {
+  "id": "466c5169ff94",
+  "baslik": "Dünya Arapça Günü",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Atakum",
+  "mekan": "Ondokuz Mayıs Üniversitesi",
+  "kategori": "Anma / Tören",
+  "ucretsiz": true,
+  "ozet": "Kutlama",
+  "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/kutlama/dunya-arapca-gunu",
+  "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/arapca_gunu.jpeg"
+ },
+ {
   "id": "f27fbc082cdd",
   "baslik": "Bilim Kafe: Yaşam Boyu Öğrenme Yolculuğu",
   "tarih": "2026-12-17",

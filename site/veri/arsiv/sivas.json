@@ -1,5 +1,37 @@
 [
  {
+  "id": "9183cfbd8a7b",
+  "baslik": "Beyaz",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Merkez",
+  "mekan": "Atatürk Kültür Merkezi Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/beyaz",
+  "gorsel": null
+ },
+ {
+  "id": "a3bb58ebd1e5",
+  "baslik": "Evlilik Öncesi Eğitim Modül 4- Aile, Kadın ve Emek",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Sivas Cumhuriyet Üniversitesi",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Evlilik Öncesi Eğitim Modül 4- Aile, Kadın ve Emek",
+  "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19673-evlilik-oncesi-egitim-modul-4-aile-kadin-ve-emek",
+  "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Evlilik-oncesi-Egitim-Modul-4--Aile-Kadin-ve-Emek--14249.jpg"
+ },
+ {
   "id": "7897986f4742",
   "baslik": "Beyaz",
   "tarih": "2026-12-17",

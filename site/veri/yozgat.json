@@ -1,6 +1,6 @@
 {
  "il": "yozgat",
- "guncelleme": "2026-12-18T12:33+03:00",
+ "guncelleme": "2026-12-19T12:16+03:00",
  "ilceler": [
   "Merkez",
   "Akdağmadeni",
@@ -19,41 +19,9 @@
  ],
  "etkinlikler": [
   {
-   "id": "6ebdb62fe6c1",
-   "baslik": "3. Matematik Günleri - Polinomlar ve Sıfırları",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4307",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/a7da5957.png"
-  },
-  {
-   "id": "655de5d72f51",
-   "baslik": "Yeni Bir Dilde Yeni Bir Hayat: Göç, Dil ve Uyum",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4322",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/f1624b69.jpeg"
-  },
-  {
-   "id": "c278555fc814",
-   "baslik": "Bilim İletişimi Ofisi - İletişim Üzerine Sohbetler",
-   "tarih": "2026-12-18",
+   "id": "d1ccf736f264",
+   "baslik": "Konferans: Tam Donanımlı Dijital Hastane ve Yönetişim",
+   "tarih": "2026-12-22",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
@@ -63,8 +31,8 @@
    "ozet": null,
    "kaynak_ad": "Yozgat Bozok Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4323",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/c9e208aa.jpeg"
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4313",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/a849f4e8.png"
   },
   {
    "id": "0f823aedc729",
@@ -81,22 +49,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4324",
    "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/2c7166f1.jpeg"
-  },
-  {
-   "id": "d1ccf736f264",
-   "baslik": "Konferans: Tam Donanımlı Dijital Hastane ve Yönetişim",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4313",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/a849f4e8.png"
   },
   {
    "id": "c3327b6f19b0",
@@ -136,7 +88,7 @@
    "ad": "Yozgat Bozok Üniversitesi",
    "tur": "universite",
    "url": "https://www.bozok.edu.tr/",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

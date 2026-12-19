@@ -1,5 +1,21 @@
 [
  {
+  "id": "70165eaddd05",
+  "baslik": "COST Aksiyonları Bilgilendirme ve Kabul Sonrası Süreçleri Eğitimi",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "09:30",
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Bilimsel Etkinlikler",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/cost-aksiyonlari-bilgilendirme-ve-kabul-sonrasi-surecleri-egitimi/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/afis-1.jpeg"
+ },
+ {
   "id": "6e80be356ba2",
   "baslik": "Öğrenci Öğrenim ve Staj Hareketliliği Bilgilendirme Toplantısı",
   "tarih": "2026-12-17",
@@ -78,6 +94,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/kalite-ogrenci-elcisi-olmak-ister-misiniz/",
   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/kaliteogrencisielcisi-1.png"
+ },
+ {
+  "id": "1fc8529ba719",
+  "baslik": "4th ISEDIR 2026",
+  "tarih": "2026-12-15",
+  "bitis": "2026-12-18",
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": "Sempozyum",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/4th-isedir-2026/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/4theisedir-1.webp"
  },
  {
   "id": "57da3788f65f",

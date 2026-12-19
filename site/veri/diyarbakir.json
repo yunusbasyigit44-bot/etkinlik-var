@@ -1,6 +1,6 @@
 {
  "il": "diyarbakir",
- "guncelleme": "2026-12-18T12:15+03:00",
+ "guncelleme": "2026-12-19T11:59+03:00",
  "ilceler": [
   "Bağlar",
   "Bismil",
@@ -21,38 +21,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "6009bff32734",
-   "baslik": "Tartuffe",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Yenişehir",
-   "mekan": null,
-   "kategori": "Tiyatro",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "Diyarbakır Büyükşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.diyarbakir.bel.tr/etkinlikler/tartuffe",
-   "gorsel": "https://www.diyarbakir.bel.tr/uploads/medium_Tartuffe_Afis_0c1be89747.png"
-  },
-  {
-   "id": "3d3717ce8a34",
-   "baslik": "Grönholm Metodu",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Yenişehir",
-   "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
-   "gorsel": "veri/gorsel/dt-gronholm-metodu.webp"
-  },
   {
    "id": "0d5ca6d26b63",
    "baslik": "Grönholm Metodu",
@@ -427,14 +395,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Diyarbakır Büyükşehir Belediyesi",
-   "tur": "belediye",
-   "url": "https://www.diyarbakir.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {
@@ -457,6 +418,13 @@
    "url": "https://www.dicle.edu.tr/etkinlikler/tumu",
    "etkinlik_sayisi": 0,
    "durum": "hata: <urlopen error timed out>"
+  },
+  {
+   "ad": "Diyarbakır Büyükşehir Belediyesi",
+   "tur": "belediye",
+   "url": "https://www.diyarbakir.bel.tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Diyarbakır Valiliği",

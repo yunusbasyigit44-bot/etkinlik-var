@@ -1,6 +1,6 @@
 {
  "il": "kirsehir",
- "guncelleme": "2026-12-18T12:23+03:00",
+ "guncelleme": "2026-12-19T12:07+03:00",
  "ilceler": [
   "Merkez",
   "Akçakent",
@@ -25,7 +25,7 @@
    "kaynak_ad": "Kırşehir Belediyesi",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-mikenden-kiz-kacirma-ya-da-troya-faciasi",
-   "gorsel": "https://www.kirsehir.bel.tr/storage/events/DQjuWrV9tdo06Ribz2p7Vltf6WXqu4G9hxymqKdY.jpg"
+   "gorsel": null
   },
   {
    "id": "93e162c57bfa",
@@ -41,7 +41,7 @@
    "kaynak_ad": "Kırşehir Belediyesi",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-gec-kalanlar",
-   "gorsel": "https://www.kirsehir.bel.tr/storage/events/0DNm9lYpaaSiEOuehnCsmmzu8jHyCa9nMgroUF02.jpg"
+   "gorsel": null
   },
   {
    "id": "f246e8070448",
@@ -57,7 +57,7 @@
    "kaynak_ad": "Kırşehir Belediyesi",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/atatuerk-uen-kirsehir-e-gelisi",
-   "gorsel": "https://www.kirsehir.bel.tr/storage/events/4gSEWlqyE6Tr2vkMwa0C9PEXXkqVzgegF4PfcRns.jpg"
+   "gorsel": null
   },
   {
    "id": "2a6faefb16a1",
@@ -73,7 +73,7 @@
    "kaynak_ad": "Kırşehir Belediyesi",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-hisse-i-saiya",
-   "gorsel": "https://www.kirsehir.bel.tr/storage/events/tJZtQmpQfoLkkbGukmTC3CUojvZqfujgPMR4klWX.jpg"
+   "gorsel": null
   },
   {
    "id": "b691dca02ae6",
@@ -89,7 +89,7 @@
    "kaynak_ad": "Kırşehir Belediyesi",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-biz-asik-degiliz",
-   "gorsel": "https://www.kirsehir.bel.tr/storage/events/Jc5NI5BIdpDO2eutY6vTkEHSwkiAa0nT7IoDKIVX.jpg"
+   "gorsel": null
   }
  ],
  "kaynaklar": [

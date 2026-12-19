@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-18",
+ "guncelleme": "2026-12-19",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,32 +9,20 @@
    "elle": true
   },
   {
-   "id": "557b8a3351dd",
-   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "b2e1f3655ff8",
-   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
-  },
-  {
    "id": "316231a4620b",
    "not": "Antalya'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "761b6994ae3c",
-   "not": "Muğla'da festival havası."
+   "id": "9107d850cf39",
+   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
+  },
+  {
+   "id": "782db73b614e",
+   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "c215d4b42385",
    "not": "Muğla'da festival havası."
-  },
-  {
-   "id": "3b4058e80e80",
-   "not": "Eskişehir'de canlı müzik keyfi."
-  },
-  {
-   "id": "b27c2c9a923b",
-   "not": "Mersin'de canlı müzik keyfi."
   },
   {
    "id": "6a9957d4adb1",
@@ -42,6 +30,18 @@
   },
   {
    "id": "3a9f45014a53",
+   "not": "Eskişehir'de canlı müzik keyfi."
+  },
+  {
+   "id": "7ef69d4e9270",
+   "not": "İstanbul'da canlı müzik keyfi."
+  },
+  {
+   "id": "d284a0bce1ff",
+   "not": "Muğla'da festival havası."
+  },
+  {
+   "id": "9f865f1f561c",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
@@ -53,20 +53,20 @@
    "not": "Konya'da geleneksel ezgiler."
   },
   {
-   "id": "b580b41ff12b",
+   "id": "1b508cebb784",
+   "not": "Ankara'da geleneksel ezgiler."
+  },
+  {
+   "id": "0636d1998885",
    "not": "Denizli'de perde açılıyor."
   },
   {
-   "id": "dd509c57302b",
-   "not": "Adana'da kahkaha garantili bir akşam."
+   "id": "580587eda053",
+   "not": "Adana'da perde açılıyor."
   },
   {
-   "id": "a9a018f47ce9",
-   "not": "Konya'da perde açılıyor."
-  },
-  {
-   "id": "9593cab36ee1",
-   "not": "İzmir'de geleneksel ezgiler."
+   "id": "2107dee07e8e",
+   "not": "İstanbul'da perde açılıyor."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-18T12:26+03:00",
+ "guncelleme": "2026-12-19T12:09+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -34,22 +34,6 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
   },
   {
-   "id": "761b6994ae3c",
-   "baslik": "Marmara Koleji Okul Şenliği",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Bodrum",
-   "mekan": "Marmara Koleji Okul Kampüsü",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2850/Senlik-Marmara_Koleji_Okul_Senligi",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
-  {
    "id": "c215d4b42385",
    "baslik": "Yeni Yıl Şenliği",
    "tarih": "2026-12-18",
@@ -64,54 +48,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2857/Senlik-Yeni_Yil_Senligi",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
-  {
-   "id": "36230ffc4816",
-   "baslik": "LİDEA Girişim Programı III. Dönem Ön Kuluçka Demo Day",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/lidea-girisim-programi-iii_-donem-on-kulucka-demo-day-4793",
-   "gorsel": null
-  },
-  {
-   "id": "7595a4f1e66b",
-   "baslik": "Akademik Personele Yönelik Öğretimsel Uyarlamalar",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "14:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/akademik-personele-yonelik-ogretimsel-uyarlamalar-4765",
-   "gorsel": null
-  },
-  {
-   "id": "2002c07ba38c",
-   "baslik": "Akademik Personele Yönelik Öğretimsel Uyarlamalar Semineri",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "14:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/akademik-personele-yonelik-ogretimsel-uyarlamalar-semineri-4777",
-   "gorsel": null
   },
   {
    "id": "404f4c0bd42f",
@@ -144,6 +80,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2858/Senlik-Nar-Tugan_Etkinlikleri",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+  },
+  {
+   "id": "c046e5d988bb",
+   "baslik": "Öğrencinin Gözünde Köyceğiz",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "09:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/ogrencinin-gozunde-koycegiz-4795",
+   "gorsel": null
   },
   {
    "id": "1ef679016ccf",
@@ -258,6 +210,22 @@
    "gorsel": null
   },
   {
+   "id": "3093e3d68d1a",
+   "baslik": "Çocuk İstismarı İhmali Dersi Proje Sergisi",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "09:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Çocuk",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/cocuk-istismari-ihmali-dersi-proje-sergisi-4796",
+   "gorsel": null
+  },
+  {
    "id": "3279c5ae832b",
    "baslik": "Otelcilikte Kariyer",
    "tarih": "2026-12-23",
@@ -290,6 +258,22 @@
    "gorsel": null
   },
   {
+   "id": "8c013f80eb01",
+   "baslik": "Yüksekokulumuz Bölümler/Programlar Arası Bilgi Yarışması",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/yuksekokulumuz-bolumlerprogramlar-arasi-bilgi-yarismasi-4800",
+   "gorsel": null
+  },
+  {
    "id": "4d1396fe2066",
    "baslik": "Okul & Sektör Buluşmaları",
    "tarih": "2026-12-23",
@@ -303,22 +287,6 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/okul--sektor-bulusmalari-4788",
-   "gorsel": null
-  },
-  {
-   "id": "3d483c3887fc",
-   "baslik": "Öğrencinin Gözünde Köyceğiz",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "09:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/ogrencinin-gozunde-koycegiz-4795",
    "gorsel": null
   },
   {
@@ -399,6 +367,54 @@
    "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/guze-veda-konseri-4794",
+   "gorsel": null
+  },
+  {
+   "id": "296db3951524",
+   "baslik": "Uluslararası Salgın",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/uluslararasi-salgin-4797",
+   "gorsel": null
+  },
+  {
+   "id": "22c9ab14bb0f",
+   "baslik": "Turizm Öğrencileri Her Şey Dahil Sistemi Tartışıyor",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/turizm-ogrencileri-her-sey-dahil-sistemi-tartisiyor-4799",
+   "gorsel": null
+  },
+  {
+   "id": "e411bc15162c",
+   "baslik": "Erasmus Bilgilendirme Semineri",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "11:30",
+   "ilce": "Menteşe",
+   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/erasmus-bilgilendirme-semineri-4798",
    "gorsel": null
   },
   {
@@ -519,14 +535,14 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 17,
+   "etkinlik_sayisi": 19,
    "durum": "çalışıyor"
   },
   {
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 14,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {

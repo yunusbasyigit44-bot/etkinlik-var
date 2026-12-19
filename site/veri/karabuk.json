@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-18T12:35+03:00",
+ "guncelleme": "2026-12-19T12:17+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -10,70 +10,6 @@
   "Yenice"
  ],
  "etkinlikler": [
-  {
-   "id": "b52607a5e024",
-   "baslik": "Dünya Arapça Günü Etkinliği",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/18-12-2026-dunya-arapca-gunu-etkinligi-etkinlik-1133",
-   "gorsel": null
-  },
-  {
-   "id": "0428dbf4d1b5",
-   "baslik": "Tarih Meydanı: Osmanlıda Vakıf Kültürü",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/18-12-2026-tarih-meydani-osmanlida-vakif-kulturu-etkinlik-1134",
-   "gorsel": null
-  },
-  {
-   "id": "6b4c95c9b149",
-   "baslik": "Yolumuzu Aydınlatanlar: Bahaddin Gazi",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/18-12-2026-yolumuzu-aydinlatanlar-bahaddin-gazi-etkinlik-1135",
-   "gorsel": null
-  },
-  {
-   "id": "be85689c4838",
-   "baslik": "Kardeşlik Buluşması",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/18-12-2026-kardeslik-bulusmasi-etkinlik-1139",
-   "gorsel": null
-  },
   {
    "id": "bdba35fdc393",
    "baslik": "İHH Yetim Merkezli Dayanışma Lansmanı-Bilimin Zirveleri: Bilimin Zirve İnsanları ile Söyleşi",
@@ -272,7 +208,7 @@
    "ad": "Karabük Üniversitesi",
    "tur": "universite",
    "url": "https://takvim.karabuk.edu.tr/",
-   "etkinlik_sayisi": 16,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {

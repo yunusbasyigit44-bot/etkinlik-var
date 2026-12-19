@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-18T12:29+03:00",
+ "guncelleme": "2026-12-19T12:12+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,38 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "866046c806da",
-   "baslik": "Dünya Eğitim Sistemleri Sergisi",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Sergi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/sergi/dunya-egitim-sistemleri-sergisi",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/ke_ig_sergi_afis_11-12-2026.jpeg"
-  },
-  {
-   "id": "466c5169ff94",
-   "baslik": "Dünya Arapça Günü",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": "Kutlama",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/kutlama/dunya-arapca-gunu",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/arapca_gunu.jpeg"
-  },
   {
    "id": "f2e8b5365c72",
    "baslik": "Türkiye Yüzyılı Maarif Modeli Okul Öncesi Eğitim Programı Semineri",
@@ -116,6 +84,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/pinokyo-samsun-dob",
    "gorsel": null
+  },
+  {
+   "id": "1907d63107c5",
+   "baslik": "Bir Cumhuriyet Öğretmeninin Belleğimizdeki Yeri: Mustafa Fehmi Kubilay ve Menemen Hadisesi",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Panel",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/panel/bir-cumhuriyet-ogretmeninin-bellegimizdeki-yeri-mustafa-fehmi",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/mustafa_fehmi_kubilay_ve_menemen_hadisesi_.jpg"
   },
   {
    "id": "17710b17c5fe",
@@ -226,7 +210,7 @@
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

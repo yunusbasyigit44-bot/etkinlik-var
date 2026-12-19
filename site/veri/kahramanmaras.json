@@ -1,6 +1,6 @@
 {
  "il": "kahramanmaras",
- "guncelleme": "2026-12-18T12:25+03:00",
+ "guncelleme": "2026-12-19T12:09+03:00",
  "ilceler": [
   "Afşin",
   "Andırın",
@@ -15,22 +15,6 @@
   "Türkoğlu"
  ],
  "etkinlikler": [
-  {
-   "id": "fa79491c9b80",
-   "baslik": "Üniversite Tanıtım Günleri",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Onikişubat",
-   "mekan": "Yunus Emre Kongre ve Kültür Merkezi Sezai Karakoç Konferans Salonu",
-   "kategori": "Gençlik",
-   "ucretsiz": true,
-   "ozet": "KSÜ",
-   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=152",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2611271000576801.jpg"
-  },
   {
    "id": "9c638ce5aea8",
    "baslik": "Ord. Prof. Dr. Mükrimin Halil Yinanç'ı Anma Programı",
@@ -69,7 +53,7 @@
    "ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "tur": "universite",
    "url": "https://www.ksu.edu.tr/",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

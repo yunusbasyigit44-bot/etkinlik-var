@@ -1,5 +1,37 @@
 [
  {
+  "id": "f1f3845bc338",
+  "baslik": "Gelecek Nasıl Gelecek",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Döşemealtı",
+  "mekan": "Antalya Bilim Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Antalya Bilim Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.antalya.edu.tr/tr/etkinlikler/gelecek-nasil-gelecek",
+  "gorsel": null
+ },
+ {
+  "id": "ee0a2e474a38",
+  "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
+  "tarih": "2026-12-18",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Muratpaşa",
+  "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
+  "gorsel": null
+ },
+ {
   "id": "621994041511",
   "baslik": "Fındıkkıran",
   "tarih": "2026-12-17",
@@ -397,6 +429,22 @@
   "kaynak_ad": "Akdeniz Üniversitesi",
   "kaynak_tur": "universite",
   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/pdruam_oz_sefkat_atolyesi__yeni_yila_ozel-5881",
+  "gorsel": null
+ },
+ {
+  "id": "ec0752ec64cf",
+  "baslik": "8. Kampüste Staj, Gölge Yönetici ve Mezun İş Görüşmeleri Haftası",
+  "tarih": "2026-12-14",
+  "bitis": "2026-12-18",
+  "saat": "10:00",
+  "ilce": "Döşemealtı",
+  "mekan": "Turizm Fakültesi Ofisleri (B Blok 2. Kat)",
+  "kategori": "Kariyer",
+  "ucretsiz": true,
+  "ozet": "8. Kampüste Staj, Gölge Yönetici ve Mezun İş Görüşmeleri Haftası, 14–18 Aralık 2026 tarihlerinde öğrencileri ve mezunları sektör temsilcileriyle buluşturuyor.",
+  "kaynak_ad": "Antalya Bilim Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.antalya.edu.tr/tr/etkinlikler/staj-ve-golge-yoneticiligi-is-gorusmeleri-haftasi",
   "gorsel": null
  },
  {

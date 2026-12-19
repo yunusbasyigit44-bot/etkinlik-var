@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-18T12:06+03:00",
+ "guncelleme": "2026-12-19T11:52+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -19,86 +19,6 @@
   "Yüreğir"
  ],
  "etkinlikler": [
-  {
-   "id": "cd25ec4ab4d5",
-   "baslik": "Çevirmenlik: Yol Haritası, Süreç ve Hedefler",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": "16:15",
-   "ilce": "Sarıçam",
-   "mekan": "ATÜ Yusuf Has Hacib Kütüphanesi Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Etkinlik",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/141220261323_K_269_4988fd51-56d1-43fd-b1cb-73a75d15ac3e.jpg"
-  },
-  {
-   "id": "c607891f0d95",
-   "baslik": "İş Hukuku Eğitimi",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Seminer",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/161220261002_K_68_edf46dae-1bdc-494e-9088-6d71e1fba9b1.jpeg"
-  },
-  {
-   "id": "dd509c57302b",
-   "baslik": "Doğaçlama Düellosu",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "ATÜ Genç Ofis",
-   "kategori": "Komedi",
-   "ucretsiz": true,
-   "ozet": "Etkinlik",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/181220260829_K_449_0fa5a9de-7145-4629-8075-bb3adefbdabf.jpeg"
-  },
-  {
-   "id": "044666c4f2a7",
-   "baslik": "Madde Bağımlılığıyla Mücadele Eğitimi",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "M1 Blok Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Konferans",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/181220260838_K_449_b50d02a6-9b9c-470c-9fca-29de6cc64945.jpeg"
-  },
-  {
-   "id": "90fa325f8eed",
-   "baslik": "18. Mesleki ve Teknik Bilimler Kongresi",
-   "tarih": "2026-12-18",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "Çukurova Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çukurova Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cu.edu.tr/haber-detay/18-mesleki-ve-teknik-bilimler-kongresi/",
-   "gorsel": "https://www.cu.edu.tr/media/akpofdix/kongres.jpeg"
-  },
   {
    "id": "c0bff3166df1",
    "baslik": "Geçmem Gerek",
@@ -164,6 +84,22 @@
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/151220260913_K_1_77e86615-ba7a-4be7-a382-78af767501da.jpeg"
   },
   {
+   "id": "ea3848d4e48b",
+   "baslik": "Madde Bağımlılığıyla Mücadele",
+   "tarih": "2026-12-22",
+   "bitis": "2026-12-23",
+   "saat": "13:00",
+   "ilce": "Sarıçam",
+   "mekan": "M1 Blok Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminer",
+   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.atu.edu.tr",
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/181220261452_K_1_249b2bdb-0db3-40ef-bbf2-782c0a98b714.jpg"
+  },
+  {
    "id": "edae66021d55",
    "baslik": "Müfettiş",
    "tarih": "2026-12-22",
@@ -194,6 +130,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
+  },
+  {
+   "id": "4af8aed50312",
+   "baslik": "Eğiticilerin Eğitimi Programı",
+   "tarih": "2026-12-22",
+   "bitis": "2026-12-27",
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Online",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim",
+   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.atu.edu.tr",
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/181220261703_K_379_9de1f8ac-1a1b-4cba-9f9d-a67189acd20b.jpeg"
   },
   {
    "id": "b2072703676d",
@@ -308,6 +260,22 @@
    "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
+   "id": "cb70f3bede80",
+   "baslik": "Engelliliğin Medyada Görünürlüğü",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/engelliligin-medyada-gorunurlugu/",
+   "gorsel": "https://www.cu.edu.tr/media/4tlpqsea/seminer.jpg"
+  },
+  {
    "id": "c9971ec4ea78",
    "baslik": "Müfettiş",
    "tarih": "2026-12-26",
@@ -340,22 +308,6 @@
    "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
-   "id": "40718bb40f1d",
-   "baslik": "Geçmem Gerek",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
-   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/gecmem_gerek.jpg"
-  },
-  {
    "id": "7b8661f3edda",
    "baslik": "Karanlıkta Komedi",
    "tarih": "2026-12-26",
@@ -370,6 +322,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
+  },
+  {
+   "id": "40718bb40f1d",
+   "baslik": "Geçmem Gerek",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
+   "kategori": "Çocuk",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
+   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/gecmem_gerek.jpg"
   },
   {
    "id": "b885a2bbf290",
@@ -855,7 +823,7 @@
    "ad": "Adana Alparslan Türkeş BTÜ",
    "tur": "universite",
    "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {
