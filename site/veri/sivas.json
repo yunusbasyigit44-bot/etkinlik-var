@@ -1,6 +1,6 @@
 {
  "il": "sivas",
- "guncelleme": "2026-12-19T12:14+03:00",
+ "guncelleme": "2026-12-20T12:19+03:00",
  "ilceler": [
   "Merkez",
   "Akıncılar",
@@ -21,38 +21,6 @@
   "Zara"
  ],
  "etkinlikler": [
-  {
-   "id": "898c8d211773",
-   "baslik": "Beyaz",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Atatürk Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/beyaz",
-   "gorsel": "veri/gorsel/dt-beyaz.jpg"
-  },
-  {
-   "id": "833eec512248",
-   "baslik": "Beyaz",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Merkez",
-   "mekan": "Atatürk Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/beyaz",
-   "gorsel": "veri/gorsel/dt-beyaz.jpg"
-  },
   {
    "id": "95898a82fb97",
    "baslik": "Kral Olmak İstemeyen Aslan",
@@ -411,7 +379,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 17,
+   "etkinlik_sayisi": 15,
    "durum": "çalışıyor"
   },
   {

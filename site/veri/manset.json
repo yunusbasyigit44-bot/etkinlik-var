@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-19",
+ "guncelleme": "2026-12-20",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,44 +9,44 @@
    "elle": true
   },
   {
-   "id": "316231a4620b",
+   "id": "7108a8ac0210",
+   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
+  },
+  {
+   "id": "64a1b643dd3b",
+   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
+  },
+  {
+   "id": "b799e0e90e27",
    "not": "Antalya'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "9107d850cf39",
-   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "782db73b614e",
-   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "c215d4b42385",
    "not": "Muğla'da festival havası."
   },
   {
-   "id": "6a9957d4adb1",
-   "not": "Bursa'da festival havası."
-  },
-  {
-   "id": "3a9f45014a53",
-   "not": "Eskişehir'de canlı müzik keyfi."
-  },
-  {
-   "id": "7ef69d4e9270",
-   "not": "İstanbul'da canlı müzik keyfi."
-  },
-  {
    "id": "d284a0bce1ff",
    "not": "Muğla'da festival havası."
+  },
+  {
+   "id": "31b7567506e1",
+   "not": "Bursa'da festival havası."
   },
   {
    "id": "9f865f1f561c",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
+   "id": "ae9d7681c41f",
+   "not": "Eskişehir'de canlı müzik keyfi."
+  },
+  {
    "id": "9ff7f49a45cc",
    "not": "Bursa'da geleneksel ezgiler."
+  },
+  {
+   "id": "7d3466f59609",
+   "not": "Konya'da canlı müzik keyfi."
   },
   {
    "id": "bf1819c9f289",
@@ -57,16 +57,16 @@
    "not": "Ankara'da geleneksel ezgiler."
   },
   {
-   "id": "0636d1998885",
-   "not": "Denizli'de perde açılıyor."
+   "id": "17288e6e7629",
+   "not": "Kocaeli'de perde açılıyor."
   },
   {
-   "id": "580587eda053",
-   "not": "Adana'da perde açılıyor."
+   "id": "8dae0a1b44dd",
+   "not": "Ankara'da perde açılıyor."
   },
   {
-   "id": "2107dee07e8e",
-   "not": "İstanbul'da perde açılıyor."
+   "id": "2933c5b80294",
+   "not": "İzmir'de perde açılıyor."
   }
  ]
 }

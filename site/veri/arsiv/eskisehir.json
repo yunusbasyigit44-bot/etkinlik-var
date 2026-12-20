@@ -1,5 +1,37 @@
 [
  {
+  "id": "f3d967d89fe9",
+  "baslik": "Karakaya Eğitim Kampı",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "17:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Doğa & Gezi",
+  "ucretsiz": true,
+  "ozet": "Geziler ve Turlar",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899547",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0003f1c4de1.jpg"
+ },
+ {
+  "id": "3a9f45014a53",
+  "baslik": "Efe Çankal-Berkin Bayrak Keman Resitali",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "17:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser ve Dinletiler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/efe-cankal-berkin-bayrak-keman-resitali-1795163091",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2287097a3da.jpg"
+ },
+ {
   "id": "3b4058e80e80",
   "baslik": "Esra Berkman \"Müzeyyen İlkim Duydukoğlu Resitali",
   "tarih": "2026-12-18",

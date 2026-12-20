@@ -1,5 +1,21 @@
 [
  {
+  "id": "782db73b614e",
+  "baslik": "Fındıkkıran",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Yenişehir",
+  "mekan": "Mersin Opera Büyük Sahne",
+  "kategori": "Opera & Bale",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-mersin-dob",
+  "gorsel": null
+ },
+ {
   "id": "b27c2c9a923b",
   "baslik": "3 Piyanist 1 Piyano Konseri",
   "tarih": "2026-12-18",

@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-19T11:56+03:00",
+ "guncelleme": "2026-12-20T12:02+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,54 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "316231a4620b",
-   "baslik": "Fındıkkıran",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-antdob",
-   "gorsel": "veri/gorsel/dob-5-280.jpg"
-  },
-  {
-   "id": "8bd4947c0f5c",
-   "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
-   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
-  },
-  {
-   "id": "8e4871d165e3",
-   "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
-   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
-  },
   {
    "id": "1c731ba1dab8",
    "baslik": "Üç Kedi Bir Dilek",
@@ -536,6 +488,22 @@
    "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
   },
   {
+   "id": "e174f37e3293",
+   "baslik": "Okulumuz Orman",
+   "tarih": "2027-01-06",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/okulumuz-orman-antalya-dob",
+   "gorsel": "veri/gorsel/dob-5-3425.webp"
+  },
+  {
    "id": "13f5b77afb88",
    "baslik": "Yoldan Çıkan Oyun",
    "tarih": "2027-01-06",
@@ -653,7 +621,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 28,
+   "etkinlik_sayisi": 26,
    "durum": "çalışıyor"
   },
   {

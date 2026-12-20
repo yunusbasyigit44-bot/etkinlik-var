@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-19T12:02+03:00",
+ "guncelleme": "2026-12-20T12:07+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -35,38 +35,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afea1e852dd1.jpg"
   },
   {
-   "id": "f3d967d89fe9",
-   "baslik": "Karakaya Eğitim Kampı",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Geziler ve Turlar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899547",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0003f1c4de1.jpg"
-  },
-  {
-   "id": "3a9f45014a53",
-   "baslik": "Efe Çankal-Berkin Bayrak Keman Resitali",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/efe-cankal-berkin-bayrak-keman-resitali-1795163091",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2287097a3da.jpg"
-  },
-  {
    "id": "9f865f1f561c",
    "baslik": "Ruba Pekdemir Peker \"Resitali",
    "tarih": "2026-12-20",
@@ -99,22 +67,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2287cfe80fd.jpg"
   },
   {
-   "id": "9faaf6f2bddc",
-   "baslik": "Micro Kredi Hazırlama Toplantısı",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Toplantılar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/micro-kredi-hazirlama-toplantisi-1793961481",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b000435bc36f.jpg"
-  },
-  {
    "id": "ac2655331922",
    "baslik": "İlkay Ak ''Klarnet Konseri''",
    "tarih": "2026-12-21",
@@ -129,6 +81,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ilkay-ak-klarnet-konseri-1795160225",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004727c5488.jpg"
+  },
+  {
+   "id": "9faaf6f2bddc",
+   "baslik": "Micro Kredi Hazırlama Toplantısı",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Toplantılar",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/micro-kredi-hazirlama-toplantisi-1793961481",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b000435bc36f.jpg"
   },
   {
    "id": "d27e162098af",
@@ -705,6 +673,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/turk-halk-muzigi-personel-korosu-1796383227",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12ba6c0d0d5.jpg"
+  },
+  {
+   "id": "38bab792e2f3",
+   "baslik": "Editörün Masasından Hakemin Önüne: Dergi Seçiminden Yapay Zeka Beyanına Yayın Sürecinin İncelikleri",
+   "tarih": "2027-02-17",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Seminerler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/editorun-masasindan-hakemin-onune-dergi-seciminden-yapay-zeka-beyanina-yayin-1795767643",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0974fa85f7d.jpg"
+  },
+  {
+   "id": "02d0f67486b8",
+   "baslik": "Anadolu Üniversitesi 2026-2027 Akademik Yılı Bahar Dönemi Açılış Konseri",
+   "tarih": "2027-02-18",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/anadolu-universitesi-2026-2027-akademik-yili-bahar-donemi-acilis-konseri-1785393949",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b044234cab4b.jpg"
   }
  ],
  "kaynaklar": [

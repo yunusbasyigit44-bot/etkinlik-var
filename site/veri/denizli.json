@@ -1,6 +1,6 @@
 {
  "il": "denizli",
- "guncelleme": "2026-12-19T11:59+03:00",
+ "guncelleme": "2026-12-20T12:04+03:00",
  "ilceler": [
   "Pamukkale",
   "Merkezefendi",
@@ -23,38 +23,6 @@
   "Tavas"
  ],
  "etkinlikler": [
-  {
-   "id": "0636d1998885",
-   "baslik": "80 Günde Dünya Gezisi",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Merkezefendi",
-   "mekan": "Merkezefendi Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Merkezefendi Belediyesi Kültür-Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlik.aspx?etkinlik=BEVOX-2026-12-16-80-gunde-dunya-gezisi",
-   "gorsel": "https://www.merkezefendi.bel.tr/kultursanat/Content/yuklemeler/etkinlikler/BQF7Y16-12-2026-32-8OAF%C4%B0%C5%9E.jpg"
-  },
-  {
-   "id": "c9034aa88a5a",
-   "baslik": "80 Günde Dünya Gezisi",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Merkezefendi",
-   "mekan": "Merkezefendi Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Merkezefendi Belediyesi Kültür-Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlik.aspx?etkinlik=ZM6XW-2026-12-16-80-gunde-dunya-gezisi",
-   "gorsel": "https://www.merkezefendi.bel.tr/kultursanat/Content/yuklemeler/etkinlikler/ZM6XW16-12-2026-0-8OAF%C4%B0%C5%9E.jpg"
-  },
   {
    "id": "fbe70e632335",
    "baslik": "4.PAYDEA Semineri- Çin Atasözlerinde Çocuk Algısı",
@@ -90,18 +58,11 @@
  ],
  "kaynaklar": [
   {
-   "ad": "Merkezefendi Belediyesi Kültür-Sanat",
-   "tur": "belediye",
-   "url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlikler.aspx",
-   "etkinlik_sayisi": 2,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Pamukkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.pau.edu.tr/pau/tr/etkinlikler",
    "etkinlik_sayisi": 2,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "17 ilçe kaymakamlığı ve belediyeleri",
@@ -151,6 +112,13 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi yok"
+  },
+  {
+   "ad": "Merkezefendi Belediyesi Kültür-Sanat",
+   "tur": "belediye",
+   "url": "https://www.merkezefendi.bel.tr/kultursanat/etkinlikler.aspx",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Pamukkale Belediyesi",

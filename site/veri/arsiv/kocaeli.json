@@ -1,5 +1,37 @@
 [
  {
+  "id": "2db6b0508ffc",
+  "baslik": "Fortına Ekip Yollarda",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Gebze",
+  "mekan": "Arapçeşme Bilim Sanat Merkezi",
+  "kategori": "Çocuk",
+  "ucretsiz": true,
+  "ozet": "Çocuk Sineması",
+  "kaynak_ad": "Gebze Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.gebze.bel.tr/etkinlik/fortina-ekip-yollarda_1073.html",
+  "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129114233.jpg"
+ },
+ {
+  "id": "ccac24bb1b5f",
+  "baslik": "Kahraman Yarışçılar",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Gebze",
+  "mekan": "Beylikbağı Bilim Sanat Merkezi",
+  "kategori": "Çocuk",
+  "ucretsiz": true,
+  "ozet": "Çocuk Sineması",
+  "kaynak_ad": "Gebze Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.gebze.bel.tr/etkinlik/kahraman-yariscilar_1075.html",
+  "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129114651.jpg"
+ },
+ {
   "id": "cc7905c77697",
   "baslik": "Kendini Tüketmeden Yaşa - Klinik Psikolog Beyhan Budak",
   "tarih": "2026-12-16",

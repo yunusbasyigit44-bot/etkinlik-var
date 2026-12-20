@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-19T12:15+03:00",
+ "guncelleme": "2026-12-20T12:20+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,38 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "e499c21f3fa2",
-   "baslik": "Sessizlik! Kayıttayız!",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
-   "gorsel": "veri/gorsel/dt-sessizlik-kayittayiz.jpg"
-  },
-  {
-   "id": "fab9b7367875",
-   "baslik": "Sessizlik! Kayıttayız!",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
-   "gorsel": "veri/gorsel/dt-sessizlik-kayittayiz.jpg"
-  },
   {
    "id": "df73d1b1f891",
    "baslik": "Sıradan Kasabası",
@@ -148,7 +116,7 @@
    "kaynak_ad": "Karadeniz Teknik Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ktu.edu.tr/shmyo/etkinlik/insan-ticaretiyle-mucadele-farkindaligi",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/shmyo_cdf0fcfdd24a.jpg"
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/GFEZDL.jpg"
   },
   {
    "id": "ca6db71b6c3c",
@@ -572,7 +540,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 22,
+   "etkinlik_sayisi": 20,
    "durum": "çalışıyor"
   },
   {

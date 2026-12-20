@@ -1,5 +1,37 @@
 [
  {
+  "id": "f2e8b5365c72",
+  "baslik": "Türkiye Yüzyılı Maarif Modeli Okul Öncesi Eğitim Programı Semineri",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "09:00",
+  "ilce": "Atakum",
+  "mekan": "Ondokuz Mayıs Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Seminer",
+  "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/seminer/turkiye-yuzyili-maarif-modeli-okul-oncesi-egitim-programi",
+  "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/chatgpt_gorseli_10_ara_2026_09_57_32.jpg"
+ },
+ {
+  "id": "782db73b614e",
+  "baslik": "Fındıkkıran",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "İlkadım",
+  "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-samsun-dob",
+  "gorsel": null
+ },
+ {
   "id": "866046c806da",
   "baslik": "Dünya Eğitim Sistemleri Sergisi",
   "tarih": "2026-12-18",

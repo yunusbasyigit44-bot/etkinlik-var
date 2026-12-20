@@ -1,6 +1,6 @@
 {
  "il": "van",
- "guncelleme": "2026-12-19T12:16+03:00",
+ "guncelleme": "2026-12-20T12:21+03:00",
  "ilceler": [
   "İpekyolu",
   "Tuşba",
@@ -17,38 +17,6 @@
   "Saray"
  ],
  "etkinlikler": [
-  {
-   "id": "092f827ff8a0",
-   "baslik": "Karar",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "İpekyolu",
-   "mekan": "Van Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karar",
-   "gorsel": "veri/gorsel/dt-karar.webp"
-  },
-  {
-   "id": "3605c833249f",
-   "baslik": "Karar",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "İpekyolu",
-   "mekan": "Van Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karar",
-   "gorsel": "veri/gorsel/dt-karar.webp"
-  },
   {
    "id": "be15915be8d2",
    "baslik": "Çorap Gonzo",
@@ -311,7 +279,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 18,
+   "etkinlik_sayisi": 16,
    "durum": "çalışıyor"
   },
   {

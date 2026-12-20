@@ -1,5 +1,37 @@
 [
  {
+  "id": "0fb85fa926c7",
+  "baslik": "Uluslararası Gönül Elçileri Topluluğu “Uluslararası Gönül Elçileri Topluluğu Tanışma Kahvaltısı”",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Süleymanpaşa",
+  "mekan": "Tekirdağ Namık Kemal Üniversitesi",
+  "kategori": "Yemek",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://bhi.nku.edu.tr/haberler/uluslararasi-gonul-elcileri-toplulugu-uluslararasi-gonul-elcileri-toplulugu-tanisma-kahvaltisi/s/73132",
+  "gorsel": null
+ },
+ {
+  "id": "16ccfd3a91b4",
+  "baslik": "Kumpanya Topluluğu “Skeç Atölyesi” Yer: Değirmenaltı Genç Ofis",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "18:00",
+  "ilce": "Süleymanpaşa",
+  "mekan": "Tekirdağ Namık Kemal Üniversitesi",
+  "kategori": "Komedi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://bhi.nku.edu.tr/haberler/kumpanya-toplulugu-skec-atolyesi-yer-degirmenalti-genc-ofis/s/73130",
+  "gorsel": null
+ },
+ {
   "id": "66085e7043c5",
   "baslik": "Gıda Topluluğu \"İstanbul World Food Fuarı\"",
   "tarih": "2026-12-18",

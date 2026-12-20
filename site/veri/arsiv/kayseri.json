@@ -1,5 +1,21 @@
 [
  {
+  "id": "2f9540930058",
+  "baslik": "Kafesten Bir Kuş Uçtu",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Melikgazi",
+  "mekan": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-",
+  "gorsel": null
+ },
+ {
   "id": "dc05d040d0fb",
   "baslik": "Kayseri'nin Yetiştirdiği Anadolu Hikayeciliğinin Önemli İsimlerinden Biri: Emir KALKAN\"",
   "tarih": "2026-12-18",

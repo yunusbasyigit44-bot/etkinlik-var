@@ -1,6 +1,6 @@
 {
  "il": "kocaeli",
- "guncelleme": "2026-12-19T12:07+03:00",
+ "guncelleme": "2026-12-20T12:12+03:00",
  "ilceler": [
   "Başiskele",
   "Çayırova",
@@ -16,38 +16,6 @@
   "Körfez"
  ],
  "etkinlikler": [
-  {
-   "id": "2db6b0508ffc",
-   "baslik": "Fortına Ekip Yollarda",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Gebze",
-   "mekan": "Arapçeşme Bilim Sanat Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Çocuk Sineması",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/fortina-ekip-yollarda_1073.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129114233.jpg"
-  },
-  {
-   "id": "ccac24bb1b5f",
-   "baslik": "Kahraman Yarışçılar",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Gebze",
-   "mekan": "Beylikbağı Bilim Sanat Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Çocuk Sineması",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/kahraman-yariscilar_1075.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129114651.jpg"
-  },
   {
    "id": "5d84bf3ba79c",
    "baslik": "Ormanın Dostları",
@@ -134,7 +102,7 @@
    "ad": "Gebze Belediyesi",
    "tur": "belediye",
    "url": "https://www.gebze.bel.tr/json/etkinlik.json",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

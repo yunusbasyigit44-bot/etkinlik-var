@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-19T12:03+03:00",
+ "guncelleme": "2026-12-20T12:08+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "782db73b614e",
-   "baslik": "Fındıkkıran",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Yenişehir",
-   "mekan": "Mersin Opera Büyük Sahne",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-mersin-dob",
-   "gorsel": "veri/gorsel/dob-4-1409.webp"
-  },
   {
    "id": "eb6bce1282f4",
    "baslik": "Filistinli ve Türk Akademisyenler Gözünden Gazze Paneli",
@@ -192,6 +176,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-mersin-dob",
    "gorsel": "veri/gorsel/dob-4-1409.webp"
+  },
+  {
+   "id": "22918f67da5d",
+   "baslik": "Azerbaycan Ezgileriyle Bir Akşam",
+   "tarih": "2027-01-08",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Akdeniz",
+   "mekan": "Mersin Kültür Merkezi Şeref Salonu",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/fransiz-ezgileriyle-bir-aksam-mersin-dob",
+   "gorsel": null
   }
  ],
  "kaynaklar": [

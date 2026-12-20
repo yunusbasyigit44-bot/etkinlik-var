@@ -1,5 +1,37 @@
 [
  {
+  "id": "092f827ff8a0",
+  "baslik": "Karar",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "İpekyolu",
+  "mekan": "Van Kültür Merkezi Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karar",
+  "gorsel": null
+ },
+ {
+  "id": "3605c833249f",
+  "baslik": "Karar",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "İpekyolu",
+  "mekan": "Van Kültür Merkezi Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karar",
+  "gorsel": null
+ },
+ {
   "id": "f3d4ab4b7daa",
   "baslik": "Karar",
   "tarih": "2026-12-18",

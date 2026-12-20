@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-19T12:12+03:00",
+ "guncelleme": "2026-12-20T12:17+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,38 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "f2e8b5365c72",
-   "baslik": "Türkiye Yüzyılı Maarif Modeli Okul Öncesi Eğitim Programı Semineri",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminer",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/seminer/turkiye-yuzyili-maarif-modeli-okul-oncesi-egitim-programi",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/chatgpt_gorseli_10_ara_2026_09_57_32.jpg"
-  },
-  {
-   "id": "782db73b614e",
-   "baslik": "Fındıkkıran",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "İlkadım",
-   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-samsun-dob",
-   "gorsel": null
-  },
   {
    "id": "9789aa01a9e7",
    "baslik": "Fındıkkıran",
@@ -196,6 +164,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-samsun-dob",
    "gorsel": null
+  },
+  {
+   "id": "38f86429a47d",
+   "baslik": "Fındıkkıran",
+   "tarih": "2027-01-11",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "İlkadım",
+   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-samsun-dob",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -210,7 +194,7 @@
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

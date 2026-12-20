@@ -1,5 +1,21 @@
 [
  {
+  "id": "c5e72473e8d7",
+  "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"Mikenden Kız Kaçırma ya da Troya Faciası\"",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Kırşehir Belediyesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Kırşehir Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-mikenden-kiz-kacirma-ya-da-troya-faciasi",
+  "gorsel": null
+ },
+ {
   "id": "257239ecf50a",
   "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"N'ayır N'olamaz\"",
   "tarih": "2026-12-17",

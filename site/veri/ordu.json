@@ -1,6 +1,6 @@
 {
  "il": "ordu",
- "guncelleme": "2026-12-19T12:11+03:00",
+ "guncelleme": "2026-12-20T12:16+03:00",
  "ilceler": [
   "Altınordu",
   "Akkuş",
@@ -46,7 +46,7 @@
    "tur": "universite",
    "url": "https://odu.edu.tr/TumEtkinlikler",
    "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Altınordu Belediyesi",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "dd0e2d4fe4d3",
+  "baslik": "Tamtakır Komedi",
+  "tarih": "2026-12-19",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Merkez",
+  "mekan": "Niğde Belediyesi Kültür Merkezi",
+  "kategori": "Komedi",
+  "ucretsiz": false,
+  "ozet": null,
+  "kaynak_ad": "Niğde Belediyesi Kültür Online (tiyatro, gösteri)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kulturonline.nigde.bel.tr/etkinlikdetay.php?s=tamtakir-komed&q=191",
+  "gorsel": "https://kulturonline.nigde.bel.tr/upload/1796683336_362.jpg"
+ },
+ {
   "id": "dc089618d218",
   "baslik": "Curcuna",
   "tarih": "2026-12-05",

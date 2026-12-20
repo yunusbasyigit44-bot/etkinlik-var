@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-19T12:03+03:00",
+ "guncelleme": "2026-12-20T12:08+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -18,60 +18,83 @@
  ],
  "etkinlikler": [
   {
-   "id": "5c689e7f7c54",
-   "baslik": "SDÜMAK Kondisyon Günleri: Kara Kış",
-   "tarih": "2026-12-19",
+   "id": "ecceea5f9df2",
+   "baslik": "Doğanın Derinliklerinden Sağlıklı Yarınlara Yürüyüş Etkinliği",
+   "tarih": "2026-12-20",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
-   "mekan": "SDÜ Batı kampüsün batısında kalan Hayvan barınağını ve Jandarma Hatıra Ormanını Barındıran Tepe ve Çevresi Kayıköy/Isparta",
-   "kategori": "Doğa & Gezi",
+   "mekan": "Bezirgan Şelalesi Arkasından Sagalassos'a doğru giden toprak yollar",
+   "kategori": "Sağlık",
    "ucretsiz": true,
    "ozet": "Yürüyüş",
    "kaynak_ad": "Süleyman Demirel Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=52355C01-A060-EF09-161E-3A25962219FB"
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=BFDA2073-7FDC-13E3-E3BB-3A25911A5B6C"
   },
   {
-   "id": "14f1c6b1009d",
-   "baslik": "Kış Dönemi Toplantısı’26",
-   "tarih": "2026-12-19",
+   "id": "c6719bae00f0",
+   "baslik": "Doğanın Derinliklerinden Sağlıklı Yarınlara",
+   "tarih": "2026-12-20",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
-   "mekan": "Batı Yerleşkesi Mühendislik ve Doğa Bilimleri Fakültesi",
-   "kategori": "Söyleşi",
+   "mekan": "Bezirgan Şelalesi",
+   "kategori": "Sağlık",
    "ucretsiz": true,
-   "ozet": "Konferans",
+   "ozet": "Sportif Faaliyet",
    "kaynak_ad": "Süleyman Demirel Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=2B2A6A0E-460F-1DE8-DF85-3A259A88C90E"
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=E15DEAF8-38C1-E0AB-A072-3A259116DF49"
   },
   {
-   "id": "0a894f42afbe",
-   "baslik": "RİT TEKNOFEST: Yıllık Proje Takvimi ve Çalışma Planı Hazırlığı",
-   "tarih": "2026-12-19",
+   "id": "3ef1d816b66e",
+   "baslik": "Engelsiz Yaşam ve Afet Bilişimi İnovasyon Kampı",
+   "tarih": "2026-12-21",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
-   "mekan": "Isparta Uygulamalı Bilimler Üniversitesi Milli Teknoloji Atölyesi",
-   "kategori": "Bilim & Teknoloji",
+   "mekan": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "kategori": "Doğa & Gezi",
    "ucretsiz": true,
-   "ozet": "Workshop",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "ozet": null,
+   "kaynak_ad": "Isparta Uygulamalı Bilimler Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=B8D8DB3E-20E7-DACC-0548-3A258B9DBFE0"
+   "kaynak_url": "https://www.iste.edu.tr/etkinlik-merkezi/2026/12/21/968",
+   "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/968_event_1797597360.jpeg"
+  },
+  {
+   "id": "3cd482e3abab",
+   "baslik": "Doğu Akdeniz'de Kuzey Kıbrıs Türk Cumhuriyeti'nin Stratejik Önemi",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "kategori": "Anma / Tören",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.iste.edu.tr/etkinlik-merkezi/2026/12/24/969",
+   "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/969_event_1797597787.jpeg"
   }
  ],
  "kaynaklar": [
   {
+   "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.iste.edu.tr/etkinlik-merkezi",
+   "etkinlik_sayisi": 2,
+   "durum": "çalışıyor"
+  },
+  {
    "ad": "Süleyman Demirel Üniversitesi",
    "tur": "universite",
    "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {
@@ -101,13 +124,6 @@
    "url": "https://isparta.bel.tr/sosyal-ve-kulturel-etkinlikler",
    "etkinlik_sayisi": 0,
    "durum": "sayfa genel bilgi içeriyor; tarihli etkinlik takvimi yok"
-  },
-  {
-   "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.iste.edu.tr/etkinlik-merkezi",
-   "etkinlik_sayisi": 0,
-   "durum": "hata: The read operation timed out"
   },
   {
    "ad": "Isparta Valiliği ve ilçe kaymakamlıkları",

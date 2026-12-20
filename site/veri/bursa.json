@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-12-19T11:58+03:00",
+ "guncelleme": "2026-12-20T12:03+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -100,86 +100,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bakarsan-cumhuriyeti-gorursun",
    "gorsel": null
-  },
-  {
-   "id": "2f91af9816a4",
-   "baslik": "Nilüfer Belediyesi Pancar Deposu E-Spor Merkezi Açılıyor",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Nilüfer",
-   "mekan": "Nilüfer",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Nilüfer Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-belediyesi-pancar-deposu-e-spor-merkezi-aciliyor",
-   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5220.jpg"
-  },
-  {
-   "id": "6a9957d4adb1",
-   "baslik": "Nilüfer Yeni Yıl Festivali",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Nilüfer",
-   "mekan": "Nilüfer",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Nilüfer Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliZXTQ3",
-   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5222.jpg"
-  },
-  {
-   "id": "f6059c9a649a",
-   "baslik": "Scapin ve Yeni Dolapları",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/scapin-ve-yeni-dolaplari",
-   "gorsel": "veri/gorsel/dt-scapin-ve-yeni-dolaplari.jpg"
-  },
-  {
-   "id": "c4271d266969",
-   "baslik": "Kaspar",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Osmangazi",
-   "mekan": "Feraizcizade Oda Tiyatrosu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kaspar",
-   "gorsel": "veri/gorsel/dt-kaspar.webp"
-  },
-  {
-   "id": "876a073c975d",
-   "baslik": "Scapin ve Yeni Dolapları",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/scapin-ve-yeni-dolaplari",
-   "gorsel": "veri/gorsel/dt-scapin-ve-yeni-dolaplari.jpg"
   },
   {
    "id": "31b7567506e1",
@@ -907,7 +827,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 29,
+   "etkinlik_sayisi": 26,
    "durum": "çalışıyor"
   },
   {
@@ -921,7 +841,7 @@
    "ad": "Nilüfer Belediyesi",
    "tur": "belediye",
    "url": "https://www.nilufer.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

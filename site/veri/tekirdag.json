@@ -1,6 +1,6 @@
 {
  "il": "tekirdag",
- "guncelleme": "2026-12-19T12:14+03:00",
+ "guncelleme": "2026-12-20T12:19+03:00",
  "ilceler": [
   "Süleymanpaşa",
   "Çerkezköy",
@@ -15,38 +15,6 @@
   "Şarköy"
  ],
  "etkinlikler": [
-  {
-   "id": "0fb85fa926c7",
-   "baslik": "Uluslararası Gönül Elçileri Topluluğu “Uluslararası Gönül Elçileri Topluluğu Tanışma Kahvaltısı”",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Tekirdağ Namık Kemal Üniversitesi",
-   "kategori": "Yemek",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/uluslararasi-gonul-elcileri-toplulugu-uluslararasi-gonul-elcileri-toplulugu-tanisma-kahvaltisi/s/73132",
-   "gorsel": null
-  },
-  {
-   "id": "16ccfd3a91b4",
-   "baslik": "Kumpanya Topluluğu “Skeç Atölyesi” Yer: Değirmenaltı Genç Ofis",
-   "tarih": "2026-12-19",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Tekirdağ Namık Kemal Üniversitesi",
-   "kategori": "Komedi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/kumpanya-toplulugu-skec-atolyesi-yer-degirmenalti-genc-ofis/s/73130",
-   "gorsel": null
-  },
   {
    "id": "06876bdc95f6",
    "baslik": "Tiyatro Topluluğu “Diğer Yolcular”",
@@ -766,6 +734,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://bhi.nku.edu.tr/haberler/afet-toplulugu-donem-sonu-kapanis-etkinligi-yer-degirmenalti-genc-ofis/s/73332",
    "gorsel": null
+  },
+  {
+   "id": "8f440935238c",
+   "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Ziraat Konferans Salonu",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-ders/s/69407",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -773,7 +757,7 @@
    "ad": "Tekirdağ Namık Kemal Üniversitesi",
    "tur": "universite",
    "url": "https://bhi.nku.edu.tr/etkinlik",
-   "etkinlik_sayisi": 50,
+   "etkinlik_sayisi": 48,
    "durum": "çalışıyor"
   },
   {
