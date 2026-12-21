@@ -1,5 +1,37 @@
 [
  {
+  "id": "404f4c0bd42f",
+  "baslik": "Deve Güreşi",
+  "tarih": "2026-12-20",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Bodrum",
+  "mekan": "Çamlık Mahallesi Deve Güreşi Arenası",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bodrum Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2859/Deve_Guresi-Deve_Guresi",
+  "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+ },
+ {
+  "id": "d284a0bce1ff",
+  "baslik": "Nar-Tugan Etkinlikleri",
+  "tarih": "2026-12-20",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Bodrum",
+  "mekan": "Gündoğan Balıkçılar Kahvesi Önü",
+  "kategori": "Festival",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bodrum Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2858/Senlik-Nar-Tugan_Etkinlikleri",
+  "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+ },
+ {
   "id": "761b6994ae3c",
   "baslik": "Marmara Koleji Okul Şenliği",
   "tarih": "2026-12-18",
@@ -62,6 +94,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/akademik-personele-yonelik-ogretimsel-uyarlamalar-semineri-4777",
   "gorsel": null
+ },
+ {
+  "id": "c215d4b42385",
+  "baslik": "Yeni Yıl Şenliği",
+  "tarih": "2026-12-18",
+  "bitis": "2026-12-20",
+  "saat": "10:00",
+  "ilce": "Bodrum",
+  "mekan": "B.B Herodot Kültür Merkezi",
+  "kategori": "Festival",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bodrum Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2857/Senlik-Yeni_Yil_Senligi",
+  "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
  },
  {
   "id": "cef6cea093e9",

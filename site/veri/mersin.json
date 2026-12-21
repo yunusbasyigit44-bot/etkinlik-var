@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-20T12:08+03:00",
+ "guncelleme": "2026-12-21T13:43+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -200,7 +200,7 @@
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Mersin Üniversitesi",
@@ -256,7 +256,7 @@
    "tur": "kultur",
    "url": "https://mersin.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

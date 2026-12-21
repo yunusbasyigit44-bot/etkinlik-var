@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-20T12:14+03:00",
+ "guncelleme": "2026-12-21T14:05+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -34,70 +34,6 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
   },
   {
-   "id": "c215d4b42385",
-   "baslik": "Yeni Yıl Şenliği",
-   "tarih": "2026-12-18",
-   "bitis": "2026-12-20",
-   "saat": "10:00",
-   "ilce": "Bodrum",
-   "mekan": "B.B Herodot Kültür Merkezi",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2857/Senlik-Yeni_Yil_Senligi",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
-  {
-   "id": "404f4c0bd42f",
-   "baslik": "Deve Güreşi",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Bodrum",
-   "mekan": "Çamlık Mahallesi Deve Güreşi Arenası",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2859/Deve_Guresi-Deve_Guresi",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
-  {
-   "id": "d284a0bce1ff",
-   "baslik": "Nar-Tugan Etkinlikleri",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Bodrum",
-   "mekan": "Gündoğan Balıkçılar Kahvesi Önü",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2858/Senlik-Nar-Tugan_Etkinlikleri",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
-  {
-   "id": "c046e5d988bb",
-   "baslik": "Öğrencinin Gözünde Köyceğiz",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "09:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/ogrencinin-gozunde-koycegiz-4795",
-   "gorsel": null
-  },
-  {
    "id": "1ef679016ccf",
    "baslik": "Nar-Tugan Etkinlikleri",
    "tarih": "2026-12-21",
@@ -112,38 +48,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2860/Senlik-Nar-Tugan_Etkinlikleri",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
-  {
-   "id": "81d8f680c283",
-   "baslik": "Piyano Sınıf Konseri",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "12:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/piyano-sinif-konseri-4785",
-   "gorsel": null
-  },
-  {
-   "id": "2be1f41cd0e6",
-   "baslik": "Halk Eğitimi Merkezi ve Hemba Faaliyetleri",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/halk-egitimi-merkezi-ve-hemba-faaliyetleri-4782",
-   "gorsel": null
   },
   {
    "id": "5c6ad3268a09",
@@ -535,14 +439,14 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 19,
+   "etkinlik_sayisi": 16,
    "durum": "çalışıyor"
   },
   {
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 13,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {
@@ -557,7 +461,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Fethiye Belediyesi",
@@ -613,7 +517,7 @@
    "tur": "kultur",
    "url": "https://mugla.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

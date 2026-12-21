@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-20T12:17+03:00",
+ "guncelleme": "2026-12-21T14:14+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -188,14 +188,14 @@
    "tur": "kultur",
    "url": "https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/6",
    "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
    "etkinlik_sayisi": 2,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Canik, İlkadım, Atakum, Tekkeköy belediyeleri",
@@ -209,7 +209,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -258,7 +258,7 @@
    "tur": "kultur",
    "url": "https://samsun.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Yıllık festivaller (Samsun Kültür Yolu, Uluslararası Samsun Tiyatro, Bafra Balık…)",

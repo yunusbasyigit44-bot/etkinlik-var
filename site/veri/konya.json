@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-20T12:12+03:00",
+ "guncelleme": "2026-12-21T14:00+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -34,22 +34,6 @@
   "Yunak"
  ],
  "etkinlikler": [
-  {
-   "id": "7d3466f59609",
-   "baslik": "Klasik Kemençe - Müzik Atölyesi",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/klasik-kemence-muzik-atolyesi/1349",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/zohcZw_olGJhBvek746-1xMbxntc9ewc.jpeg"
-  },
   {
    "id": "10e4c66dfbab",
    "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
@@ -537,14 +521,14 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 19,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
    "tur": "belediye",
    "url": "https://www.konya.bel.tr/etkinlik",
-   "etkinlik_sayisi": 11,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 10,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Necmettin Erbakan Üniversitesi",
@@ -572,7 +556,7 @@
    "tur": "kultur",
    "url": "https://konya.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

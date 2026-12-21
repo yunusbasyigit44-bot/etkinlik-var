@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-20T12:02+03:00",
+ "guncelleme": "2026-12-21T13:14+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,38 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "1c731ba1dab8",
-   "baslik": "Üç Kedi Bir Dilek",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Muratpaşa",
-   "mekan": "H.i.k.m. Sanat Galerisi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
-   "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
-  },
-  {
-   "id": "72901ce565d6",
-   "baslik": "Üç Kedi Bir Dilek",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Muratpaşa",
-   "mekan": "H.i.k.m. Sanat Galerisi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
-   "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
-  },
   {
    "id": "cacf40f0c748",
    "baslik": "Müze Konseri",
@@ -213,6 +181,22 @@
    "kaynak_ad": "Akdeniz Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/akdeniz_universitesi_akademik_toreni_24122026-5913",
+   "gorsel": null
+  },
+  {
+   "id": "b61c827a81a9",
+   "baslik": "Klinik Rehber Hemşire Eğitim Programı",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Prof. Dr. Leman Birol Konferans Salonu",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/klinik_rehber_hemsire_egitim_programi-5915",
    "gorsel": null
   },
   {
@@ -621,21 +605,21 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 26,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 24,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Akdeniz Üniversitesi",
    "tur": "universite",
    "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {
@@ -692,7 +676,7 @@
    "tur": "kultur",
    "url": "https://antalya.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",

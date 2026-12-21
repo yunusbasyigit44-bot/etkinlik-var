@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-20T12:02+03:00",
+ "guncelleme": "2026-12-21T13:16+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -21,22 +21,6 @@
   "Yenipazar"
  ],
  "etkinlikler": [
-  {
-   "id": "6b15cd330fe7",
-   "baslik": "Sağlıkta Kalite Standartları (SKS) Kalite Yönetimi, Öz Değerlendirme ve İyileştirme Uygulamaları",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Efeler",
-   "mekan": "https://adusem.adu.edu.tr/?",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/saglikta-kalite-standartlari-sks-kalite-yonetimi-oz-degerlendirme-ve-iyilestirme-uygulamalari-2000148732",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103162605-7FPP7DDE94RUCR5QPPE3-000070638957461106058421.jpeg"
-  },
   {
    "id": "78e9df781f62",
    "baslik": "Mikro Yeterlilikler Öğrenci Oryantasyon Toplantıları",
@@ -251,7 +235,7 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 14,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {
@@ -273,14 +257,14 @@
    "tur": "kultur",
    "url": "https://aydin.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Efeler ve Nazilli belediyeleri",

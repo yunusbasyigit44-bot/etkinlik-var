@@ -1,5 +1,21 @@
 [
  {
+  "id": "7d3466f59609",
+  "baslik": "Klasik Kemençe - Müzik Atölyesi",
+  "tarih": "2026-12-20",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Selçuklu",
+  "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanatkonya.com/etkinlikler/klasik-kemence-muzik-atolyesi/1349",
+  "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/zohcZw_olGJhBvek746-1xMbxntc9ewc.jpeg"
+ },
+ {
   "id": "4a7622231488",
   "baslik": "Yunus Benem (Kumdan Şehir)",
   "tarih": "2026-12-19",

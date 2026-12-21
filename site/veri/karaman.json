@@ -1,6 +1,6 @@
 {
  "il": "karaman",
- "guncelleme": "2026-12-20T12:21+03:00",
+ "guncelleme": "2026-12-21T14:31+03:00",
  "ilceler": [
   "Merkez",
   "Ayrancı",
@@ -27,6 +27,38 @@
    "gorsel": null
   },
   {
+   "id": "1b8d7484018b",
+   "baslik": "HRV-ARDS Fakindalik Sahasi Etkinligi",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "12:00",
+   "ilce": "Merkez",
+   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4231",
+   "gorsel": null
+  },
+  {
+   "id": "b32808e59cb1",
+   "baslik": "Mücadele Sporlari Brans Tanitim Semineri",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4230",
+   "gorsel": null
+  },
+  {
    "id": "2882479b48b1",
    "baslik": "Egitim",
    "tarih": "2026-12-22",
@@ -40,6 +72,54 @@
    "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4218",
+   "gorsel": null
+  },
+  {
+   "id": "4bce0f75428b",
+   "baslik": "Dilek Topla Benim Için",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Merkez",
+   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4233",
+   "gorsel": null
+  },
+  {
+   "id": "8af595f4897e",
+   "baslik": "Kariyer Günleri",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "12:00",
+   "ilce": "Merkez",
+   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4234",
+   "gorsel": null
+  },
+  {
+   "id": "9f66ff3fc328",
+   "baslik": "Afetlerin Psikolojik ve Sosyal Etkileri Söylesisi",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4232",
    "gorsel": null
   },
   {
@@ -75,19 +155,35 @@
    "gorsel": null
   },
   {
-   "id": "b9c1b8b94f5d",
-   "baslik": "Seminer",
+   "id": "8656e286eef0",
+   "baslik": "Dünya Arapça Günü Programi",
    "tarih": "2026-12-23",
    "bitis": null,
-   "saat": "14:00",
+   "saat": "13:00",
    "ilce": "Merkez",
    "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Söyleşi",
+   "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4221",
+   "gorsel": null
+  },
+  {
+   "id": "2ea241f50527",
+   "baslik": "Mücadele Sporlari Brans Tanitim Semineri",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4235",
    "gorsel": null
   },
   {
@@ -192,7 +288,7 @@
    "ad": "Karamanoğlu Mehmetbey Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.kmu.edu.tr/index.aspx",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 17,
    "durum": "çalışıyor"
   },
   {
@@ -200,7 +296,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -228,7 +324,7 @@
    "tur": "kultur",
    "url": "https://karaman.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

@@ -1,14 +1,54 @@
 {
  "il": "igdir",
- "guncelleme": "2026-12-20T12:22+03:00",
+ "guncelleme": "2026-12-21T14:38+03:00",
  "ilceler": [
   "Merkez",
   "Aralık",
   "Karakoyunlu",
   "Tuzluca"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "1ae86599a728",
+   "baslik": "Kampüs Arena – Parkur Yarışması",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Iğdır Üniversitesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Iğdır Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/kampus-arena-parkur-yarsmas-53/register",
+   "gorsel": "https://www.igdir.edu.tr/web/image/58692-d42f6b1f/1.jfif"
+  },
+  {
+   "id": "d8dfef85dee1",
+   "baslik": "Panel - İklim Krizinin Eşiğinde Ülkemizin Yabani ve Kültürel Hayvan Biyoçeşitliliğine Bütüncül Yaklaşım",
+   "tarih": "2026-12-31",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Merkez",
+   "mekan": "Iğdır Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Iğdır Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/panel-iklim-krizinin-esiginde-ulkemizin-yabani-ve-kulturel-hayvan-biyocesitliligine-butuncul-yaklasm-54/register",
+   "gorsel": "https://www.igdir.edu.tr/web/image/58690-54f18d6a/WhatsApp%20Image%202026-12-18%20at%2015.40.13.jpeg"
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Iğdır Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.igdir.edu.tr/events/",
+   "etkinlik_sayisi": 2,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Aralık, Karakoyunlu, Tuzluca belediyeleri",
    "tur": "belediye",
@@ -21,7 +61,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -45,18 +85,11 @@
    "durum": "duyurular idari; etkinlik yok"
   },
   {
-   "ad": "Iğdır Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.igdir.edu.tr/events/",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
-  },
-  {
    "ad": "Iğdır İl Kültür ve Turizm Müdürlüğü",
    "tur": "kultur",
    "url": "https://igdir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

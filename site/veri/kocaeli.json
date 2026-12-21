@@ -1,6 +1,6 @@
 {
  "il": "kocaeli",
- "guncelleme": "2026-12-20T12:12+03:00",
+ "guncelleme": "2026-12-21T13:57+03:00",
  "ilceler": [
   "Başiskele",
   "Çayırova",
@@ -16,38 +16,6 @@
   "Körfez"
  ],
  "etkinlikler": [
-  {
-   "id": "5d84bf3ba79c",
-   "baslik": "Ormanın Dostları",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Gebze",
-   "mekan": "Gebze Kültür Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Çocuk Tiyatrosu",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/ormanin-dostlari_1068.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129113223.jpg"
-  },
-  {
-   "id": "17288e6e7629",
-   "baslik": "Bayram Temizliği - Oyunumuz Hanımlara Özeldir",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Gebze",
-   "mekan": "Gebze Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": "Yetişkin Tiyatrosu",
-   "kaynak_ad": "Gebze Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gebze.bel.tr/etkinlik/bayram-temizligi-oyunumuz-hanimlara-ozeldir_1069.html",
-   "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129113336.jpg"
-  },
   {
    "id": "0f3eb6787830",
    "baslik": "Gülümseten Hatıralar Yeni 80ler 90lar",
@@ -102,7 +70,7 @@
    "ad": "Gebze Belediyesi",
    "tur": "belediye",
    "url": "https://www.gebze.bel.tr/json/etkinlik.json",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {
@@ -159,7 +127,7 @@
    "tur": "kultur",
    "url": "https://kocaeli.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

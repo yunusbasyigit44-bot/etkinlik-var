@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-20T12:21+03:00",
+ "guncelleme": "2026-12-21T14:33+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -46,6 +46,38 @@
    "gorsel": null
   },
   {
+   "id": "349c163eaf5b",
+   "baslik": "İl Sağlık Müdürlüğünde Diyetisyenin Rölü",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10166",
+   "gorsel": null
+  },
+  {
+   "id": "3c1116587b1c",
+   "baslik": "\"Doğumunun 100. Yılında Rahmi Pehlivanlı Gelenekten Bugüne\" Rahmi Pehlivanlı Sanat Galerisi Açılışı",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10167",
+   "gorsel": null
+  },
+  {
    "id": "b014441b28f5",
    "baslik": "Geleceğe Hazırlık Konferans Serisi-IV",
    "tarih": "2026-12-24",
@@ -83,7 +115,7 @@
    "ad": "Kırıkkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {
@@ -98,7 +130,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -112,7 +144,7 @@
    "tur": "belediye",
    "url": "https://www.kirikkale.bel.tr/?sayfa=etkinlikler",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Kırıkkale Valiliği ve ilçe kaymakamlıkları",
@@ -126,7 +158,7 @@
    "tur": "kultur",
    "url": "https://kirikkale.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-20T12:08+03:00",
+ "guncelleme": "2026-12-21T13:42+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -18,38 +18,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "ecceea5f9df2",
-   "baslik": "Doğanın Derinliklerinden Sağlıklı Yarınlara Yürüyüş Etkinliği",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Bezirgan Şelalesi Arkasından Sagalassos'a doğru giden toprak yollar",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": "Yürüyüş",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=BFDA2073-7FDC-13E3-E3BB-3A25911A5B6C"
-  },
-  {
-   "id": "c6719bae00f0",
-   "baslik": "Doğanın Derinliklerinden Sağlıklı Yarınlara",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Bezirgan Şelalesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": "Sportif Faaliyet",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=E15DEAF8-38C1-E0AB-A072-3A259116DF49"
-  },
-  {
    "id": "3ef1d816b66e",
    "baslik": "Engelsiz Yaşam ve Afet Bilişimi İnovasyon Kampı",
    "tarih": "2026-12-21",
@@ -64,6 +32,70 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.iste.edu.tr/etkinlik-merkezi/2026/12/21/968",
    "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/968_event_1797597360.jpeg"
+  },
+  {
+   "id": "eaf7252e5205",
+   "baslik": "Hayat Kurtaran Akranlar: İlk Yardım Bilgilendirme Standları",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Eğirdir",
+   "mekan": "Eğirdir Sağlık Hizmetleri MYO Fuaye alanı",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sosyal Sorumluluk",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=33453267-6235-954A-9058-3A253E66D6DA"
+  },
+  {
+   "id": "abe1619869f4",
+   "baslik": "RİT TEKNOFEST: Başlangıç Değerlendirmesi ve Takım Hedeflerinin Belirlenmesi",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "YAZEM (100. Yıl derslikleri 3. kat)",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Workshop",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=014D8CAE-7C77-C75D-BB13-3A258FEACACC"
+  },
+  {
+   "id": "ef07d1a109ab",
+   "baslik": "Liselilere Yönelik Engelli Farkındalığı ve Empati Standı",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Özel Ahsem Özyürek Mesleki ve Teknik Anadolu Lisesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Sosyal Sorumluluk",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=5B63B7F8-8EFD-5500-5D33-3A259A82BDAB"
+  },
+  {
+   "id": "78e228cdc56c",
+   "baslik": "Dünya Arapça Günü",
+   "tarih": "2026-12-21",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Lütfü Çakmakçı Kültür Merkezi",
+   "kategori": "Anma / Tören",
+   "ucretsiz": true,
+   "ozet": "Anma Programı",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=000AF986-4AB2-651E-2354-3A2571B92ECF"
   },
   {
    "id": "3cd482e3abab",
@@ -84,16 +116,16 @@
  ],
  "kaynaklar": [
   {
-   "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.iste.edu.tr/etkinlik-merkezi",
-   "etkinlik_sayisi": 2,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Süleyman Demirel Üniversitesi",
    "tur": "universite",
    "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "etkinlik_sayisi": 4,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.iste.edu.tr/etkinlik-merkezi",
    "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
@@ -137,7 +169,7 @@
    "tur": "kultur",
    "url": "https://isparta.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

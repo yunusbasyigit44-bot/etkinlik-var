@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-20T11:58+03:00",
+ "guncelleme": "2026-12-21T13:03+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -50,6 +50,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.atu.edu.tr",
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/151220260913_K_1_77e86615-ba7a-4be7-a382-78af767501da.jpeg"
+  },
+  {
+   "id": "9e8aba17445a",
+   "baslik": "Eğiticilerin Eğitimi Programı",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Sarıçam",
+   "mekan": "Çevrim İçi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim",
+   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.atu.edu.tr",
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/181220261432_K_g_1_3b752e2a-76b5-4379-aa5b-ecef3e770fa3.jpeg"
   },
   {
    "id": "ea3848d4e48b",
@@ -306,6 +322,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
+  },
+  {
+   "id": "84b3b8c885be",
+   "baslik": "Türkiye'nin Yeni Yüzyılı \"Terörsüz Türkiye Konferansı\"",
+   "tarih": "2026-12-28",
+   "bitis": "2026-12-29",
+   "saat": "16:30",
+   "ilce": "Sarıçam",
+   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferans",
+   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.atu.edu.tr",
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/211220261109_K_1_1eee67a4-c48e-4a7d-a53a-9fe7f3b407b0.jpeg"
   },
   {
    "id": "b885a2bbf290",
@@ -778,20 +810,20 @@
    "tur": "belediye",
    "url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "etkinlik_sayisi": 20,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Devlet Tiyatroları Adana",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 19,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Adana Alparslan Türkeş BTÜ",
    "tur": "universite",
    "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {
@@ -827,7 +859,7 @@
    "tur": "kultur",
    "url": "https://adana.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Altın Koza Film Festivali",

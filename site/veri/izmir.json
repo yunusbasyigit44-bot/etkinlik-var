@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-20T12:11+03:00",
+ "guncelleme": "2026-12-21T13:50+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -227,43 +227,11 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-10/ec7a1506-f101-4fd1-b446-f760595bed7b-zjeho5of.jpeg"
   },
   {
-   "id": "b52d5f4a2fc2",
-   "baslik": "Yuko",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yuko",
-   "gorsel": "veri/gorsel/dt-yuko.jpg"
-  },
-  {
-   "id": "520c055bfb59",
-   "baslik": "Otobüs Durağında Üç Bencil",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
-   "gorsel": "veri/gorsel/dt-otobus-duraginda-uc-bencil.jpg"
-  },
-  {
-   "id": "c866fc8bcec7",
+   "id": "fe6a1e87226b",
    "baslik": "İzmir Yeni Yıl Festivali",
-   "tarih": "2026-12-20",
+   "tarih": "2026-12-21",
    "bitis": null,
-   "saat": "15:00",
+   "saat": "17:30",
    "ilce": "Konak",
    "mekan": "Kültürpark Kaskatlı Havuz",
    "kategori": "Festival",
@@ -272,39 +240,7 @@
    "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-14/fb17a135-f4ce-4f1a-9e88-d03d9566f48b-suais3we.jpg"
-  },
-  {
-   "id": "2933c5b80294",
-   "baslik": "İzmir Tiyatro Günleri / Aşk, Kadınlar ve Öteki Şeyler",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Kültürpark İzmir Sanat",
-   "kategori": "Tiyatro",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-11/be9f5dad-9773-4f26-be11-ecce597d831a-0owchmwx.jpeg"
-  },
-  {
-   "id": "0ca96faafd91",
-   "baslik": "İzmir Tiyatro Günleri / Kaçış",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Elhamra Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-11/4f21487d-c937-41f6-9b76-fc35b8199f96-tm5qjrjl.jpeg"
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/6d821b99-e990-4371-8a13-109c40ed18f6-b5jvso5l.jpg"
   },
   {
    "id": "5b38a5aa6108",
@@ -337,6 +273,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-11/19b303f6-66cc-41f8-a690-16a5ca446087-uw3gtjoq.jpeg"
+  },
+  {
+   "id": "95e477b5dea0",
+   "baslik": "İzmir Yeni Yıl Festivali",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": "17:30",
+   "ilce": "Konak",
+   "mekan": "Kültürpark Kaskatlı Havuz",
+   "kategori": "Festival",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/533dd552-998e-4bea-91bb-66cdd903c6c4-1iftjkzd.jpg"
   },
   {
    "id": "9593cab36ee1",
@@ -419,6 +371,22 @@
    "gorsel": "veri/gorsel/dob-3-3281.webp"
   },
   {
+   "id": "384c5617bf07",
+   "baslik": "İzmir Yeni Yıl Festivali",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "17:30",
+   "ilce": "Konak",
+   "mekan": "Kültürpark Kaskatlı Havuz",
+   "kategori": "Festival",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/82d16293-0a52-4cf7-8d3f-767f977a9384-4ldwmlo1.jpg"
+  },
+  {
    "id": "64ee873e434c",
    "baslik": "İzmir Tiyatro Günleri / 444",
    "tarih": "2026-12-23",
@@ -465,6 +433,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik",
    "gorsel": "veri/gorsel/dt-sessizlik.jpg"
+  },
+  {
+   "id": "9daf386f385a",
+   "baslik": "İzmir Yeni Yıl Festivali",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "17:30",
+   "ilce": "Konak",
+   "mekan": "Kültürpark Kaskatlı Havuz",
+   "kategori": "Festival",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/4fb01474-9f05-4dee-b7eb-d2dcfc8af487-wb4bocr2.jpg"
   },
   {
    "id": "c7042e3a2dae",
@@ -563,6 +547,22 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-08/875240de-09e6-4fba-8ab4-2a3ff7aa5c79-5jkitzrg.jpeg"
   },
   {
+   "id": "1da76262c4e6",
+   "baslik": "İzmir Yeni Yıl Festivali",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "17:30",
+   "ilce": "Konak",
+   "mekan": "Kültürpark Kaskatlı Havuz",
+   "kategori": "Festival",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/2ec2dbff-2539-414d-a24f-4610cde5920e-sbhp1eue.jpg"
+  },
+  {
    "id": "770dce81a738",
    "baslik": "İlerleme",
    "tarih": "2026-12-25",
@@ -609,6 +609,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
+  },
+  {
+   "id": "148077282b21",
+   "baslik": "İzmir Yeni Yıl Festivali",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Konak",
+   "mekan": "Kültürpark Kaskatlı Havuz",
+   "kategori": "Festival",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/9dbd00f9-154e-4faf-a5b2-6cb6b78f9c31-djp3o44k.jpg"
   },
   {
    "id": "0ee8985bc6fc",
@@ -785,6 +801,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gumus-patenler",
    "gorsel": "veri/gorsel/dt-gumus-patenler.jpg"
+  },
+  {
+   "id": "cab8ea9115b0",
+   "baslik": "İzmir Yeni Yıl Festivali",
+   "tarih": "2026-12-27",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Konak",
+   "mekan": "Kültürpark Kaskatlı Havuz",
+   "kategori": "Festival",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/893ec963-171d-4a76-aa9c-88af0a556ecb-tzgmo2n5.jpg"
   },
   {
    "id": "2f184e9692be",
@@ -1315,6 +1347,22 @@
    "gorsel": "veri/gorsel/dt-kirmizi-kanatli-baykus.jpg"
   },
   {
+   "id": "89e10a111134",
+   "baslik": "45.Uluslararası Efes Selçuk Deve Güreşleri Festivali",
+   "tarih": "2027-01-17",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Selçuk",
+   "mekan": "Pamucak Efes Selçuk",
+   "kategori": "Festival",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/a1269b22-99c1-4865-9667-14f7e9fa87d3-3y2qxdjf.jpg"
+  },
+  {
    "id": "1c25905d582b",
    "baslik": "2027 İzmir Uluslararası Çoksesli Korolar Festivali",
    "tarih": "2027-01-17",
@@ -1352,14 +1400,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 42,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 40,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "tur": "belediye",
    "url": "https://kultursanat.izmir.bel.tr/",
-   "etkinlik_sayisi": 32,
+   "etkinlik_sayisi": 37,
    "durum": "çalışıyor"
   },
   {
@@ -1367,7 +1415,7 @@
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Bornova Belediyesi",
@@ -1444,7 +1492,7 @@
    "tur": "kultur",
    "url": "https://izmir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   }
  ]
 }

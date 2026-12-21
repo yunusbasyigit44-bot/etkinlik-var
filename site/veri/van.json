@@ -1,6 +1,6 @@
 {
  "il": "van",
- "guncelleme": "2026-12-20T12:21+03:00",
+ "guncelleme": "2026-12-21T14:27+03:00",
  "ilceler": [
   "İpekyolu",
   "Tuşba",
@@ -17,22 +17,6 @@
   "Saray"
  ],
  "etkinlikler": [
-  {
-   "id": "be15915be8d2",
-   "baslik": "Çorap Gonzo",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "İpekyolu",
-   "mekan": "Erhan Gökgücü DT Genç Sahne",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cg",
-   "gorsel": null
-  },
   {
    "id": "f1fff7c2ad9c",
    "baslik": "Papağan Kaçtı",
@@ -279,8 +263,8 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 16,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 15,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Büyükşehir Şehir Tiyatrosu",
@@ -336,7 +320,7 @@
    "tur": "kultur",
    "url": "https://van.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Yıllık festivaller (Van Kahvaltı Festivali, Akdamar Etkinlikleri, Van Gölü Kültür Şenliği…)",
@@ -357,7 +341,7 @@
    "tur": "belediye",
    "url": "https://www.ipekyolu.bel.tr/etkinlikler",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error timed out>"
   }
  ]
 }

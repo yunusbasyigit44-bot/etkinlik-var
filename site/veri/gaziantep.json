@@ -1,6 +1,6 @@
 {
  "il": "gaziantep",
- "guncelleme": "2026-12-20T12:07+03:00",
+ "guncelleme": "2026-12-21T13:38+03:00",
  "ilceler": [
   "Şahinbey",
   "Şehitkamil",
@@ -60,6 +60,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler/bir-gelenegin-zerafeti-sanatin-farkli-disiplinlerinde-yeniden-hayat-buluyor-1529",
    "gorsel": "https://dosya.gaziantep.bel.tr/uploads/new/2026/12/a369a8e2-8923-4b5f-a9e1-cec7e0e3ee05_original.jpg"
+  },
+  {
+   "id": "680a3e1bd978",
+   "baslik": "II. Gaziantep Ulusal Resim Çalıştayı ve Sergisi Sanatseverlerle Buluşuyor",
+   "tarih": "2026-12-21",
+   "bitis": "2026-12-25",
+   "saat": "08:00",
+   "ilce": "Şahinbey",
+   "mekan": "Kahraman Emmioğlu Kültür ve Sanat Merkezi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "Çalıştay",
+   "kaynak_ad": "Gaziantep Büyükşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler/ii-gaziantep-ulusal-resim-calistayi-ve-sergisi-sanatseverlerle-bulusuyor-1538",
+   "gorsel": "https://dosya.gaziantep.bel.tr/uploads/new/2026/12/a381ccb1-e618-440e-aea5-74e263189e33_original.jpg"
   }
  ],
  "kaynaklar": [
@@ -67,7 +83,7 @@
    "ad": "Gaziantep Büyükşehir Belediyesi",
    "tur": "belediye",
    "url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {
@@ -75,7 +91,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gaziantep Valiliği ve 9 ilçe kaymakamlığı",
@@ -96,7 +112,7 @@
    "tur": "kultur",
    "url": "https://gaziantep.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",

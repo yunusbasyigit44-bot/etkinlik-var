@@ -1,6 +1,6 @@
 {
  "il": "tekirdag",
- "guncelleme": "2026-12-20T12:19+03:00",
+ "guncelleme": "2026-12-21T14:19+03:00",
  "ilceler": [
   "Süleymanpaşa",
   "Çerkezköy",
@@ -15,54 +15,6 @@
   "Şarköy"
  ],
  "etkinlikler": [
-  {
-   "id": "06876bdc95f6",
-   "baslik": "Tiyatro Topluluğu “Diğer Yolcular”",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Rektörlük Konf. Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/tiyatro-toplulugu-diger-yolcular/s/73143",
-   "gorsel": null
-  },
-  {
-   "id": "58bef3f95ef1",
-   "baslik": "Arkeoloji Topluluğu \"Arkeoloji Quiz Night 2”",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Tekirdağ Namık Kemal Üniversitesi",
-   "kategori": "Gençlik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/arkeoloji-toplulugu-arkeoloji-quiz-night-2/s/73347",
-   "gorsel": null
-  },
-  {
-   "id": "462829ed1113",
-   "baslik": "Yoga ve Yaşam Topluluğu \"Online Yüz Yogası\"",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "21:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Tekirdağ Namık Kemal Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/yoga-ve-yasam-toplulugu-online-yuz-yogasi/s/72874",
-   "gorsel": null
-  },
   {
    "id": "6e4f6376e4d2",
    "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
@@ -750,6 +702,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-ders/s/69407",
    "gorsel": null
+  },
+  {
+   "id": "397e785c3c68",
+   "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Ziraat Konferans Salonu",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-ders/s/69417",
+   "gorsel": null
+  },
+  {
+   "id": "990a5f45c0dc",
+   "baslik": "Gıda Mühendisliği Bölümü \"Gıda İnovasyon Kümelenmesi Bilgilendirme Günü\"",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Rektörlük Konf. Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/gida-muhendisligi-bolumu-gida-inovasyon-kumelenmesi-bilgilendirme-gunu/s/73034",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -757,7 +741,7 @@
    "ad": "Tekirdağ Namık Kemal Üniversitesi",
    "tur": "universite",
    "url": "https://bhi.nku.edu.tr/etkinlik",
-   "etkinlik_sayisi": 48,
+   "etkinlik_sayisi": 46,
    "durum": "çalışıyor"
   },
   {
@@ -765,7 +749,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -807,7 +791,7 @@
    "tur": "kultur",
    "url": "https://tekirdag.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Yıllık festivaller (Tekirdağ Kiraz, Şarköy, Rakı Festivali…)",

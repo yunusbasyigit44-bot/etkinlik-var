@@ -1,5 +1,37 @@
 [
  {
+  "id": "ecceea5f9df2",
+  "baslik": "Doğanın Derinliklerinden Sağlıklı Yarınlara Yürüyüş Etkinliği",
+  "tarih": "2026-12-20",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Bezirgan Şelalesi Arkasından Sagalassos'a doğru giden toprak yollar",
+  "kategori": "Sağlık",
+  "ucretsiz": true,
+  "ozet": "Yürüyüş",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=BFDA2073-7FDC-13E3-E3BB-3A25911A5B6C"
+ },
+ {
+  "id": "c6719bae00f0",
+  "baslik": "Doğanın Derinliklerinden Sağlıklı Yarınlara",
+  "tarih": "2026-12-20",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Bezirgan Şelalesi",
+  "kategori": "Sağlık",
+  "ucretsiz": true,
+  "ozet": "Sportif Faaliyet",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=E15DEAF8-38C1-E0AB-A072-3A259116DF49"
+ },
+ {
   "id": "5c689e7f7c54",
   "baslik": "SDÜMAK Kondisyon Günleri: Kara Kış",
   "tarih": "2026-12-19",

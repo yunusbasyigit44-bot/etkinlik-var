@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-20T12:15+03:00",
+ "guncelleme": "2026-12-21T14:06+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -27,6 +27,86 @@
    "gorsel": "https://www.alparslan.edu.tr/images/event/1797589596.jpg"
   },
   {
+   "id": "ba8672667637",
+   "baslik": "Rahve Konuşmaları-73",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/rahve-konusmalari-73-9887",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797849389.jpg"
+  },
+  {
+   "id": "80358570bac9",
+   "baslik": "Fetih",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/fetih-9883",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797835153.jpg"
+  },
+  {
+   "id": "90f87152a259",
+   "baslik": "Rahve Konuşmaları-72",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/rahve-konusmalari-72-9886",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797849282.jpg"
+  },
+  {
+   "id": "3fb11b99840c",
+   "baslik": "Evrim Çalıştayı",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/evrim-calistayi-9882",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797832219.jpg"
+  },
+  {
+   "id": "74e3b23258bf",
+   "baslik": "Yücel TUĞRUL Konseri",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/yucel-tugrul-konseri-9884",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797835466.jpg"
+  },
+  {
    "id": "4e98a2013963",
    "baslik": "Düşünceler ve Sohbetler",
    "tarih": "2026-12-25",
@@ -41,6 +121,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/dusunceler-ve-sohbetler-9874",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1797589843.jpg"
+  },
+  {
+   "id": "b7bfcd0fe021",
+   "baslik": "Sömürgeciliğin Arka Odası",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/somurgeciligin-arka-odasi-9885",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797843238.jpg"
   },
   {
    "id": "dd98a6e5dd4a",
@@ -64,7 +160,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {
@@ -72,7 +168,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",
@@ -121,7 +217,7 @@
    "tur": "kultur",
    "url": "https://mus.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

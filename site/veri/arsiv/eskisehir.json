@@ -1,5 +1,37 @@
 [
  {
+  "id": "9f865f1f561c",
+  "baslik": "Ruba Pekdemir Peker \"Resitali",
+  "tarih": "2026-12-20",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser ve Dinletiler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-resitali-1795163023",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2287b23a171.jpg"
+ },
+ {
+  "id": "ae9d7681c41f",
+  "baslik": "Ruba Pekdemir Peker \"Sınıf Konseri",
+  "tarih": "2026-12-20",
+  "bitis": null,
+  "saat": "16:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser ve Dinletiler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-sinif-konseri-1795162935",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2287cfe80fd.jpg"
+ },
+ {
   "id": "f3d967d89fe9",
   "baslik": "Karakaya Eğitim Kampı",
   "tarih": "2026-12-19",

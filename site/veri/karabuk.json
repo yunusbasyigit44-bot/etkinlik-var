@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-20T12:22+03:00",
+ "guncelleme": "2026-12-21T14:40+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -88,6 +88,22 @@
    "kaynak_ad": "Karabük Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://takvim.karabuk.edu.tr/24-12-2026-uc-aylar-sohbetleribeyefendilere-yonelik-etkinlik-1141",
+   "gorsel": null
+  },
+  {
+   "id": "8ae6b20c4bb5",
+   "baslik": "UDEF - Kuran-ı Kerimi Güzel Okuma Yarışması",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": "Kültür ve Sanat Etkinlikleri",
+   "kaynak_ad": "Karabük Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://takvim.karabuk.edu.tr/24-12-2026-udef---kuran-i-kerimi-guzel-okuma-yarismasi-etkinlik-1151",
    "gorsel": null
   },
   {
@@ -208,7 +224,7 @@
    "ad": "Karabük Üniversitesi",
    "tur": "universite",
    "url": "https://takvim.karabuk.edu.tr/",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {
@@ -216,7 +232,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -244,7 +260,7 @@
    "tur": "kultur",
    "url": "https://karabuk.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

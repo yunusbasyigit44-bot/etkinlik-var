@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-20T12:20+03:00",
+ "guncelleme": "2026-12-21T14:22+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,22 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "df73d1b1f891",
-   "baslik": "Sıradan Kasabası",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
-   "gorsel": "veri/gorsel/dt-siradan-kasabasi.webp"
-  },
   {
    "id": "155656d97418",
    "baslik": "“Sağlıklı Aile, Güçlü Birey” Paneli",
@@ -229,6 +213,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3713",
    "gorsel": "https://www.trabzon.edu.tr/storage/2026/12/15/e1ffe214-db11-41cb-9955-da9931e40b72.jpeg"
+  },
+  {
+   "id": "a3530a9b988d",
+   "baslik": "Üretken Yapay Zekâ Araçlarının Akademik Amaçlı Kullanımı",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Ortahisar",
+   "mekan": "Çevrim içi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/omer/etkinlik/uretken-yapay-zeka-araclarinin-akademik-amacli-kullanimi",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/wSNFmN.jpg"
   },
   {
    "id": "d7ef1bd3145c",
@@ -540,14 +540,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 20,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 19,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {
@@ -604,7 +604,7 @@
    "tur": "kultur",
    "url": "https://trabzon.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Yıllık festivaller (Uluslararası Trabzon Film Festivali, Kadırga Yaylası Şenlikleri, Sera Gölü…)",

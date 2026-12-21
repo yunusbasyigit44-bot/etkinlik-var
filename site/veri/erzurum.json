@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-20T12:06+03:00",
+ "guncelleme": "2026-12-21T13:35+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -24,22 +24,6 @@
   "Uzundere"
  ],
  "etkinlikler": [
-  {
-   "id": "c1e3608eedd0",
-   "baslik": "Ormandaki Dev",
-   "tarih": "2026-12-20",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum DT Fuaye",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/ormandaki-dev",
-   "gorsel": "veri/gorsel/dt-ormandaki-dev.jpg"
-  },
   {
    "id": "d10bba03d704",
    "baslik": "Karagözün Cafesi",
@@ -103,6 +87,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://atauni.edu.tr/etkinlik/sesten-az-once-murat-aygen/",
    "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Sesten-Az-Once-819x1024.jpeg"
+  },
+  {
+   "id": "b13dd0b787d2",
+   "baslik": "Öğrenme Mühendisi Akademisyen",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Yakutiye",
+   "mekan": "Çevrim İçi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/ogrenme-muhendisi-akademisyen/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Ogrenme-Muhendisi-Akademisyen-762x1024.jpeg"
   },
   {
    "id": "9f1dfc0d69f0",
@@ -398,14 +398,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 18,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 17,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {
@@ -434,7 +434,7 @@
    "tur": "kultur",
    "url": "https://erzurum.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

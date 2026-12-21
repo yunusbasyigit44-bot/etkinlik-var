@@ -1,6 +1,6 @@
 {
  "il": "yozgat",
- "guncelleme": "2026-12-20T12:21+03:00",
+ "guncelleme": "2026-12-21T14:28+03:00",
  "ilceler": [
   "Merkez",
   "Akdağmadeni",
@@ -51,6 +51,22 @@
    "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/2c7166f1.jpeg"
   },
   {
+   "id": "d08a6dfaf63a",
+   "baslik": "Bilim İletişimi Ofisi - Motivasyon ve İletişim",
+   "tarih": "2026-12-22",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4325",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/a270d5aa.jpeg"
+  },
+  {
    "id": "c3327b6f19b0",
    "baslik": "7. Proje Etkinliği ve Yarışması",
    "tarih": "2026-12-23",
@@ -64,7 +80,23 @@
    "kaynak_ad": "Yozgat Bozok Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4314",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/c8cf0ba9.png"
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/ca4c67a3.jpeg"
+  },
+  {
+   "id": "69ace69faef7",
+   "baslik": "Bilim İletişimi Ofisi - Aile içi İletişim",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4326",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/4f8a16e0.jpeg"
   },
   {
    "id": "83411af180f8",
@@ -88,7 +120,7 @@
    "ad": "Yozgat Bozok Üniversitesi",
    "tur": "universite",
    "url": "https://www.bozok.edu.tr/",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {
@@ -96,7 +128,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -138,7 +170,7 @@
    "tur": "kultur",
    "url": "https://yozgat.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Yıllık festivaller (Sürmeli Şenlikleri, Çamlık Şenlikleri…)",
