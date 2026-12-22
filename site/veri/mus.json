@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-21T14:06+03:00",
+ "guncelleme": "2026-12-22T13:09+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -10,22 +10,6 @@
   "Varto"
  ],
  "etkinlikler": [
-  {
-   "id": "22ad8e142db2",
-   "baslik": "Çay Kitap Simit",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/cay-kitap-simit-9872",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797589596.jpg"
-  },
   {
    "id": "ba8672667637",
    "baslik": "Rahve Konuşmaları-73",
@@ -89,6 +73,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/evrim-calistayi-9882",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1797832219.jpg"
+  },
+  {
+   "id": "bfab57e8b9b7",
+   "baslik": "Perde Arası",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/perde-arasi-9888",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797852644.jpg"
   },
   {
    "id": "74e3b23258bf",
@@ -168,7 +168,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",
@@ -217,7 +217,7 @@
    "tur": "kultur",
    "url": "https://mus.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

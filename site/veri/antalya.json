@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-21T13:14+03:00",
+ "guncelleme": "2026-12-22T12:53+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,22 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "cacf40f0c748",
-   "baslik": "Müze Konseri",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Suna & İnan Kıraç Kaleiçi Müzesi",
-   "kategori": "Konser",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/muze-konseri-ant-dob",
-   "gorsel": "veri/gorsel/dob-5-1164.jpg"
-  },
   {
    "id": "786a5408cded",
    "baslik": "Üç Kedi Bir Dilek",
@@ -296,6 +280,22 @@
    "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
   },
   {
+   "id": "9ff4dd61eb62",
+   "baslik": "T3 FPV Akademi, Gençleri FPV Dron Teknolojileriyle Buluşturuyor",
+   "tarih": "2026-12-27",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Akdeniz Üniversitesi Milli Teknoloji Atölyesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/t3_fpv_akademi_gencleri_fpv_dron_teknolojileriyle_bulusturuyor-5917",
+   "gorsel": null
+  },
+  {
    "id": "fcad69b68a9a",
    "baslik": "Yılbaşı Konseri",
    "tarih": "2026-12-28",
@@ -504,6 +504,22 @@
    "gorsel": "veri/gorsel/dt-yoldan-cikan-oyun.jpg"
   },
   {
+   "id": "1d6a44ce2ef4",
+   "baslik": "Okulumuz Orman",
+   "tarih": "2027-01-07",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/okulumuz-orman-antalya-dob",
+   "gorsel": "veri/gorsel/dob-5-3425.webp"
+  },
+  {
    "id": "3424294049f8",
    "baslik": "Yoldan Çıkan Oyun",
    "tarih": "2027-01-07",
@@ -598,6 +614,150 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
    "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
+  },
+  {
+   "id": "eed87c3d7f0a",
+   "baslik": "Kırmızı Cüce",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-cuce",
+   "gorsel": "veri/gorsel/dt-kirmizi-cuce.jpg"
+  },
+  {
+   "id": "03c2f21db39c",
+   "baslik": "Üç Kedi Bir Dilek",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Muratpaşa",
+   "mekan": "H.i.k.m. Sanat Galerisi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+   "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
+  },
+  {
+   "id": "66d7f564c670",
+   "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
+  },
+  {
+   "id": "9c0374a132b1",
+   "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
+  },
+  {
+   "id": "e587a334ecc6",
+   "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
+  },
+  {
+   "id": "f602565586b3",
+   "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
+  },
+  {
+   "id": "de623f9ebe2c",
+   "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
+   "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
+  },
+  {
+   "id": "e05bba769bb5",
+   "baslik": "Kırmızı Cüce",
+   "tarih": "2027-01-17",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-cuce",
+   "gorsel": "veri/gorsel/dt-kirmizi-cuce.jpg"
+  },
+  {
+   "id": "f0b90b6ba487",
+   "baslik": "Üç Kedi Bir Dilek",
+   "tarih": "2027-01-17",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Muratpaşa",
+   "mekan": "H.i.k.m. Sanat Galerisi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+   "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
   }
  ],
  "kaynaklar": [
@@ -605,21 +765,21 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 33,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Akdeniz Üniversitesi",
    "tur": "universite",
    "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {
@@ -676,7 +836,7 @@
    "tur": "kultur",
    "url": "https://antalya.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",

@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-21T13:22+03:00",
+ "guncelleme": "2026-12-22T12:54+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,22 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "eb8811b9bb54",
-   "baslik": "Çizgiden Renge Mandala Boyama Etkinliği",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Yaşlılık Çalışmaları Uygulama Araştırma Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13803/1/cizgiden-renge-mandala-boyama-etkinligi",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13803/4_13803_2026-12-14-07-16-44-923553_thumb.webp"
-  },
   {
    "id": "d8d623ae71d5",
    "baslik": "Akif'ten ve Türk Şiirinden Seçmeler",
@@ -110,6 +94,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13802/1/yas-almis-bireylerle-birlikte-tasarlanmis-sevgiyle-bagla-bileklik-yapma-etkinligi",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13802/4_13802_2026-12-14-07-09-57-374962_thumb.webp"
+  },
+  {
+   "id": "ee140ece6e89",
+   "baslik": "Vision Board Hayal et, Planla, Gerçekleştir",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "12:00",
+   "ilce": "Çavdır",
+   "mekan": "Çavdır Meslek Yüksekokulu Sağlıklı Yaş Alma Atölyesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13806/1/vision-board-hayal-et-planla-gerceklestir",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13806/4_13806_2026-12-14-08-11-44-220151_thumb.webp"
   }
  ],
  "kaynaklar": [
@@ -153,14 +153,14 @@
    "tur": "kultur",
    "url": "https://burdur.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

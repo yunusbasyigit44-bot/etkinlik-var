@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-21T13:16+03:00",
+ "guncelleme": "2026-12-22T12:53+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -21,38 +21,6 @@
   "Yenipazar"
  ],
  "etkinlikler": [
-  {
-   "id": "78e9df781f62",
-   "baslik": "Mikro Yeterlilikler Öğrenci Oryantasyon Toplantıları",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Efeler",
-   "mekan": "Aydın Adnan Menderes Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Toplantı",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/mikro-yeterlilikler-ogrenci-oryantasyon-toplantilari-2000148921",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261218110756-MAGE20261218AT103734-000048600966170315191608.jpeg"
-  },
-  {
-   "id": "d8c08878a90b",
-   "baslik": "2026 Fen Bilimleri Enstitüsü, Sağlık Bilimleri Enstitüsü, Sosyal Bilimler Enstitüsü Lisansüstü Mezuniyet Töreni",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Efeler",
-   "mekan": "Atatürk Kongre Merkezi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": "Mezuniyet Töreni",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/2026-fen-bilimleri-enstitusu-saglik-bilimleri-enstitusu-sosyal-bilimler-enstitusu-lisansustu-mezuniyet-toreni-2000148872",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261209111352-MAGE20261209AT092332-000028410658921931800997.jpeg"
-  },
   {
    "id": "b5cc007c41f9",
    "baslik": "Sahadan Geleceğe Paramedik Mesleğinde Deneyimler ve Kariyer Yolculuğu",
@@ -235,7 +203,7 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 13,
+   "etkinlik_sayisi": 11,
    "durum": "çalışıyor"
   },
   {
@@ -257,14 +225,14 @@
    "tur": "kultur",
    "url": "https://aydin.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Efeler ve Nazilli belediyeleri",

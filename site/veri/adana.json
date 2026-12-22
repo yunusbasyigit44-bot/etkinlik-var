@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-21T13:03+03:00",
+ "guncelleme": "2026-12-22T12:49+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -19,22 +19,6 @@
   "Yüreğir"
  ],
  "etkinlikler": [
-  {
-   "id": "3b3451a1ac6b",
-   "baslik": "İşletme Günleri Sermaye Piyasaları ve SPK Lisansları",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Sarıçam",
-   "mekan": "İİSBF Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Etkinlik",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/151220261117_K_306_7a6e95eb-338a-438b-8c75-e4d30fe23153.jpeg"
-  },
   {
    "id": "0e7b7659cf7e",
    "baslik": "Bilgilendirme Toplantısı",
@@ -212,6 +196,22 @@
    "gorsel": "veri/gorsel/dt-umudunu-yitirmeyen-sigircik.webp"
   },
   {
+   "id": "0d7fb82318b7",
+   "baslik": "Yönergeler ve Öğrenci Hakları",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Sarıçam",
+   "mekan": "ATÜ İİSBF Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Etkinlik",
+   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.atu.edu.tr",
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/221220260954_K_471_89eb10d8-554b-452e-b73e-9fbeecd35c81.jpg"
+  },
+  {
    "id": "28509e6f0740",
    "baslik": "Müfettiş",
    "tarih": "2026-12-24",
@@ -242,6 +242,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
    "gorsel": "veri/gorsel/dt-mufettis.webp"
+  },
+  {
+   "id": "c98857554e5d",
+   "baslik": "Sahadan Acile Paramedik Sempozyumu",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/sahadan-acile-paramedik-sempozyumu/",
+   "gorsel": "https://www.cu.edu.tr/media/ntknejjh/29514097-afis_09-11-2026.png"
   },
   {
    "id": "cb70f3bede80",
@@ -452,6 +468,22 @@
    "gorsel": "veri/gorsel/dt-sekerpare.jpg"
   },
   {
+   "id": "9f45cb96b6f5",
+   "baslik": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "tarih": "2027-01-05",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+   "gorsel": "veri/gorsel/dt-fareli-koyun-kavalcisi-peynir-kasabasinda.webp"
+  },
+  {
    "id": "51e3c8ec46e0",
    "baslik": "Karanlıkta Komedi",
    "tarih": "2027-01-05",
@@ -628,6 +660,22 @@
    "gorsel": "veri/gorsel/dt-fareli-koyun-kavalcisi-peynir-kasabasinda.webp"
   },
   {
+   "id": "0b148691867b",
+   "baslik": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+   "gorsel": "veri/gorsel/dt-fareli-koyun-kavalcisi-peynir-kasabasinda.webp"
+  },
+  {
    "id": "e023f047a73b",
    "baslik": "Karanlıkta Komedi",
    "tarih": "2027-01-12",
@@ -642,6 +690,38 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
+  },
+  {
+   "id": "bc07c09e43a0",
+   "baslik": "Umudunu Yitirmeyen Sığırcık",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Fuaye Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/umudunu-yitirmeyen-sigircik",
+   "gorsel": "veri/gorsel/dt-umudunu-yitirmeyen-sigircik.webp"
+  },
+  {
+   "id": "566e8019bb7f",
+   "baslik": "Umudunu Yitirmeyen Sığırcık",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Fuaye Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/umudunu-yitirmeyen-sigircik",
+   "gorsel": "veri/gorsel/dt-umudunu-yitirmeyen-sigircik.webp"
   },
   {
    "id": "b26b84e60e91",
@@ -660,6 +740,38 @@
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
   },
   {
+   "id": "0c246db62ce2",
+   "baslik": "AIAS (Kahramanların Çöküşü)",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/aias-kahramanlarin-cokusu",
+   "gorsel": "veri/gorsel/dt-aias-kahramanlarin-cokusu.webp"
+  },
+  {
+   "id": "ade8783cfc4c",
+   "baslik": "AIAS (Kahramanların Çöküşü)",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/aias-kahramanlarin-cokusu",
+   "gorsel": "veri/gorsel/dt-aias-kahramanlarin-cokusu.webp"
+  },
+  {
    "id": "6da252be8de0",
    "baslik": "Geçmem Gerek",
    "tarih": "2027-01-16",
@@ -674,6 +786,54 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/gecmem_gerek.jpg"
+  },
+  {
+   "id": "ccaebb3544ea",
+   "baslik": "AIAS (Kahramanların Çöküşü)",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/aias-kahramanlarin-cokusu",
+   "gorsel": "veri/gorsel/dt-aias-kahramanlarin-cokusu.webp"
+  },
+  {
+   "id": "07dad258ab5a",
+   "baslik": "AIAS (Kahramanların Çöküşü)",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/aias-kahramanlarin-cokusu",
+   "gorsel": "veri/gorsel/dt-aias-kahramanlarin-cokusu.webp"
+  },
+  {
+   "id": "06f075c07cd7",
+   "baslik": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "tarih": "2027-01-17",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+   "gorsel": "veri/gorsel/dt-fareli-koyun-kavalcisi-peynir-kasabasinda.webp"
   },
   {
    "id": "71f9e1e7ae0a",
@@ -806,18 +966,18 @@
  ],
  "kaynaklar": [
   {
+   "ad": "Devlet Tiyatroları Adana",
+   "tur": "kultur",
+   "url": "https://devtiyatro.gov.tr",
+   "etkinlik_sayisi": 28,
+   "durum": "çalışıyor"
+  },
+  {
    "ad": "Adana Büyükşehir Şehir Tiyatrosu",
    "tur": "belediye",
    "url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "etkinlik_sayisi": 20,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
-  {
-   "ad": "Devlet Tiyatroları Adana",
-   "tur": "kultur",
-   "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 19,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Adana Alparslan Türkeş BTÜ",
@@ -830,7 +990,7 @@
    "ad": "Çukurova Üniversitesi",
    "tur": "universite",
    "url": "https://www.cu.edu.tr",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {
@@ -859,7 +1019,7 @@
    "tur": "kultur",
    "url": "https://adana.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Altın Koza Film Festivali",

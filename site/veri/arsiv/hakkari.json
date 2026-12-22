@@ -1,5 +1,21 @@
 [
  {
+  "id": "358739a09fce",
+  "baslik": "\"Yeni Yıl Esintileriyle Dönem Sonu Konseri\"",
+  "tarih": "2026-12-21",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Rektörlük Konferans Salonu",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/588/yeni-yil-esintileriyle-donem-sonu-konseri",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/588/cover/thumb/20acfa69d26f42fcbc30612cc05ec1a3.webp"
+ },
+ {
   "id": "4dee14f6512b",
   "baslik": "\"Akademik Münazara\" Etkinliği",
   "tarih": "2026-12-17",

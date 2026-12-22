@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-21T13:40+03:00",
+ "guncelleme": "2026-12-22T13:00+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -9,22 +9,6 @@
   "Yüksekova"
  ],
  "etkinlikler": [
-  {
-   "id": "358739a09fce",
-   "baslik": "\"Yeni Yıl Esintileriyle Dönem Sonu Konseri\"",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Rektörlük Konferans Salonu",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/588/yeni-yil-esintileriyle-donem-sonu-konseri",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/588/cover/thumb/20acfa69d26f42fcbc30612cc05ec1a3.webp"
-  },
   {
    "id": "c5789c11927d",
    "baslik": "Konser",
@@ -104,6 +88,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/576/muzikle-bulusma-etkinligi",
    "gorsel": "https://hubis.hakkari.edu.tr/media/event/576/cover/thumb/be5fb727338c4ab3a455c4576ad3d9cc.webp"
+  },
+  {
+   "id": "b408d67ec5dc",
+   "baslik": "\"Fikir ve Gençlik Ekseninde Mehmet Akif'in Düşünce Mirası\" Paneli",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "Abdürrahim Zapsu Konferans Salonu (2. Kat)",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Panel",
+   "kaynak_ad": "Hakkari Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/571/fikir-ve-genclik-ekseninde-mehmet-akifin-dusunce-mirasi-paneli",
+   "gorsel": "https://hubis.hakkari.edu.tr/media/event/571/cover/thumb/6aaea26e8ea2463da3f2327ba84487c2.webp"
   }
  ],
  "kaynaklar": [
@@ -147,7 +147,7 @@
    "tur": "kultur",
    "url": "https://hakkari.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

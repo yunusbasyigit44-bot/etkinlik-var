@@ -1,5 +1,21 @@
 [
  {
+  "id": "f2b9deedd88e",
+  "baslik": "Sirke Yapım ve Tadım Etkinliği",
+  "tarih": "2026-12-21",
+  "bitis": null,
+  "saat": "09:30",
+  "ilce": "Altıeylül",
+  "mekan": "303 Nolu Derslik",
+  "kategori": "Yemek",
+  "ucretsiz": true,
+  "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Sirke_yap%C4%B1m_ve_tad%C4%B1m_1797498562.jpeg"
+ },
+ {
   "id": "28a708ab98da",
   "baslik": "Multidisipliner Behçet Sempozyumu",
   "tarih": "2026-12-18",

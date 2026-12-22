@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-21T14:05+03:00",
+ "guncelleme": "2026-12-22T13:08+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -32,38 +32,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2852/Sergi-%E2%80%9CBodrum_Mavisi%E2%80%9D_Karma_Sergi",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
-  },
-  {
-   "id": "1ef679016ccf",
-   "baslik": "Nar-Tugan Etkinlikleri",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Bodrum",
-   "mekan": "Kumbaçe Meydanı",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2860/Senlik-Nar-Tugan_Etkinlikleri",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
-  {
-   "id": "5c6ad3268a09",
-   "baslik": "Senaryolaştırılmış İş Görüşmesi",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "11:30",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/senaryolastirilmis-is-gorusmesi-4784",
-   "gorsel": null
   },
   {
    "id": "dafaf32aa814",
@@ -439,14 +407,14 @@
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 16,
+   "etkinlik_sayisi": 15,
    "durum": "çalışıyor"
   },
   {
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {
@@ -461,7 +429,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Fethiye Belediyesi",
@@ -517,7 +485,7 @@
    "tur": "kultur",
    "url": "https://mugla.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

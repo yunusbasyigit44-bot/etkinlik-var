@@ -1,6 +1,6 @@
 {
  "il": "kastamonu",
- "guncelleme": "2026-12-21T13:52+03:00",
+ "guncelleme": "2026-12-22T13:04+03:00",
  "ilceler": [
   "Merkez",
   "Abana",
@@ -23,38 +23,14 @@
   "Taşköprü",
   "Tosya"
  ],
- "etkinlikler": [
-  {
-   "id": "99cb0dfb48c2",
-   "baslik": "Dumansız Kampüs: Sağlıklı Üniversite, Sürdürülebilir Gelecek",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Kastamonu Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kastamonu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://kastamonu.edu.tr/tr/etkinlikler/dumansiz-kampus-saglikli-universite-surdurulebilir-gelecek-190",
-   "gorsel": "https://files.kastamonu.edu.tr/Ortam/2026/Aral%C4%B1k/Etkinlik/1ab01ca7-55f2-451c-9a48-66512feefffa.jpg"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Kastamonu Üniversitesi",
-   "tur": "universite",
-   "url": "https://kastamonu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -68,7 +44,7 @@
    "tur": "belediye",
    "url": "https://www.kastamonu.bel.tr/etkinlik/",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Kastamonu Valiliği ve ilçe kaymakamlıkları",
@@ -78,11 +54,18 @@
    "durum": "duyurular idari; etkinlik yok"
   },
   {
+   "ad": "Kastamonu Üniversitesi",
+   "tur": "universite",
+   "url": "https://kastamonu.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+  },
+  {
    "ad": "Kastamonu İl Kültür ve Turizm Müdürlüğü",
    "tur": "kultur",
    "url": "https://kastamonu.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

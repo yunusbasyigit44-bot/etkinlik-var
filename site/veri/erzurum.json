@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-21T13:35+03:00",
+ "guncelleme": "2026-12-22T12:58+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -391,6 +391,118 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://atauni.edu.tr/etkinlik/deney-hayvanlari-kullanim-sertifikasi-egitim-programi-3/",
    "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Deney-Hayvanlari-Kullanim-Sertifikasi-Egitim-Programi-819x1024.jpeg"
+  },
+  {
+   "id": "c4e092f0a339",
+   "baslik": "Karagözün Cafesi",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Yakutiye",
+   "mekan": "Erzurum DT Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karagozun-cafesi",
+   "gorsel": "veri/gorsel/dt-karagozun-cafesi.jpg"
+  },
+  {
+   "id": "b2d6609c83cc",
+   "baslik": "Karagözün Cafesi",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Yakutiye",
+   "mekan": "Erzurum DT Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karagozun-cafesi",
+   "gorsel": "veri/gorsel/dt-karagozun-cafesi.jpg"
+  },
+  {
+   "id": "64dd809517a4",
+   "baslik": "Helezon",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Yakutiye",
+   "mekan": "Erzurum DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/helezon",
+   "gorsel": "veri/gorsel/dt-helezon.jpg"
+  },
+  {
+   "id": "f7d9607c6b44",
+   "baslik": "Helezon",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Yakutiye",
+   "mekan": "Erzurum DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/helezon",
+   "gorsel": "veri/gorsel/dt-helezon.jpg"
+  },
+  {
+   "id": "2ded95af1d94",
+   "baslik": "Klinik ve Epidemiyolojik Araştırmalarda Örneklem Hacmi ve İstatistiksel Güç",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Yakutiye",
+   "mekan": "Atatürk Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/klinik-ve-epidemiyolojik-arastirmalarda-orneklem-hacmi-ve-istatistiksel-guc/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Klinik-ve-Epidemiyolojik-Arastirmalarda-Orneklem-Hacmi-ve-Istatistiksel-Guc-819x1024.jpeg"
+  },
+  {
+   "id": "7b310553fe2b",
+   "baslik": "Helezon",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Yakutiye",
+   "mekan": "Erzurum DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/helezon",
+   "gorsel": "veri/gorsel/dt-helezon.jpg"
+  },
+  {
+   "id": "3bb702ed41dd",
+   "baslik": "Helezon",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Yakutiye",
+   "mekan": "Erzurum DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/helezon",
+   "gorsel": "veri/gorsel/dt-helezon.jpg"
   }
  ],
  "kaynaklar": [
@@ -398,14 +510,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 17,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 23,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {
@@ -434,7 +546,7 @@
    "tur": "kultur",
    "url": "https://erzurum.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

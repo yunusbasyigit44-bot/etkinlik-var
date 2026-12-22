@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-21T14:22+03:00",
+ "guncelleme": "2026-12-22T13:15+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,54 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "155656d97418",
-   "baslik": "“Sağlıklı Aile, Güçlü Birey” Paneli",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Ortahisar",
-   "mekan": "Trabzon Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Trabzon Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3707",
-   "gorsel": "https://www.trabzon.edu.tr/storage/2026/12/9/d086e97c-3c57-4a44-97d6-2aa0cfd6b922.png"
-  },
-  {
-   "id": "4f78ded5a5da",
-   "baslik": "Seminer",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "10:45",
-   "ilce": "Ortahisar",
-   "mekan": "Çevrimiçi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/ilafar/etkinlik/seminer-xi",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/ilafar_3593454adff7.jpg"
-  },
-  {
-   "id": "3ac016120466",
-   "baslik": "Dünden Bugüne Denizcilik: Küresel Dönüşüm, Türk Filosu ve Geleceğin Meslekleri",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Ortahisar",
-   "mekan": "Radyo/TV",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/dunden-bugune-denizcilik-kuresel-donusum-turk-filosu-ve-gelecegin-meslekleri",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_f679441a49a7.jpg"
-  },
   {
    "id": "e225a8c45821",
    "baslik": "Sıradan Kasabası",
@@ -100,7 +52,7 @@
    "kaynak_ad": "Karadeniz Teknik Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ktu.edu.tr/shmyo/etkinlik/insan-ticaretiyle-mucadele-farkindaligi",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/GFEZDL.jpg"
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/PZNLq7.jpg"
   },
   {
    "id": "ca6db71b6c3c",
@@ -327,6 +279,22 @@
    "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
   },
   {
+   "id": "b2050e05f12c",
+   "baslik": "Güzel Gülüşün Sırrı: Estetik ve Protetik Diş Tedavileri",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/guzel-gulusun-sirri-estetik-ve-protetik-dis-tedavileri",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_b6a2e5f96bab.jpg"
+  },
+  {
    "id": "a3310906da7c",
    "baslik": "Mehmet Âkif Ersoy, Vefatının 90. Yılında Trabzon Üniversitesinde Düzenlenecek Panelle Anılacak",
    "tarih": "2026-12-28",
@@ -533,6 +501,150 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
    "gorsel": "veri/gorsel/dt-julius-caesar.webp"
+  },
+  {
+   "id": "614376bda470",
+   "baslik": "Eldivenlerimi Kim Aldı?",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Ortahisar",
+   "mekan": "Haluk Ongan Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+   "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
+  },
+  {
+   "id": "fbbae954dcf1",
+   "baslik": "Eldivenlerimi Kim Aldı?",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Ortahisar",
+   "mekan": "Haluk Ongan Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+   "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
+  },
+  {
+   "id": "982e1ef80d4b",
+   "baslik": "Eldivenlerimi Kim Aldı?",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Ortahisar",
+   "mekan": "Haluk Ongan Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+   "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
+  },
+  {
+   "id": "852feff961cf",
+   "baslik": "Eldivenlerimi Kim Aldı?",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Ortahisar",
+   "mekan": "Haluk Ongan Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+   "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
+  },
+  {
+   "id": "c21b569da43c",
+   "baslik": "İstanbul'un Son Beyzadeleri",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Ortahisar",
+   "mekan": "Haluk Ongan Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/istanbulun-son-beyzadeleri",
+   "gorsel": "veri/gorsel/dt-istanbulun-son-beyzadeleri.jpg"
+  },
+  {
+   "id": "7bcad10934e3",
+   "baslik": "İstanbul'un Son Beyzadeleri",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Ortahisar",
+   "mekan": "Haluk Ongan Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/istanbulun-son-beyzadeleri",
+   "gorsel": "veri/gorsel/dt-istanbulun-son-beyzadeleri.jpg"
+  },
+  {
+   "id": "1e43531cded1",
+   "baslik": "İstanbul'un Son Beyzadeleri",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Ortahisar",
+   "mekan": "Haluk Ongan Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/istanbulun-son-beyzadeleri",
+   "gorsel": "veri/gorsel/dt-istanbulun-son-beyzadeleri.jpg"
+  },
+  {
+   "id": "569d241ccddb",
+   "baslik": "İstanbul'un Son Beyzadeleri",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Ortahisar",
+   "mekan": "Haluk Ongan Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/istanbulun-son-beyzadeleri",
+   "gorsel": "veri/gorsel/dt-istanbulun-son-beyzadeleri.jpg"
+  },
+  {
+   "id": "31702cdba382",
+   "baslik": "Sıradan Kasabası",
+   "tarih": "2027-01-17",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Ortahisar",
+   "mekan": "Haluk Ongan Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
+   "gorsel": "veri/gorsel/dt-siradan-kasabasi.webp"
   }
  ],
  "kaynaklar": [
@@ -540,21 +652,21 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 19,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 28,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 9,
    "durum": "çalışıyor"
   },
   {
    "ad": "Trabzon Üniversitesi",
    "tur": "universite",
    "url": "https://www.trabzon.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {
@@ -604,7 +716,7 @@
    "tur": "kultur",
    "url": "https://trabzon.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Uluslararası Trabzon Film Festivali, Kadırga Yaylası Şenlikleri, Sera Gölü…)",

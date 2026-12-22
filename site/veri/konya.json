@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-21T14:00+03:00",
+ "guncelleme": "2026-12-22T13:07+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -34,22 +34,6 @@
   "Yunak"
  ],
  "etkinlikler": [
-  {
-   "id": "10e4c66dfbab",
-   "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ali-akpinar/1209",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/yGQGIOJfI79AnIe5ZXoRLPI9Q5MHkGaB.jpeg"
-  },
   {
    "id": "0bf135bcd1d8",
    "baslik": "Boğaç Han",
@@ -323,6 +307,22 @@
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/rDq9Q0TPY6VfiNgCpIQW7D8nJ2a-fvLC.jpeg"
   },
   {
+   "id": "01f0f3e67bc3",
+   "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ali-akpinar/1209",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/yGQGIOJfI79AnIe5ZXoRLPI9Q5MHkGaB.jpeg"
+  },
+  {
    "id": "f0a08c07cdee",
    "baslik": "Boğaç Han",
    "tarih": "2026-12-29",
@@ -513,6 +513,118 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yastik-adam",
    "gorsel": "veri/gorsel/dt-yastik-adam.webp"
+  },
+  {
+   "id": "d361439ed826",
+   "baslik": "Eğlence Dünyası",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Selçuklu",
+   "mekan": "Konya DT Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eglence-dunyasi",
+   "gorsel": "veri/gorsel/dt-eglence-dunyasi.webp"
+  },
+  {
+   "id": "7b33799c7720",
+   "baslik": "Eğlence Dünyası",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Selçuklu",
+   "mekan": "Konya DT Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eglence-dunyasi",
+   "gorsel": "veri/gorsel/dt-eglence-dunyasi.webp"
+  },
+  {
+   "id": "2c2c56e2217b",
+   "baslik": "Eğlence Dünyası",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Selçuklu",
+   "mekan": "Konya DT Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eglence-dunyasi",
+   "gorsel": "veri/gorsel/dt-eglence-dunyasi.webp"
+  },
+  {
+   "id": "a1bcd1115815",
+   "baslik": "Ölümüne Cinayet",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Selçuklu",
+   "mekan": "Konya DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/olumune-cinayet",
+   "gorsel": "veri/gorsel/dt-olumune-cinayet.jpg"
+  },
+  {
+   "id": "f1aa3fb8124d",
+   "baslik": "Ölümüne Cinayet",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Selçuklu",
+   "mekan": "Konya DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/olumune-cinayet",
+   "gorsel": "veri/gorsel/dt-olumune-cinayet.jpg"
+  },
+  {
+   "id": "e1a46ee7d0a4",
+   "baslik": "Ölümüne Cinayet",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Selçuklu",
+   "mekan": "Konya DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/olumune-cinayet",
+   "gorsel": "veri/gorsel/dt-olumune-cinayet.jpg"
+  },
+  {
+   "id": "c33831649e2e",
+   "baslik": "Ölümüne Cinayet",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Selçuklu",
+   "mekan": "Konya DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/olumune-cinayet",
+   "gorsel": "veri/gorsel/dt-olumune-cinayet.jpg"
   }
  ],
  "kaynaklar": [
@@ -520,15 +632,15 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 19,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 26,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
    "tur": "belediye",
    "url": "https://www.konya.bel.tr/etkinlik",
    "etkinlik_sayisi": 10,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Necmettin Erbakan Üniversitesi",
@@ -556,7 +668,7 @@
    "tur": "kultur",
    "url": "https://konya.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

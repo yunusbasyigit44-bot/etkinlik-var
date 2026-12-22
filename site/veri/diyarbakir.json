@@ -1,6 +1,6 @@
 {
  "il": "diyarbakir",
- "guncelleme": "2026-12-21T13:30+03:00",
+ "guncelleme": "2026-12-22T12:57+03:00",
  "ilceler": [
   "Bağlar",
   "Bismil",
@@ -246,6 +246,22 @@
    "gorsel": "veri/gorsel/dt-bisiklet-orkestrasi.webp"
   },
   {
+   "id": "399180ea9b11",
+   "baslik": "Gün Eksilmesin Penceremden",
+   "tarih": "2027-01-05",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Yenişehir",
+   "mekan": "Oda Tiyatrosu Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+   "gorsel": "veri/gorsel/dt-gun-eksilmesin-penceremden.jpg"
+  },
+  {
    "id": "676f091a7964",
    "baslik": "Gizli Bahçe'nin Bezelyesi",
    "tarih": "2027-01-06",
@@ -310,6 +326,22 @@
    "gorsel": "veri/gorsel/dt-nalinlar.webp"
   },
   {
+   "id": "08769e1e1034",
+   "baslik": "Nalınlar",
+   "tarih": "2027-01-09",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Yenişehir",
+   "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
+   "gorsel": "veri/gorsel/dt-nalinlar.webp"
+  },
+  {
    "id": "f35359f43733",
    "baslik": "Nalınlar",
    "tarih": "2027-01-09",
@@ -340,6 +372,134 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bisiklet-orkestrasi",
    "gorsel": "veri/gorsel/dt-bisiklet-orkestrasi.webp"
+  },
+  {
+   "id": "1f8806c02c4e",
+   "baslik": "Bir Nefes Dede Korkut",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Yenişehir",
+   "mekan": "Oda Tiyatrosu Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bir-nefes-dede-korkut",
+   "gorsel": "veri/gorsel/dt-bir-nefes-dede-korkut.jpg"
+  },
+  {
+   "id": "caaa9ef6fe4e",
+   "baslik": "Gizli Bahçe'nin Bezelyesi",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Kayapınar",
+   "mekan": "Kayapınar Kültür Merkezi Fuaye",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gizli-bahcenin-bezelyesi",
+   "gorsel": "veri/gorsel/dt-gizli-bahcenin-bezelyesi.webp"
+  },
+  {
+   "id": "9d7747ade4b5",
+   "baslik": "Bir Nefes Dede Korkut",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Yenişehir",
+   "mekan": "Oda Tiyatrosu Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bir-nefes-dede-korkut",
+   "gorsel": "veri/gorsel/dt-bir-nefes-dede-korkut.jpg"
+  },
+  {
+   "id": "ec489cd13530",
+   "baslik": "Nalınlar",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Yenişehir",
+   "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
+   "gorsel": "veri/gorsel/dt-nalinlar.webp"
+  },
+  {
+   "id": "6bdf419fdb92",
+   "baslik": "Nalınlar",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Yenişehir",
+   "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
+   "gorsel": "veri/gorsel/dt-nalinlar.webp"
+  },
+  {
+   "id": "d4c64dd58e5f",
+   "baslik": "Nalınlar",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Yenişehir",
+   "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
+   "gorsel": "veri/gorsel/dt-nalinlar.webp"
+  },
+  {
+   "id": "4e29c1913198",
+   "baslik": "Nalınlar",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Yenişehir",
+   "mekan": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
+   "gorsel": "veri/gorsel/dt-nalinlar.webp"
+  },
+  {
+   "id": "689f6092157d",
+   "baslik": "Bisiklet Orkestrası",
+   "tarih": "2027-01-17",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Kayapınar",
+   "mekan": "Kayapınar Kültür Merkezi Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bisiklet-orkestrasi",
+   "gorsel": "veri/gorsel/dt-bisiklet-orkestrasi.webp"
   }
  ],
  "kaynaklar": [
@@ -347,8 +507,8 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 20,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 30,
+   "durum": "çalışıyor"
   },
   {
    "ad": "16 ilçe kaymakamlığı",
@@ -390,7 +550,7 @@
    "tur": "kultur",
    "url": "https://diyarbakir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",

@@ -1,6 +1,6 @@
 {
  "il": "osmaniye",
- "guncelleme": "2026-12-21T14:42+03:00",
+ "guncelleme": "2026-12-22T13:19+03:00",
  "ilceler": [
   "Merkez",
   "Bahçe",
@@ -10,14 +10,70 @@
   "Sumbas",
   "Toprakkale"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "4731602e27ee",
+   "baslik": "The Urban Narratives International Invited Poster Exhibition",
+   "tarih": "2026-12-14",
+   "bitis": "2026-12-31",
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Osmaniye Korkut Ata Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2114-the-urban-narratives-international-invited-poster-exhibition",
+   "gorsel": null
+  },
+  {
+   "id": "8e8665c77bd6",
+   "baslik": "Kampüsün Işığı",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Osmaniye Korkut Ata Üniversitesi",
+   "kategori": "Doğa & Gezi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2118-kampusun-isigi",
+   "gorsel": null
+  },
+  {
+   "id": "a1e6c79c56c6",
+   "baslik": "Söyleşi: OKÜ Gençlik ve Dayanışma Kulübü Anadolu Buluşması Osmaniye",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Osmaniye Korkut Ata Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2116-soylesi-oku-genclik-ve-dayanisma-kulubu-anadolu-bulusmasi-osmaniye",
+   "gorsel": null
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Osmaniye Korkut Ata Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.osmaniye.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 3,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -41,13 +97,6 @@
    "durum": "etkinlik takvimi sayfası 2019'dan beri boş; duyurular idari"
   },
   {
-   "ad": "Osmaniye Korkut Ata Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.osmaniye.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 0,
-   "durum": "hata: SSL hatası (sertifika doğrulanamadı): https://www.osmaniye.edu.tr/tr/etkinlikler"
-  },
-  {
    "ad": "Osmaniye Valiliği ve ilçe kaymakamlıkları",
    "tur": "valilik",
    "url": "https://www.osmaniye.gov.tr/duyurular",
@@ -59,7 +108,7 @@
    "tur": "kultur",
    "url": "https://osmaniye.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

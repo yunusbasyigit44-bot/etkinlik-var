@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-12-21T13:04+03:00",
+ "guncelleme": "2026-12-22T12:49+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -13,22 +13,6 @@
   "Tut"
  ],
  "etkinlikler": [
-  {
-   "id": "a58895b93448",
-   "baslik": "Vatan ve Kahramanlık Buluşmaları",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Merkez",
-   "mekan": "Mediko Sosyal Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/21/vatan-ve-kahramanlik-bulusmalari",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/21/vatan-ve-kahramanlik-bulusmalari/thumb/vatan%20ve%20kahramanl%C4%B1k.jpg"
-  },
   {
    "id": "adffe6765ed2",
    "baslik": "Tarladan Tabağa (Seminer)",
@@ -44,6 +28,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/23/tarladan-tabaga-seminer",
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/23/tarladan-tabaga-seminer/thumb/tarladan%20taba%C4%9Fa.jpg"
+  },
+  {
+   "id": "13f414638279",
+   "baslik": "Ciddi Olmanın Önemi (Tiyatro)",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "ADYÜ Merkezi Araştırma Laboratuvarı Konferans Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/25/ciddi-olmanin-onemi-tiyatro",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/25/ciddi-olmanin-onemi-tiyatro/thumb/oscar%20wilde.jpg"
   },
   {
    "id": "084363384f1e",
@@ -62,11 +62,11 @@
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/26/fikirden-makaleye/thumb/t%C4%B1p%20fak%C3%BCltesi%20panel%20afi%C5%9Fi.png"
   },
   {
-   "id": "27cb92986d96",
+   "id": "27ef65f8a298",
    "baslik": "Rönesans'ta Bilim, Sanat ve Felsefe",
    "tarih": "2026-12-28",
    "bitis": null,
-   "saat": "14:00",
+   "saat": "11:00",
    "ilce": "Merkez",
    "mekan": "Mustafa V. Koç Konferans Salonu",
    "kategori": "Diğer",
@@ -128,14 +128,14 @@
    "tur": "kultur",
    "url": "https://adiyaman.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

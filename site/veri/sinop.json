@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-21T14:16+03:00",
+ "guncelleme": "2026-12-22T13:12+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -30,24 +30,8 @@
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/09/susem1.jpg"
   },
   {
-   "id": "578886dbb2ae",
-   "baslik": "8.Dönem Ünides Bilgilendirme Toplantısı",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/8-donem-unides-bilgilendirme-toplantisi/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/unides.jpg"
-  },
-  {
-   "id": "8c205531cf01",
-   "baslik": "ÜNİDES Proje Yazma Atölyesi Başlıyor",
+   "id": "e2753e503eba",
+   "baslik": "ÜNİDES Proje Yazma Atölyesi Başladı",
    "tarih": "2026-12-21",
    "bitis": "2026-12-25",
    "saat": "15:00",
@@ -60,6 +44,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/unides-proje-yazma-atolyesi-basliyor/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/unides-1.png"
+  },
+  {
+   "id": "c1a40ada732f",
+   "baslik": "12.Geleneksel Balık Festivali",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "12:00",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": "Bilgilendirme",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/geleneksel-balik-festivali/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/12gelenekselbalikfestivali.png"
   },
   {
    "id": "348db0589753",
@@ -107,7 +107,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -149,7 +149,7 @@
    "tur": "kultur",
    "url": "https://sinop.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Sinop Uluslararası Kültür ve Sanat Festivali, Gerze Hamsi Festivali…)",

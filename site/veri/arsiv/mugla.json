@@ -1,5 +1,21 @@
 [
  {
+  "id": "1ef679016ccf",
+  "baslik": "Nar-Tugan Etkinlikleri",
+  "tarih": "2026-12-21",
+  "bitis": null,
+  "saat": "12:00",
+  "ilce": "Bodrum",
+  "mekan": "Kumbaçe Meydanı",
+  "kategori": "Festival",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bodrum Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2860/Senlik-Nar-Tugan_Etkinlikleri",
+  "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+ },
+ {
   "id": "404f4c0bd42f",
   "baslik": "Deve Güreşi",
   "tarih": "2026-12-20",

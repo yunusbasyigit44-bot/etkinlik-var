@@ -1,5 +1,21 @@
 [
  {
+  "id": "5eb57925221c",
+  "baslik": "Sağlıklı Yaşam ve Pilates Eğitimi",
+  "tarih": "2026-12-21",
+  "bitis": null,
+  "saat": "08:00",
+  "ilce": "Merkez",
+  "mekan": "Aksaray Üniversitesi",
+  "kategori": "Sağlık",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Aksaray Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.aksaray.edu.tr/saglikli-yasam-ve-pilates-egitimi-5",
+  "gorsel": null
+ },
+ {
   "id": "9420588e8615",
   "baslik": "Yapay Zeka Rakibin mi, Ortağın mı",
   "tarih": "2026-12-18",

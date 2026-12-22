@@ -1,6 +1,6 @@
 {
  "il": "erzincan",
- "guncelleme": "2026-12-21T13:33+03:00",
+ "guncelleme": "2026-12-22T12:58+03:00",
  "ilceler": [
   "Merkez",
   "Çayırlı",
@@ -12,8 +12,48 @@
   "Tercan",
   "Üzümlü"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "b46af6fd3c05",
+   "baslik": "Üniversite Sanayi İşbirliği TÜBİTAK TEYDEB Destek Programı",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Merkez",
+   "mekan": "Online",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim",
+   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://ebyu.edu.tr/etkinlik/universite-sanayi-isbirligi-tubitak-teydeb-destek-programi/",
+   "gorsel": null
+  },
+  {
+   "id": "308ecbcee48f",
+   "baslik": "Ölümsüz Şarkıların Söz Yazarı \" Aşkın Tuna \" Konseri",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "Merkez",
+   "mekan": "Prof. Dr. Erdoğan Büyükkasap Kongre ve Kültür Merkezi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser",
+   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://ebyu.edu.tr/etkinlik/olumsuz-sarkilarin-soz-yazari-askin-tuna-konseri/",
+   "gorsel": null
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Erzincan Binali Yıldırım Üniversitesi",
+   "tur": "universite",
+   "url": "https://ebyu.edu.tr/etkinlik/?ical=1",
+   "etkinlik_sayisi": 2,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "8 ilçe kaymakamlığı",
    "tur": "kaymakamlik",
@@ -26,19 +66,12 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Erzincan Belediyesi",
    "tur": "belediye",
    "url": "https://erzincan.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
-  },
-  {
-   "ad": "Erzincan Binali Yıldırım Üniversitesi",
-   "tur": "universite",
-   "url": "https://ebyu.edu.tr/etkinlik/?ical=1",
    "etkinlik_sayisi": 0,
    "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
@@ -54,7 +87,7 @@
    "tur": "kultur",
    "url": "https://erzincan.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

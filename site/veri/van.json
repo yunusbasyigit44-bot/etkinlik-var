@@ -1,6 +1,6 @@
 {
  "il": "van",
- "guncelleme": "2026-12-21T14:27+03:00",
+ "guncelleme": "2026-12-22T13:16+03:00",
  "ilceler": [
   "İpekyolu",
   "Tuşba",
@@ -194,6 +194,22 @@
    "gorsel": "veri/gorsel/dt-buyulu-prens.jpg"
   },
   {
+   "id": "519c38ab04f1",
+   "baslik": "Karar",
+   "tarih": "2027-01-07",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "İpekyolu",
+   "mekan": "Van Kültür Merkezi Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karar",
+   "gorsel": "veri/gorsel/dt-karar.webp"
+  },
+  {
    "id": "3865d9aa8fdb",
    "baslik": "Karar",
    "tarih": "2027-01-08",
@@ -256,6 +272,102 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cg",
    "gorsel": null
+  },
+  {
+   "id": "2b2fe5f10c2d",
+   "baslik": "Büyülü Prens",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "İpekyolu",
+   "mekan": "Van Kültür Merkezi Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/buyulu-prens",
+   "gorsel": "veri/gorsel/dt-buyulu-prens.jpg"
+  },
+  {
+   "id": "027208dfb1e7",
+   "baslik": "Grönholm Metodu",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "İpekyolu",
+   "mekan": "Van Kültür Merkezi Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+   "gorsel": "veri/gorsel/dt-gronholm-metodu.webp"
+  },
+  {
+   "id": "c88653152126",
+   "baslik": "Grönholm Metodu",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "İpekyolu",
+   "mekan": "Van Kültür Merkezi Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+   "gorsel": "veri/gorsel/dt-gronholm-metodu.webp"
+  },
+  {
+   "id": "3c73b4a2c08c",
+   "baslik": "Grönholm Metodu",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "İpekyolu",
+   "mekan": "Van Kültür Merkezi Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+   "gorsel": "veri/gorsel/dt-gronholm-metodu.webp"
+  },
+  {
+   "id": "fd478024d3c5",
+   "baslik": "Grönholm Metodu",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "19:30",
+   "ilce": "İpekyolu",
+   "mekan": "Van Kültür Merkezi Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+   "gorsel": "veri/gorsel/dt-gronholm-metodu.webp"
+  },
+  {
+   "id": "8e0a4b76fc47",
+   "baslik": "Toti ile Poti",
+   "tarih": "2027-01-17",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "İpekyolu",
+   "mekan": "Erhan Gökgücü DT Genç Sahne",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/toti-ile-poti",
+   "gorsel": "veri/gorsel/dt-toti-ile-poti.jpg"
   }
  ],
  "kaynaklar": [
@@ -263,8 +375,8 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 15,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 22,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Büyükşehir Şehir Tiyatrosu",
@@ -320,7 +432,7 @@
    "tur": "kultur",
    "url": "https://van.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Van Kahvaltı Festivali, Akdamar Etkinlikleri, Van Gölü Kültür Şenliği…)",
@@ -341,7 +453,7 @@
    "tur": "belediye",
    "url": "https://www.ipekyolu.bel.tr/etkinlikler",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   }
  ]
 }

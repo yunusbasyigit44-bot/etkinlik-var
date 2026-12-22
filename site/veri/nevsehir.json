@@ -1,6 +1,6 @@
 {
  "il": "nevsehir",
- "guncelleme": "2026-12-21T14:07+03:00",
+ "guncelleme": "2026-12-22T13:09+03:00",
  "ilceler": [
   "Merkez",
   "Acıgöl",
@@ -65,7 +65,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",
@@ -100,7 +100,7 @@
    "tur": "kultur",
    "url": "https://nevsehir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

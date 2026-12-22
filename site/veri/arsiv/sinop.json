@@ -1,5 +1,21 @@
 [
  {
+  "id": "578886dbb2ae",
+  "baslik": "8.Dönem Ünides Bilgilendirme Toplantısı",
+  "tarih": "2026-12-21",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "Bilimsel Etkinlikler",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/8-donem-unides-bilgilendirme-toplantisi/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/unides.jpg"
+ },
+ {
   "id": "c7b5edb1fea0",
   "baslik": "Geleceğe Adım: Birebir Matematik ve Gönüllülük Ünides Açılış Programı",
   "tarih": "2026-12-19",

@@ -1,6 +1,6 @@
 {
  "il": "aksaray",
- "guncelleme": "2026-12-21T14:30+03:00",
+ "guncelleme": "2026-12-22T13:16+03:00",
  "ilceler": [
   "Merkez",
   "Ağaçören",
@@ -29,22 +29,6 @@
    "gorsel": null
   },
   {
-   "id": "5eb57925221c",
-   "baslik": "Sağlıklı Yaşam ve Pilates Eğitimi",
-   "tarih": "2026-12-21",
-   "bitis": null,
-   "saat": "08:00",
-   "ilce": "Merkez",
-   "mekan": "Aksaray Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Aksaray Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.aksaray.edu.tr/saglikli-yasam-ve-pilates-egitimi-5",
-   "gorsel": null
-  },
-  {
    "id": "589a1edb3153",
    "baslik": "Milli Şair Mehmet Akif Ersoy, Hayatı Eserleri ve Edebi Kimliği",
    "tarih": "2026-12-23",
@@ -58,6 +42,22 @@
    "kaynak_ad": "Aksaray Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.aksaray.edu.tr/milli-sair-mehmet-akif-ersoy--hayati-eserleri-ve-edebi-kimligi",
+   "gorsel": null
+  },
+  {
+   "id": "920a60490a5c",
+   "baslik": "Ulusal Staj Programı Başvuruları Uzatıldı",
+   "tarih": "2027-01-11",
+   "bitis": null,
+   "saat": "08:00",
+   "ilce": "Merkez",
+   "mekan": "ulusalstajprogrami.iskur.gov.tr",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Aksaray Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.aksaray.edu.tr/ulusal-staj-programi-basvurulari-uzatildi",
    "gorsel": null
   }
  ],
@@ -88,14 +88,14 @@
    "tur": "kultur",
    "url": "https://aksaray.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
