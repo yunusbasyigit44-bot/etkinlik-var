@@ -1,6 +1,6 @@
 {
  "il": "yozgat",
- "guncelleme": "2026-12-22T13:16+03:00",
+ "guncelleme": "2026-12-23T12:56+03:00",
  "ilceler": [
   "Merkez",
   "Akdağmadeni",
@@ -19,54 +19,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "d1ccf736f264",
-   "baslik": "Konferans: Tam Donanımlı Dijital Hastane ve Yönetişim",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4313",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/a849f4e8.png"
-  },
-  {
-   "id": "0f823aedc729",
-   "baslik": "Mehmet Akif Ersoy: Bir Ömür, Bir Duruş, Bir İdeal",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4324",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/2c7166f1.jpeg"
-  },
-  {
-   "id": "d08a6dfaf63a",
-   "baslik": "Bilim İletişimi Ofisi - Motivasyon ve İletişim",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4325",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/a270d5aa.jpeg"
-  },
-  {
    "id": "c3327b6f19b0",
    "baslik": "7. Proje Etkinliği ve Yarışması",
    "tarih": "2026-12-23",
@@ -81,6 +33,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4314",
    "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/ca4c67a3.jpeg"
+  },
+  {
+   "id": "c36ae5a8e05c",
+   "baslik": "Matematik Bölümü Genel Seminerleri - 126",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4327",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/05ab6ef9.jpeg"
+  },
+  {
+   "id": "cecfec1e1b15",
+   "baslik": "4. Öğrenci Paneli",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4328",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/5faa3bc3.jpeg"
   },
   {
    "id": "69ace69faef7",
@@ -120,7 +104,7 @@
    "ad": "Yozgat Bozok Üniversitesi",
    "tur": "universite",
    "url": "https://www.bozok.edu.tr/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

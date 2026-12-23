@@ -1,5 +1,21 @@
 [
  {
+  "id": "515ca85c4d02",
+  "baslik": "Bilim İletişimi Ofisi Bilim Kafe Etkinlikleri (Yer Küreyi Anlamada Kayaç, Mineral ve Fosiller Neyi İfade Ediyor?)",
+  "tarih": "2026-12-22",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Munzur Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Munzur Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.munzur.edu.tr/etkinlikler/bilim-i-letisimi-ofisi-bilim-kafe-etkinlikleri-yer-kureyi-anlamada-kayac-mineral-ve-fosiller-neyi-i-fade-ediyor",
+  "gorsel": "https://cdn.munzur.edu.tr/www/media/kayac.jpeg"
+ },
+ {
   "id": "732420ab3124",
   "baslik": "Bilim İletişimi Ofisi Bilim Kafe Etkinlikleri (Herkes İçin Yapay Zeka)",
   "tarih": "2026-12-17",

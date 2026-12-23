@@ -1,6 +1,6 @@
 {
  "il": "erzincan",
- "guncelleme": "2026-12-22T12:58+03:00",
+ "guncelleme": "2026-12-23T12:39+03:00",
  "ilceler": [
   "Merkez",
   "Çayırlı",
@@ -44,6 +44,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://ebyu.edu.tr/etkinlik/olumsuz-sarkilarin-soz-yazari-askin-tuna-konseri/",
    "gorsel": null
+  },
+  {
+   "id": "23de18cd6da9",
+   "baslik": "Olağanüstü Durumlarda Çadır Kurulumu Eğitimi",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Merkez",
+   "mekan": "Erzincan İl Afet ve Acil Durum Müdürlüğü",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Fiziksel Etkinlik",
+   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://ebyu.edu.tr/etkinlik/olaganustu-durumlarda-cadir-kurulumu-egitimi/",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -51,7 +67,7 @@
    "ad": "Erzincan Binali Yıldırım Üniversitesi",
    "tur": "universite",
    "url": "https://ebyu.edu.tr/etkinlik/?ical=1",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

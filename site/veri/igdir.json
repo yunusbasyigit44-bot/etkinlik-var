@@ -1,6 +1,6 @@
 {
  "il": "igdir",
- "guncelleme": "2026-12-22T13:19+03:00",
+ "guncelleme": "2026-12-23T12:57+03:00",
  "ilceler": [
   "Merkez",
   "Aralık",
@@ -8,6 +8,38 @@
   "Tuzluca"
  ],
  "etkinlikler": [
+  {
+   "id": "a5afbef6572a",
+   "baslik": "​\"Uluslararası Öğrencilerin Hakları, Kamu Hizmetlerine Erişimi ve Kurumsal İşlemler Bilgilendirme\" Konferansı",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "Iğdır Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Iğdır Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/uluslararas-ogrencilerin-haklar-kamu-hizmetlerine-erisimi-ve-kurumsal-islemler-bilgilendirme-konferans-55/register",
+   "gorsel": "https://www.igdir.edu.tr/web/image/58716-1ba619b3/1.jfif"
+  },
+  {
+   "id": "2a6ade6f1690",
+   "baslik": "\"Sosyal Hizmette Koruyucu ve Destekleyici Hizmet Modelleri\" Paneli",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Merkez",
+   "mekan": "Iğdır Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Iğdır Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.igdir.edu.tr/en_GB/event/sosyal-hizmette-koruyucu-ve-destekleyici-hizmet-modelleri-paneli-56/register",
+   "gorsel": "https://www.igdir.edu.tr/web/image/58797-9b57941b/1.jfif"
+  },
   {
    "id": "1ae86599a728",
    "baslik": "Kampüs Arena – Parkur Yarışması",
@@ -46,7 +78,7 @@
    "ad": "Iğdır Üniversitesi",
    "tur": "universite",
    "url": "https://www.igdir.edu.tr/events/",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

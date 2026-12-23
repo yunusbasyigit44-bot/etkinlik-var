@@ -1,6 +1,6 @@
 {
  "il": "istanbul",
- "guncelleme": "2026-12-22T13:03+03:00",
+ "guncelleme": "2026-12-23T12:43+03:00",
  "ilceler": [
   "Adalar",
   "Arnavutköy",
@@ -60,6 +60,38 @@
    "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/papazin-cayirindan-fenerbahce-stadina-1900-1935-de4d56dd-96dc-475a-ab25-cae7c09eeb49.jpg"
   },
   {
+   "id": "f47052ffe2a3",
+   "baslik": "Kuşların Hatırladığı",
+   "tarih": "2026-12-17",
+   "bitis": "2026-12-23",
+   "saat": "17:00",
+   "ilce": "Kadıköy",
+   "mekan": "Caddebostan Kültür Merkezi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Duygu Gülten",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/kuslarin-hatirladigi-17-23-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/kuslarin-hatirladigi-bd3dde63-d1e7-486c-be1e-c4b783e9a9f3.jpg"
+  },
+  {
+   "id": "e022fb58e899",
+   "baslik": "Dört Diyardan Bir Sanat",
+   "tarih": "2026-12-18",
+   "bitis": "2026-12-24",
+   "saat": "17:00",
+   "ilce": "Kadıköy",
+   "mekan": "Caddebostan Kültür Merkezi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Gülcan Zırh",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/dort-diyardan-bir-sanat-18-24-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/dort-diyardan-bir-sanat-369a119e-2381-4573-8668-740146db7ac9.jpg"
+  },
+  {
    "id": "198319d456dc",
    "baslik": "Zamanın Pikseli",
    "tarih": "2026-12-19",
@@ -106,118 +138,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.itu.edu.tr/EtkinlikDetay.aspx?etkinlik=2675",
    "gorsel": "https://etkinlik.itu.edu.tr/uploads/etkinlik/49999fb0-4105-4ada-a351-aeb05049f348.png"
-  },
-  {
-   "id": "94ed025bdc28",
-   "baslik": "Callback",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Şişli",
-   "mekan": "Mecidiyeköy Stüdyo Sahne",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/callback",
-   "gorsel": "veri/gorsel/dt-callback.jpg"
-  },
-  {
-   "id": "d9bfc9bb585d",
-   "baslik": "Tehlikeli Oyun-deli Dumrul",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Kadıköy",
-   "mekan": "Kadıköy Belediyesi Süreyya Operası",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/tehlikeli-oyun-deli-dumrul-istanbul-dob",
-   "gorsel": "veri/gorsel/dob-2-3225.webp"
-  },
-  {
-   "id": "3430064cfd17",
-   "baslik": "Sihirli Eldivenler",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Kadıköy",
-   "mekan": "Sinematek/Sinema Evi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Buenos Aires’te yaşayan ve ekonomik kriz sonrası yönünü kaybetmiş bir avuç karakterin ruh halini gündelik hayatın anlamsızlığı üzerinden aktaran Sihirli Eldivenler, melankoliyi mizahla ustaca harmanlayarak derinizin altı…",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/sihirli-eldivenler-22-12-26",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/sihirli-eldivenler-1c9ed411-70f0-4704-8c11-3cb828f8d467.jpg"
-  },
-  {
-   "id": "48e59e05377c",
-   "baslik": "Frankenstein (32 Kısım Tekmili Birden)",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Şişli",
-   "mekan": "Mecidiyeköy Büyük Sahne",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
-   "gorsel": "veri/gorsel/dt-frankenstein-32-kisim-tekmili-birden.jpg"
-  },
-  {
-   "id": "2825104f0264",
-   "baslik": "Gömercin Kuşları",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "20:30",
-   "ilce": "Kadıköy",
-   "mekan": "Alan Kadıköy",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Taklacı gömercinler koltuklarını ve küreklerini alıp bu kez sahnenin tam ortasına oturuyorlar, önlerine geleni gömüp geçiyorlar; üstelik bu sefer seyirciler arasındaki gömercinlerin de katkısıyla! Bu toplu gömü seansını …",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/gomercin-kuslari-22-12-26",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/gomercin-kuslari-4c5328f4-bee8-43ca-870c-7f7689dc16a0.jpg"
-  },
-  {
-   "id": "06150d3ebba7",
-   "baslik": "Konken Partisi",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "20:30",
-   "ilce": "Kadıköy",
-   "mekan": "Caddebostan Kültür Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Pulitzer ödüllü Konken Partisi, Nedim Saban'ın çağdaş yorumuyla yeniden sahnede! 90'larda Yıldız Kenter ve Müşfik Kenter'in unutulmaz performanslarıyla hafızalara kazınan oyun bu kez Melek Baykal ve Mehmet Atay'ın etkile…",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/konken-partisi-22-12-26",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/konken-partisi-666f971b-484b-4187-b2ac-1a65697988aa.jpg"
-  },
-  {
-   "id": "b16d230261ad",
-   "baslik": "Veda Yemeği",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "20:30",
-   "ilce": "Kadıköy",
-   "mekan": "Kozyatağı Kültür Merkezi",
-   "kategori": "Komedi",
-   "ucretsiz": true,
-   "ozet": "Toplumsal kuralları, arkadaşlık tabularını ve çiftlerin uyumsuzluğunu ortaya seren acımasız bir kara komedi.",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/veda-yemegi-22-12-26",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/veda-yemegi-24835575-b233-4f0d-abc7-aa2971ed36f2.jpg"
   },
   {
    "id": "8f88ba5b46d4",
@@ -425,7 +345,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "0f0af366d289",
@@ -490,6 +410,54 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/aksak-deliryum-23-12-26",
    "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/aksak-deliryum-caf2e038-164d-4a46-ad99-0879acb58515.jpg"
+  },
+  {
+   "id": "5d24a07f73bf",
+   "baslik": "Baba",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "20:30",
+   "ilce": "Kadıköy",
+   "mekan": "Caddebostan Kültür Merkezi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Baba, hatırlamanın ve unutmanın arasında salınan bu yolculuğa dair bir deneyim sunarak zamanın karşısında insan olmanın anlamını yeniden düşündürüyor.",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/baba-23-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/baba-4fd5ca9e-fc81-41f6-bfc8-3717e6f6d22c.jpg"
+  },
+  {
+   "id": "21a4566d04cd",
+   "baslik": "Zeytinyağlı Yaprak Sarması",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "20:30",
+   "ilce": "Kadıköy",
+   "mekan": "Caddebostan Kültür Merkezi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Biraz senden biraz benden aslında her evden birer hikaye. Büyük evlere sığamamış, küçük evlerden taşmış, yasaklarla azalmış, neşesine sığındıkça çoğalmış bir kadın: Nazlı. Neşeli bir trajedi az biraz da …",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/zeytinyagli-yaprak-sarmasi-23-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/zeytinyagli-yaprak-sarmasi-9c58f589-1ef8-4d57-b283-00c265864185.jpg"
+  },
+  {
+   "id": "616ac353e3b3",
+   "baslik": "Celile - Nazım Hikmet'in Annesi",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "20:30",
+   "ilce": "Kadıköy",
+   "mekan": "Barış Manço Kültür Merkezi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": "Kendi zamanı için alabildiğine cesur ve cüretkâr bir ressam... Oğlu açlık grevindeyken hiç düşünmeden, zamanın şartlarına, baskılarına aldırmadan, Galata köprüsü üzerinde eylem yapma cesaretini gösteren güçlü bir kadın, …",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/celile-23-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/celile-nazim-hikmetin-annesi-d50208db-c92b-47b0-b73d-8fd9b411e55d.jpg"
   },
   {
    "id": "fbf90d694a77",
@@ -617,7 +585,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "ab267bd74b59",
@@ -761,7 +729,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "5262418c8293",
@@ -937,7 +905,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "6dc65eeaefa4",
@@ -1097,7 +1065,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "7bdf1ea280ef",
@@ -1385,7 +1353,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "469fbb29680a",
@@ -1402,6 +1370,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/muallak",
    "gorsel": "veri/gorsel/dt-muallak.jpg"
+  },
+  {
+   "id": "ebc5e6a2c164",
+   "baslik": "Yeni Yıl Konseri",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Beyoğlu",
+   "mekan": "AKM Türk Telekom Opera Salonu",
+   "kategori": "Konser",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-idob-akm",
+   "gorsel": "veri/gorsel/dob-2-186.webp"
   },
   {
    "id": "474939f3acc3",
@@ -1497,7 +1481,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "c836e42ba311",
@@ -1609,7 +1593,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "bb18e238c050",
@@ -1737,7 +1721,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "6778a807e320",
@@ -2825,7 +2809,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "87e5ace78e3d",
@@ -2857,7 +2841,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "42d73fc8f697",
@@ -2889,7 +2873,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "0a351e2513c5",
@@ -2921,7 +2905,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "1f58f2cd6ee1",
@@ -2953,7 +2937,7 @@
    "kaynak_ad": "İBB Şehir Tiyatroları",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/d6d6408f79ff489bbfbf2a8ab97067e3.jpg"
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
    "id": "2f60e7fd3dd2",
@@ -3000,7 +2984,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 70,
+   "etkinlik_sayisi": 68,
    "durum": "çalışıyor"
   },
   {
@@ -3021,7 +3005,7 @@
    "ad": "İstanbul Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.itu.edu.tr",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

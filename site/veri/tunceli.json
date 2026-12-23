@@ -1,6 +1,6 @@
 {
  "il": "tunceli",
- "guncelleme": "2026-12-22T13:15+03:00",
+ "guncelleme": "2026-12-23T12:55+03:00",
  "ilceler": [
   "Merkez",
   "Çemişgezek",
@@ -13,9 +13,9 @@
  ],
  "etkinlikler": [
   {
-   "id": "515ca85c4d02",
-   "baslik": "Bilim İletişimi Ofisi Bilim Kafe Etkinlikleri (Yer Küreyi Anlamada Kayaç, Mineral ve Fosiller Neyi İfade Ediyor?)",
-   "tarih": "2026-12-22",
+   "id": "35ede7580e85",
+   "baslik": "Gağan",
+   "tarih": "2026-12-24",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
@@ -25,8 +25,8 @@
    "ozet": null,
    "kaynak_ad": "Munzur Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.munzur.edu.tr/etkinlikler/bilim-i-letisimi-ofisi-bilim-kafe-etkinlikleri-yer-kureyi-anlamada-kayac-mineral-ve-fosiller-neyi-i-fade-ediyor",
-   "gorsel": "https://cdn.munzur.edu.tr/www/media/kayac.jpeg"
+   "kaynak_url": "https://www.munzur.edu.tr/etkinlikler/gagan",
+   "gorsel": "https://cdn.munzur.edu.tr/www/media/gaganafis1.jpeg"
   },
   {
    "id": "7004942ec349",

@@ -1,5 +1,37 @@
 [
  {
+  "id": "eb6bce1282f4",
+  "baslik": "Filistinli ve Türk Akademisyenler Gözünden Gazze Paneli",
+  "tarih": "2026-12-22",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Akdeniz",
+  "mekan": "Prof. Dr. Uğur Oral Kültür Merkezi, C Salonu",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Akademik",
+  "kaynak_ad": "Mersin Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/filistinli-ve-turk-akademisyenler-gozunden-gazze-paneli-n-10002559",
+  "gorsel": "https://cdn.mersin.edu.tr/public/renditions/1b1c55b8-c814-41c1-b36f-d869af6f5c2e/c9b3fc1e-0cfb-4870-a3b6-bb0fc20cedf0/bcb3e872-0e70-429b-9c94-40630bce9276/640-f6afa3844e02969c624fa26dfb50a660e6ab0720393fdd30e83dd8b3e863c259.webp"
+ },
+ {
+  "id": "322c08f609bf",
+  "baslik": "Konser",
+  "tarih": "2026-12-22",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Tarsus",
+  "mekan": "Tarsus Müzesi",
+  "kategori": "Konser",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://www.operabale.gov.tr/directorates/mersin-opera-ve-balesi-4",
+  "gorsel": null
+ },
+ {
   "id": "782db73b614e",
   "baslik": "Fındıkkıran",
   "tarih": "2026-12-19",

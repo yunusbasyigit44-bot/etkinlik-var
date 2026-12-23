@@ -1,5 +1,37 @@
 [
  {
+  "id": "c5789c11927d",
+  "baslik": "Konser",
+  "tarih": "2026-12-22",
+  "bitis": null,
+  "saat": "12:00",
+  "ilce": "Merkez",
+  "mekan": "Hakkari Kapalı Ceza infaz Kurumu",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/574/konser",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/574/cover/thumb/0227c23092174160b68059e1e7eff79d.webp"
+ },
+ {
+  "id": "ab1b25630a52",
+  "baslik": "\"Osmanlı'da Günlük Hayat\" Konferansı",
+  "tarih": "2026-12-22",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Merkez",
+  "mekan": "Abdürrahim Zapsu Konferans Salonu (2. Kat)",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Konferans",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/589/osmanlida-gunluk-hayat-konferansi",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/589/cover/thumb/42c3608524e14556b78249d7a08ec258.webp"
+ },
+ {
   "id": "358739a09fce",
   "baslik": "\"Yeni Yıl Esintileriyle Dönem Sonu Konseri\"",
   "tarih": "2026-12-21",

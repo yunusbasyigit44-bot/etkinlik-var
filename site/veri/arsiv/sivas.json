@@ -1,5 +1,37 @@
 [
  {
+  "id": "95898a82fb97",
+  "baslik": "Kral Olmak İstemeyen Aslan",
+  "tarih": "2026-12-22",
+  "bitis": null,
+  "saat": "10:30",
+  "ilce": "Merkez",
+  "mekan": "Atatürk Kültür Merkezi Sahnesi",
+  "kategori": "Çocuk",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kral-olmak-istemeyen-aslan",
+  "gorsel": null
+ },
+ {
+  "id": "e6e477958a27",
+  "baslik": "Temel Tasarım-I Dersi Dönem Sonu Sergisi",
+  "tarih": "2026-12-22",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Sivas Cumhuriyet Üniversitesi",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": "Temel Tasarım-I Dersi Dönem Sonu Sergisi",
+  "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19616-temel-tasarim-i-dersi-donem-sonu-sergisi",
+  "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Temel-Tasarim-i-Dersi-Donem-Sonu-Sergisi-12203.jpeg"
+ },
+ {
   "id": "898c8d211773",
   "baslik": "Beyaz",
   "tarih": "2026-12-19",

@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-22T12:50+03:00",
+ "guncelleme": "2026-12-23T12:32+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -53,22 +53,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261203013659_aysegul_turedi_ozen_afis.jpeg"
-  },
-  {
-   "id": "5a4607271068",
-   "baslik": "Yurt Dışında Lisansüstü Eğitim Olanakları",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Prof. Dr. Sabri Bektöre Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminer · İkti̇sadi̇ Ve İdari̇ Bi̇li̇mler Fakültesi̇",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261201134420_whatsapp_image_2026-11-27_at_15..jpg"
   },
   {
    "id": "36578e9f862d",
@@ -124,7 +108,7 @@
    "ad": "Afyon Kocatepe Üniversitesi",
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {

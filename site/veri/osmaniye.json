@@ -1,6 +1,6 @@
 {
  "il": "osmaniye",
- "guncelleme": "2026-12-22T13:19+03:00",
+ "guncelleme": "2026-12-23T12:58+03:00",
  "ilceler": [
   "Merkez",
   "Bahçe",
@@ -58,6 +58,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2116-soylesi-oku-genclik-ve-dayanisma-kulubu-anadolu-bulusmasi-osmaniye",
    "gorsel": null
+  },
+  {
+   "id": "c42296123fe1",
+   "baslik": "Rektör İdari Personel Buluşması",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Osmaniye Korkut Ata Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2119-rektor-idari-personel-bulusmasi",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -65,7 +81,7 @@
    "ad": "Osmaniye Korkut Ata Üniversitesi",
    "tur": "universite",
    "url": "https://www.osmaniye.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

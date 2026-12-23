@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-22T12:53+03:00",
+ "guncelleme": "2026-12-23T12:35+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,38 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "1699d085ee93",
-   "baslik": "Acil Durum Tatbikatı",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Edremit",
-   "mekan": "Edremit Meslek Yüksekokulu Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Edremit Meslek Yüksekokulu",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-21_at_16.57.13_1797863591.jpeg"
-  },
-  {
-   "id": "119cb7cfec16",
-   "baslik": "Kriz Masası: Uluslararası Ekonomik ve Jeopolitik Simülasyon",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "14:30",
-   "ilce": "Altıeylül",
-   "mekan": "Şehit Savcı Mehmet Selim Kiraz Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_UAT_Kriz_Masas%C4%B1_1797587678.jpeg"
-  },
   {
    "id": "5e0cf03cb4a3",
    "baslik": "Genç yetenekleri iş dünyasıyla buluşturan Marmara Balıkesir Bölgesel Kariyer Fuarı için kayıtlar başladı.",
@@ -105,9 +73,9 @@
    "gorsel": null
   },
   {
-   "id": "258ebec8231e",
+   "id": "970d8e7facbe",
    "baslik": "Kimyanın Genç Sesleri Araştırma Semineri Sunumları",
-   "tarih": "2026-12-24",
+   "tarih": "2026-12-28",
    "bitis": null,
    "saat": "09:30",
    "ilce": "Altıeylül",
@@ -118,7 +86,23 @@
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_kimya-24.12.2026_1797247772.jpeg"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Kimyan%C4%B1n_gen%C3%A7_sesleri-28.12.2026_1797933424.jpeg"
+  },
+  {
+   "id": "e4f716a45bc3",
+   "baslik": "Fakültemiz Projeleri Lansman Günü",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Altıeylül",
+   "mekan": "BUBFA Lobi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Proje_Lansman%C4%B1_1797947470.jpeg"
   },
   {
    "id": "8cb81454d4bf",
@@ -158,7 +142,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

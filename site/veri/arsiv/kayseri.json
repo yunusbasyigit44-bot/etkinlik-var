@@ -1,5 +1,37 @@
 [
  {
+  "id": "bacba0217c04",
+  "baslik": "Cengiz Aytmatov’u Anma Konseri",
+  "tarih": "2026-12-22",
+  "bitis": null,
+  "saat": "18:00",
+  "ilce": "Melikgazi",
+  "mekan": "Erciyes Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Erciyes Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/cengiz-aytmatovu-anma-konseri/10470",
+  "gorsel": "https://www.erciyes.edu.tr/images/Etkinlik/4744432f-88f5-49ae-b084-ee54eb59e420.png"
+ },
+ {
+  "id": "11b3f9ed5af6",
+  "baslik": "Kafesten Bir Kuş Uçtu",
+  "tarih": "2026-12-22",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Melikgazi",
+  "mekan": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-",
+  "gorsel": null
+ },
+ {
   "id": "2f9540930058",
   "baslik": "Kafesten Bir Kuş Uçtu",
   "tarih": "2026-12-19",

@@ -1,6 +1,6 @@
 {
  "il": "nevsehir",
- "guncelleme": "2026-12-22T13:09+03:00",
+ "guncelleme": "2026-12-23T12:50+03:00",
  "ilceler": [
   "Merkez",
   "Acıgöl",
@@ -12,22 +12,6 @@
   "Ürgüp"
  ],
  "etkinlikler": [
-  {
-   "id": "3b5ac29b24cb",
-   "baslik": "“Gençlik Buluşması: Bilinçli Gençlik, Güçlü Gelecek” Temalı Söyleşi",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Nevşehir Hacı Bektaş Veli Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Kültürel Etkinlik",
-   "kaynak_ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.nevsehir.edu.tr/tr/60341",
-   "gorsel": null
-  },
   {
    "id": "5a8acd5f3914",
    "baslik": "\"Ezanla Sela Arasında Bir Ömür\" Türk Halk Müziği Konseri",
@@ -50,7 +34,7 @@
    "ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
    "tur": "universite",
    "url": "https://www.nevsehir.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-22T13:09+03:00",
+ "guncelleme": "2026-12-23T12:49+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -11,9 +11,9 @@
  ],
  "etkinlikler": [
   {
-   "id": "ba8672667637",
-   "baslik": "Rahve Konuşmaları-73",
-   "tarih": "2026-12-22",
+   "id": "5399d643a03d",
+   "baslik": "Rahve Konuşmaları-74",
+   "tarih": "2026-12-23",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
@@ -23,40 +23,8 @@
    "ozet": null,
    "kaynak_ad": "Muş Alparslan Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/rahve-konusmalari-73-9887",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797849389.jpg"
-  },
-  {
-   "id": "80358570bac9",
-   "baslik": "Fetih",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/fetih-9883",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797835153.jpg"
-  },
-  {
-   "id": "90f87152a259",
-   "baslik": "Rahve Konuşmaları-72",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/rahve-konusmalari-72-9886",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797849282.jpg"
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/rahve-konusmalari-74-9895",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1797974546.jpg"
   },
   {
    "id": "3fb11b99840c",
@@ -153,6 +121,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/3oyku-gunleri-9875",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1797590151.jpg"
+  },
+  {
+   "id": "8f6797a11e14",
+   "baslik": "Matematikten Öğrenen Makinelere: Derin Öğrenmede Türevin Rolü",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/matematikten-ogrenen-makinelere-derin-ogrenmede-turevin-rolu-9904",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798012630.jpg"
   }
  ],
  "kaynaklar": [
@@ -160,7 +144,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

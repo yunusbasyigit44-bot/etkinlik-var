@@ -1,6 +1,6 @@
 {
  "il": "van",
- "guncelleme": "2026-12-22T13:16+03:00",
+ "guncelleme": "2026-12-23T12:55+03:00",
  "ilceler": [
   "İpekyolu",
   "Tuşba",
@@ -18,24 +18,8 @@
  ],
  "etkinlikler": [
   {
-   "id": "f1fff7c2ad9c",
-   "baslik": "Papağan Kaçtı",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "İpekyolu",
-   "mekan": "Van Kültür Merkezi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/papagan-kacti",
-   "gorsel": "veri/gorsel/dt-papagan-kacti.webp"
-  },
-  {
-   "id": "4b9fef5b4317",
-   "baslik": "Büyük İskender'in Atı",
+   "id": "5bf2ffe6c17e",
+   "baslik": "Grönholm Metodu",
    "tarih": "2026-12-24",
    "bitis": null,
    "saat": "19:30",
@@ -46,12 +30,12 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/buyuk-iskenderin-ati",
-   "gorsel": "veri/gorsel/dt-buyuk-iskenderin-ati.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+   "gorsel": "veri/gorsel/dt-gronholm-metodu.webp"
   },
   {
-   "id": "c5d2646244b8",
-   "baslik": "Büyük İskender'in Atı",
+   "id": "c295ddfb6255",
+   "baslik": "Grönholm Metodu",
    "tarih": "2026-12-25",
    "bitis": null,
    "saat": "19:30",
@@ -62,12 +46,12 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/buyuk-iskenderin-ati",
-   "gorsel": "veri/gorsel/dt-buyuk-iskenderin-ati.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+   "gorsel": "veri/gorsel/dt-gronholm-metodu.webp"
   },
   {
-   "id": "e2d50aa6341a",
-   "baslik": "Büyük İskender'in Atı",
+   "id": "665e09696abe",
+   "baslik": "Grönholm Metodu",
    "tarih": "2026-12-26",
    "bitis": null,
    "saat": "14:00",
@@ -78,12 +62,12 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/buyuk-iskenderin-ati",
-   "gorsel": "veri/gorsel/dt-buyuk-iskenderin-ati.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+   "gorsel": "veri/gorsel/dt-gronholm-metodu.webp"
   },
   {
-   "id": "a248c70fc648",
-   "baslik": "Büyük İskender'in Atı",
+   "id": "1ed88a778072",
+   "baslik": "Grönholm Metodu",
    "tarih": "2026-12-26",
    "bitis": null,
    "saat": "19:30",
@@ -94,8 +78,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/buyuk-iskenderin-ati",
-   "gorsel": "veri/gorsel/dt-buyuk-iskenderin-ati.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+   "gorsel": "veri/gorsel/dt-gronholm-metodu.webp"
   },
   {
    "id": "efd4abfa39e3",
@@ -375,7 +359,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 22,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {

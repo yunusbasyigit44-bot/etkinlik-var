@@ -1,6 +1,6 @@
 {
  "il": "nigde",
- "guncelleme": "2026-12-22T13:10+03:00",
+ "guncelleme": "2026-12-23T12:50+03:00",
  "ilceler": [
   "Merkez",
   "Altunhisar",
@@ -9,8 +9,32 @@
   "Çiftlik",
   "Ulukışla"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "cc4c3596f0da",
+   "baslik": "Berekteli Hilal'den Sıra Gecesi Türküleri",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Şehit Ömer Halisdemir Kongre ve Kültür Merkezi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Niğde Ömer Halisdemir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ohu.edu.tr/etkinlik/berekteli-hilalden-sira-gecesi-turkuleri/11274",
+   "gorsel": null
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Niğde Ömer Halisdemir Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.ohu.edu.tr/etkinlikler",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Bor Belediyesi",
    "tur": "belediye",
@@ -52,13 +76,6 @@
    "url": "https://www.nigde.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
-  },
-  {
-   "ad": "Niğde Ömer Halisdemir Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.ohu.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Niğde İl Kültür ve Turizm Müdürlüğü",

@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-22T13:00+03:00",
+ "guncelleme": "2026-12-23T12:41+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -83,70 +83,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b291f9392d0b.jpg"
   },
   {
-   "id": "314b2b6012e5",
-   "baslik": "FitBes-Gingerbread Cookie Yapım Workshopu",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/fitbes-gingerbread-cookie-yapim-workshopu-1797837477",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d26737654.jpg"
-  },
-  {
-   "id": "71d8639d00d0",
-   "baslik": "Fikirden Yayına Mobil Oyun Geliştirme",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/fikirden-yayina-mobil-oyun-gelistirme-1797838062",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d49f10f75.jpg"
-  },
-  {
-   "id": "98551a82a228",
-   "baslik": "Ezgi Gönlüm Yalın ''Sınıf Konseri''",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ezgi-gonlum-yalin-sinif-konseri-1795160147",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00470988dfd.jpg"
-  },
-  {
-   "id": "f06c041e6685",
-   "baslik": "Özlem Sümer ''Öğrenci Keman Resitali ''",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ozlem-sumer-ogrenci-keman-resitali-1795160096",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0046eba71dd.jpg"
-  },
-  {
    "id": "d645cfa4bde5",
    "baslik": "Meclis Simülasyonu",
    "tarih": "2026-12-23",
@@ -161,22 +97,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/meclis-simulasyonu-1797837108",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d0f783daa.jpg"
-  },
-  {
-   "id": "df34f147b853",
-   "baslik": "Geleneksel Ceket Giydirme Töreni",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": "Törenler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/geleneksel-ceket-giydirme-toreni-1797836185",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28cd45d2295.jpg"
   },
   {
    "id": "dce03bbcf097",
@@ -195,22 +115,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28cdc80b356.jpg"
   },
   {
-   "id": "7a49354de6b1",
-   "baslik": "Lisansüstü Süreçlerde Yayın Yapılacak Dergilerin Belirlenmesi",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminerler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/lisansustu-sureclerde-yayin-yapilacak-dergilerin-belirlenmesi-1795767745",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b09756ab811e.jpg"
-  },
-  {
    "id": "412da04a4c43",
    "baslik": "EMYO İyilikte Buluşma Günleri 4",
    "tarih": "2026-12-23",
@@ -225,6 +129,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/emyo-iyilikte-bulusma-gunleri-4-1796382803",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12baa58500b.jpg"
+  },
+  {
+   "id": "7a49354de6b1",
+   "baslik": "Lisansüstü Süreçlerde Yayın Yapılacak Dergilerin Belirlenmesi",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminerler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/lisansustu-sureclerde-yayin-yapilacak-dergilerin-belirlenmesi-1795767745",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b09756ab811e.jpg"
   },
   {
    "id": "84e3d6a9f6d0",
@@ -563,8 +483,8 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00451601c30.jpg"
   },
   {
-   "id": "7273759b5293",
-   "baslik": "Türk Halk Müziği Öğrenci Korosu Konseri",
+   "id": "8e7affc54f1a",
+   "baslik": "Anadolu'nun Türküsü Yeni Yıl Konseri",
    "tarih": "2026-12-29",
    "bitis": null,
    "saat": "20:00",
@@ -576,7 +496,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ogrenci-turk-halk-muzigi-konseri-1790075082",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00057c4b899.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2b8bc813f5f.jpeg"
   },
   {
    "id": "4e047e36e790",
@@ -656,7 +576,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/turk-sanat-muzigi-korosu-konseri-1793961731",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0533968f43d.jpg"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2b8c3ee60ff.jpeg"
   },
   {
    "id": "28d7fb68bad6",
@@ -721,6 +641,70 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/acikogretim-fakultesi-guz-donemi-donem-sonu-sinav-toplantisi-1790343930",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0534d32558e.jpg"
+  },
+  {
+   "id": "1ec0f6a28cc7",
+   "baslik": "Türk Halk Müziği Personel Korosu",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/turk-halk-muzigi-personel-korosu-1793961899",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2b8c995c988.jpeg"
+  },
+  {
+   "id": "f5ddf0df979d",
+   "baslik": "Türk Halk Müziği Personel Korosu",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/turk-halk-muzigi-personel-korosu-1796383227",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2b8c81c1e2a.jpeg"
+  },
+  {
+   "id": "38bab792e2f3",
+   "baslik": "Editörün Masasından Hakemin Önüne: Dergi Seçiminden Yapay Zeka Beyanına Yayın Sürecinin İncelikleri",
+   "tarih": "2027-02-17",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Seminerler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/editorun-masasindan-hakemin-onune-dergi-seciminden-yapay-zeka-beyanina-yayin-1795767643",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0974fa85f7d.jpg"
+  },
+  {
+   "id": "02d0f67486b8",
+   "baslik": "Anadolu Üniversitesi 2026-2027 Akademik Yılı Bahar Dönemi Açılış Konseri",
+   "tarih": "2027-02-18",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/anadolu-universitesi-2026-2027-akademik-yili-bahar-donemi-acilis-konseri-1785393949",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b044234cab4b.jpg"
   }
  ],
  "kaynaklar": [
@@ -728,7 +712,7 @@
    "ad": "Anadolu Üniversitesi",
    "tur": "universite",
    "url": "https://www.anadolu.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 44,
+   "etkinlik_sayisi": 43,
    "durum": "çalışıyor"
   },
   {

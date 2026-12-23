@@ -1,6 +1,6 @@
 {
  "il": "kahramanmaras",
- "guncelleme": "2026-12-22T13:08+03:00",
+ "guncelleme": "2026-12-23T12:48+03:00",
  "ilceler": [
   "Afşin",
   "Andırın",
@@ -16,22 +16,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "9c638ce5aea8",
-   "baslik": "Ord. Prof. Dr. Mükrimin Halil Yinanç'ı Anma Programı",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Onikişubat",
-   "mekan": "Yunus Emre Kongre ve Kültür Merkezi Nizam-i Gencevi Konferans Salonu",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": "KSÜ İnsan ve Toplum Bilimleri Fakültesi",
-   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=165",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612181113016591.jpg"
-  },
-  {
    "id": "5a5042603842",
    "baslik": "9. AFSAD Uluslararası Kısa Film Festivali",
    "tarih": "2026-12-23",
@@ -46,6 +30,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=164",
    "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612181107328154.jpg"
+  },
+  {
+   "id": "9af0fc309e9b",
+   "baslik": "Panel \"İnfertilite Yönetimi ve Yardımcı Üreme Teknikleri İle Bütüncül Yaklaşımlar\"",
+   "tarih": "2026-12-23",
+   "bitis": null,
+   "saat": "13:20",
+   "ilce": "Afşin",
+   "mekan": "Afşin Sağlık Yüksekokulu Hayati Vasfi Taşyürek Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "KSÜ Afşin Sağlık Yüksekokulu",
+   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=166",
+   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612221556101828.jpg"
   }
  ],
  "kaynaklar": [

@@ -1,5 +1,37 @@
 [
  {
+  "id": "b5cc007c41f9",
+  "baslik": "Sahadan Geleceğe Paramedik Mesleğinde Deneyimler ve Kariyer Yolculuğu",
+  "tarih": "2026-12-22",
+  "bitis": null,
+  "saat": "12:30",
+  "ilce": "Söke",
+  "mekan": "Söke Kampüsü Konferans Salonu",
+  "kategori": "Kariyer",
+  "ucretsiz": true,
+  "ozet": "Sempozyum",
+  "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://haber.adu.edu.tr/etkinlik/sahadan-gelecege-paramedik-mesleginde-deneyimler-ve-kariyer-yolculugu-2000148907",
+  "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261216135126-DJIVT4AAQ9FGLMPM61J1-000029391808871039161917.jpeg"
+ },
+ {
+  "id": "21529233a5b4",
+  "baslik": "Anne-Çocuk Ağız Sağlığı",
+  "tarih": "2026-12-22",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Efeler",
+  "mekan": "Aydın Şehir Hastanesi (B Blok 2. Kat)",
+  "kategori": "Çocuk",
+  "ucretsiz": true,
+  "ozet": "Eğitim",
+  "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://haber.adu.edu.tr/etkinlik/anne-cocuk-agiz-sagligi-2000148886",
+  "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261210133326-OCUKAGIZSAGLIGIA3JPG-000042823418767441217434.jpeg"
+ },
+ {
   "id": "78e9df781f62",
   "baslik": "Mikro Yeterlilikler Öğrenci Oryantasyon Toplantıları",
   "tarih": "2026-12-21",

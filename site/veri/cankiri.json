@@ -1,6 +1,6 @@
 {
  "il": "cankiri",
- "guncelleme": "2026-12-22T12:56+03:00",
+ "guncelleme": "2026-12-23T12:37+03:00",
  "ilceler": [
   "Merkez",
   "Atkaracalar",
@@ -16,70 +16,6 @@
   "Yapraklı"
  ],
  "etkinlikler": [
-  {
-   "id": "7d5ef6f538db",
-   "baslik": "Finansal Okuryazarlık Eğitimi",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/finansal-okuryazarlik-egitimi--9899",
-   "gorsel": null
-  },
-  {
-   "id": "0027ff06e208",
-   "baslik": "Yaşlılarda depresyon ve tükenmişlik sendromu",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/yaslilarda-depresyon-ve-tukenmislik-sendromu--9913",
-   "gorsel": "https://medya.karatekin.edu.tr/users/tahsinbarisd/etkinlik/20261212_111734_5dd73de547bf47bcb19ce4c633b743ab.jpg"
-  },
-  {
-   "id": "66bf7d4662d2",
-   "baslik": "Müzede Antropoloji: Çankırı Müzesi'nde Kültürün İzini Sürmek",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/muzede-antropoloji-cankiri-muzesi-nde-kulturun-izini-surmek--8865",
-   "gorsel": null
-  },
-  {
-   "id": "2cf6dc55ad7d",
-   "baslik": "Coğrafya Kariyer etkinlikleri: Öğretmenlik Süreci ve Deneyimler",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/cografya-kariyer-etkinlikleri-ogretmenlik-sureci-ve-deneyimler--8810",
-   "gorsel": "https://medya.karatekin.edu.tr/users/muratkole/etkinlik/20261123_084124_ba5ce2fea42d4ede9d9be107f7986d6c.png"
-  },
   {
    "id": "79ba35ab6519",
    "baslik": "Öğrencilikten Mesleki Liderliğe: Klinik Deneyim, Temsil ve Sorumluluk",
@@ -278,7 +214,7 @@
    "ad": "Çankırı Karatekin Üniversitesi",
    "tur": "universite",
    "url": "https://www.karatekin.edu.tr/tum-etkinlikler",
-   "etkinlik_sayisi": 16,
+   "etkinlik_sayisi": 12,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {

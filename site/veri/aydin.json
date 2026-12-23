@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-22T12:53+03:00",
+ "guncelleme": "2026-12-23T12:35+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -21,38 +21,6 @@
   "Yenipazar"
  ],
  "etkinlikler": [
-  {
-   "id": "b5cc007c41f9",
-   "baslik": "Sahadan Geleceğe Paramedik Mesleğinde Deneyimler ve Kariyer Yolculuğu",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "12:30",
-   "ilce": "Söke",
-   "mekan": "Söke Kampüsü Konferans Salonu",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Sempozyum",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/sahadan-gelecege-paramedik-mesleginde-deneyimler-ve-kariyer-yolculugu-2000148907",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261216135126-DJIVT4AAQ9FGLMPM61J1-000029391808871039161917.jpeg"
-  },
-  {
-   "id": "21529233a5b4",
-   "baslik": "Anne-Çocuk Ağız Sağlığı",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Efeler",
-   "mekan": "Aydın Şehir Hastanesi (B Blok 2. Kat)",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/anne-cocuk-agiz-sagligi-2000148886",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261210133326-OCUKAGIZSAGLIGIA3JPG-000042823418767441217434.jpeg"
-  },
   {
    "id": "c119884d5c62",
    "baslik": "Dental Travma Korunma ve İlk Müdahale",
@@ -134,6 +102,70 @@
    "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103163415-Z7608LR70HVO9UFEDTR1-000005251736224515399356.jpeg"
   },
   {
+   "id": "0ae2dd0825d3",
+   "baslik": "Geleneksel Türk Okçuluğu Tanıtım ve Uygulama Etkinliği",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Efeler",
+   "mekan": "Binali Yıldırım Spor Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Etkinlik",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/geleneksel-turk-okculugu-tanitim-ve-uygulama-etkinligi-2000148949",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261223120008-MAGE05B034BF6B0ED8EE-000057895714969160521612.jpeg"
+  },
+  {
+   "id": "c38a4f795375",
+   "baslik": "Antrenörlük Bilimi ve Sanatı Bilimsel Bilgiden Saha Uygulamalarına",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Efeler",
+   "mekan": "Atatürk Kongre Merkezi İsa Bey Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Panel",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/antrenorluk-bilimi-ve-sanati-bilimsel-bilgiden-saha-uygulamalarina-2000148942",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261223115539-BILIMIVESANATSONHALI-000003451571364110093109.png"
+  },
+  {
+   "id": "ad25556c0510",
+   "baslik": "2026-2027 Akademik Kurul Performans Ödül Töreni ve Dijital Dönüşüm Lansmanı",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Efeler",
+   "mekan": "Atatürk Kongre Merkezi Yörük Ali Efe Salonu",
+   "kategori": "Anma / Tören",
+   "ucretsiz": true,
+   "ozet": "Lansman",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/2026-2027-akademik-kurul-performans-odul-toreni-ve-dijital-donusum-lansmani-2000148935",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261223095402-6EFT8DDSZB5T8XN33333-000043945012735018792891.jpeg"
+  },
+  {
+   "id": "1ca37492be31",
+   "baslik": "Mangala Turnuvası",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Efeler",
+   "mekan": "ADÜ Spor Bilimleri Fakültesi Yemekhanesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": "Etkinlik",
+   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/mangala-turnuvasi-2000148956",
+   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261223120050-AGE05B034BF6B0ED8EE1-000087238166660740388140.jpeg"
+  },
+  {
    "id": "e0524175d8ea",
    "baslik": "Çağrışım Tekniği ile Yaratıcı Yazarlık Eğitimi",
    "tarih": "2027-01-04",
@@ -203,7 +235,7 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {

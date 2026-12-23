@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-22T12:53+03:00",
+ "guncelleme": "2026-12-23T12:34+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,86 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "786a5408cded",
-   "baslik": "Üç Kedi Bir Dilek",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Muratpaşa",
-   "mekan": "H.i.k.m. Sanat Galerisi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
-   "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
-  },
-  {
-   "id": "fff3f474c1aa",
-   "baslik": "Üç Kedi Bir Dilek",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Muratpaşa",
-   "mekan": "H.i.k.m. Sanat Galerisi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
-   "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
-  },
-  {
-   "id": "2d4e8a9d7162",
-   "baslik": "7th Gastronomy Fair",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Döşemealtı",
-   "mekan": "Antalya Bilim Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Antalya Bilim Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.antalya.edu.tr/tr/etkinlikler/7th-gastronomy-fair",
-   "gorsel": null
-  },
-  {
-   "id": "b799e0e90e27",
-   "baslik": "Attila",
-   "tarih": "2026-12-22",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/attila-antalya-dob",
-   "gorsel": "veri/gorsel/dob-5-3298.webp"
-  },
-  {
-   "id": "2434750b65b1",
-   "baslik": "Okulumuz Orman",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/okulumuz-orman-antalya-dob",
-   "gorsel": "veri/gorsel/dob-5-3425.webp"
-  },
   {
    "id": "ee2446b4e78f",
    "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
@@ -568,6 +488,22 @@
    "gorsel": "veri/gorsel/dt-yoldan-cikan-oyun.jpg"
   },
   {
+   "id": "98ffcb4fc0f0",
+   "baslik": "Çello Yıldızları ve Opera-bale Solistleri",
+   "tarih": "2027-01-09",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/cello-yildizlari-antalya-dob",
+   "gorsel": "veri/gorsel/dob-5-3302.webp"
+  },
+  {
    "id": "cf8e9145279d",
    "baslik": "Yoldan Çıkan Oyun",
    "tarih": "2027-01-09",
@@ -614,6 +550,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
    "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
+  },
+  {
+   "id": "7345e551d3fb",
+   "baslik": "Müze Konseri",
+   "tarih": "2027-01-11",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Suna & İnan Kıraç Kaleiçi Müzesi",
+   "kategori": "Konser",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/muze-konseri-ant-dob",
+   "gorsel": "veri/gorsel/dob-5-1164.jpg"
   },
   {
    "id": "eed87c3d7f0a",
@@ -765,7 +717,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 33,
+   "etkinlik_sayisi": 31,
    "durum": "çalışıyor"
   },
   {
@@ -780,13 +732,6 @@
    "tur": "universite",
    "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
    "etkinlik_sayisi": 4,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Antalya Bilim Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.antalya.edu.tr/tr/etkinlik-takvimi",
-   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -816,6 +761,13 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "yıllık; 2027 programları henüz yayımlanmamış"
+  },
+  {
+   "ad": "Antalya Bilim Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.antalya.edu.tr/tr/etkinlik-takvimi",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Antalya Büyükşehir Belediyesi (kültür-sanat, şehir tiyatrosu)",
