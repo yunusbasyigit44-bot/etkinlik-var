@@ -1,5 +1,37 @@
 [
  {
+  "id": "c119884d5c62",
+  "baslik": "Dental Travma Korunma ve İlk Müdahale",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Efeler",
+  "mekan": "Efeler Mesleki Eğitim Merkezi",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Eğitim",
+  "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://haber.adu.edu.tr/etkinlik/dental-travma-korunma-ve-ilk-mudahale-2000148928",
+  "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261218173958-MAGE20261218AT172314-000028194237883383369856.jpeg"
+ },
+ {
+  "id": "29e401bc8b4c",
+  "baslik": "Büyük Dönüşümün Coğrafyasında Mitlerin Doğuşu",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Efeler",
+  "mekan": "Atatürk Kongre Merkezi Aydın Bey Salonu",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Konferans",
+  "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://haber.adu.edu.tr/etkinlik/buyuk-donusumun-cografyasinda-mitlerin-dogusu-2000148851",
+  "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261207111205-C0RBJ2QA6TS37SYQ9111-000041155315270322808918.jpeg"
+ },
+ {
   "id": "b5cc007c41f9",
   "baslik": "Sahadan Geleceğe Paramedik Mesleğinde Deneyimler ve Kariyer Yolculuğu",
   "tarih": "2026-12-22",

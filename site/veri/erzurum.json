@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-23T12:39+03:00",
+ "guncelleme": "2026-12-24T12:57+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -24,54 +24,6 @@
   "Uzundere"
  ],
  "etkinlikler": [
-  {
-   "id": "5c7eafe88f0b",
-   "baslik": "Karagözün Cafesi",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum DT Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/karagozun-cafesi",
-   "gorsel": "veri/gorsel/dt-karagozun-cafesi.jpg"
-  },
-  {
-   "id": "48bc9673eb33",
-   "baslik": "Sesten Az Önce (Murat Aygen)",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Yakutiye",
-   "mekan": "Atatürk Üniversitesi Biyoçeşitlilik Bilim Müzesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/sesten-az-once-murat-aygen/",
-   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Sesten-Az-Once-819x1024.jpeg"
-  },
-  {
-   "id": "b13dd0b787d2",
-   "baslik": "Öğrenme Mühendisi Akademisyen",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Yakutiye",
-   "mekan": "Çevrim İçi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/ogrenme-muhendisi-akademisyen/",
-   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Ogrenme-Muhendisi-Akademisyen-762x1024.jpeg"
-  },
   {
    "id": "cea130f3c890",
    "baslik": "Kızak Yarışmaları",
@@ -105,6 +57,22 @@
    "gorsel": "veri/gorsel/dt-harika-bir-fikir.jpg"
   },
   {
+   "id": "0f667bb09ce1",
+   "baslik": "E-Sınav Merkezi ve Yapay Zekâ Laboratuvarları Açılış Töreni",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yakutiye",
+   "mekan": "Erzurum Teknik Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Erzurum Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://erzurum.edu.tr/etkinlik/e-snav-merkezi-ve-yapay-zeka-laboratuvarlar-acls-toreni1",
+   "gorsel": "https://erzurum.edu.tr/Content/etkinlik/image/24f15145-59a4-446e-a365-39bb4b5c5e48.webp?width=600&height=749&mode=carve"
+  },
+  {
    "id": "c58a457f4379",
    "baslik": "Oxford Test of English Sınavlarını Yakından Tanıyın",
    "tarih": "2026-12-25",
@@ -121,6 +89,38 @@
    "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/oxford-819x1024.jpeg"
   },
   {
+   "id": "7e6184b3f9ed",
+   "baslik": "Sağlığın Ortak Sesi Çalıştayı",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Yakutiye",
+   "mekan": "Atatürk Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/sagligin-ortak-sesi-calistayi/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Sagligin-Ortak-Sesi-Calistayi-723x1024.png"
+  },
+  {
+   "id": "2ecdbcb20d10",
+   "baslik": "Akademisyenlerle Kitap Müzakereleri",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Yakutiye",
+   "mekan": "Atatürk Üniversitesi",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/akademisyenlerle-kitap-muzakereleri-2/",
+   "gorsel": null
+  },
+  {
    "id": "20ad6b6e5ecf",
    "baslik": "Harika Bir Fikir",
    "tarih": "2026-12-25",
@@ -135,6 +135,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/harika-bir-fikir",
    "gorsel": "veri/gorsel/dt-harika-bir-fikir.jpg"
+  },
+  {
+   "id": "505373bcc2dc",
+   "baslik": "T3 Vakfı FPV Dron Eğitim Programı",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Yakutiye",
+   "mekan": "Atatürk Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/fpv-dron-egitim-programi/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/T3_FPV_DRON_EGITIMLERI_12122026-819x1024.jpg"
   },
   {
    "id": "5fe53bb1c770",
@@ -510,14 +526,21 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 22,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 9,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Erzurum Teknik Üniversitesi",
+   "tur": "universite",
+   "url": "https://erzurum.edu.tr/",
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -526,13 +549,6 @@
    "url": "https://www.erzurum.bel.tr",
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi sayfası bulunamadı; kültür hizmetleri sayfası sabit bilgi"
-  },
-  {
-   "ad": "Erzurum Teknik Üniversitesi",
-   "tur": "universite",
-   "url": "https://erzurum.edu.tr/",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Erzurum Valiliği ve 19 ilçe kaymakamlığı",

@@ -1,5 +1,37 @@
 [
  {
+  "id": "b2d27b25f9b7",
+  "baslik": "Kral Olmak İstemeyen Aslan",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "10:30",
+  "ilce": "Merkez",
+  "mekan": "Atatürk Kültür Merkezi Sahnesi",
+  "kategori": "Çocuk",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kral-olmak-istemeyen-aslan",
+  "gorsel": null
+ },
+ {
+  "id": "e7ce324bc7f7",
+  "baslik": "\"Korsantinopolis\" - Tiyatro Oyunu",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Sivas Cumhuriyet Üniversitesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": "\"Korsantinopolis\" - Tiyatro Oyunu",
+  "kaynak_ad": "Sivas Cumhuriyet Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.cumhuriyet.edu.tr/etkinlik/19663-korsantinopolis-tiyatro-oyunu",
+  "gorsel": "https://www.cumhuriyet.edu.tr/haberetkinlik/196/Korsantinopolis---Tiyatro-Oyunu-25046.jpeg"
+ },
+ {
   "id": "95898a82fb97",
   "baslik": "Kral Olmak İstemeyen Aslan",
   "tarih": "2026-12-22",

@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-23T12:49+03:00",
+ "guncelleme": "2026-12-24T13:08+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -11,9 +11,9 @@
  ],
  "etkinlikler": [
   {
-   "id": "5399d643a03d",
-   "baslik": "Rahve Konuşmaları-74",
-   "tarih": "2026-12-23",
+   "id": "fe46ed212747",
+   "baslik": "Hikaye Avcılığı",
+   "tarih": "2026-12-25",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
@@ -23,40 +23,24 @@
    "ozet": null,
    "kaynak_ad": "Muş Alparslan Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/rahve-konusmalari-74-9895",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797974546.jpg"
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/hikaye-avciligi-9914",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798030485.jpg"
   },
   {
-   "id": "3fb11b99840c",
-   "baslik": "Evrim Çalıştayı",
-   "tarih": "2026-12-23",
+   "id": "74730725f974",
+   "baslik": "Çağın Gürültüsünde Bir Naat Söylemek",
+   "tarih": "2026-12-25",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
    "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Akademik",
+   "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Muş Alparslan Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/evrim-calistayi-9882",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797832219.jpg"
-  },
-  {
-   "id": "bfab57e8b9b7",
-   "baslik": "Perde Arası",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/perde-arasi-9888",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797852644.jpg"
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/cagin-gurultusunde-bir-naat-soylemek-9913",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798030423.jpg"
   },
   {
    "id": "74e3b23258bf",
@@ -73,6 +57,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/yucel-tugrul-konseri-9884",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1797835466.jpg"
+  },
+  {
+   "id": "a9b4f38f0a91",
+   "baslik": "Hikaye ve Gerçeklik",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/hikaye-ve-gerceklik-9912",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798030328.jpg"
+  },
+  {
+   "id": "2fe368b28799",
+   "baslik": "Metnin Özgül Ağırlığı ve Derinlik Meselesi",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/metnin-ozgul-agirligi-ve-derinlik-meselesi-9911",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798030255.jpg"
   },
   {
    "id": "4e98a2013963",
@@ -107,10 +123,42 @@
    "gorsel": "https://www.alparslan.edu.tr/images/event/1797843238.jpg"
   },
   {
-   "id": "dd98a6e5dd4a",
-   "baslik": "3.Öykü Günleri",
-   "tarih": "2026-12-25",
-   "bitis": "2026-12-26",
+   "id": "10ba16feaca1",
+   "baslik": "Gılgamış'tan Günümüze Hikaye Anlatmak",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/gilgamistan-gunumuze-hikaye-anlatmak-9918",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798030814.jpg"
+  },
+  {
+   "id": "4d9003332f1f",
+   "baslik": "Ayşe Şasa'yı Neden Seviyoruz?",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/ayse-sasayi-neden-seviyoruz-9917",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798030729.jpg"
+  },
+  {
+   "id": "abc7c13e6e06",
+   "baslik": "Edebiyat ve Çeviri Edebiyat",
+   "tarih": "2026-12-26",
+   "bitis": null,
    "saat": null,
    "ilce": "Merkez",
    "mekan": "Muş Alparslan Üniversitesi",
@@ -119,8 +167,8 @@
    "ozet": null,
    "kaynak_ad": "Muş Alparslan Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/3oyku-gunleri-9875",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797590151.jpg"
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/edebiyat-ve-ceviri-edebiyat-9916",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798030574.jpg"
   },
   {
    "id": "8f6797a11e14",
@@ -137,6 +185,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/matematikten-ogrenen-makinelere-derin-ogrenmede-turevin-rolu-9904",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1798012630.jpg"
+  },
+  {
+   "id": "1621705e8337",
+   "baslik": "Mekke'nin Fethi ve Kudüs Gecesi",
+   "tarih": "2026-12-31",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/mekkenin-fethi-ve-kudus-gecesi-9906",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798028293.jpg"
   }
  ],
  "kaynaklar": [
@@ -144,7 +208,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {
@@ -201,7 +265,7 @@
    "tur": "kultur",
    "url": "https://mus.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

@@ -1,6 +1,6 @@
 {
  "il": "ordu",
- "guncelleme": "2026-12-23T12:50+03:00",
+ "guncelleme": "2026-12-24T13:09+03:00",
  "ilceler": [
   "Altınordu",
   "Akkuş",
@@ -22,32 +22,8 @@
   "Ulubey",
   "Ünye"
  ],
- "etkinlikler": [
-  {
-   "id": "d2de5e704412",
-   "baslik": "Solo Flüt Resitali",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Altınordu",
-   "mekan": "Ceren Özdemir Konser ve Konferans Salonu",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Ordu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://odu.edu.tr/Etkinlikler/416/solo-flut-resitali",
-   "gorsel": null
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Ordu Üniversitesi",
-   "tur": "universite",
-   "url": "https://odu.edu.tr/TumEtkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Altınordu Belediyesi",
    "tur": "belediye",
@@ -89,6 +65,13 @@
    "url": "https://www.ordu.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
+  },
+  {
+   "ad": "Ordu Üniversitesi",
+   "tur": "universite",
+   "url": "https://odu.edu.tr/TumEtkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Ordu İl Kültür ve Turizm Müdürlüğü",

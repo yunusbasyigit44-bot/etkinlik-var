@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-23T12:51+03:00",
+ "guncelleme": "2026-12-24T13:10+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,70 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "1907d63107c5",
-   "baslik": "Bir Cumhuriyet Öğretmeninin Belleğimizdeki Yeri: Mustafa Fehmi Kubilay ve Menemen Hadisesi",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Panel",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/panel/bir-cumhuriyet-ogretmeninin-bellegimizdeki-yeri-mustafa-fehmi-0",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/mustafa_fehmi_kubilay_ve_menemen_hadisesi_afis.jpg"
-  },
-  {
-   "id": "17710b17c5fe",
-   "baslik": "Beslenme ve Diyetetik Bölümü Klinik Karar Verme Serisi VII: Çocuk Hastalıklarının Tıbbi Beslenme Tedavisinde Diyetisyenin Rolü",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "13:15",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/beslenme-ve-diyetetik-bolumu-klinik-karar-verme-serisi-vii-cocuk",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/klinik_karar_verme_serisi.jpeg"
-  },
-  {
-   "id": "c3e36ee83ed2",
-   "baslik": "Yapay Zekâ ve Psikoterapi",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Seminer",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/seminer/yapay-zeka-ve-psikoterapi",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/yapay-zeka-ve-psikoterapi-afis2026.jpg"
-  },
-  {
-   "id": "92f5c1efd1d5",
-   "baslik": "Pinokyo",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "İlkadım",
-   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/pinokyo-samsun-dob",
-   "gorsel": null
-  },
   {
    "id": "0d0229797162",
    "baslik": "Yeni Yıl Konseri",
@@ -116,6 +52,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-samdob",
    "gorsel": "veri/gorsel/dob-samsun-659.webp"
+  },
+  {
+   "id": "4d2e0f008540",
+   "baslik": "2026-2027 Eğitim Öğretim Yılı Güz Yarıyılı Dekan-Öğrenci Buluşması",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Söyleşi",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/2026-2027-egitim-ogretim-yili-guz-yariyili-dekan-ogrenci",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/chatgpt_gorseli_23_ara_2026_16_10_28.jpg"
   },
   {
    "id": "5274b330ae6c",
@@ -196,6 +148,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/la-boheme-samsun-dob",
    "gorsel": "veri/gorsel/dob-samsun-3402.webp"
+  },
+  {
+   "id": "7cf605b63466",
+   "baslik": "Sihirbaz Oz",
+   "tarih": "2027-01-20",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "İlkadım",
+   "mekan": "Samsun Devlet Opera ve Balesi · Zehra Yıldız Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/sihirbaz-oz-samsun-dob-",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -210,7 +178,7 @@
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

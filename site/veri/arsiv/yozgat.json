@@ -1,5 +1,37 @@
 [
  {
+  "id": "c3327b6f19b0",
+  "baslik": "7. Proje Etkinliği ve Yarışması",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Yozgat Bozok Üniversitesi",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Yozgat Bozok Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4314",
+  "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/ca4c67a3.jpeg"
+ },
+ {
+  "id": "c36ae5a8e05c",
+  "baslik": "Matematik Bölümü Genel Seminerleri - 126",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Yozgat Bozok Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Yozgat Bozok Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4327",
+  "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/05ab6ef9.jpeg"
+ },
+ {
   "id": "d1ccf736f264",
   "baslik": "Konferans: Tam Donanımlı Dijital Hastane ve Yönetişim",
   "tarih": "2026-12-22",

@@ -1,5 +1,37 @@
 [
  {
+  "id": "09265d360251",
+  "baslik": "Lisansüstü Eğitime İlk Adım: Başvuru ve Hazırlık Süreci",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "12:00",
+  "ilce": "Merkez",
+  "mekan": "Avşarhan Genç Ofis",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13848/1/lisansustu-egitime-ilk-adim-basvuru-ve-hazirlik-sureci",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13848/4_13848_2026-12-23-07-11-10-4034_thumb.webp"
+ },
+ {
+  "id": "53d78f75189f",
+  "baslik": "Eğitsel Oyunlarla Etkileşim",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Merkez",
+  "mekan": "Sakarya İlkokulu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13844/1/egitsel-oyunlarla-etkilesim",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13844/4_13844_2026-12-23-06-56-34-974718_thumb.webp"
+ },
+ {
   "id": "d8d623ae71d5",
   "baslik": "Akif'ten ve Türk Şiirinden Seçmeler",
   "tarih": "2026-12-22",

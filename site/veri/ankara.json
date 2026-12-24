@@ -1,6 +1,6 @@
 {
  "il": "ankara",
- "guncelleme": "2026-12-23T12:34+03:00",
+ "guncelleme": "2026-12-24T12:52+03:00",
  "ilceler": [
   "Akyurt",
   "Altındağ",
@@ -29,166 +29,6 @@
   "Yenimahalle"
  ],
  "etkinlikler": [
-  {
-   "id": "0f746d6b3b27",
-   "baslik": "Sihirli Ayna",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Çankaya",
-   "mekan": "Küçük Tiyatro",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sihirli-ayna",
-   "gorsel": "veri/gorsel/dt-sihirli-ayna.jpg"
-  },
-  {
-   "id": "1b508cebb784",
-   "baslik": "Mitolojik Bellekten Ekolojik Bilince: Türk Halk Türkülerinde Doğa Algısı",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Çankaya",
-   "mekan": "Hacettepe Üniversitesi",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Hacettepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlikler.hacettepe.edu.tr/tr/mitolojik_bellekten_ekolojik_b-3544",
-   "gorsel": "https://fs.hacettepe.edu.tr/etkinlik/2026/12-aralik/mitolojik.jpg"
-  },
-  {
-   "id": "276af9f5c534",
-   "baslik": "Kontrabas",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "18:30",
-   "ilce": "Çankaya",
-   "mekan": "Oda Tiyatrosu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
-   "gorsel": "veri/gorsel/dt-kontrabas.jpg"
-  },
-  {
-   "id": "f684c977400d",
-   "baslik": "Carmen",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Opera Sahnesi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/carmen-ankara-dob",
-   "gorsel": "veri/gorsel/dob-1-1356.jpg"
-  },
-  {
-   "id": "0ec1587db884",
-   "baslik": "Hepyek",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "CSO Ada Ankara Ziraat Bankası Ana Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/hepyek",
-   "gorsel": "veri/gorsel/dt-hepyek.jpg"
-  },
-  {
-   "id": "36905815a832",
-   "baslik": "Devlet Ana",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Cüneyt Gökçer Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
-   "gorsel": "veri/gorsel/dt-devlet-ana.jpg"
-  },
-  {
-   "id": "c4a75be473c8",
-   "baslik": "Üç Kız Kardeşi Beklerken",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Şinasi Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
-   "gorsel": "veri/gorsel/dt-uc-kiz-kardesi-beklerken-1.jpg"
-  },
-  {
-   "id": "2e67d1b6c63f",
-   "baslik": "Kan Kardeşler",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Akün Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
-   "gorsel": "veri/gorsel/dt-kan-kardesler.jpg"
-  },
-  {
-   "id": "e795988444ef",
-   "baslik": "Sefiller",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Etimesgut",
-   "mekan": "Etimesgut Ckm Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-   "gorsel": "veri/gorsel/dt-sefiller.jpg"
-  },
-  {
-   "id": "b0a7d9e1c766",
-   "baslik": "Lena, Leyla ve Diğerleri",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
-   "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
-  },
   {
    "id": "589a120c6a67",
    "baslik": "Hayal Dükkanı",
@@ -236,6 +76,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-adob",
    "gorsel": null
+  },
+  {
+   "id": "8747507734c8",
+   "baslik": "Gişe",
+   "tarih": "2026-12-24",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "CSO Ada Ankara Bankkart Mavi Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gise",
+   "gorsel": "veri/gorsel/dt-gise.jpg"
   },
   {
    "id": "df9920485a76",
@@ -300,22 +156,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
    "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
-  },
-  {
-   "id": "8747507734c8",
-   "baslik": "Gişe",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "CSO Ada Ankara Bankkart Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gise",
-   "gorsel": "veri/gorsel/dt-gise.jpg"
   },
   {
    "id": "2c5960cc1e76",
@@ -798,22 +638,6 @@
    "gorsel": "veri/gorsel/dt-iki-efendinin-usagi.webp"
   },
   {
-   "id": "038e17ea99a3",
-   "baslik": "Eyvah Nadir",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Etimesgut",
-   "mekan": "Etimesgut Ckm Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-   "gorsel": "veri/gorsel/dt-eyvah-nadir.jpg"
-  },
-  {
    "id": "41577000d12d",
    "baslik": "Aşık Veysel",
    "tarih": "2026-12-29",
@@ -828,6 +652,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
    "gorsel": "veri/gorsel/dt-asik-veysel.jpg"
+  },
+  {
+   "id": "038e17ea99a3",
+   "baslik": "Eyvah Nadir",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Etimesgut",
+   "mekan": "Etimesgut Ckm Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
+   "gorsel": "veri/gorsel/dt-eyvah-nadir.jpg"
   },
   {
    "id": "9cb0506e2e83",
@@ -846,20 +686,20 @@
    "gorsel": "veri/gorsel/dt-gise.jpg"
   },
   {
-   "id": "a46e6e9d26ff",
-   "baslik": "Sen de Gitme Triyandafilis",
+   "id": "ebc5e6a2c164",
+   "baslik": "Yeni Yıl Konseri",
    "tarih": "2026-12-30",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Çankaya",
-   "mekan": "CSO Ada Ankara Ziraat Bankası Ana Salon",
-   "kategori": "Tiyatro",
+   "mekan": "Opera Sahnesi",
+   "kategori": "Konser",
    "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
-   "gorsel": "veri/gorsel/dt-sen-de-gitme-triyandafilis.jpg"
+   "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-adob",
+   "gorsel": "veri/gorsel/dob-1-538.webp"
   },
   {
    "id": "b3f15960e980",
@@ -940,6 +780,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
    "gorsel": "veri/gorsel/dt-eyvah-nadir.jpg"
+  },
+  {
+   "id": "a46e6e9d26ff",
+   "baslik": "Sen de Gitme Triyandafilis",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "CSO Ada Ankara Ziraat Bankası Ana Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
+   "gorsel": "veri/gorsel/dt-sen-de-gitme-triyandafilis.jpg"
   },
   {
    "id": "1f20f79a481d",
@@ -1182,22 +1038,6 @@
    "gorsel": "veri/gorsel/dt-iki-efendinin-usagi.webp"
   },
   {
-   "id": "2d6ed86f80af",
-   "baslik": "Eyvah Nadir",
-   "tarih": "2027-01-05",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Etimesgut",
-   "mekan": "Etimesgut Ckm Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-   "gorsel": "veri/gorsel/dt-eyvah-nadir.jpg"
-  },
-  {
    "id": "ee429a81f683",
    "baslik": "Sefiller",
    "tarih": "2027-01-05",
@@ -1212,6 +1052,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
    "gorsel": "veri/gorsel/dt-sefiller.jpg"
+  },
+  {
+   "id": "2d6ed86f80af",
+   "baslik": "Eyvah Nadir",
+   "tarih": "2027-01-05",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Etimesgut",
+   "mekan": "Etimesgut Ckm Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
+   "gorsel": "veri/gorsel/dt-eyvah-nadir.jpg"
   },
   {
    "id": "74bf527910db",
@@ -1260,22 +1116,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
    "gorsel": "veri/gorsel/dt-cephede-piknik.jpg"
-  },
-  {
-   "id": "c8779dd472f3",
-   "baslik": "12 Öfkeli.",
-   "tarih": "2027-01-06",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "CSO Ada Ankara Ziraat Bankası Ana Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/12-ofkeli",
-   "gorsel": "veri/gorsel/dt-12-ofkeli.jpg"
   },
   {
    "id": "dac7abf2d742",
@@ -1358,6 +1198,22 @@
    "gorsel": "veri/gorsel/dt-eyvah-nadir.jpg"
   },
   {
+   "id": "c8779dd472f3",
+   "baslik": "12 Öfkeli.",
+   "tarih": "2027-01-06",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "CSO Ada Ankara Ziraat Bankası Ana Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/12-ofkeli",
+   "gorsel": "veri/gorsel/dt-12-ofkeli.jpg"
+  },
+  {
    "id": "a1bf3409023d",
    "baslik": "Kılıçarslan",
    "tarih": "2027-01-06",
@@ -1404,6 +1260,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
    "gorsel": "veri/gorsel/dt-cephede-piknik.jpg"
+  },
+  {
+   "id": "9b9aabbbee75",
+   "baslik": "Komşu Köyün Delisi",
+   "tarih": "2027-01-07",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "CSO Ada Ankara Bankkart Mavi Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+   "gorsel": "veri/gorsel/dt-komsu-koyun-delisi.jpg"
   },
   {
    "id": "d3f9c41bbe59",
@@ -1468,22 +1340,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
    "gorsel": "veri/gorsel/dt-iki-efendinin-usagi.webp"
-  },
-  {
-   "id": "9b9aabbbee75",
-   "baslik": "Komşu Köyün Delisi",
-   "tarih": "2027-01-07",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "CSO Ada Ankara Bankkart Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
-   "gorsel": "veri/gorsel/dt-komsu-koyun-delisi.jpg"
   },
   {
    "id": "fd3fa552eafc",
@@ -1998,22 +1854,6 @@
    "gorsel": "veri/gorsel/dt-don-kisot.webp"
   },
   {
-   "id": "6e8483653a1e",
-   "baslik": "Öteki Ankara Müzikali",
-   "tarih": "2027-01-13",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "CSO Ada Ankara Ziraat Bankası Ana Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/oteki-ankara-muzikali",
-   "gorsel": "veri/gorsel/dt-oteki-ankara-muzikali.jpg"
-  },
-  {
    "id": "a3e69ac86463",
    "baslik": "Kılıçarslan",
    "tarih": "2027-01-13",
@@ -2110,6 +1950,22 @@
    "gorsel": "veri/gorsel/dt-12-ofkeli.jpg"
   },
   {
+   "id": "6e8483653a1e",
+   "baslik": "Öteki Ankara Müzikali",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "CSO Ada Ankara Ziraat Bankası Ana Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/oteki-ankara-muzikali",
+   "gorsel": "veri/gorsel/dt-oteki-ankara-muzikali.jpg"
+  },
+  {
    "id": "5fb3fa43b071",
    "baslik": "Don Kişot",
    "tarih": "2027-01-14",
@@ -2124,6 +1980,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/don-kisot",
    "gorsel": "veri/gorsel/dt-don-kisot.webp"
+  },
+  {
+   "id": "50847d614153",
+   "baslik": "Eyvah Nadir",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "CSO Ada Ankara Bankkart Mavi Salon",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
+   "gorsel": "veri/gorsel/dt-eyvah-nadir.jpg"
   },
   {
    "id": "c0b531f8250b",
@@ -2204,22 +2076,6 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
    "gorsel": "veri/gorsel/dt-siyahli-kadin-bir-hayalet-oyunu.jpg"
-  },
-  {
-   "id": "50847d614153",
-   "baslik": "Eyvah Nadir",
-   "tarih": "2027-01-14",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "CSO Ada Ankara Bankkart Mavi Salon",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-   "gorsel": "veri/gorsel/dt-eyvah-nadir.jpg"
   },
   {
    "id": "e8051fc6db7c",
@@ -2595,7 +2451,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 150,
+   "etkinlik_sayisi": 142,
    "durum": "çalışıyor"
   },
   {
@@ -2609,7 +2465,7 @@
    "ad": "Hacettepe Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlikler.hacettepe.edu.tr/",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

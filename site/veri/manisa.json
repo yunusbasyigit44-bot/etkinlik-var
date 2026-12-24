@@ -1,6 +1,6 @@
 {
  "il": "manisa",
- "guncelleme": "2026-12-23T12:48+03:00",
+ "guncelleme": "2026-12-24T13:06+03:00",
  "ilceler": [
   "Ahmetli",
   "Akhisar",
@@ -22,20 +22,36 @@
  ],
  "etkinlikler": [
   {
-   "id": "6effff0088b9",
-   "baslik": "Kampüsten Sanayiye: Üretim, Marka ve Finansal Akıl",
-   "tarih": "2026-12-23",
+   "id": "a373e48a3d59",
+   "baslik": "Enerji Sektörüne Yönelik Kapasite Geliştirme Programı",
+   "tarih": "2026-12-25",
    "bitis": null,
    "saat": "14:00",
    "ilce": "Yunusemre",
    "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
-   "kategori": "Doğa & Gezi",
+   "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/kampusten-sanayiye-uretim-marka-ve-finansal-akil#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261221162810079-AHB6Q.jpg"
+   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/enerji-sektorune-yonelik-kapasite-gelistirme-programi#baslangic",
+   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261224115014183-9GWS4.jpg"
+  },
+  {
+   "id": "31ca313cc1bf",
+   "baslik": "Buselik Faslı",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Yunusemre",
+   "mekan": "MCBÜ Sinema Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/buselik-fasli#baslangic",
+   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261223161449820-3RD8R.jpg"
   }
  ],
  "kaynaklar": [
@@ -43,7 +59,7 @@
    "ad": "Manisa Celal Bayar Üniversitesi",
    "tur": "universite",
    "url": "https://www.mcbu.edu.tr",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "edirne",
- "guncelleme": "2026-12-23T12:38+03:00",
+ "guncelleme": "2026-12-24T12:56+03:00",
  "ilceler": [
   "Merkez",
   "Enez",
@@ -12,21 +12,70 @@
   "Süloğlu",
   "Uzunköprü"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "6361aa7d72c0",
+   "baslik": "Dorıan Gray'in Portresi",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Merkez",
+   "mekan": "Edirne DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+   "gorsel": "veri/gorsel/dt-dorian-grayin-portresi.webp"
+  },
+  {
+   "id": "b67b472c5eab",
+   "baslik": "Dorıan Gray'in Portresi",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Merkez",
+   "mekan": "Edirne DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+   "gorsel": "veri/gorsel/dt-dorian-grayin-portresi.webp"
+  },
+  {
+   "id": "9101311e8110",
+   "baslik": "Dorıan Gray'in Portresi",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Merkez",
+   "mekan": "Edirne DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+   "gorsel": "veri/gorsel/dt-dorian-grayin-portresi.webp"
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Devlet Tiyatroları",
+   "tur": "kultur",
+   "url": "https://devtiyatro.gov.tr",
+   "etkinlik_sayisi": 3,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "8 ilçe kaymakamlığı ve belediyeleri (Keşan, Uzunköprü…)",
    "tur": "kaymakamlik",
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi yok"
-  },
-  {
-   "ad": "Devlet Tiyatroları",
-   "tur": "kultur",
-   "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Edirne Belediyesi",

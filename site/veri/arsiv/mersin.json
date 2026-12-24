@@ -1,5 +1,21 @@
 [
  {
+  "id": "d9729fb49580",
+  "baslik": "Konser",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Yenişehir",
+  "mekan": "Mersin Deniz Müzesi",
+  "kategori": "Konser",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://www.operabale.gov.tr/directorates/mersin-opera-ve-balesi-4",
+  "gorsel": null
+ },
+ {
   "id": "eb6bce1282f4",
   "baslik": "Filistinli ve Türk Akademisyenler Gözünden Gazze Paneli",
   "tarih": "2026-12-22",

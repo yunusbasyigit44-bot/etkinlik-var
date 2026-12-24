@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-12-23T12:37+03:00",
+ "guncelleme": "2026-12-24T12:54+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -100,70 +100,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bakarsan-cumhuriyeti-gorursun",
    "gorsel": null
-  },
-  {
-   "id": "7bbe75c8b162",
-   "baslik": "Yerelde Kooperatiflerle Sürdürülebilir Kalkınma Paneli",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Nilüfer",
-   "mekan": "Nilüfer",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Nilüfer Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/yerelde-kooperatiflerle-surdurulebilir-kalkinma-paneli",
-   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5233.jpg"
-  },
-  {
-   "id": "1ab172f2f532",
-   "baslik": "Tüberküloz Hastalığı Farkındalık ve Bilgilendirme Eğitimi",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Yıldırım",
-   "mekan": "Mimar Sinan Yerleşkesi Turkuaz Salon (B Blok 1. Kat)",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bursa Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13171/t%C3%BCberk%C3%BCloz-hastal%C4%B1%C4%9F%C4%B1-fark%C4%B1ndal%C4%B1k-ve-bilgilendirme-e%C4%9Fitimi",
-   "gorsel": null
-  },
-  {
-   "id": "efc8ef458aa9",
-   "baslik": "Nilüfer Yeni Yıl Festivali",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Nilüfer",
-   "mekan": "Nilüfer",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Nilüfer Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliQX7B5",
-   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5226.jpg"
-  },
-  {
-   "id": "03ee49cfe9de",
-   "baslik": "Çınarın Gölgesinde",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cinarin-golgesinde",
-   "gorsel": "veri/gorsel/dt-cinarin-golgesinde.jpg"
   },
   {
    "id": "cd7b0d4f2cfa",
@@ -980,6 +916,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11964/%C3%BCniversite-tan%C4%B1t%C4%B1m-program%C4%B1",
    "gorsel": null
+  },
+  {
+   "id": "f759c88e49a7",
+   "baslik": "Üniversite Tanıtım Programı",
+   "tarih": "2027-02-18",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Yıldırım",
+   "mekan": "Mimar Sinan Yerleşkesi Erguvan Salon (A Blok Zemin Kat)",
+   "kategori": "Gençlik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bursa Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11965/%C3%BCniversite-tan%C4%B1t%C4%B1m-program%C4%B1",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -987,7 +939,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 35,
+   "etkinlik_sayisi": 34,
    "durum": "çalışıyor"
   },
   {
@@ -1001,7 +953,7 @@
    "ad": "Nilüfer Belediyesi",
    "tur": "belediye",
    "url": "https://www.nilufer.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 9,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "karaman",
- "guncelleme": "2026-12-23T12:56+03:00",
+ "guncelleme": "2026-12-24T13:14+03:00",
  "ilceler": [
   "Merkez",
   "Ayrancı",
@@ -10,54 +10,6 @@
   "Sarıveliler"
  ],
  "etkinlikler": [
-  {
-   "id": "4cc65d51813e",
-   "baslik": "Sergi ''Dr.Ögr.Üyesi Tevhide AYDIN''",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4220",
-   "gorsel": null
-  },
-  {
-   "id": "8656e286eef0",
-   "baslik": "Dünya Arapça Günü Programi",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4221",
-   "gorsel": null
-  },
-  {
-   "id": "2ea241f50527",
-   "baslik": "Mücadele Sporlari Brans Tanitim Semineri",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4235",
-   "gorsel": null
-  },
   {
    "id": "2e0499576330",
    "baslik": "Iskur Egitimi",
@@ -256,7 +208,7 @@
    "ad": "Karamanoğlu Mehmetbey Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.kmu.edu.tr/index.aspx",
-   "etkinlik_sayisi": 15,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {

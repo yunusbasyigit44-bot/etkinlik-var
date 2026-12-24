@@ -1,6 +1,6 @@
 {
  "il": "cankiri",
- "guncelleme": "2026-12-23T12:37+03:00",
+ "guncelleme": "2026-12-24T12:55+03:00",
  "ilceler": [
   "Merkez",
   "Atkaracalar",
@@ -16,38 +16,6 @@
   "Yapraklı"
  ],
  "etkinlikler": [
-  {
-   "id": "79ba35ab6519",
-   "baslik": "Öğrencilikten Mesleki Liderliğe: Klinik Deneyim, Temsil ve Sorumluluk",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/ogrencilikten-mesleki-liderlige-klinik-deneyim-temsil-ve-sorumluluk--9886",
-   "gorsel": "https://medya.karatekin.edu.tr/users/gozdeozaras/etkinlik/20261208_175023_1a4202aa6d344ec2a5fa0bc38e508224.png"
-  },
-  {
-   "id": "f80fee3f8102",
-   "baslik": "Yapay Zekâ Çağında Karar Vermek: Prompt ve Bulanık Mantığın Gücü",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/yapay-zeka-caginda-karar-vermek-prompt-ve-bulanik-mantigin-gucu--8780",
-   "gorsel": null
-  },
   {
    "id": "fe6abd8fd9af",
    "baslik": "Kariyer Gelişim Süreci ve Avrupa Birliği: Gençlik Programları",
@@ -214,7 +182,7 @@
    "ad": "Çankırı Karatekin Üniversitesi",
    "tur": "universite",
    "url": "https://www.karatekin.edu.tr/tum-etkinlikler",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 10,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {

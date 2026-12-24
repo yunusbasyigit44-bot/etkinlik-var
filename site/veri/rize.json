@@ -1,6 +1,6 @@
 {
  "il": "rize",
- "guncelleme": "2026-12-23T12:50+03:00",
+ "guncelleme": "2026-12-24T13:09+03:00",
  "ilceler": [
   "Merkez",
   "Ardeşen",
@@ -57,7 +57,7 @@
    "tur": "kultur",
    "url": "https://rize.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

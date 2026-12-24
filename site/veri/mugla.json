@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-23T12:49+03:00",
+ "guncelleme": "2026-12-24T13:07+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -32,38 +32,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2852/Sergi-%E2%80%9CBodrum_Mavisi%E2%80%9D_Karma_Sergi",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
-  },
-  {
-   "id": "8c013f80eb01",
-   "baslik": "Yüksekokulumuz Bölümler/Programlar Arası Bilgi Yarışması",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/yuksekokulumuz-bolumlerprogramlar-arasi-bilgi-yarismasi-4800",
-   "gorsel": null
-  },
-  {
-   "id": "4d1396fe2066",
-   "baslik": "Okul & Sektör Buluşmaları",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Menteşe",
-   "mekan": "Muğla Sıtkı Koçman Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/okul--sektor-bulusmalari-4788",
-   "gorsel": null
   },
   {
    "id": "f465bfb8b353",
@@ -210,6 +178,38 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
+   "id": "d0068f61edc5",
+   "baslik": "Yılbaşı Pazarı",
+   "tarih": "2026-12-26",
+   "bitis": "2026-12-27",
+   "saat": "10:00",
+   "ilce": "Bodrum",
+   "mekan": "Yahşi Limanı Önündeki Alanda (Erdal Çerçi Meydanı)",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2867/Yilbasi_Pazari-Yilbasi_Pazari",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+  },
+  {
+   "id": "f7f77d9638b7",
+   "baslik": "Mehmet Melengeç“Pedasa’da Yanan Çoban Ateşi” Kitabının İmza Günü",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Bodrum",
+   "mekan": "B.B Ali Hakan Aykan Kültür Merkezi (Trafo)",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2868/Imza_Gunu-Mehmet_Melengec%E2%80%9CPedasa%E2%80%99da_Yanan_Coban_Atesi%E2%80%9D_Kitabinin_Imza_Gunu",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+  },
+  {
    "id": "56d17c7c2de1",
    "baslik": "19. Bodrum Mandalina Festivali",
    "tarih": "2026-12-27",
@@ -224,6 +224,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2861/FEstival-19_Bodrum_Mandalina_Festivali",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2861_1797506001.2737.jpeg"
+  },
+  {
+   "id": "e7c57f1f727a",
+   "baslik": "Mehmet Melengeç“Pedasa’da Yanan Çoban Ateşi” Kitabının İmza Günü",
+   "tarih": "2026-12-27",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Bodrum",
+   "mekan": "Ağaçlı Kahve, Bitez Köyiçi",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2869/Imza_Gunu-Mehmet_Melengec%E2%80%9CPedasa%E2%80%99da_Yanan_Coban_Atesi%E2%80%9D_Kitabinin_Imza_Gunu",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
    "id": "d4292aa1b0e9",
@@ -343,14 +359,14 @@
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {
    "ad": "Muğla Sıtkı Koçman Üniversitesi",
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

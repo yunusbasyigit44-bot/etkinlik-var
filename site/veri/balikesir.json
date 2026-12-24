@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-23T12:35+03:00",
+ "guncelleme": "2026-12-24T12:53+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -25,52 +25,36 @@
  ],
  "etkinlikler": [
   {
-   "id": "5e0cf03cb4a3",
-   "baslik": "Genç yetenekleri iş dünyasıyla buluşturan Marmara Balıkesir Bölgesel Kariyer Fuarı için kayıtlar başladı.",
-   "tarih": "2026-12-23",
+   "id": "473acda2aff5",
+   "baslik": "Sıfır Atık Eğitimi",
+   "tarih": "2026-12-24",
    "bitis": null,
-   "saat": "08:30",
+   "saat": "13:00",
    "ilce": "Altıeylül",
-   "mekan": "Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi",
-   "kategori": "Kariyer",
+   "mekan": "306 Nolu Derslik",
+   "kategori": "Atölye",
    "ucretsiz": true,
-   "ozet": "Basin",
+   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-17_at_15.51.19_1797512606.jpeg"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_S%C4%B1f%C4%B1r_At%C4%B1k_E%C4%9Fitimi_1798097304.jpeg"
   },
   {
-   "id": "791d5daf4eb2",
-   "baslik": "Gençliğin Üretim Çağı Bölgesel Kariyer Fuarı Balıkesir",
-   "tarih": "2026-12-23",
+   "id": "7368bb5cdeb5",
+   "baslik": "Zencefilli Kurabiye Atölyesi",
+   "tarih": "2026-12-25",
    "bitis": null,
-   "saat": "09:00",
+   "saat": "11:00",
    "ilce": "Altıeylül",
-   "mekan": "atatürk kongre ve kültür merkezi",
-   "kategori": "Kariyer",
+   "mekan": "Balıkesir Gastronomi Eğitim Mutfağı",
+   "kategori": "Atölye",
    "ucretsiz": true,
-   "ozet": "Basin",
+   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_KAR%C4%B0YER_FUARI_BALIKES%C4%B0R_AF%C4%B0%C5%9E_web_1793692539.jpg"
-  },
-  {
-   "id": "835f0f101281",
-   "baslik": "Bilmekle Başlar Her Şey” Etkinliği",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Bandırma",
-   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bandırma Onyedi Eylül Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste/Bilmekle-Baslar-Her-Sey-Etkinligi-2006?k=-1",
-   "gorsel": null
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Zencefilli_Kurabiye_At%C3%B6lyesi_1798104577.jpeg"
   },
   {
    "id": "970d8e7facbe",
@@ -105,11 +89,11 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Proje_Lansman%C4%B1_1797947470.jpeg"
   },
   {
-   "id": "8cb81454d4bf",
+   "id": "7a4b8d4bc093",
    "baslik": "P1 Ticari Pilot Eğitimi",
    "tarih": "2027-01-07",
    "bitis": null,
-   "saat": "14:30",
+   "saat": "11:30",
    "ilce": "Edremit",
    "mekan": "Edremit Sivil Havacılık Yüksekokulu",
    "kategori": "Atölye",
@@ -118,7 +102,7 @@
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_P1_T%C4%B0CAR%C4%B0_P%C4%B0LOT_1792488160.png"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_%C4%B0ha_1798026802.png"
   },
   {
    "id": "47422d630a05",
@@ -143,13 +127,6 @@
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
    "etkinlik_sayisi": 6,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Bandırma Onyedi Eylül Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste?k=-1",
-   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -186,6 +163,13 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "oyun takvimi yayımlanmıyor"
+  },
+  {
+   "ad": "Bandırma Onyedi Eylül Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.bandirma.edu.tr/tr/www/Etkinlik/Liste?k=-1",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",

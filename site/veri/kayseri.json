@@ -1,6 +1,6 @@
 {
  "il": "kayseri",
- "guncelleme": "2026-12-23T12:45+03:00",
+ "guncelleme": "2026-12-24T13:04+03:00",
  "ilceler": [
   "Akkışla",
   "Bünyan",
@@ -20,22 +20,6 @@
   "Yeşilhisar"
  ],
  "etkinlikler": [
-  {
-   "id": "353c80ee9d1b",
-   "baslik": "Kafesten Bir Kuş Uçtu",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Melikgazi",
-   "mekan": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-",
-   "gorsel": "veri/gorsel/dt-kafesten-bir-kus-uctu-.webp"
-  },
   {
    "id": "de8ea629dc2d",
    "baslik": "Kafesten Bir Kuş Uçtu",
@@ -115,6 +99,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/agustos-parki",
    "gorsel": "veri/gorsel/dt-agustos-parki.jpg"
+  },
+  {
+   "id": "fe946f83cab7",
+   "baslik": "Üniversite Öğrencilerimizden Karma Sergi",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Melikgazi",
+   "mekan": "Erciyes Üniversitesi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Erciyes Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/universite-ogrencilerimizden-karma-sergi/10471",
+   "gorsel": "https://www.erciyes.edu.tr/images/Etkinlik/9e26a4ba-1c77-4b08-97ea-884042feec4d.png"
   },
   {
    "id": "97ce00361747",
@@ -394,14 +394,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 21,
+   "etkinlik_sayisi": 20,
    "durum": "çalışıyor"
   },
   {
    "ad": "Erciyes Üniversitesi",
    "tur": "universite",
    "url": "https://www.erciyes.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

@@ -1,5 +1,37 @@
 [
  {
+  "id": "5399d643a03d",
+  "baslik": "Rahve Konuşmaları-74",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Muş Alparslan Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Muş Alparslan Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.alparslan.edu.tr/page/event/rahve-konusmalari-74-9895",
+  "gorsel": "https://www.alparslan.edu.tr/images/event/1797974546.jpg"
+ },
+ {
+  "id": "3fb11b99840c",
+  "baslik": "Evrim Çalıştayı",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Muş Alparslan Üniversitesi",
+  "kategori": "Akademik",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Muş Alparslan Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.alparslan.edu.tr/page/event/evrim-calistayi-9882",
+  "gorsel": "https://www.alparslan.edu.tr/images/event/1797832219.jpg"
+ },
+ {
   "id": "ba8672667637",
   "baslik": "Rahve Konuşmaları-73",
   "tarih": "2026-12-22",

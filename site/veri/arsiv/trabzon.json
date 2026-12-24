@@ -1,5 +1,37 @@
 [
  {
+  "id": "a347f6de2fa4",
+  "baslik": "Sıradan Kasabası",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Ortahisar",
+  "mekan": "Haluk Ongan Sahnesi",
+  "kategori": "Çocuk",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
+  "gorsel": null
+ },
+ {
+  "id": "ee6fe056105b",
+  "baslik": "Bağımlılıkla Mücadele Programı",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Ortahisar",
+  "mekan": "Prof. Dr. Osman Turan Kültür ve Kongre Merkezi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.ktu.edu.tr/tr/etkinlik/bagimlilikla-mucadele-programi",
+  "gorsel": "https://www.ktu.edu.tr/slayt/etk/tr_dc4bf9a2b16e.jpg"
+ },
+ {
   "id": "e225a8c45821",
   "baslik": "Sıradan Kasabası",
   "tarih": "2026-12-22",

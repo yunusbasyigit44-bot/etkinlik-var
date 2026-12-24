@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-23T12:44+03:00",
+ "guncelleme": "2026-12-24T13:03+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -225,70 +225,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-10/ec7a1506-f101-4fd1-b446-f760595bed7b-zjeho5of.jpeg"
-  },
-  {
-   "id": "384c5617bf07",
-   "baslik": "İzmir Yeni Yıl Festivali",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "17:30",
-   "ilce": "Konak",
-   "mekan": "Kültürpark Kaskatlı Havuz",
-   "kategori": "Festival",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/82d16293-0a52-4cf7-8d3f-767f977a9384-4ldwmlo1.jpg"
-  },
-  {
-   "id": "64ee873e434c",
-   "baslik": "İzmir Tiyatro Günleri / 444",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Elhamra Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-11/aa2a6da1-b483-4960-81e2-ad1d831dae6c-0t5nuorv.jpeg"
-  },
-  {
-   "id": "896ff8a8658a",
-   "baslik": "İlerleme",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/ilerleme",
-   "gorsel": "veri/gorsel/dt-ilerleme.jpg"
-  },
-  {
-   "id": "1e96dc2618d2",
-   "baslik": "Sessizlik",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik",
-   "gorsel": "veri/gorsel/dt-sessizlik.jpg"
   },
   {
    "id": "9daf386f385a",
@@ -737,6 +673,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-18/188df83c-03ae-428e-9698-25044fe319a3-opczx0xm.jpg"
+  },
+  {
+   "id": "3b792c36fae9",
+   "baslik": "İzBB Renkli Sesler Çocuk Korosu",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Konak",
+   "mekan": "Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)",
+   "kategori": "Çocuk",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-24/8a3da7e4-bd22-4b75-95bc-a96b994c5766-vojgpky5.jpg"
   },
   {
    "id": "080accaa7a7d",
@@ -1624,14 +1576,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 53,
+   "etkinlik_sayisi": 51,
    "durum": "çalışıyor"
   },
   {
    "ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "tur": "belediye",
    "url": "https://kultursanat.izmir.bel.tr/",
-   "etkinlik_sayisi": 38,
+   "etkinlik_sayisi": 37,
    "durum": "çalışıyor"
   },
   {

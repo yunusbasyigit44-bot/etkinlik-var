@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-23T12:52+03:00",
+ "guncelleme": "2026-12-24T13:10+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -43,23 +43,7 @@
    "kaynak_ad": "Sinop Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/unides-proje-yazma-atolyesi-basliyor/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/unides-1.png"
-  },
-  {
-   "id": "c1a40ada732f",
-   "baslik": "12.Geleneksel Balık Festivali",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": "Bilgilendirme",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/geleneksel-balik-festivali/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/12gelenekselbalikfestivali.png"
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/unidesbasladi.png"
   },
   {
    "id": "348db0589753",
@@ -99,7 +83,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

@@ -1,5 +1,21 @@
 [
  {
+  "id": "d2de5e704412",
+  "baslik": "Solo Flüt Resitali",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Altınordu",
+  "mekan": "Ceren Özdemir Konser ve Konferans Salonu",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Ordu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://odu.edu.tr/Etkinlikler/416/solo-flut-resitali",
+  "gorsel": null
+ },
+ {
   "id": "a51b852b10bd",
   "baslik": "Sağlık Yöneticileri Günü",
   "tarih": "2026-12-18",

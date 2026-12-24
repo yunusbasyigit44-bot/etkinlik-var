@@ -1,6 +1,6 @@
 {
  "il": "kahramanmaras",
- "guncelleme": "2026-12-23T12:48+03:00",
+ "guncelleme": "2026-12-24T13:06+03:00",
  "ilceler": [
   "Afşin",
   "Andırın",
@@ -16,36 +16,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "5a5042603842",
-   "baslik": "9. AFSAD Uluslararası Kısa Film Festivali",
-   "tarih": "2026-12-23",
+   "id": "907d11446401",
+   "baslik": "Konferans \"Kariyer Planlaması ve Geleceğe Hazırlık\"",
+   "tarih": "2026-12-29",
    "bitis": null,
-   "saat": "10:30",
-   "ilce": "Onikişubat",
-   "mekan": "Ziraat Fakültesi Lale-Ercan EFE Konferans Salonu",
-   "kategori": "Sinema",
+   "saat": "14:00",
+   "ilce": "Göksun",
+   "mekan": "Göksun Uygulamalı Bilimler Yüksekokulu Arslanbey Konferans Salonu",
+   "kategori": "Kariyer",
    "ucretsiz": true,
-   "ozet": "KSÜ İletişim Fakültesi",
+   "ozet": "KSÜ Göksun Uygulamalı Bilimler Yüksekokulu",
    "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=164",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612181107328154.jpg"
-  },
-  {
-   "id": "9af0fc309e9b",
-   "baslik": "Panel \"İnfertilite Yönetimi ve Yardımcı Üreme Teknikleri İle Bütüncül Yaklaşımlar\"",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "13:20",
-   "ilce": "Afşin",
-   "mekan": "Afşin Sağlık Yüksekokulu Hayati Vasfi Taşyürek Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "KSÜ Afşin Sağlık Yüksekokulu",
-   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=166",
-   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612221556101828.jpg"
+   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=167",
+   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612231516201078.jpg"
   }
  ],
  "kaynaklar": [
@@ -53,7 +37,7 @@
    "ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "tur": "universite",
    "url": "https://www.ksu.edu.tr/",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

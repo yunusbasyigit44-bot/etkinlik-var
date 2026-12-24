@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-23T12:36+03:00",
+ "guncelleme": "2026-12-24T12:54+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,38 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "09265d360251",
-   "baslik": "Lisansüstü Eğitime İlk Adım: Başvuru ve Hazırlık Süreci",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Merkez",
-   "mekan": "Avşarhan Genç Ofis",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13848/1/lisansustu-egitime-ilk-adim-basvuru-ve-hazirlik-sureci",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13848/4_13848_2026-12-23-07-11-10-4034_thumb.webp"
-  },
-  {
-   "id": "53d78f75189f",
-   "baslik": "Eğitsel Oyunlarla Etkileşim",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Sakarya İlkokulu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13844/1/egitsel-oyunlarla-etkilesim",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13844/4_13844_2026-12-23-06-56-34-974718_thumb.webp"
-  },
   {
    "id": "119e5e94eecc",
    "baslik": "Şiir Günü",
@@ -110,6 +78,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13849/1/topluluk-ici-tanisma-ve-sira-gecesi",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13849/4_13849_2026-12-23-07-14-52-547429_thumb.webp"
+  },
+  {
+   "id": "0833bcf9be35",
+   "baslik": "Yaş Almış Bireylerle Birlikte Tasarlanmış, Sevgiyle Bağla: Bileklik Yapma Etkinliği",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Merkez",
+   "mekan": "Yaşlılık Çalışmaları Uygulama Araştırma Merkezi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13802/1/yas-almis-bireylerle-birlikte-tasarlanmis-sevgiyle-bagla-bileklik-yapma-etkinligi",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13802/4_13802_2026-12-14-07-09-57-374962_thumb.webp"
+  },
+  {
+   "id": "65c218b345ab",
+   "baslik": "Yaratıcı Drama İle Bilim İnsanlarını Tanıyorum",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Merkez",
+   "mekan": "Toki Yahya Kemal Beyatlı İlkokulu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13843/1/yaratici-drama-ile-bilim-insanlarini-taniyorum",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13843/4_13843_2026-12-23-06-53-52-100744_thumb.webp"
   }
  ],
  "kaynaklar": [

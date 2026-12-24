@@ -1,5 +1,21 @@
 [
  {
+  "id": "349c163eaf5b",
+  "baslik": "İl Sağlık Müdürlüğünde Diyetisyenin Rölü",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Yahşihan",
+  "mekan": "Kırıkkale Üniversitesi",
+  "kategori": "Sağlık",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Kırıkkale Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10166",
+  "gorsel": null
+ },
+ {
   "id": "1bfbe80fbc33",
   "baslik": "Bilim Kafe Etkinlikleri - \"Neden Alıyoruz?\" Nöropazarlama ve Bilinçaltımızın Satın Alma Şifreleri",
   "tarih": "2026-12-22",

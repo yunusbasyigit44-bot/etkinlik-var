@@ -1,5 +1,37 @@
 [
  {
+  "id": "8c013f80eb01",
+  "baslik": "Yüksekokulumuz Bölümler/Programlar Arası Bilgi Yarışması",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Menteşe",
+  "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/yuksekokulumuz-bolumlerprogramlar-arasi-bilgi-yarismasi-4800",
+  "gorsel": null
+ },
+ {
+  "id": "4d1396fe2066",
+  "baslik": "Okul & Sektör Buluşmaları",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Menteşe",
+  "mekan": "Muğla Sıtkı Koçman Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Muğla Sıtkı Koçman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mu.edu.tr/tr/etkinlik/okul--sektor-bulusmalari-4788",
+  "gorsel": null
+ },
+ {
   "id": "dafaf32aa814",
   "baslik": "Bağımlı mısın, Özgür müsün?",
   "tarih": "2026-12-22",

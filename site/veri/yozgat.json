@@ -1,6 +1,6 @@
 {
  "il": "yozgat",
- "guncelleme": "2026-12-23T12:56+03:00",
+ "guncelleme": "2026-12-24T13:14+03:00",
  "ilceler": [
   "Merkez",
   "Akdağmadeni",
@@ -19,36 +19,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "c3327b6f19b0",
-   "baslik": "7. Proje Etkinliği ve Yarışması",
-   "tarih": "2026-12-23",
+   "id": "69ace69faef7",
+   "baslik": "Bilim İletişimi Ofisi - Aile içi İletişim",
+   "tarih": "2026-12-24",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
    "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Spor",
+   "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Yozgat Bozok Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4314",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/ca4c67a3.jpeg"
-  },
-  {
-   "id": "c36ae5a8e05c",
-   "baslik": "Matematik Bölümü Genel Seminerleri - 126",
-   "tarih": "2026-12-23",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Yozgat Bozok Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Yozgat Bozok Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4327",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/05ab6ef9.jpeg"
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4326",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/4f8a16e0.jpeg"
   },
   {
    "id": "cecfec1e1b15",
@@ -67,8 +51,8 @@
    "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/5faa3bc3.jpeg"
   },
   {
-   "id": "69ace69faef7",
-   "baslik": "Bilim İletişimi Ofisi - Aile içi İletişim",
+   "id": "8940847a25af",
+   "baslik": "Bilim İletişimi Ofisi - Kadına Yönelik Şiddeti Önlemek Ellerimizde",
    "tarih": "2026-12-24",
    "bitis": null,
    "saat": null,
@@ -79,8 +63,24 @@
    "ozet": null,
    "kaynak_ad": "Yozgat Bozok Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4326",
-   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/4f8a16e0.jpeg"
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4329",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/dca986ec.jpeg"
+  },
+  {
+   "id": "7912e818ea4d",
+   "baslik": "Gelenekten Geleceğe Arabaşı",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Yozgat Bozok Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Yozgat Bozok Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4330",
+   "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/fe8544f0.png"
   },
   {
    "id": "83411af180f8",

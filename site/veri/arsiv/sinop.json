@@ -1,5 +1,21 @@
 [
  {
+  "id": "c1a40ada732f",
+  "baslik": "12.Geleneksel Balık Festivali",
+  "tarih": "2026-12-23",
+  "bitis": null,
+  "saat": "12:00",
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Festival",
+  "ucretsiz": true,
+  "ozet": "Bilgilendirme",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/geleneksel-balik-festivali/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/12gelenekselbalikfestivali.png"
+ },
+ {
   "id": "578886dbb2ae",
   "baslik": "8.Dönem Ünides Bilgilendirme Toplantısı",
   "tarih": "2026-12-21",
