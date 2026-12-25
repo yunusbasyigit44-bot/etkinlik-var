@@ -1,5 +1,37 @@
 [
  {
+  "id": "119e5e94eecc",
+  "baslik": "Şiir Günü",
+  "tarih": "2026-12-24",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Merkez",
+  "mekan": "Avşar Han Sinema Salonu",
+  "kategori": "Edebiyat",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13780/1/siir-gunu",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13780/4_13780_2026-12-09-13-39-45-633447_thumb.webp"
+ },
+ {
+  "id": "8c1d447b4ebe",
+  "baslik": "Drop The Mic, Ace The Finals!",
+  "tarih": "2026-12-24",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Burdur Gençlik Merkezi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13846/1/drop-the-mic-ace-the-finals",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13846/4_13846_2026-12-23-07-03-13-215167_thumb.webp"
+ },
+ {
   "id": "09265d360251",
   "baslik": "Lisansüstü Eğitime İlk Adım: Başvuru ve Hazırlık Süreci",
   "tarih": "2026-12-23",

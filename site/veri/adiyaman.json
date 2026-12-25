@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-12-24T12:48+03:00",
+ "guncelleme": "2026-12-25T12:51+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -13,54 +13,6 @@
   "Tut"
  ],
  "etkinlikler": [
-  {
-   "id": "1648d54ea316",
-   "baslik": "Uluslararası Projelere İlk Adım:Motivasyon, Fırsatlar Ve Başarıya Giden Yol Webinarı",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "(ÇEVRİMİÇİ) ONLINE",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/24/uluslararasi-projelere-ilk-adim-motivasyon-firsatlar-ve-basariya-giden-yol-webinari",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/24/uluslararasi-projelere-ilk-adim-motivasyon-firsatlar-ve-basariy/thumb/motivasyon.jpg"
-  },
-  {
-   "id": "e9f10b1b48f1",
-   "baslik": "COST Aksiyonları Ve Tübitak 2515 Cost Destek Programı Proje Fırsatları ve Başvuru Süreçleri Çevrimiçi Seminer",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "(ÇEVRİMİÇİ) ONLINE",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/24/cost-aksiyonlari-ve-tubitak-2515-cost-destek-programi-proje-firsatlari-ve-basvuru-surecleri-cevrimici-seminer",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/24/cost-aksiyonlari-ve-tubitak-2515-cost-destek-programi-proje-firs/thumb/cost.jpg"
-  },
-  {
-   "id": "f78e6a7cd062",
-   "baslik": "Konser",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Mustafa V. Koç Konferans Salonu",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/24/konser-",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/24/konser-/thumb/konser.jpg"
-  },
   {
    "id": "67ee7102158f",
    "baslik": "Sevgi Evlerine Umut",
@@ -126,6 +78,38 @@
    "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/28/ronesansta-bilim-sanat-ve-felsefe/thumb/r%C3%B6nasans.jpg"
   },
   {
+   "id": "3af53ad6e9aa",
+   "baslik": "Gençlerle Hasbihal: Sözden Şiire",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Mustafa V. Koç Konferans Salonu",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/28/genclerle-hasbihal-sozden-siire",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/28/genclerle-hasbihal-sozden-siire/thumb/alkay%C4%B1%C5%9F.jpg"
+  },
+  {
+   "id": "a8bbb5340c85",
+   "baslik": "Virginia Woolf'un Edebi Kimliği ve Eserleri Üzerine",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "(ÇEVRİMİÇİ) ONLINE",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adıyaman Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/28/virginia-woolfun-edebi-kimligi-ve-eserleri-uzerine",
+   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/28/virginia-woolfun-edebi-kimligi-ve-eserleri-uzerine/thumb/virgina.jpg"
+  },
+  {
    "id": "ddd31234d9b8",
    "baslik": "Deprem Sonrası Değerler ve Sosyal Sermaye Araştırması Proje Kapanış Çalıştayı",
    "tarih": "2026-12-29",
@@ -147,7 +131,7 @@
    "ad": "Adıyaman Üniversitesi",
    "tur": "universite",
    "url": "https://adiyaman.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

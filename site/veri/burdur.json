@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-24T12:54+03:00",
+ "guncelleme": "2026-12-25T12:56+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,38 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "119e5e94eecc",
-   "baslik": "Şiir Günü",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Avşar Han Sinema Salonu",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13780/1/siir-gunu",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13780/4_13780_2026-12-09-13-39-45-633447_thumb.webp"
-  },
-  {
-   "id": "8c1d447b4ebe",
-   "baslik": "Drop The Mic, Ace The Finals!",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Burdur Gençlik Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13846/1/drop-the-mic-ace-the-finals",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13846/4_13846_2026-12-23-07-03-13-215167_thumb.webp"
-  },
   {
    "id": "56984abddb55",
    "baslik": "Farklı Yöntem ve Tekniklerle Bilim Uygulamaları",
@@ -110,6 +78,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13843/1/yaratici-drama-ile-bilim-insanlarini-taniyorum",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13843/4_13843_2026-12-23-06-53-52-100744_thumb.webp"
+  },
+  {
+   "id": "421d31530d0b",
+   "baslik": "Oyunlarla Oku-Yaz",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Merkez",
+   "mekan": "Altın Terim ve Sakarya İlkokulu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13845/1/oyunlarla-oku-yaz",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13845/4_13845_2026-12-23-07-00-12-683490_thumb.webp"
+  },
+  {
+   "id": "ee140ece6e89",
+   "baslik": "Vision Board Hayal et, Planla, Gerçekleştir",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "12:00",
+   "ilce": "Çavdır",
+   "mekan": "Çavdır Meslek Yüksekokulu Sağlıklı Yaş Alma Atölyesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13806/1/vision-board-hayal-et-planla-gerceklestir",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13806/4_13806_2026-12-14-08-11-44-220151_thumb.webp"
   }
  ],
  "kaynaklar": [

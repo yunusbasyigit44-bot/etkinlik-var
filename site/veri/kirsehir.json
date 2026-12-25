@@ -1,6 +1,6 @@
 {
  "il": "kirsehir",
- "guncelleme": "2026-12-24T13:04+03:00",
+ "guncelleme": "2026-12-25T13:07+03:00",
  "ilceler": [
   "Merkez",
   "Akçakent",
@@ -11,22 +11,6 @@
   "Mucur"
  ],
  "etkinlikler": [
-  {
-   "id": "f246e8070448",
-   "baslik": "Atatürk'ün Kırşehir'e Gelişi",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Kırşehir Belediyesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/atatuerk-uen-kirsehir-e-gelisi",
-   "gorsel": null
-  },
   {
    "id": "2a6faefb16a1",
    "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"Hisse-i Şaiya\"",
@@ -81,7 +65,7 @@
    "ad": "Kırşehir Belediyesi",
    "tur": "belediye",
    "url": "https://www.kirsehir.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

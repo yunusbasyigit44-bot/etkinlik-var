@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-24T13:15+03:00",
+ "guncelleme": "2026-12-25T13:17+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -12,64 +12,8 @@
   "Sulakyurt",
   "Yahşihan"
  ],
- "etkinlikler": [
-  {
-   "id": "3c1116587b1c",
-   "baslik": "\"Doğumunun 100. Yılında Rahmi Pehlivanlı Gelenekten Bugüne\" Rahmi Pehlivanlı Sanat Galerisi Açılışı",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10167",
-   "gorsel": null
-  },
-  {
-   "id": "b014441b28f5",
-   "baslik": "Geleceğe Hazırlık Konferans Serisi-IV",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10153",
-   "gorsel": null
-  },
-  {
-   "id": "0bf6a3ff174b",
-   "baslik": "Beslenmenin Dijital Dünyasına Doğru: Bebis Beslenme Bilgi Sistemi",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10149",
-   "gorsel": null
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Kırıkkale Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
-   "etkinlik_sayisi": 3,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Belediye Şehir Tiyatrosu",
    "tur": "belediye",
@@ -104,6 +48,13 @@
    "url": "https://www.kirikkale.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
+  },
+  {
+   "ad": "Kırıkkale Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Tumu",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Kırıkkale İl Kültür ve Turizm Müdürlüğü",

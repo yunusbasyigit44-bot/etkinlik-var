@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-24T12:59+03:00",
+ "guncelleme": "2026-12-25T13:01+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -81,70 +81,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b291f9392d0b.jpg"
-  },
-  {
-   "id": "4487a0b1e80b",
-   "baslik": "Konya Şehrine Gezi",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "02:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Geziler ve Turlar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/konya-sehrine-gezi-1797837229",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc1ce32d47.png"
-  },
-  {
-   "id": "d11663e2d552",
-   "baslik": "Akademik Yaşamda Bilinçli Farkındalık Kendimizden Sınıfa",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminerler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/akademik-yasamda-bilincli-farkindalik-kendimizden-sinifa-1797320904",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc2e10cd80.png"
-  },
-  {
-   "id": "ec80a1c2357e",
-   "baslik": "Nazlıcan Erol \"Yarı Zamanlı & Yardımcı Piyano Sınıf Konseri",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/nazlican-erol-sinif-konseri-1795159932",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba496c48da.jpg"
-  },
-  {
-   "id": "f06757d4c694",
-   "baslik": "Anadolu Üniversitesi Senfoni Orkestrası \"Yeni Yıl Konseri",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/yeni-yil-konseri-1785393843",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ccecf6f32d.jpg"
   },
   {
    "id": "9e052f74563e",
@@ -467,22 +403,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc60e6788f.png"
   },
   {
-   "id": "6b96ea499d8d",
-   "baslik": "Mandala Sergisi",
-   "tarih": "2027-01-04",
-   "bitis": "2027-01-08",
-   "saat": "09:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Sergiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/mandala-sergisi-1788959527",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc89566b69.png"
-  },
-  {
    "id": "603bfcfc10cd",
    "baslik": "Engelli Bireylerin Afet Hazırlığında Hibrit Tatbikat Modeli: Görsel Hafızadan Kas Hafızasına",
    "tarih": "2027-01-05",
@@ -497,6 +417,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/engelli-bireylerin-afet-hazirliginda-hibrit-tatbikat-modeli-gorsel-hafizadan-1797320019",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc8b939b27.png"
+  },
+  {
+   "id": "cec7e9ea6a30",
+   "baslik": "Mandala Sergisi",
+   "tarih": "2027-01-05",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "Sergiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/mandala-sergisi-1788959527",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2e2157229b0.jpg"
   },
   {
    "id": "82f9f9333f50",
@@ -531,8 +467,8 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc8e8d2c20.png"
   },
   {
-   "id": "d4b3a3ba8cd3",
-   "baslik": "8. Tazelenme Şöleni",
+   "id": "b9dde2e16596",
+   "baslik": "VIII. Tazelenme Şöleni",
    "tarih": "2027-01-08",
    "bitis": null,
    "saat": "20:00",
@@ -544,7 +480,7 @@
    "kaynak_ad": "Anadolu Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/8-tazelenme-soleni-1788958875",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc90d16531.png"
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2e224aa640c.jpg"
   },
   {
    "id": "bd8cd958a297",
@@ -705,6 +641,54 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/yeap-streamers4-1792501091",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcf004661d.png"
+  },
+  {
+   "id": "03294fd357ea",
+   "baslik": "Anadolu Üniversitesi İletişim Ödülleri",
+   "tarih": "2027-03-20",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Anma / Tören",
+   "ucretsiz": true,
+   "ozet": "Törenler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/anadolu-universitesi-iletisim-odulleri-1790259724",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcf34a3e36.png"
+  },
+  {
+   "id": "24336b87da6c",
+   "baslik": "Sektör Buluşmaları",
+   "tarih": "2027-03-21",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminerler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/sektor-bulusmalari-1788174195",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcf567857e.png"
+  },
+  {
+   "id": "10e1650c944c",
+   "baslik": "Klasik Müzik Konseri",
+   "tarih": "2027-03-25",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/konser-1785394034",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcf7636d37.png"
   }
  ],
  "kaynaklar": [
@@ -712,7 +696,7 @@
    "ad": "Anadolu Üniversitesi",
    "tur": "universite",
    "url": "https://www.anadolu.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 43,
+   "etkinlik_sayisi": 42,
    "durum": "çalışıyor"
   },
   {

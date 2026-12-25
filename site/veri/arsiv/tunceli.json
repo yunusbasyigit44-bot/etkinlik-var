@@ -1,5 +1,37 @@
 [
  {
+  "id": "35ede7580e85",
+  "baslik": "Gağan",
+  "tarih": "2026-12-24",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Munzur Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Munzur Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.munzur.edu.tr/etkinlikler/gagan",
+  "gorsel": "https://cdn.munzur.edu.tr/www/media/gaganafis1.jpeg"
+ },
+ {
+  "id": "7004942ec349",
+  "baslik": "IV. Stratejik Hammaddeler ve İleri Teknoloji Uygulamaları Çalıştayı",
+  "tarih": "2026-12-24",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Munzur Üniversitesi",
+  "kategori": "Bilim & Teknoloji",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Munzur Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.munzur.edu.tr/etkinlikler/iv-stratejik-hammaddeler-ve-i-leri-teknoloji-uygulamalari-calistayi",
+  "gorsel": "https://cdn.munzur.edu.tr/www/media/stratejik1.jpeg"
+ },
+ {
   "id": "515ca85c4d02",
   "baslik": "Bilim İletişimi Ofisi Bilim Kafe Etkinlikleri (Yer Küreyi Anlamada Kayaç, Mineral ve Fosiller Neyi İfade Ediyor?)",
   "tarih": "2026-12-22",

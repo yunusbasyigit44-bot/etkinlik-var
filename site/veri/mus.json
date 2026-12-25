@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-24T13:08+03:00",
+ "guncelleme": "2026-12-25T13:10+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -75,6 +75,22 @@
    "gorsel": "https://www.alparslan.edu.tr/images/event/1798030328.jpg"
   },
   {
+   "id": "2449fba1e766",
+   "baslik": "Malazgirt Savaş Alanı Arkeolojisi",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/malazgirt-savas-alani-arkeolojisi-9924",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798181159.jpg"
+  },
+  {
    "id": "2fe368b28799",
    "baslik": "Metnin Özgül Ağırlığı ve Derinlik Meselesi",
    "tarih": "2026-12-25",
@@ -105,22 +121,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/dusunceler-ve-sohbetler-9874",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1797589843.jpg"
-  },
-  {
-   "id": "b7bfcd0fe021",
-   "baslik": "Sömürgeciliğin Arka Odası",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/somurgeciligin-arka-odasi-9885",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1797843238.jpg"
   },
   {
    "id": "10ba16feaca1",
@@ -265,7 +265,7 @@
    "tur": "kultur",
    "url": "https://mus.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error [Errno -5] No address associated with hostname>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

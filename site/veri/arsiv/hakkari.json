@@ -1,5 +1,37 @@
 [
  {
+  "id": "f8e72d97b876",
+  "baslik": "\"Meslek Tanıtımı ve Hijyen Eğitimi\" Etkinliği",
+  "tarih": "2026-12-24",
+  "bitis": null,
+  "saat": "08:00",
+  "ilce": "Merkez",
+  "mekan": "Akçalı Köyü Ortaokulu Merkez/Hakkari",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Diğer",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/577/meslek-tanitimi-ve-hijyen-egitimi-etkinligi",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/577/cover/thumb/5e41ffa0dfd94e8b834965f3dc6d5a79.webp"
+ },
+ {
+  "id": "d3c4ec653795",
+  "baslik": "\"Narko Gençlik, En İyi Narkotik Polisi Anne ve Narko-Nokta\" Eğitim ve Farkındalık Etkinliği",
+  "tarih": "2026-12-24",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Merkez",
+  "mekan": "Abdürrahim Zapsu Konferans Salonu (2. Kat)",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Eğitim",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/597/narko-genclik-en-iyi-narkotik-polisi-anne-ve-narko-nokta-egitim-ve-farkindalik-etkinligi",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/597/cover/thumb/c4805d603c81478b8a801a263cc7eed4.webp"
+ },
+ {
   "id": "5480e38c0139",
   "baslik": "“El Sanatları Atölyesi” Etkinliği",
   "tarih": "2026-12-23",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "fe6abd8fd9af",
+  "baslik": "Kariyer Gelişim Süreci ve Avrupa Birliği: Gençlik Programları",
+  "tarih": "2026-12-24",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Çankırı Karatekin Üniversitesi",
+  "kategori": "Kariyer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Çankırı Karatekin Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/kariyer-gelisim-sureci-ve-avrupa-birligi-genclik-programlari--8880",
+  "gorsel": null
+ },
+ {
   "id": "79ba35ab6519",
   "baslik": "Öğrencilikten Mesleki Liderliğe: Klinik Deneyim, Temsil ve Sorumluluk",
   "tarih": "2026-12-23",

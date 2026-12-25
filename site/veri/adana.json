@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-24T12:48+03:00",
+ "guncelleme": "2026-12-25T12:51+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -34,54 +34,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.atu.edu.tr",
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/181220261703_K_379_9de1f8ac-1a1b-4cba-9f9d-a67189acd20b.jpeg"
-  },
-  {
-   "id": "8cda89cccef5",
-   "baslik": "Umudunu Yitirmeyen Sığırcık",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Seyhan",
-   "mekan": "Ramazanoğlu Fuaye Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları Adana",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/umudunu-yitirmeyen-sigircik",
-   "gorsel": "veri/gorsel/dt-umudunu-yitirmeyen-sigircik.webp"
-  },
-  {
-   "id": "0d7fb82318b7",
-   "baslik": "Yönergeler ve Öğrenci Hakları",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Sarıçam",
-   "mekan": "ATÜ İİSBF Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Etkinlik",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/221220260954_K_471_89eb10d8-554b-452e-b73e-9fbeecd35c81.jpg"
-  },
-  {
-   "id": "28509e6f0740",
-   "baslik": "Müfettiş",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Ramazanoğlu Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları Adana",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
-   "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
    "id": "e7b4619a6bd7",
@@ -148,22 +100,6 @@
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/221220261505_K_68_ab4c5801-f5e5-49b8-8402-9aaf891aa393.jpeg"
   },
   {
-   "id": "c98857554e5d",
-   "baslik": "Sahadan Acile Paramedik Sempozyumu",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Sarıçam",
-   "mekan": "Çukurova Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çukurova Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.cu.edu.tr/haber-detay/sahadan-acile-paramedik-sempozyumu/",
-   "gorsel": "https://www.cu.edu.tr/media/ntknejjh/29514097-afis_09-11-2026.png"
-  },
-  {
    "id": "cb70f3bede80",
    "baslik": "Engelliliğin Medyada Görünürlüğü",
    "tarih": "2026-12-25",
@@ -178,6 +114,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.cu.edu.tr/haber-detay/engelliligin-medyada-gorunurlugu/",
    "gorsel": "https://www.cu.edu.tr/media/4tlpqsea/seminer.jpg"
+  },
+  {
+   "id": "c98857554e5d",
+   "baslik": "Sahadan Acile Paramedik Sempozyumu",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/sahadan-acile-paramedik-sempozyumu/",
+   "gorsel": "https://www.cu.edu.tr/media/ntknejjh/29514097-afis_09-11-2026.png"
   },
   {
    "id": "c9971ec4ea78",
@@ -212,22 +164,6 @@
    "gorsel": "veri/gorsel/dt-mufettis.webp"
   },
   {
-   "id": "40718bb40f1d",
-   "baslik": "Geçmem Gerek",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
-   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/gecmem_gerek.jpg"
-  },
-  {
    "id": "7b8661f3edda",
    "baslik": "Karanlıkta Komedi",
    "tarih": "2026-12-26",
@@ -242,6 +178,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
+  },
+  {
+   "id": "40718bb40f1d",
+   "baslik": "Geçmem Gerek",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
+   "kategori": "Çocuk",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
+   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/gecmem_gerek.jpg"
   },
   {
    "id": "f7b9c8f6bb91",
@@ -905,7 +857,7 @@
    "ad": "Devlet Tiyatroları Adana",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 25,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {
@@ -919,7 +871,7 @@
    "ad": "Adana Alparslan Türkeş BTÜ",
    "tur": "universite",
    "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

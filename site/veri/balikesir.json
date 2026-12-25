@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-24T12:53+03:00",
+ "guncelleme": "2026-12-25T12:55+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -25,22 +25,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "473acda2aff5",
-   "baslik": "Sıfır Atık Eğitimi",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Altıeylül",
-   "mekan": "306 Nolu Derslik",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_S%C4%B1f%C4%B1r_At%C4%B1k_E%C4%9Fitimi_1798097304.jpeg"
-  },
-  {
    "id": "7368bb5cdeb5",
    "baslik": "Zencefilli Kurabiye Atölyesi",
    "tarih": "2026-12-25",
@@ -54,7 +38,39 @@
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Zencefilli_Kurabiye_At%C3%B6lyesi_1798104577.jpeg"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Zencefilli_Kurabiye_At%C3%B6lyesi_1798187187.jpeg"
+  },
+  {
+   "id": "a51389539dea",
+   "baslik": "Gastronomi ve Mutfak Sanatları Bölümü Staj Bilgilendirme Toplantısı",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Altıeylül",
+   "mekan": "Kırmızı Salon",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Staj_Toplant%C4%B1s%C4%B1_1798113245.jpeg"
+  },
+  {
+   "id": "cb296eef2401",
+   "baslik": "Balıkesir’de Vakıf Kültürü ve Kadınların Kurduğu Vakıflar Paneli",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Altıeylül",
+   "mekan": "Balıkesir Yıldırım Bayezid İmarethanesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "İlahiyat Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-25_at_06.59.31_1798177699.jpeg"
   },
   {
    "id": "970d8e7facbe",
@@ -87,6 +103,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Proje_Lansman%C4%B1_1797947470.jpeg"
+  },
+  {
+   "id": "1d96f7262740",
+   "baslik": "Vefatının 35. Yılında Gönenli Mehmet Efendi Paneli",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Altıeylül",
+   "mekan": "İlahiyat Fakültesi Hasan Basri Çantay Konferans Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "İlahiyat Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Vefat%C4%B1n%C4%B1n_35._Y%C4%B1l%C4%B1nda_G%C3%B6nenli_Mehmet_Efendi_Paneli_1798177750.jpeg"
   },
   {
    "id": "7a4b8d4bc093",
@@ -126,7 +158,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-24T13:10+03:00",
+ "guncelleme": "2026-12-25T13:13+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -13,22 +13,6 @@
   "Türkeli"
  ],
  "etkinlikler": [
-  {
-   "id": "a9a37df7597a",
-   "baslik": "Uluslararası Güvenlik ve İstihbarat Çalışmaları",
-   "tarih": "2026-12-14",
-   "bitis": "2026-12-25",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Susem",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/uluslararasi-guvenlik-ve-istihbarat-calismalari-3/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/09/susem1.jpg"
-  },
   {
    "id": "e2753e503eba",
    "baslik": "ÜNİDES Proje Yazma Atölyesi Başladı",
@@ -62,6 +46,22 @@
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/rektorlukkupasi.png"
   },
   {
+   "id": "5c8740b0fea0",
+   "baslik": "Düşünce ve Tecrübe Buluşmaları: Hukuk, Demokrasi ve İnsan Hakları (Üniversite Buluşması)",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/dusunce-ve-tecrube-bulusmalari-hukuk-demokrasi-ve-insan-haklari/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/yilmaztunc-2.png"
+  },
+  {
    "id": "fe42011ccbde",
    "baslik": "TÜBİTAK Bilim Söyleşisi \"Yolun Öğrettikleri\"",
    "tarih": "2026-12-25",
@@ -76,6 +76,54 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/tubitak-bilim-soylesisi-yolun-ogrettikleri/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/tubitakbilimsoylesisi.webp"
+  },
+  {
+   "id": "93bee8164c6a",
+   "baslik": "Düşünce ve Tecrübe Buluşmaları: Hukuk, Demokrasi ve İnsan Hakları (STK Buluşması)",
+   "tarih": "2026-12-25",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/dusunce-ve-tecrube-bulusmalari-hukuk-demokrasi-ve-insan-haklari-stk-bulusmasi/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/yilmaztunc-1.png"
+  },
+  {
+   "id": "fbf93dc76dcc",
+   "baslik": "\"Herkes Sussa Biz Susmayız\" Filistin İçin Galata'dayız",
+   "tarih": "2027-01-01",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "Bilgilendirme",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/herkes-sussa-biz-susmayiz-filistin-icin-galatadayiz/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/herkessussabizsusmayiz.jpg"
+  },
+  {
+   "id": "a8d605349bc0",
+   "baslik": "ASES XIV.Uluslararası Bilimsel Araştırmalar Kongresi",
+   "tarih": "2027-03-25",
+   "bitis": "2027-03-28",
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": "Sempozyum",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/ases-xiv-uluslararasi-bilimsel-arastirmalar-kongresi/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/asesxivuluslararasi.webp"
   }
  ],
  "kaynaklar": [
@@ -83,7 +131,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

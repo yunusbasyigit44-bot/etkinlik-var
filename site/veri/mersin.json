@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-24T13:00+03:00",
+ "guncelleme": "2026-12-25T13:02+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "7301cd7b8e56",
-   "baslik": "Yapay Zekâ Veri Analizinde Nasıl Kullanılır? — Eğiticilerin Eğitimi Programı",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Yenişehir",
-   "mekan": "Çevrim içi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Seminer",
-   "kaynak_ad": "Mersin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/yapay-zeka-veri-analizinde-nasil-kullanilir-egiticilerin-egitimi-programi-n-10002599",
-   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/663f7a4e-7f7f-4ad9-95bf-74ef58fc7ccc/532e3b15-3a71-49a7-b4ec-2bba3071c7ed/2e69542d-59bf-4d38-a372-c6d6b34df5ee/1280-49c0bd99e627b063d1ab48975d096ae840db675233d369a053d8a3f054a4ecf6.webp"
-  },
   {
    "id": "83a491386ede",
    "baslik": "Yapay Zekânın Eğitim Programlarına Entegrasyonu",
@@ -206,7 +190,7 @@
    "ad": "Mersin Üniversitesi",
    "tur": "universite",
    "url": "https://www.mersin.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

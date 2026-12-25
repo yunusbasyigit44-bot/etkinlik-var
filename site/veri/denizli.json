@@ -1,6 +1,6 @@
 {
  "il": "denizli",
- "guncelleme": "2026-12-24T12:55+03:00",
+ "guncelleme": "2026-12-25T12:58+03:00",
  "ilceler": [
   "Pamukkale",
   "Merkezefendi",
@@ -24,20 +24,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "fbe70e632335",
-   "baslik": "4.PAYDEA Semineri- Çin Atasözlerinde Çocuk Algısı",
-   "tarih": "2026-12-24",
+   "id": "c58d526706f9",
+   "baslik": "Ulaşım Festivali Denizli'de",
+   "tarih": "2026-12-28",
    "bitis": null,
    "saat": null,
    "ilce": "Pamukkale",
-   "mekan": "Online",
-   "kategori": "Çocuk",
+   "mekan": "PAÜ Prof. Dr. Hüseyin Yılmaz Kongre ve Kültür Merkezi",
+   "kategori": "Festival",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Pamukkale Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.pau.edu.tr/pau/tr/etkinlik/4paydea-seminericin-atasozlerinde-cocuk-algisi",
-   "gorsel": "https://cdn.pau.edu.tr/BIYS/siteler/paydea/editor/2026-2027/4.PAYDEA.jpeg"
+   "kaynak_url": "https://www.pau.edu.tr/pau/tr/etkinlik/ulasim-festicali-denizlide",
+   "gorsel": "https://cdn.pau.edu.tr/BIYS/siteler/pau/editor/01112021/denizli_fest.jpg"
   },
   {
    "id": "ac21e75450bd",

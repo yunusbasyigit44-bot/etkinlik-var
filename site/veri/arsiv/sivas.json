@@ -1,5 +1,21 @@
 [
  {
+  "id": "40f55a9462fd",
+  "baslik": "Berlin Berlin (Duvarın Gölgesinde Bir Komedi)",
+  "tarih": "2026-12-24",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "Merkez",
+  "mekan": "Atatürk Kültür Merkezi Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/berlin-berlin-duvarin-golgesinde-bir-komedi",
+  "gorsel": null
+ },
+ {
   "id": "b2d27b25f9b7",
   "baslik": "Kral Olmak İstemeyen Aslan",
   "tarih": "2026-12-23",

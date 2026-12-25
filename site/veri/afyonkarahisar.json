@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-24T12:49+03:00",
+ "guncelleme": "2026-12-25T12:52+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -55,22 +55,6 @@
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261203013659_aysegul_turedi_ozen_afis.jpeg"
   },
   {
-   "id": "36578e9f862d",
-   "baslik": "Sektör Buluşması: Mermer Sektöründe Kariyer",
-   "tarih": "2026-12-24",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Prof. Dr. Sabri Bektöre Konferans Salonu",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Söyleşi · İkti̇sadi̇ Ve İdari̇ Bi̇li̇mler Fakültesi̇",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261204103848_whatsapp_image_2026-12-04_at_09._1.jpg"
-  },
-  {
    "id": "ef4933b9a086",
    "baslik": "5. Biyoinformatik Günleri",
    "tarih": "2026-12-25",
@@ -108,7 +92,7 @@
    "ad": "Afyon Kocatepe Üniversitesi",
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 4,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {

@@ -1,5 +1,21 @@
 [
  {
+  "id": "473acda2aff5",
+  "baslik": "Sıfır Atık Eğitimi",
+  "tarih": "2026-12-24",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Altıeylül",
+  "mekan": "306 Nolu Derslik",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_S%C4%B1f%C4%B1r_At%C4%B1k_E%C4%9Fitimi_1798097304.jpeg"
+ },
+ {
   "id": "5e0cf03cb4a3",
   "baslik": "Genç yetenekleri iş dünyasıyla buluşturan Marmara Balıkesir Bölgesel Kariyer Fuarı için kayıtlar başladı.",
   "tarih": "2026-12-23",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "5bf2ffe6c17e",
+  "baslik": "Grönholm Metodu",
+  "tarih": "2026-12-24",
+  "bitis": null,
+  "saat": "19:30",
+  "ilce": "İpekyolu",
+  "mekan": "Van Kültür Merkezi Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+  "gorsel": null
+ },
+ {
   "id": "f1fff7c2ad9c",
   "baslik": "Papağan Kaçtı",
   "tarih": "2026-12-22",

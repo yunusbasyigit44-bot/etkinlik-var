@@ -1,6 +1,6 @@
 {
  "il": "kahramanmaras",
- "guncelleme": "2026-12-24T13:06+03:00",
+ "guncelleme": "2026-12-25T13:09+03:00",
  "ilceler": [
   "Afşin",
   "Andırın",
@@ -30,6 +30,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=167",
    "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612231516201078.jpg"
+  },
+  {
+   "id": "f9ea4a8425fe",
+   "baslik": "Konferans: Amerikan Paradoksu Güç ve Özgürlük",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Onikişubat",
+   "mekan": "KSÜ Yunus Emre Kongre ve Kültür Merkezi Kahverengi Salon",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Kahramanmaraş Sütçü İmam Üniversitesi - İnsan Hakları ve Özgür Gençlik Topluluğu - Yeniler",
+   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=168",
+   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612251147494988.jpg"
   }
  ],
  "kaynaklar": [
@@ -37,7 +53,7 @@
    "ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "tur": "universite",
    "url": "https://www.ksu.edu.tr/",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {
