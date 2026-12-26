@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-25T13:00+03:00",
+ "guncelleme": "2026-12-26T12:29+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -24,70 +24,6 @@
   "Uzundere"
  ],
  "etkinlikler": [
-  {
-   "id": "c58a457f4379",
-   "baslik": "Oxford Test of English Sınavlarını Yakından Tanıyın",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yakutiye",
-   "mekan": "Atatürk Üniversitesi",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/oxford-test-of-english-sinavlarini-yakindan-taniyin/",
-   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/oxford-819x1024.jpeg"
-  },
-  {
-   "id": "7e6184b3f9ed",
-   "baslik": "Sağlığın Ortak Sesi Çalıştayı",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yakutiye",
-   "mekan": "Atatürk Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/sagligin-ortak-sesi-calistayi/",
-   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Sagligin-Ortak-Sesi-Calistayi-723x1024.png"
-  },
-  {
-   "id": "2ecdbcb20d10",
-   "baslik": "Akademisyenlerle Kitap Müzakereleri",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Yakutiye",
-   "mekan": "Atatürk Üniversitesi",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/akademisyenlerle-kitap-muzakereleri-2/",
-   "gorsel": null
-  },
-  {
-   "id": "20ad6b6e5ecf",
-   "baslik": "Harika Bir Fikir",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/harika-bir-fikir",
-   "gorsel": "veri/gorsel/dt-harika-bir-fikir.jpg"
-  },
   {
    "id": "505373bcc2dc",
    "baslik": "T3 Vakfı FPV Dron Eğitim Programı",
@@ -167,6 +103,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://atauni.edu.tr/etkinlik/sertifikali-solidworks-egitimi/",
    "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/11/Sertifikali-Solidworks-Egitimi-819x1024.jpeg"
+  },
+  {
+   "id": "71a6443dfffe",
+   "baslik": "Üretken Yapay Zekâ Etiği ve Topluma Yansımaları",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Yakutiye",
+   "mekan": "Çevrim İçi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/uretken-yapay-zeka-etigi-ve-topluma-yansimalari/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/1.-Afis-763x1024.png"
   },
   {
    "id": "8a9906ea36ce",
@@ -478,14 +430,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 20,
+   "etkinlik_sayisi": 19,
    "durum": "çalışıyor"
   },
   {
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

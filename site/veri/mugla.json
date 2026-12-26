@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-25T13:10+03:00",
+ "guncelleme": "2026-12-26T12:38+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -79,23 +79,7 @@
    "kaynak_ad": "Bodrum Belediyesi",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2868/Imza_Gunu-Mehmet_Melengec%E2%80%9CPedasa%E2%80%99da_Yanan_Coban_Atesi%E2%80%9D_Kitabinin_Imza_Gunu",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
-  {
-   "id": "56d17c7c2de1",
-   "baslik": "19. Bodrum Mandalina Festivali",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Bodrum",
-   "mekan": "Bitez Köy İçi",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2861/FEstival-19_Bodrum_Mandalina_Festivali",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2861_1797506001.2737.jpeg"
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2868_1798220999.8697.jpg"
   },
   {
    "id": "e7c57f1f727a",
@@ -111,7 +95,7 @@
    "kaynak_ad": "Bodrum Belediyesi",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2869/Imza_Gunu-Mehmet_Melengec%E2%80%9CPedasa%E2%80%99da_Yanan_Coban_Atesi%E2%80%9D_Kitabinin_Imza_Gunu",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2869_1798222111.8403.jpg"
   },
   {
    "id": "d4292aa1b0e9",
@@ -231,7 +215,7 @@
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 12,
+   "etkinlik_sayisi": 11,
    "durum": "çalışıyor"
   },
   {

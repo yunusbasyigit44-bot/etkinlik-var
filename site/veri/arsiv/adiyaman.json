@@ -1,5 +1,37 @@
 [
  {
+  "id": "67ee7102158f",
+  "baslik": "Sevgi Evlerine Umut",
+  "tarih": "2026-12-25",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Merkez",
+  "mekan": "ADYÜ Genç Ofis",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Adıyaman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/25/sevgi-evlerine-umut",
+  "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/25/sevgi-evlerine-umut/thumb/sevgi%20evleri.jpg"
+ },
+ {
+  "id": "13f414638279",
+  "baslik": "Ciddi Olmanın Önemi (Tiyatro)",
+  "tarih": "2026-12-25",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Merkez",
+  "mekan": "ADYÜ Merkezi Araştırma Laboratuvarı Konferans Salonu",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Adıyaman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/25/ciddi-olmanin-onemi-tiyatro",
+  "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/25/ciddi-olmanin-onemi-tiyatro/thumb/oscar%20wilde.jpg"
+ },
+ {
   "id": "1648d54ea316",
   "baslik": "Uluslararası Projelere İlk Adım:Motivasyon, Fırsatlar Ve Başarıya Giden Yol Webinarı",
   "tarih": "2026-12-24",

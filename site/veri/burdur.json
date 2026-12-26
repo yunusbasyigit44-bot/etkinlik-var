@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-25T12:56+03:00",
+ "guncelleme": "2026-12-26T12:26+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -15,38 +15,6 @@
   "Yeşilova"
  ],
  "etkinlikler": [
-  {
-   "id": "56984abddb55",
-   "baslik": "Farklı Yöntem ve Tekniklerle Bilim Uygulamaları",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "14:50",
-   "ilce": "Merkez",
-   "mekan": "Eğitim Fakültesi B-112",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13847/1/farkli-yontem-ve-tekniklerle-bilim-uygulamalari",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13847/4_13847_2026-12-23-07-07-21-112780_thumb.webp"
-  },
-  {
-   "id": "cd67099af58f",
-   "baslik": "Topluluk İçi Tanışma ve Sıra Gecesi",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Burdur Gençlik Merkezi Has Oda",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13849/1/topluluk-ici-tanisma-ve-sira-gecesi",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13849/4_13849_2026-12-23-07-14-52-547429_thumb.webp"
-  },
   {
    "id": "0833bcf9be35",
    "baslik": "Yaş Almış Bireylerle Birlikte Tasarlanmış, Sevgiyle Bağla: Bileklik Yapma Etkinliği",
@@ -110,6 +78,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13806/1/vision-board-hayal-et-planla-gerceklestir",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13806/4_13806_2026-12-14-08-11-44-220151_thumb.webp"
+  },
+  {
+   "id": "f5a23933b881",
+   "baslik": "Mecazdan Hakikate Sûfiyâne Şarkılar",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Merkez",
+   "mekan": "Diş Hekimliği Fakültesi Konferans Salonu",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13865/1/mecazdan-hakikate-sfiyne-sarkilar",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13865/4_13865_2026-12-24-14-20-48-319417_thumb.webp"
   }
  ],
  "kaynaklar": [
@@ -117,7 +101,7 @@
    "ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
    "tur": "universite",
    "url": "https://www.mehmetakif.edu.tr/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {

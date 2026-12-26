@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-25",
+ "guncelleme": "2026-12-26",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,52 +9,40 @@
    "elle": true
   },
   {
-   "id": "0bad6531421b",
+   "id": "930e56996517",
+   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
+  },
+  {
+   "id": "9e8abe6644a4",
    "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "bf3d80b18b08",
-   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
+   "id": "bce6cf39c30c",
+   "not": "İzmir'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "b9f2e12d45c6",
-   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "271191acff10",
+   "id": "aad94dc94a14",
    "not": "Bursa'da festival havası."
   },
   {
-   "id": "16238d8a93df",
+   "id": "1989e2abf9e0",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "a5a8bdfa69c3",
-   "not": "İstanbul'da canlı müzik keyfi."
+   "id": "4ddb0ce00e0e",
+   "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "9d75bf69d6a4",
-   "not": "Konya'da canlı müzik keyfi."
+   "id": "0f4db1b9b888",
+   "not": "Antalya'da canlı müzik keyfi."
   },
   {
-   "id": "97d390d77140",
-   "not": "İzmir'de festival havası."
-  },
-  {
-   "id": "56d17c7c2de1",
-   "not": "Muğla'da festival havası."
-  },
-  {
-   "id": "8e7affc54f1a",
-   "not": "Eskişehir'de geleneksel ezgiler."
+   "id": "c58d526706f9",
+   "not": "Denizli'de festival havası."
   },
   {
    "id": "764431520459",
    "not": "Konya'da geleneksel ezgiler."
-  },
-  {
-   "id": "13f414638279",
-   "not": "Adıyaman'da perde açılıyor."
   },
   {
    "id": "0f3eb6787830",
@@ -65,8 +53,20 @@
    "not": "Adana'da perde açılıyor."
   },
   {
-   "id": "a00303c71871",
-   "not": "Gaziantep'te gezip görülecek bir sergi."
+   "id": "f70f4f086c74",
+   "not": "Konya'da perde açılıyor."
+  },
+  {
+   "id": "a2f4afb549c1",
+   "not": "Muğla'da gezip görülecek bir sergi."
+  },
+  {
+   "id": "edb0e6a5c78e",
+   "not": "Afyonkarahisar'da gezip görülecek bir sergi."
+  },
+  {
+   "id": "a7a178ad087b",
+   "not": "İstanbul'da gezip görülecek bir sergi."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-25T12:55+03:00",
+ "guncelleme": "2026-12-26T12:26+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -25,52 +25,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "7368bb5cdeb5",
-   "baslik": "Zencefilli Kurabiye Atölyesi",
-   "tarih": "2026-12-25",
+   "id": "513ac7dff111",
+   "baslik": "Fakültemiz Projeleri Lansman Günü",
+   "tarih": "2026-12-28",
    "bitis": null,
-   "saat": "11:00",
+   "saat": "05:00",
    "ilce": "Altıeylül",
-   "mekan": "Balıkesir Gastronomi Eğitim Mutfağı",
-   "kategori": "Atölye",
+   "mekan": "BUBFA Lobi",
+   "kategori": "Diğer",
    "ucretsiz": true,
    "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Zencefilli_Kurabiye_At%C3%B6lyesi_1798187187.jpeg"
-  },
-  {
-   "id": "a51389539dea",
-   "baslik": "Gastronomi ve Mutfak Sanatları Bölümü Staj Bilgilendirme Toplantısı",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Altıeylül",
-   "mekan": "Kırmızı Salon",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Staj_Toplant%C4%B1s%C4%B1_1798113245.jpeg"
-  },
-  {
-   "id": "cb296eef2401",
-   "baslik": "Balıkesir’de Vakıf Kültürü ve Kadınların Kurduğu Vakıflar Paneli",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Altıeylül",
-   "mekan": "Balıkesir Yıldırım Bayezid İmarethanesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "İlahiyat Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-25_at_06.59.31_1798177699.jpeg"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Lansman_1798204745.jpeg"
   },
   {
    "id": "970d8e7facbe",
@@ -89,20 +57,20 @@
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Kimyan%C4%B1n_gen%C3%A7_sesleri-28.12.2026_1797933424.jpeg"
   },
   {
-   "id": "e4f716a45bc3",
-   "baslik": "Fakültemiz Projeleri Lansman Günü",
+   "id": "ebce0228b792",
+   "baslik": "Atölyeden Kürsüye",
    "tarih": "2026-12-28",
    "bitis": null,
    "saat": "11:00",
    "ilce": "Altıeylül",
-   "mekan": "BUBFA Lobi",
-   "kategori": "Diğer",
+   "mekan": "Güzel Sanatlar Fakültesi Sanat Tarihi Salonu",
+   "kategori": "Atölye",
    "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+   "ozet": "Güzel Sanatlar Fakültesi̇",
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Proje_Lansman%C4%B1_1797947470.jpeg"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_at%C3%B6lyeden_k%C3%BCrs%C3%BCye__1798200253.jpeg"
   },
   {
    "id": "1d96f7262740",
@@ -151,6 +119,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
    "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_SARAYDAN_KIZ_KA%C3%87IRMA_AF%C4%B0%C5%9E_G%C3%9CNCEL_1795425695.jpeg"
+  },
+  {
+   "id": "e2597af12432",
+   "baslik": "XVIII. İstihdam ve Kariyer Günü",
+   "tarih": "2027-03-17",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Altıeylül",
+   "mekan": "Balıkesir Üniversitesi Turizm Fakültesi, Çağış Kampüsü",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": "Turizm Fakültesi",
+   "kaynak_ad": "Balıkesir Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_BAUN-18-Istihdam-Kariyer-Gunu_1798209975.jpg"
   }
  ],
  "kaynaklar": [
@@ -158,7 +142,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

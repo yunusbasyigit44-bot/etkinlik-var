@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-25T13:02+03:00",
+ "guncelleme": "2026-12-26T12:32+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "83a491386ede",
-   "baslik": "Yapay Zekânın Eğitim Programlarına Entegrasyonu",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Yenişehir",
-   "mekan": "Çevrim içi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Seminer",
-   "kaynak_ad": "Mersin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/yapay-zekanin-egitim-programlarina-entegrasyonu-n-10002601",
-   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/e9e3ed3e-3870-44f5-b3c8-6d23a5568a32/504de8b5-75b3-481f-b30e-aa9975a7d8ed/cc4809a7-fbf1-4ab0-900f-b6bc4044ce7a/1280-265522b3577da25801194693a15dafb9f0b7cac760c3d2e832ee64000a12de0a.webp"
-  },
   {
    "id": "930e56996517",
    "baslik": "Fındıkkıran",
@@ -190,7 +174,7 @@
    "ad": "Mersin Üniversitesi",
    "tur": "universite",
    "url": "https://www.mersin.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-25T13:13+03:00",
+ "guncelleme": "2026-12-26T12:40+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -13,22 +13,6 @@
   "Türkeli"
  ],
  "etkinlikler": [
-  {
-   "id": "e2753e503eba",
-   "baslik": "ÜNİDES Proje Yazma Atölyesi Başladı",
-   "tarih": "2026-12-21",
-   "bitis": "2026-12-25",
-   "saat": "15:00",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/unides-proje-yazma-atolyesi-basliyor/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/unidesbasladi.png"
-  },
   {
    "id": "348db0589753",
    "baslik": "Birimler Arası Spor Turnuvası - Rektörlük Kupası",
@@ -44,54 +28,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/rektorluk-kupasi/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/rektorlukkupasi.png"
-  },
-  {
-   "id": "5c8740b0fea0",
-   "baslik": "Düşünce ve Tecrübe Buluşmaları: Hukuk, Demokrasi ve İnsan Hakları (Üniversite Buluşması)",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/dusunce-ve-tecrube-bulusmalari-hukuk-demokrasi-ve-insan-haklari/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/yilmaztunc-2.png"
-  },
-  {
-   "id": "fe42011ccbde",
-   "baslik": "TÜBİTAK Bilim Söyleşisi \"Yolun Öğrettikleri\"",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/tubitak-bilim-soylesisi-yolun-ogrettikleri/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/03/tubitakbilimsoylesisi.webp"
-  },
-  {
-   "id": "93bee8164c6a",
-   "baslik": "Düşünce ve Tecrübe Buluşmaları: Hukuk, Demokrasi ve İnsan Hakları (STK Buluşması)",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Merkez",
-   "mekan": "Sinop Üniversitesi",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": "Bilimsel Etkinlikler",
-   "kaynak_ad": "Sinop Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/dusunce-ve-tecrube-bulusmalari-hukuk-demokrasi-ve-insan-haklari-stk-bulusmasi/",
-   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/yilmaztunc-1.png"
   },
   {
    "id": "fbf93dc76dcc",
@@ -131,7 +67,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

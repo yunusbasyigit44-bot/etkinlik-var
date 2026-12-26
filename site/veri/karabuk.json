@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-25T13:18+03:00",
+ "guncelleme": "2026-12-26T12:45+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -10,38 +10,6 @@
   "Yenice"
  ],
  "etkinlikler": [
-  {
-   "id": "d89d253849db",
-   "baslik": "Yolumuzu Aydınlatanlar: Ahmet Yesevi",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/25-12-2026-yolumuzu-aydinlatanlar-ahmet-yesevi-etkinlik-1142",
-   "gorsel": null
-  },
-  {
-   "id": "1fa53a8fe006",
-   "baslik": "Tat Doku ve Tasarım Yarışması",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Safranbolu",
-   "mekan": "Karabük Üniversitesi · Safranbolu Turizm Fakültesi",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/25-12-2026-tat-doku-ve-tasarim-yarismasi-etkinlik-1157",
-   "gorsel": null
-  },
   {
    "id": "6202d7159539",
    "baslik": "Üç Aylar Sohbetleri(Hanımefendilere Yönelik)",
@@ -144,7 +112,7 @@
    "ad": "Karabük Üniversitesi",
    "tur": "universite",
    "url": "https://takvim.karabuk.edu.tr/",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {

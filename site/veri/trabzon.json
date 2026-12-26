@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-25T13:15+03:00",
+ "guncelleme": "2026-12-26T12:43+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,22 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "13056e3ae4a6",
-   "baslik": "Julıus Caesar",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
-   "gorsel": "veri/gorsel/dt-julius-caesar.webp"
-  },
   {
    "id": "f1f9d5cb5ba9",
    "baslik": "Julıus Caesar",
@@ -151,6 +135,22 @@
    "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
   },
   {
+   "id": "3faa2d73e543",
+   "baslik": "Zayıflama İğnelerinin Akılcı Kullanımı",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/zayiflama-ignelerinin-akilci-kullanimi",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_c25aac9a6197.jpg"
+  },
+  {
    "id": "e624cea1b775",
    "baslik": "Eldivenlerimi Kim Aldı?",
    "tarih": "2026-12-29",
@@ -165,6 +165,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
    "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
+  },
+  {
+   "id": "a0a0eb39f7ff",
+   "baslik": "Karadeniz’in Yeniden Jeopolitik Konumlanması: Güç Dengeleri, Deniz Güvenliği ve Avrasya’nın Değişen Stratejik Dinamikleri Webinarı",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Ortahisar",
+   "mekan": "Trabzon Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Trabzon Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3758",
+   "gorsel": "https://www.trabzon.edu.tr/storage/2026/12/25/6bb1ddb2-fc7a-449b-91b9-9328c7095fa3.jpeg"
   },
   {
    "id": "bfb69c13b5c2",
@@ -460,21 +476,21 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 25,
+   "etkinlik_sayisi": 24,
    "durum": "çalışıyor"
   },
   {
    "ad": "Trabzon Üniversitesi",
    "tur": "universite",
    "url": "https://www.trabzon.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-25T13:05+03:00",
+ "guncelleme": "2026-12-26T12:34+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -97,38 +97,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-08-25/b273804c-1b56-4f3a-b836-64efa9c471eb-fo0rravz.jpg"
-  },
-  {
-   "id": "af0c5d9db449",
-   "baslik": "Bir Aşkın Portresi: İzmir Fotoğraf Sergisi",
-   "tarih": "2026-10-13",
-   "bitis": "2026-12-25",
-   "saat": null,
-   "ilce": "Konak",
-   "mekan": "Vasıf Çınar Meydanı Sergi Alanı",
-   "kategori": "Sergi",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-10-07/e42a0ad6-506c-43ec-b3be-3b3de036ef56-mtqjjo1s.jpeg"
-  },
-  {
-   "id": "93b3863129de",
-   "baslik": "Artmeet 2026 Görünmez Bağlar Sergisi",
-   "tarih": "2026-11-20",
-   "bitis": "2026-12-25",
-   "saat": null,
-   "ilce": null,
-   "mekan": "Tarihi Bıçakçı Han",
-   "kategori": "Sergi",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-13/d0803914-9b55-408c-b495-c9d56a159cfa-pdvp4305.jpg"
   },
   {
    "id": "037fcba5b110",
@@ -241,86 +209,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-08/875240de-09e6-4fba-8ab4-2a3ff7aa5c79-5jkitzrg.jpeg"
-  },
-  {
-   "id": "1da76262c4e6",
-   "baslik": "İzmir Yeni Yıl Festivali",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "17:30",
-   "ilce": "Konak",
-   "mekan": "Kültürpark Kaskatlı Havuz",
-   "kategori": "Festival",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/2ec2dbff-2539-414d-a24f-4610cde5920e-sbhp1eue.jpg"
-  },
-  {
-   "id": "a8f288464f2e",
-   "baslik": "İzmir Tiyatro Günleri/Jeanne d’Arc’ın Öteki Ölümü",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Elhamra Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-22/53f0f61c-0193-44cb-b9ed-eeb0d4d032f7-55qm1myl.jpeg"
-  },
-  {
-   "id": "770dce81a738",
-   "baslik": "İlerleme",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/ilerleme",
-   "gorsel": "veri/gorsel/dt-ilerleme.jpg"
-  },
-  {
-   "id": "9220d7a8fe02",
-   "baslik": "Sessizlik",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sessizlik",
-   "gorsel": "veri/gorsel/dt-sessizlik.jpg"
-  },
-  {
-   "id": "43081a056884",
-   "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Devlet Tiyatroları Urla AKM Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
-   "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
   },
   {
    "id": "148077282b21",
@@ -1482,7 +1370,7 @@
    "saat": "15:00",
    "ilce": "Konak",
    "mekan": "Ahmed Adnan Saygun Sanat Merkezi",
-   "kategori": "Diğer",
+   "kategori": "Konser",
    "ucretsiz": null,
    "ozet": null,
    "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
@@ -1496,14 +1384,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 49,
+   "etkinlik_sayisi": 46,
    "durum": "çalışıyor"
   },
   {
    "ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "tur": "belediye",
    "url": "https://kultursanat.izmir.bel.tr/",
-   "etkinlik_sayisi": 34,
+   "etkinlik_sayisi": 30,
    "durum": "çalışıyor"
   },
   {
@@ -1588,7 +1476,7 @@
    "tur": "kultur",
    "url": "https://izmir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: The read operation timed out"
   }
  ]
 }

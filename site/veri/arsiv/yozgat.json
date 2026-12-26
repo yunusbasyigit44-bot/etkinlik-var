@@ -1,5 +1,21 @@
 [
  {
+  "id": "7912e818ea4d",
+  "baslik": "Gelenekten Geleceğe Arabaşı",
+  "tarih": "2026-12-25",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Yozgat Bozok Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Yozgat Bozok Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4330",
+  "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/fe8544f0.png"
+ },
+ {
   "id": "69ace69faef7",
   "baslik": "Bilim İletişimi Ofisi - Aile içi İletişim",
   "tarih": "2026-12-24",

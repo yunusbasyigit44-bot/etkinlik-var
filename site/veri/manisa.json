@@ -1,6 +1,6 @@
 {
  "il": "manisa",
- "guncelleme": "2026-12-25T13:09+03:00",
+ "guncelleme": "2026-12-26T12:37+03:00",
  "ilceler": [
   "Ahmetli",
   "Akhisar",
@@ -21,22 +21,6 @@
   "Yunusemre"
  ],
  "etkinlikler": [
-  {
-   "id": "a373e48a3d59",
-   "baslik": "Enerji Sektörüne Yönelik Kapasite Geliştirme Programı",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yunusemre",
-   "mekan": "MCBÜ Prof. Ümit Doğay Arınç Kültür Merkezi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/enerji-sektorune-yonelik-kapasite-gelistirme-programi#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261224115014183-9GWS4.jpg"
-  },
   {
    "id": "31ca313cc1bf",
    "baslik": "Buselik Faslı",
@@ -59,7 +43,7 @@
    "ad": "Manisa Celal Bayar Üniversitesi",
    "tur": "universite",
    "url": "https://www.mcbu.edu.tr",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

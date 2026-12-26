@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-25T13:08+03:00",
+ "guncelleme": "2026-12-26T12:36+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -35,86 +35,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "2609e29e0460",
-   "baslik": "Selçuklu Emiri Mübârizüddîn Ertokuş Konferansları 3",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Meram",
-   "mekan": "Necmettin Erbakan Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Sosyo-Kültürel",
-   "kaynak_ad": "Necmettin Erbakan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://erbakan.edu.tr/tr/etkinlik/selcuklu-emiri-mubarizuddin-ertokus-konferanslari-3-2612",
-   "gorsel": null
-  },
-  {
-   "id": "4455aeeb8c85",
-   "baslik": "Esas Misafir",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/esas-misafir",
-   "gorsel": "veri/gorsel/dt-esas-misafir.jpg"
-  },
-  {
-   "id": "bd507d4b5c5f",
-   "baslik": "Kafesten Bir Kuş Uçtu",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/kafesten-bir-kus-uctu/1215",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/wcbyD2JrgJZ0D3-Xu8jC3m3JcLLf7HSU.jpeg"
-  },
-  {
-   "id": "a73cd4874b6a",
-   "baslik": "Konya Okulu - Prof. Dr. İbrahim Işıtan",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ibrahim-isitan/1213",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/oET8lUtuoOMCDVGMfJLHfOT2Bg4F3FHY.jpeg"
-  },
-  {
-   "id": "9d75bf69d6a4",
-   "baslik": "Müzikli Maarif Takvimi",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/muzikli-maarif-takvimi/1351",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/adpQfPWKSelqUC8N_4YdowegEGQvIsKz.jpeg"
-  },
-  {
    "id": "3129f1e406e3",
    "baslik": "Esas Misafir",
    "tarih": "2026-12-26",
@@ -145,6 +65,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/esas-misafir",
    "gorsel": "veri/gorsel/dt-esas-misafir.jpg"
+  },
+  {
+   "id": "f70f4f086c74",
+   "baslik": "Kafesten Bir Kuş Uçtu",
+   "tarih": "2026-12-26",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/kafesten-bir-kus-uctu/1215",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/wcbyD2JrgJZ0D3-Xu8jC3m3JcLLf7HSU.jpeg"
   },
   {
    "id": "db0f3f6d6f55",
@@ -568,22 +504,15 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 22,
+   "etkinlik_sayisi": 21,
    "durum": "çalışıyor"
   },
   {
    "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
    "tur": "belediye",
    "url": "https://www.konya.bel.tr/etkinlik",
-   "etkinlik_sayisi": 10,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
-  },
-  {
-   "ad": "Necmettin Erbakan Üniversitesi",
-   "tur": "universite",
-   "url": "https://erbakan.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",
@@ -603,6 +532,13 @@
    "ad": "Konya İl Kültür ve Turizm Müdürlüğü",
    "tur": "kultur",
    "url": "https://konya.ktb.gov.tr",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+  },
+  {
+   "ad": "Necmettin Erbakan Üniversitesi",
+   "tur": "universite",
+   "url": "https://erbakan.edu.tr/tr/etkinlikler",
    "etkinlik_sayisi": 0,
    "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },

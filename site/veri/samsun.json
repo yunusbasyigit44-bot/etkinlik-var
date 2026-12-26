@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-25T13:12+03:00",
+ "guncelleme": "2026-12-26T12:40+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -68,6 +68,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/2026-2027-egitim-ogretim-yili-guz-yariyili-dekan-ogrenci",
    "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/chatgpt_gorseli_23_ara_2026_16_10_28.jpg"
+  },
+  {
+   "id": "5abe1f90e74f",
+   "baslik": "2026 Q1 Yayın Teşvik Ödül Töreni",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Atakum",
+   "mekan": "Ondokuz Mayıs Üniversitesi",
+   "kategori": "Anma / Tören",
+   "ucretsiz": true,
+   "ozet": "Tören",
+   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/toren/2026-q1-yayin-tesvik-odul-toreni",
+   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/q1_yayin_tesvik_odul_toreni_-sm-2026.jpg"
   },
   {
    "id": "5274b330ae6c",
@@ -178,7 +194,7 @@
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

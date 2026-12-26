@@ -1,6 +1,6 @@
 {
  "il": "osmaniye",
- "guncelleme": "2026-12-25T13:18+03:00",
+ "guncelleme": "2026-12-26T12:45+03:00",
  "ilceler": [
   "Merkez",
   "Bahçe",
@@ -28,38 +28,6 @@
    "gorsel": null
   },
   {
-   "id": "8e8665c77bd6",
-   "baslik": "Kampüsün Işığı",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Osmaniye Korkut Ata Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2118-kampusun-isigi",
-   "gorsel": null
-  },
-  {
-   "id": "a1e6c79c56c6",
-   "baslik": "Söyleşi: OKÜ Gençlik ve Dayanışma Kulübü Anadolu Buluşması Osmaniye",
-   "tarih": "2026-12-25",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Osmaniye Korkut Ata Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2116-soylesi-oku-genclik-ve-dayanisma-kulubu-anadolu-bulusmasi-osmaniye",
-   "gorsel": null
-  },
-  {
    "id": "c42296123fe1",
    "baslik": "Rektör İdari Personel Buluşması",
    "tarih": "2026-12-28",
@@ -81,7 +49,7 @@
    "ad": "Osmaniye Korkut Ata Üniversitesi",
    "tur": "universite",
    "url": "https://www.osmaniye.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

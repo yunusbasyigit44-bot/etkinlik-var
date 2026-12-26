@@ -1,5 +1,37 @@
 [
  {
+  "id": "9d1a4a256797",
+  "baslik": "\"Topluluk Tanıtımı ve Kültür Gezisi\" Etkinliği",
+  "tarih": "2026-12-25",
+  "bitis": null,
+  "saat": "08:00",
+  "ilce": "Yüksekova",
+  "mekan": "Yüksekova Adaklı Köyü Borsa Istanbul Şehit Piyade Er Lezgin Han Ortaokulu",
+  "kategori": "Doğa & Gezi",
+  "ucretsiz": true,
+  "ozet": "Diğer",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/578/topluluk-tanitimi-ve-kultur-gezisi-etkinligi",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/578/cover/thumb/ac9e3cb27f074794b7112c831711b6a0.webp"
+ },
+ {
+  "id": "9abf3a77cb5d",
+  "baslik": "\"Topluluk Tanıtım Standı Açma\" Etkinliği",
+  "tarih": "2026-12-25",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Merkez",
+  "mekan": "Zeynelbey Yerleşkesi Merkezi Derslikler Binası İktisadi ve İdari Bilimler Fakültesi Binası",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "Öğrenci",
+  "kaynak_ad": "Hakkari Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/585/topluluk-tanitim-standi-acma-etkinligi",
+  "gorsel": "https://hubis.hakkari.edu.tr/media/event/585/cover/thumb/31721670dea6452ca828332243d718fe.webp"
+ },
+ {
   "id": "f8e72d97b876",
   "baslik": "\"Meslek Tanıtımı ve Hijyen Eğitimi\" Etkinliği",
   "tarih": "2026-12-24",

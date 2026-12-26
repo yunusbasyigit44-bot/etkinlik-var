@@ -1,5 +1,21 @@
 [
  {
+  "id": "13056e3ae4a6",
+  "baslik": "Julıus Caesar",
+  "tarih": "2026-12-25",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Ortahisar",
+  "mekan": "Haluk Ongan Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+  "gorsel": null
+ },
+ {
   "id": "2df060c0e300",
   "baslik": "STEIDA Projesi Çıktılarının Tanıtımı ve Yaygınlaştırılması Etkinliği",
   "tarih": "2026-12-24",
