@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-26T12:36+03:00",
+ "guncelleme": "2026-12-27T13:41+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -34,70 +34,6 @@
   "Yunak"
  ],
  "etkinlikler": [
-  {
-   "id": "3129f1e406e3",
-   "baslik": "Esas Misafir",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/esas-misafir",
-   "gorsel": "veri/gorsel/dt-esas-misafir.jpg"
-  },
-  {
-   "id": "25bc50cbbcbe",
-   "baslik": "Esas Misafir",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Selçuklu",
-   "mekan": "Konya DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/esas-misafir",
-   "gorsel": "veri/gorsel/dt-esas-misafir.jpg"
-  },
-  {
-   "id": "f70f4f086c74",
-   "baslik": "Kafesten Bir Kuş Uçtu",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/kafesten-bir-kus-uctu/1215",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/wcbyD2JrgJZ0D3-Xu8jC3m3JcLLf7HSU.jpeg"
-  },
-  {
-   "id": "db0f3f6d6f55",
-   "baslik": "Konya Okulu - Ahmet Özkan",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-ahmet-ozkan/1214",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/rDq9Q0TPY6VfiNgCpIQW7D8nJ2a-fvLC.jpeg"
-  },
   {
    "id": "01f0f3e67bc3",
    "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
@@ -504,15 +440,15 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 21,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 19,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
    "tur": "belediye",
    "url": "https://www.konya.bel.tr/etkinlik",
-   "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 6,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",
@@ -533,7 +469,7 @@
    "tur": "kultur",
    "url": "https://konya.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Necmettin Erbakan Üniversitesi",

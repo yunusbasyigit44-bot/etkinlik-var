@@ -1,5 +1,37 @@
 [
  {
+  "id": "f1f9d5cb5ba9",
+  "baslik": "Julıus Caesar",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "15:00",
+  "ilce": "Ortahisar",
+  "mekan": "Haluk Ongan Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+  "gorsel": null
+ },
+ {
+  "id": "554373762a07",
+  "baslik": "Julıus Caesar",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Ortahisar",
+  "mekan": "Haluk Ongan Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+  "gorsel": null
+ },
+ {
   "id": "13056e3ae4a6",
   "baslik": "Julıus Caesar",
   "tarih": "2026-12-25",

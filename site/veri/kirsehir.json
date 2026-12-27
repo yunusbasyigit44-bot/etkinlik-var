@@ -1,6 +1,6 @@
 {
  "il": "kirsehir",
- "guncelleme": "2026-12-26T12:35+03:00",
+ "guncelleme": "2026-12-27T13:38+03:00",
  "ilceler": [
   "Merkez",
   "Akçakent",
@@ -11,22 +11,6 @@
   "Mucur"
  ],
  "etkinlikler": [
-  {
-   "id": "2a6faefb16a1",
-   "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"Hisse-i Şaiya\"",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Kırşehir Belediyesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-hisse-i-saiya",
-   "gorsel": null
-  },
   {
    "id": "e60528f518ca",
    "baslik": "Kırşehir Belediyesi Yılbaşı Pazarı Açılıyor",
@@ -65,7 +49,7 @@
    "ad": "Kırşehir Belediyesi",
    "tur": "belediye",
    "url": "https://www.kirsehir.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {
@@ -73,7 +57,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Kaman, Mucur, Çiçekdağı belediyeleri",
@@ -101,7 +85,7 @@
    "tur": "kultur",
    "url": "https://kirsehir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Neşet Ertaş Anma Programı, Ahilik Haftası, Kaman Ceviz Festivali…",

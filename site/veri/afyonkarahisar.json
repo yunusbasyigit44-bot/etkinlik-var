@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-26T12:24+03:00",
+ "guncelleme": "2026-12-27T12:50+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -22,22 +22,6 @@
   "Şuhut"
  ],
  "etkinlikler": [
-  {
-   "id": "fb7cbe7216ae",
-   "baslik": "Lisans Akademi",
-   "tarih": "2026-10-17",
-   "bitis": "2026-12-26",
-   "saat": "09:00",
-   "ilce": "Merkez",
-   "mekan": "M. Rıza Çerçel Kültür ve Sanat Merkezi Konferans Salonu",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim Programı · İli̇m Ve Medeni̇yet Topluluğu",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://topluluklar.aku.edu.tr/admn/afisler/20261015131858_afyon_afis_son.jpg"
-  },
   {
    "id": "edb0e6a5c78e",
    "baslik": "Ayşegül Türedi Özenin Kişisel Sergisi",
@@ -69,22 +53,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261123131727_biyoinformatik-gunleri.jpg"
-  },
-  {
-   "id": "4ce6a3916e62",
-   "baslik": "Hadisleri Nasıl Okumalıyız?",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Merkez",
-   "mekan": "IGMG Afyon Şubesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Seminer · İlahi̇yat Fakültesi̇",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261208174934_myakbas.jpg"
   }
  ],
  "kaynaklar": [
@@ -92,7 +60,7 @@
    "ad": "Afyon Kocatepe Üniversitesi",
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 2,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
@@ -128,7 +96,7 @@
    "tur": "kultur",
    "url": "https://afyon.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Belediye Şehir Tiyatrosu",
@@ -149,7 +117,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Dinar Belediyesi",

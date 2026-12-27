@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-12-26T12:22+03:00",
+ "guncelleme": "2026-12-27T12:48+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -13,22 +13,6 @@
   "Tut"
  ],
  "etkinlikler": [
-  {
-   "id": "084363384f1e",
-   "baslik": "Fikirden Makaleye",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Adıyaman Üniversitesi Eğitim ve Araştırma Hastanesi Konferans Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/26/fikirden-makaleye",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/26/fikirden-makaleye/thumb/t%C4%B1p%20fak%C3%BCltesi%20panel%20afi%C5%9Fi.png"
-  },
   {
    "id": "27ef65f8a298",
    "baslik": "Rönesans'ta Bilim, Sanat ve Felsefe",
@@ -131,7 +115,7 @@
    "ad": "Adıyaman Üniversitesi",
    "tur": "universite",
    "url": "https://adiyaman.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {
@@ -160,14 +144,14 @@
    "tur": "kultur",
    "url": "https://adiyaman.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

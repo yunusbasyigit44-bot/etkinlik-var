@@ -1,5 +1,21 @@
 [
  {
+  "id": "084363384f1e",
+  "baslik": "Fikirden Makaleye",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Merkez",
+  "mekan": "Adıyaman Üniversitesi Eğitim ve Araştırma Hastanesi Konferans Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Adıyaman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/26/fikirden-makaleye",
+  "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/26/fikirden-makaleye/thumb/t%C4%B1p%20fak%C3%BCltesi%20panel%20afi%C5%9Fi.png"
+ },
+ {
   "id": "67ee7102158f",
   "baslik": "Sevgi Evlerine Umut",
   "tarih": "2026-12-25",

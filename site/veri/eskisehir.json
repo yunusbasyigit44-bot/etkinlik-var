@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-26T12:31+03:00",
+ "guncelleme": "2026-12-27T13:19+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -83,54 +83,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc39ba12d4.png"
   },
   {
-   "id": "612c060e47fd",
-   "baslik": "Satranç Turnuvası",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "12:30",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Spor Etkinlikleri",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/satranc-turnuvasi-1797837874",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc3bf1d720.png"
-  },
-  {
-   "id": "1989e2abf9e0",
-   "baslik": "Piyano Anasanat Dalı İlköğretim/Lise/Lisans Öğrencileri Bölüm Konserleri-I",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/piyano-ana-sanat-dali-bolum-konserleri-1-1795159783",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb4a3b93f0.jpg"
-  },
-  {
-   "id": "6d9736585a0a",
-   "baslik": "Karakaya Eğitim Kampı",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Geziler ve Turlar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899449",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc4bf9c397.png"
-  },
-  {
    "id": "4ddb0ce00e0e",
    "baslik": "Piyano Anasanat Dalı İlköğretim/Lise/Lisans Öğrencileri Bölüm Konserleri-II",
    "tarih": "2026-12-27",
@@ -163,22 +115,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc4f4c3ae7.png"
   },
   {
-   "id": "4911565566ca",
-   "baslik": "Tarık Çodri \"Gitar Resitali",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-tarik-codri-gitar-resitali-1795159666",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba627b3415.jpg"
-  },
-  {
    "id": "4cf0725832d7",
    "baslik": "Gitar Sanat Dalı \"Konseri",
    "tarih": "2026-12-28",
@@ -193,6 +129,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-konseri-1795159886",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc5271481d.png"
+  },
+  {
+   "id": "4911565566ca",
+   "baslik": "Tarık Çodri \"Gitar Resitali",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-tarik-codri-gitar-resitali-1795159666",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba627b3415.jpg"
   },
   {
    "id": "5a6adaf5edbe",
@@ -632,7 +584,7 @@
    "ad": "Anadolu Üniversitesi",
    "tur": "universite",
    "url": "https://www.anadolu.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 38,
+   "etkinlik_sayisi": 35,
    "durum": "çalışıyor"
   },
   {
@@ -640,7 +592,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Eskişehir Büyükşehir Belediyesi",
@@ -675,7 +627,7 @@
    "tur": "kultur",
    "url": "https://eskisehir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Eskişehir Şehir Tiyatroları",

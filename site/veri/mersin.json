@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-26T12:32+03:00",
+ "guncelleme": "2026-12-27T13:26+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "930e56996517",
-   "baslik": "Fındıkkıran",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Yenişehir",
-   "mekan": "Mersin Opera Büyük Sahne",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-mersin-dob",
-   "gorsel": "veri/gorsel/dob-4-1409.webp"
-  },
   {
    "id": "b565f669adc9",
    "baslik": "Mersin Üniversitesi Akademik Oda Orkestrası Yeni Yıl Konseri",
@@ -167,8 +151,8 @@
    "ad": "Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
-   "etkinlik_sayisi": 7,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 6,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Mersin Üniversitesi",
@@ -224,7 +208,7 @@
    "tur": "kultur",
    "url": "https://mersin.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "0d0229797162",
+  "baslik": "Yeni Yıl Konseri",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "İlkadım",
+  "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-samdob",
+  "gorsel": null
+ },
+ {
   "id": "1907d63107c5",
   "baslik": "Bir Cumhuriyet Öğretmeninin Belleğimizdeki Yeri: Mustafa Fehmi Kubilay ve Menemen Hadisesi",
   "tarih": "2026-12-23",

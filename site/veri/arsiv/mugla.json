@@ -1,5 +1,37 @@
 [
  {
+  "id": "0f85a50ec6ef",
+  "baslik": "“2026’ya Veda Etkinliği”",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Bodrum",
+  "mekan": "Ortakent Pazar Yeri",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bodrum Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2863/Etkinlik-%E2%80%9C2026%E2%80%99ya_Veda_Etkinligi%E2%80%9D",
+  "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+ },
+ {
+  "id": "f7f77d9638b7",
+  "baslik": "Mehmet Melengeç“Pedasa’da Yanan Çoban Ateşi” Kitabının İmza Günü",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Bodrum",
+  "mekan": "B.B Ali Hakan Aykan Kültür Merkezi (Trafo)",
+  "kategori": "Edebiyat",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bodrum Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2868/Imza_Gunu-Mehmet_Melengec%E2%80%9CPedasa%E2%80%99da_Yanan_Coban_Atesi%E2%80%9D_Kitabinin_Imza_Gunu",
+  "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2868_1798220999.8697.jpg"
+ },
+ {
   "id": "f465bfb8b353",
   "baslik": "“Büyük Atatürk Koşusu”",
   "tarih": "2026-12-24",

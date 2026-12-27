@@ -1,6 +1,6 @@
 {
  "il": "gaziantep",
- "guncelleme": "2026-12-26T12:31+03:00",
+ "guncelleme": "2026-12-27T13:20+03:00",
  "ilceler": [
   "Şahinbey",
   "Şehitkamil",
@@ -12,36 +12,19 @@
   "Oğuzeli",
   "Yavuzeli"
  ],
- "etkinlikler": [
-  {
-   "id": "cf6717ef7213",
-   "baslik": "Teknoloji Uzun Dönem ATölyeleri",
-   "tarih": "2026-12-05",
-   "bitis": "2026-12-26",
-   "saat": "10:00",
-   "ilce": "Şahinbey",
-   "mekan": "Müzeyyen Erkul Gaziantep Bilim Merkezi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Atölye",
-   "kaynak_ad": "Gaziantep Büyükşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://gaziantep.bel.tr/tr/basin/etkinlikler/teknoloji-uzun-donem-atolyeleri-1524",
-   "gorsel": "https://dosya.gaziantep.bel.tr/uploads/new/2026/11/a353880e-3192-4302-bba2-eac1d07f9f67_original.jpg"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Gaziantep Büyükşehir Belediyesi",
-   "tur": "belediye",
-   "url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
+   "etkinlik_sayisi": 0,
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  {
+   "ad": "Gaziantep Büyükşehir Belediyesi",
+   "tur": "belediye",
+   "url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler",
    "etkinlik_sayisi": 0,
    "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
@@ -64,7 +47,7 @@
    "tur": "kultur",
    "url": "https://gaziantep.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",

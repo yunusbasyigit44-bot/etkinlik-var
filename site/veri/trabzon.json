@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-26T12:43+03:00",
+ "guncelleme": "2026-12-27T14:04+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,38 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "f1f9d5cb5ba9",
-   "baslik": "Julıus Caesar",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
-   "gorsel": "veri/gorsel/dt-julius-caesar.webp"
-  },
-  {
-   "id": "554373762a07",
-   "baslik": "Julıus Caesar",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
-   "gorsel": "veri/gorsel/dt-julius-caesar.webp"
-  },
   {
    "id": "fcbc83599046",
    "baslik": "Eldivenlerimi Kim Aldı?",
@@ -476,8 +444,8 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 22,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Trabzon Üniversitesi",
@@ -540,7 +508,7 @@
    "tur": "kultur",
    "url": "https://trabzon.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Yıllık festivaller (Uluslararası Trabzon Film Festivali, Kadırga Yaylası Şenlikleri, Sera Gölü…)",

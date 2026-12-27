@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-26T12:29+03:00",
+ "guncelleme": "2026-12-27T13:17+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -24,54 +24,6 @@
   "Uzundere"
  ],
  "etkinlikler": [
-  {
-   "id": "505373bcc2dc",
-   "baslik": "T3 Vakfı FPV Dron Eğitim Programı",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Yakutiye",
-   "mekan": "Atatürk Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Atatürk Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://atauni.edu.tr/etkinlik/fpv-dron-egitim-programi/",
-   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/T3_FPV_DRON_EGITIMLERI_12122026-819x1024.jpg"
-  },
-  {
-   "id": "5fe53bb1c770",
-   "baslik": "Harika Bir Fikir",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/harika-bir-fikir",
-   "gorsel": "veri/gorsel/dt-harika-bir-fikir.jpg"
-  },
-  {
-   "id": "69504cd8fc9e",
-   "baslik": "Harika Bir Fikir",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "19:30",
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum DT Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/harika-bir-fikir",
-   "gorsel": "veri/gorsel/dt-harika-bir-fikir.jpg"
-  },
   {
    "id": "73fa60a2bd7d",
    "baslik": "Delikburunlular Kabilesi",
@@ -430,14 +382,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 19,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 17,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {
@@ -466,7 +418,7 @@
    "tur": "kultur",
    "url": "https://erzurum.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

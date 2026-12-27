@@ -1,5 +1,37 @@
 [
  {
+  "id": "271e37cb701f",
+  "baslik": "Gençlik Hizmetleri Genel Müdürlüğü \" 5. Faz Deneyap Takımlar Dönemi Final Sergisi\"",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Süleymanpaşa",
+  "mekan": "Fen Edebiyat Konferans Salonu",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://bhi.nku.edu.tr/haberler/genclik-hizmetleri-genel-mudurlugu-5-faz-deneyap-takimlar-donemi-final-sergisi/s/73094",
+  "gorsel": null
+ },
+ {
+  "id": "0ae417208711",
+  "baslik": "Siyaset Bilimi ve Kamu Yönetimi Topluluğu “Minik Kahramanlarla Mutluluk Buluşması” Yer: Ahmet Erensoy Gençlik Merkezi",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "15:00",
+  "ilce": "Süleymanpaşa",
+  "mekan": "Tekirdağ Namık Kemal Üniversitesi",
+  "kategori": "Çocuk",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://bhi.nku.edu.tr/haberler/siyaset-bilimi-ve-kamu-yonetimi-toplulugu-minik-kahramanlarla-mutluluk-bulusmasi-yer-ahmet-erensoy-genclik-merkezi/s/73354",
+  "gorsel": null
+ },
+ {
   "id": "a82ed456c428",
   "baslik": "Akademik Bakış Topluluğu \"Anıtkabir ve TBMM Ziyareti\"",
   "tarih": "2026-12-25",

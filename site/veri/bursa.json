@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-12-26T12:27+03:00",
+ "guncelleme": "2026-12-27T13:06+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -100,70 +100,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bakarsan-cumhuriyeti-gorursun",
    "gorsel": null
-  },
-  {
-   "id": "aad94dc94a14",
-   "baslik": "Nilüfer Yeni Yıl Festivali",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Nilüfer",
-   "mekan": "Nilüfer",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Nilüfer Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliOUS3V",
-   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5229.jpg"
-  },
-  {
-   "id": "8f6479b3fcd1",
-   "baslik": "Çınarın Gölgesinde",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cinarin-golgesinde",
-   "gorsel": "veri/gorsel/dt-cinarin-golgesinde.jpg"
-  },
-  {
-   "id": "e4c3a587c3a0",
-   "baslik": "Mükemmel Partner",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Osmangazi",
-   "mekan": "Feraizcizade Oda Tiyatrosu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/mukemmel-partner",
-   "gorsel": "veri/gorsel/dt-mukemmel-partner.jpg"
-  },
-  {
-   "id": "eabb39989ffa",
-   "baslik": "Çınarın Gölgesinde",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/cinarin-golgesinde",
-   "gorsel": "veri/gorsel/dt-cinarin-golgesinde.jpg"
   },
   {
    "id": "f94f673a2c44",
@@ -811,8 +747,8 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 30,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 27,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Bursa Teknik Üniversitesi",
@@ -832,7 +768,7 @@
    "ad": "Nilüfer Belediyesi",
    "tur": "belediye",
    "url": "https://www.nilufer.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {
@@ -868,7 +804,7 @@
    "tur": "kultur",
    "url": "https://bursa.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gemlik, Mudanya, İnegöl, İznik belediyeleri",

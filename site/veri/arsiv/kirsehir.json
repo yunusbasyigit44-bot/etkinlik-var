@@ -1,5 +1,21 @@
 [
  {
+  "id": "2a6faefb16a1",
+  "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"Hisse-i Şaiya\"",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Kırşehir Belediyesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Kırşehir Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-hisse-i-saiya",
+  "gorsel": null
+ },
+ {
   "id": "f246e8070448",
   "baslik": "Atatürk'ün Kırşehir'e Gelişi",
   "tarih": "2026-12-24",

@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-26T12:31+03:00",
+ "guncelleme": "2026-12-27T13:24+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "19bd8028bbf0",
-   "baslik": "Erkek voleyboluna destek etkinliği",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "ışıkkent spor salonu",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Sportif Faaliyet",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=1252EB66-63EB-7733-D274-3A25BE595956"
-  },
   {
    "id": "5ea70cd3ccf4",
    "baslik": "Yeni Yıl Konseri (Film Müzikleri)",
@@ -128,6 +112,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
    "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=3F049660-6950-1324-BE44-3A25BE553CF6"
+  },
+  {
+   "id": "df80443e8bc3",
+   "baslik": "Bir Tebessümle Başlayan İyilik Buluşması - Kucak Dolusu Hayaller",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Süleyman Demirel Üniversitesi Araştırma ve Uygulama Hastanesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Sosyal Sorumluluk",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=4E02E8B6-60C7-5AB3-033E-3A25BE5418FA"
   }
  ],
  "kaynaklar": [
@@ -185,7 +185,7 @@
    "tur": "kultur",
    "url": "https://isparta.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

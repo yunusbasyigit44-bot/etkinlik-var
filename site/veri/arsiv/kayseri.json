@@ -1,5 +1,37 @@
 [
  {
+  "id": "3faea6a7e086",
+  "baslik": "Kafesten Bir Kuş Uçtu",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "15:00",
+  "ilce": "Melikgazi",
+  "mekan": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-",
+  "gorsel": null
+ },
+ {
+  "id": "bde4b5e18fb3",
+  "baslik": "Kafesten Bir Kuş Uçtu",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Melikgazi",
+  "mekan": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-",
+  "gorsel": null
+ },
+ {
   "id": "fa810d3b4988",
   "baslik": "Kafesten Bir Kuş Uçtu",
   "tarih": "2026-12-25",

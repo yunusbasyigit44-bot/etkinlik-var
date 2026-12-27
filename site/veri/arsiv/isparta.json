@@ -1,5 +1,21 @@
 [
  {
+  "id": "19bd8028bbf0",
+  "baslik": "Erkek voleyboluna destek etkinliği",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "ışıkkent spor salonu",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": "Sportif Faaliyet",
+  "kaynak_ad": "Süleyman Demirel Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+  "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=1252EB66-63EB-7733-D274-3A25BE595956"
+ },
+ {
   "id": "a319356ac2cb",
   "baslik": "Pulmoner Rehabilitasyon Görsel Eğitim Sergisi",
   "tarih": "2026-12-25",

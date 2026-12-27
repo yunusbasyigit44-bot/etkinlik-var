@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-26T12:38+03:00",
+ "guncelleme": "2026-12-27T13:48+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -10,54 +10,6 @@
   "Varto"
  ],
  "etkinlikler": [
-  {
-   "id": "10ba16feaca1",
-   "baslik": "Gılgamış'tan Günümüze Hikaye Anlatmak",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/gilgamistan-gunumuze-hikaye-anlatmak-9918",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1798030814.jpg"
-  },
-  {
-   "id": "4d9003332f1f",
-   "baslik": "Ayşe Şasa'yı Neden Seviyoruz?",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/ayse-sasayi-neden-seviyoruz-9917",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1798030729.jpg"
-  },
-  {
-   "id": "abc7c13e6e06",
-   "baslik": "Edebiyat ve Çeviri Edebiyat",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/edebiyat-ve-ceviri-edebiyat-9916",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1798030574.jpg"
-  },
   {
    "id": "8f6797a11e14",
    "baslik": "Matematikten Öğrenen Makinelere: Derin Öğrenmede Türevin Rolü",
@@ -112,7 +64,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {
@@ -120,7 +72,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",
@@ -169,7 +121,7 @@
    "tur": "kultur",
    "url": "https://mus.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

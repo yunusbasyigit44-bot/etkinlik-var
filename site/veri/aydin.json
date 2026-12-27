@@ -1,6 +1,6 @@
 {
  "il": "aydin",
- "guncelleme": "2026-12-26T12:26+03:00",
+ "guncelleme": "2026-12-27T12:59+03:00",
  "ilceler": [
   "Efeler",
   "Bozdoğan",
@@ -21,22 +21,6 @@
   "Yenipazar"
  ],
  "etkinlikler": [
-  {
-   "id": "e190826ea56e",
-   "baslik": "RevMan ve CMA İle Meta Analiz Kursu",
-   "tarih": "2026-12-26",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Efeler",
-   "mekan": "https://adusem.adu.edu.tr/?",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://haber.adu.edu.tr/etkinlik/revman-ve-cma-ile-meta-analiz-kursu-2000148739",
-   "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261103162903-S3I3O1VEMXIUG45SE224-000041154276576673058047.jpeg"
-  },
   {
    "id": "92d4b759b02d",
    "baslik": "Grade Yaklaşımı ile Kanıt Kesinliğini Değerlendirme ve Kanıt Profili Oluşturma Kursu",
@@ -203,7 +187,7 @@
    "ad": "Aydın Adnan Menderes Üniversitesi",
    "tur": "universite",
    "url": "https://haber.adu.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 10,
    "durum": "çalışıyor"
   },
   {
@@ -225,14 +209,14 @@
    "tur": "kultur",
    "url": "https://aydin.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Efeler ve Nazilli belediyeleri",

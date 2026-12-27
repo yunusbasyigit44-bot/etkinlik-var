@@ -1,5 +1,21 @@
 [
  {
+  "id": "930e56996517",
+  "baslik": "Fındıkkıran",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": "15:00",
+  "ilce": "Yenişehir",
+  "mekan": "Mersin Opera Büyük Sahne",
+  "kategori": "Opera & Bale",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-mersin-dob",
+  "gorsel": null
+ },
+ {
   "id": "83a491386ede",
   "baslik": "Yapay Zekânın Eğitim Programlarına Entegrasyonu",
   "tarih": "2026-12-25",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "83411af180f8",
+  "baslik": "Yeni Yılda Tüketmiyoruz Birlikte Dayanışıyoruz!",
+  "tarih": "2026-12-26",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Yozgat Bozok Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Yozgat Bozok Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.bozok.edu.tr/etkinlik/etkinlik/4321",
+  "gorsel": "https://www.bozok.edu.tr/EtkinlikKapak/9c16d029.jpg"
+ },
+ {
   "id": "7912e818ea4d",
   "baslik": "Gelenekten Geleceğe Arabaşı",
   "tarih": "2026-12-25",
