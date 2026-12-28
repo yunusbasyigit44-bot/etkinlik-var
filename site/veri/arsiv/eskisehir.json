@@ -1,5 +1,21 @@
 [
  {
+  "id": "4ddb0ce00e0e",
+  "baslik": "Piyano Anasanat Dalı İlköğretim/Lise/Lisans Öğrencileri Bölüm Konserleri-II",
+  "tarih": "2026-12-27",
+  "bitis": null,
+  "saat": "17:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser ve Dinletiler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/piyano-ana-sanat-dali-bolum-konserleri-2-1795159832",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb4f8765a6.jpg"
+ },
+ {
   "id": "612c060e47fd",
   "baslik": "Satranç Turnuvası",
   "tarih": "2026-12-26",
@@ -46,6 +62,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899449",
   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc4bf9c397.png"
+ },
+ {
+  "id": "8f42d82cc870",
+  "baslik": "3G World",
+  "tarih": "2026-12-26",
+  "bitis": "2026-12-27",
+  "saat": "10:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Konferanslar",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/3g-world-1795780377",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc39ba12d4.png"
  },
  {
   "id": "9e052f74563e",
@@ -366,6 +398,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/sanal-akademi-kulubu-tanitim-standi-1797836455",
   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28ce4f6f77c.jpg"
+ },
+ {
+  "id": "a85aa501b0fb",
+  "baslik": "Mobil Sigara Bırakma Poliklinikleri'nin Farkındalık Faaliyetleri",
+  "tarih": "2026-12-21",
+  "bitis": "2026-12-27",
+  "saat": "10:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Doğa & Gezi",
+  "ucretsiz": true,
+  "ozet": "Kampanyalar",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b291f9392d0b.jpg"
  },
  {
   "id": "9f865f1f561c",

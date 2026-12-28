@@ -16,6 +16,22 @@
   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261208174934_myakbas.jpg"
  },
  {
+  "id": "ef4933b9a086",
+  "baslik": "5. Biyoinformatik Günleri",
+  "tarih": "2026-12-25",
+  "bitis": "2026-12-27",
+  "saat": "14:00",
+  "ilce": "Merkez",
+  "mekan": "Erdal Akar Konferans Salonu",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Panel · Doğa Koruma Ve Bi̇yoi̇zlem Uygulama Ve Araştirma Merkezi̇",
+  "kaynak_ad": "Afyon Kocatepe Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://aku.edu.tr/etkinlikler",
+  "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261123131727_biyoinformatik-gunleri.jpg"
+ },
+ {
   "id": "36578e9f862d",
   "baslik": "Sektör Buluşması: Mermer Sektöründe Kariyer",
   "tarih": "2026-12-24",

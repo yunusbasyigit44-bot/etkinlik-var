@@ -1,5 +1,37 @@
 [
  {
+  "id": "719a0e9f461b",
+  "baslik": "Prenses ve Şövalye Yaşam İksiri",
+  "tarih": "2026-12-27",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Gebze",
+  "mekan": "İstasyon Bilim Sanat Merkezi",
+  "kategori": "Çocuk",
+  "ucretsiz": true,
+  "ozet": "Çocuk Sineması",
+  "kaynak_ad": "Gebze Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.gebze.bel.tr/etkinlik/prenses-ve-sovalye-yasam-iksiri_1077.html",
+  "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129114918.jpg"
+ },
+ {
+  "id": "5f62f0fd3fa4",
+  "baslik": "Efsaneler Takımı Görev İstanbul",
+  "tarih": "2026-12-27",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Gebze",
+  "mekan": "Gebze Kültür Merkezi",
+  "kategori": "Çocuk",
+  "ucretsiz": true,
+  "ozet": "Çocuk Sineması",
+  "kaynak_ad": "Gebze Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.gebze.bel.tr/etkinlik/efsaneler-takimi-gorev-istanbul_1071.html",
+  "gorsel": "https://www.gebze.bel.tr/etkinlik/20261129114019.jpg"
+ },
+ {
   "id": "0f3eb6787830",
   "baslik": "Gülümseten Hatıralar Yeni 80ler 90lar",
   "tarih": "2026-12-26",

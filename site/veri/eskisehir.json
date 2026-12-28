@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-27T13:19+03:00",
+ "guncelleme": "2026-12-28T13:57+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -51,54 +51,6 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc67d385dc.png"
   },
   {
-   "id": "a85aa501b0fb",
-   "baslik": "Mobil Sigara Bırakma Poliklinikleri'nin Farkındalık Faaliyetleri",
-   "tarih": "2026-12-21",
-   "bitis": "2026-12-27",
-   "saat": "10:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Kampanyalar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b291f9392d0b.jpg"
-  },
-  {
-   "id": "8f42d82cc870",
-   "baslik": "3G World",
-   "tarih": "2026-12-26",
-   "bitis": "2026-12-27",
-   "saat": "10:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Konferanslar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/3g-world-1795780377",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc39ba12d4.png"
-  },
-  {
-   "id": "4ddb0ce00e0e",
-   "baslik": "Piyano Anasanat Dalı İlköğretim/Lise/Lisans Öğrencileri Bölüm Konserleri-II",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/piyano-ana-sanat-dali-bolum-konserleri-2-1795159832",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb4f8765a6.jpg"
-  },
-  {
    "id": "df2a2ff6f525",
    "baslik": "Temel İş Sağlığı ve Güvenliği Eğitimi",
    "tarih": "2026-12-28",
@@ -147,6 +99,38 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba627b3415.jpg"
   },
   {
+   "id": "00feb52a0a84",
+   "baslik": "TIMSS ve PIRLS'te Psikometrik Yaklaşımlar ve Yapay Zeka Uygulamaları",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": "Seminerler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/timss-ve-pirlste-psikometrik-yaklasimlar-ve-yapay-zeka-uygulamalari-1798444928",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b321769668a0.jpg"
+  },
+  {
+   "id": "e3ea33e667ae",
+   "baslik": "Prof. Oytun Eren Sınıf Konseri",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/prof-oytun-eren-sinif-konseri-1798441631",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b320a185ba94.jpg"
+  },
+  {
    "id": "5a6adaf5edbe",
    "baslik": "Doç. Dilara Çelik Sınıfı \"Yeni Yıl Konseri",
    "tarih": "2026-12-28",
@@ -193,6 +177,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/istanbul-gezisi-1795768845",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc5492b5d0.png"
+  },
+  {
+   "id": "3afcaed9f076",
+   "baslik": "Sağlık Bilimleri Fakültesi Poster Sunum Etkinliği",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": "Seminerler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/saglik-bilimleri-fakultesi-poster-sunum-etkinligi-1798445190",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b32186f98ff7.jpg"
   },
   {
    "id": "983fa527fb7c",
@@ -291,6 +291,22 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc60e6788f.png"
   },
   {
+   "id": "1165b8e8fad8",
+   "baslik": "Özge Güncan ''Piyano Sınıf Konseri''",
+   "tarih": "2027-01-04",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ozge-guncan-piyano-sinif-konseri-1798444987",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b3217a32bd4e.jpg"
+  },
+  {
    "id": "603bfcfc10cd",
    "baslik": "Engelli Bireylerin Afet Hazırlığında Hibrit Tatbikat Modeli: Görsel Hafızadan Kas Hafızasına",
    "tarih": "2027-01-05",
@@ -323,6 +339,38 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2e2157229b0.jpg"
   },
   {
+   "id": "7da8db3d71df",
+   "baslik": "Prof. Oytun Eren Sınıf Konseri",
+   "tarih": "2027-01-05",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/prof-oytun-eren-sinif-konseri-1798441772",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b320b021f763.jpg"
+  },
+  {
+   "id": "6b8ed91bcaa6",
+   "baslik": "Özge Güncan ''Melodi Çelik Piyano Resitali''",
+   "tarih": "2027-01-05",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ozge-guncan-melodi-celik-piyano-resitali-1798445036",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b3217d0e1a7f.jpg"
+  },
+  {
    "id": "82f9f9333f50",
    "baslik": "Türk Sanat Müziği Korosu Konseri",
    "tarih": "2027-01-06",
@@ -353,6 +401,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/tahakkuk-islemleri-egitimi-1795159155",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc8e8d2c20.png"
+  },
+  {
+   "id": "fceff28a7f16",
+   "baslik": "Şahsiyet Fikri ve Tasavvuf",
+   "tarih": "2027-01-08",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": true,
+   "ozet": "Paneller",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/sahsiyet-fikri-ve-tasavvuf-1798445260",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b3218a39296c.jpg"
+  },
+  {
+   "id": "4dcc2518c09a",
+   "baslik": "Ruba Pekdemir Peker \"Piyano Resitali",
+   "tarih": "2027-01-08",
+   "bitis": null,
+   "saat": "19:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-piyano-resitali-1798445087",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b321806a4a29.jpg"
   },
   {
    "id": "b9dde2e16596",
@@ -433,6 +513,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/turk-halk-muzigi-personel-korosu-1796383227",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2cd8ed5c202.png"
+  },
+  {
+   "id": "680f62d228cc",
+   "baslik": "Ruba Pekdemir Peker \"Resitali",
+   "tarih": "2027-01-18",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Konser ve Dinletiler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-resitali-1798445132",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b32183271bde.jpg"
   },
   {
    "id": "38bab792e2f3",
@@ -584,7 +680,7 @@
    "ad": "Anadolu Üniversitesi",
    "tur": "universite",
    "url": "https://www.anadolu.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 35,
+   "etkinlik_sayisi": 41,
    "durum": "çalışıyor"
   },
   {
@@ -592,7 +688,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Eskişehir Büyükşehir Belediyesi",
@@ -627,7 +723,7 @@
    "tur": "kultur",
    "url": "https://eskisehir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Eskişehir Şehir Tiyatroları",

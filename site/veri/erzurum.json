@@ -1,6 +1,6 @@
 {
  "il": "erzurum",
- "guncelleme": "2026-12-27T13:17+03:00",
+ "guncelleme": "2026-12-28T13:56+03:00",
  "ilceler": [
   "Yakutiye",
   "Palandöken",
@@ -25,22 +25,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "73fa60a2bd7d",
-   "baslik": "Delikburunlular Kabilesi",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yakutiye",
-   "mekan": "Erzurum DT Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/delikburunlular-kabilesi",
-   "gorsel": "veri/gorsel/dt-delikburunlular-kabilesi.webp"
-  },
-  {
    "id": "8b7b69feaa7b",
    "baslik": "Sertifikalı Solidworks Eğitimi",
    "tarih": "2026-12-28",
@@ -55,6 +39,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://atauni.edu.tr/etkinlik/sertifikali-solidworks-egitimi/",
    "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/11/Sertifikali-Solidworks-Egitimi-819x1024.jpeg"
+  },
+  {
+   "id": "361edd1a4ef9",
+   "baslik": "Voleybol Spor Okulu",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Yakutiye",
+   "mekan": "Atatürk Üniversitesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Atatürk Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://atauni.edu.tr/etkinlik/voleybol-spor-okulu-2/",
+   "gorsel": "https://atauni.edu.tr/wp-content/uploads/2026/12/Voleybol-Spor-Okulu-767x1024.jpeg"
   },
   {
    "id": "71a6443dfffe",
@@ -382,14 +382,14 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 17,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 16,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Atatürk Üniversitesi",
    "tur": "universite",
    "url": "https://atauni.edu.tr/tum-etkinlikler/",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {
@@ -418,7 +418,7 @@
    "tur": "kultur",
    "url": "https://erzurum.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

@@ -1,6 +1,6 @@
 {
  "il": "cankiri",
- "guncelleme": "2026-12-27T13:08+03:00",
+ "guncelleme": "2026-12-28T13:54+03:00",
  "ilceler": [
   "Merkez",
   "Atkaracalar",
@@ -78,7 +78,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",
@@ -134,7 +134,7 @@
    "tur": "kultur",
    "url": "https://cankiri.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   }
  ]
 }

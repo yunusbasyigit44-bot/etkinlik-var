@@ -1,16 +1,12 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-27",
+ "guncelleme": "2026-12-28",
  "secilenler": [
   {
    "id": "d7762ec713f9",
    "baslik": "Romantika / Bir Ömrün Seyrüseferi — Nazım Hikmet Sergisi",
    "not": "Kültürpark'ta ocak ortasına kadar açık.",
    "elle": true
-  },
-  {
-   "id": "837a7f2277c3",
-   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "e591000aae35",
@@ -21,16 +17,20 @@
    "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "3e0b2b1b4bf8",
-   "not": "Bursa'da festival havası."
-  },
-  {
-   "id": "4ddb0ce00e0e",
-   "not": "Eskişehir'de canlı müzik keyfi."
+   "id": "0726853c7ef6",
+   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "4cf0725832d7",
    "not": "Eskişehir'de canlı müzik keyfi."
+  },
+  {
+   "id": "4911565566ca",
+   "not": "Eskişehir'de canlı müzik keyfi."
+  },
+  {
+   "id": "6ac0d1e803cf",
+   "not": "Bursa'da festival havası."
   },
   {
    "id": "b565f669adc9",
@@ -41,16 +41,12 @@
    "not": "Denizli'de festival havası."
   },
   {
-   "id": "97d390d77140",
-   "not": "İzmir'de festival havası."
-  },
-  {
    "id": "764431520459",
    "not": "Konya'da geleneksel ezgiler."
   },
   {
-   "id": "63af2e957c09",
-   "not": "Ankara'da perde açılıyor."
+   "id": "97d390d77140",
+   "not": "İzmir'de festival havası."
   },
   {
    "id": "d76879f68fb7",
@@ -59,6 +55,10 @@
   {
    "id": "c055cbb7301e",
    "not": "Konya'da perde açılıyor."
+  },
+  {
+   "id": "607d6059800a",
+   "not": "Samsun'da perde açılıyor."
   },
   {
    "id": "a2f4afb549c1",

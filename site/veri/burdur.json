@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-27T13:05+03:00",
+ "guncelleme": "2026-12-28T13:52+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -32,22 +32,6 @@
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13802/4_13802_2026-12-14-07-09-57-374962_thumb.webp"
   },
   {
-   "id": "65c218b345ab",
-   "baslik": "Yaratıcı Drama İle Bilim İnsanlarını Tanıyorum",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Merkez",
-   "mekan": "Toki Yahya Kemal Beyatlı İlkokulu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13843/1/yaratici-drama-ile-bilim-insanlarini-taniyorum",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13843/4_13843_2026-12-23-06-53-52-100744_thumb.webp"
-  },
-  {
    "id": "421d31530d0b",
    "baslik": "Oyunlarla Oku-Yaz",
    "tarih": "2026-12-29",
@@ -62,6 +46,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.mehmetakif.edu.tr/content/13845/1/oyunlarla-oku-yaz",
    "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13845/4_13845_2026-12-23-07-00-12-683490_thumb.webp"
+  },
+  {
+   "id": "65c218b345ab",
+   "baslik": "Yaratıcı Drama İle Bilim İnsanlarını Tanıyorum",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Merkez",
+   "mekan": "Toki Yahya Kemal Beyatlı İlkokulu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13843/1/yaratici-drama-ile-bilim-insanlarini-taniyorum",
+   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13843/4_13843_2026-12-23-06-53-52-100744_thumb.webp"
   },
   {
    "id": "ee140ece6e89",
@@ -137,14 +137,14 @@
    "tur": "kultur",
    "url": "https://burdur.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

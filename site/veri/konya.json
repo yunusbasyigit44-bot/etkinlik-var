@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2026-12-27T13:41+03:00",
+ "guncelleme": "2026-12-28T14:03+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -441,14 +441,14 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 19,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
    "tur": "belediye",
    "url": "https://www.konya.bel.tr/etkinlik",
    "etkinlik_sayisi": 6,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",
@@ -469,7 +469,7 @@
    "tur": "kultur",
    "url": "https://konya.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Necmettin Erbakan Üniversitesi",

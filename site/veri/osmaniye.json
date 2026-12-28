@@ -1,6 +1,6 @@
 {
  "il": "osmaniye",
- "guncelleme": "2026-12-27T14:22+03:00",
+ "guncelleme": "2026-12-28T14:14+03:00",
  "ilceler": [
   "Merkez",
   "Bahçe",
@@ -28,6 +28,22 @@
    "gorsel": null
   },
   {
+   "id": "58c6df17832e",
+   "baslik": "Lev Tolstoy Uluslararası Posta Sanatı Projesi Sergisi",
+   "tarih": "2026-12-28",
+   "bitis": "2026-12-31",
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Osmaniye Korkut Ata Üniversitesi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2120-lev-tolstoy-uluslararasi-posta-sanati-projesi-sergisi",
+   "gorsel": null
+  },
+  {
    "id": "c42296123fe1",
    "baslik": "Rektör İdari Personel Buluşması",
    "tarih": "2026-12-28",
@@ -49,7 +65,7 @@
    "ad": "Osmaniye Korkut Ata Üniversitesi",
    "tur": "universite",
    "url": "https://www.osmaniye.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {
@@ -57,7 +73,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -92,7 +108,7 @@
    "tur": "kultur",
    "url": "https://osmaniye.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

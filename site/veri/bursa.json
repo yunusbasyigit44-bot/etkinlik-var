@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-12-27T13:06+03:00",
+ "guncelleme": "2026-12-28T13:53+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -102,38 +102,6 @@
    "gorsel": null
   },
   {
-   "id": "f94f673a2c44",
-   "baslik": "Barış Adası",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/baris-adasi",
-   "gorsel": "veri/gorsel/dt-baris-adasi.jpg"
-  },
-  {
-   "id": "3e0b2b1b4bf8",
-   "baslik": "Nilüfer Yeni Yıl Festivali",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Nilüfer",
-   "mekan": "Nilüfer",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Nilüfer Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivali8WGK2",
-   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5230.jpg"
-  },
-  {
    "id": "6ac0d1e803cf",
    "baslik": "Nilüfer Yeni Yıl Festivali",
    "tarih": "2026-12-28",
@@ -214,6 +182,22 @@
    "gorsel": null
   },
   {
+   "id": "177eb71c63ce",
+   "baslik": "Kazım: Yarım Kalan filmi, Konak Sinema’da!",
+   "tarih": "2027-01-01",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Sinema",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/kazim-yarim-kalan-filmi-konak-sinema-da08L9U",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5235.jpg"
+  },
+  {
    "id": "4065b42eae3d",
    "baslik": "Bencil Dev",
    "tarih": "2027-01-02",
@@ -246,6 +230,22 @@
    "gorsel": "veri/gorsel/dt-bencil-dev.jpg"
   },
   {
+   "id": "b96653eaefb2",
+   "baslik": "Kazım: Yarım Kalan filmi, Konak Sinema’da!",
+   "tarih": "2027-01-02",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Sinema",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/kazim-yarim-kalan-filmi-konak-sinema-da",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5236.jpg"
+  },
+  {
    "id": "dcee3e061314",
    "baslik": "Bencil Dev",
    "tarih": "2027-01-03",
@@ -260,6 +260,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
    "gorsel": "veri/gorsel/dt-bencil-dev.jpg"
+  },
+  {
+   "id": "694c2deb61ea",
+   "baslik": "Kazım: Yarım Kalan filmi, Konak Sinema’da!",
+   "tarih": "2027-01-03",
+   "bitis": null,
+   "saat": "18:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Sinema",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/kazim-yarim-kalan-filmi-konak-sinema-da18XU9",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5237.jpg"
   },
   {
    "id": "d0766686fa6d",
@@ -710,6 +726,22 @@
    "gorsel": null
   },
   {
+   "id": "303225d92df1",
+   "baslik": "İşletme Bölümü Açılış Dersi",
+   "tarih": "2027-02-11",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Yıldırım",
+   "mekan": "Yıldırım Bayezid Yerleşkesi Kırmızı Salon (A Blok Zemin Kat)",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bursa Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13268/i%CC%87%C5%9Fletme-b%C3%B6l%C3%BCm%C3%BC-a%C3%A7%C4%B1l%C4%B1%C5%9F-dersi",
+   "gorsel": null
+  },
+  {
    "id": "f759c88e49a7",
    "baslik": "Üniversite Tanıtım Programı",
    "tarih": "2027-02-18",
@@ -724,22 +756,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11965/%C3%BCniversite-tan%C4%B1t%C4%B1m-program%C4%B1",
    "gorsel": null
-  },
-  {
-   "id": "0a86e155753b",
-   "baslik": "Mülakat Simülasyonu",
-   "tarih": "2027-02-19",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Yıldırım",
-   "mekan": "Mimar Sinan Yerleşkesi Ali Sürmen Salon (G Blok Zemin Kat)",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bursa Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/13212/m%C3%BClakat-sim%C3%BClasyonu",
-   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -747,8 +763,8 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 27,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 26,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Bursa Teknik Üniversitesi",
@@ -768,7 +784,7 @@
    "ad": "Nilüfer Belediyesi",
    "tur": "belediye",
    "url": "https://www.nilufer.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {
@@ -804,7 +820,7 @@
    "tur": "kultur",
    "url": "https://bursa.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gemlik, Mudanya, İnegöl, İznik belediyeleri",

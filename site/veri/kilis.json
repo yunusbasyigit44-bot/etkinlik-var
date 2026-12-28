@@ -1,20 +1,44 @@
 {
  "il": "kilis",
- "guncelleme": "2026-12-27T14:21+03:00",
+ "guncelleme": "2026-12-28T14:14+03:00",
  "ilceler": [
   "Merkez",
   "Elbeyli",
   "Musabeyli",
   "Polateli"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "6d6f955b4d7a",
+   "baslik": "27 Mart Dünya Tiyatro Günü Karagöz Tiyatrosu Etkinliği",
+   "tarih": "2027-03-27",
+   "bitis": null,
+   "saat": null,
+   "ilce": null,
+   "mekan": null,
+   "kategori": "Çocuk",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "Kilis İl Kültür ve Turizm Müdürlüğü",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://kilis.ktb.gov.tr/TR-395244/27-mart-dunya-tiyatro-gunu-karagoz-tiyatrosu-etkinligi.html",
+   "gorsel": null
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Kilis İl Kültür ve Turizm Müdürlüğü",
+   "tur": "kultur",
+   "url": "https://kilis.ktb.gov.tr",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Elbeyli, Musabeyli, Polateli belediyeleri",
@@ -50,13 +74,6 @@
    "url": "https://www.kilis.gov.tr/duyurular",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
-  },
-  {
-   "ad": "Kilis İl Kültür ve Turizm Müdürlüğü",
-   "tur": "kultur",
-   "url": "https://kilis.ktb.gov.tr",
-   "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

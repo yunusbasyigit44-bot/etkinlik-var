@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-27T13:24+03:00",
+ "guncelleme": "2026-12-28T13:58+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -185,7 +185,7 @@
    "tur": "kultur",
    "url": "https://isparta.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

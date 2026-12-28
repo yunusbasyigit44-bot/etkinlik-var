@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-27T13:32+03:00",
+ "guncelleme": "2026-12-28T14:01+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -209,70 +209,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-08/875240de-09e6-4fba-8ab4-2a3ff7aa5c79-5jkitzrg.jpeg"
-  },
-  {
-   "id": "b9f6417ff5a6",
-   "baslik": "Otobüs Durağında Üç Bencil",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
-   "gorsel": "veri/gorsel/dt-otobus-duraginda-uc-bencil.jpg"
-  },
-  {
-   "id": "d1ebabdab504",
-   "baslik": "Gümüş Patenler",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gumus-patenler",
-   "gorsel": "veri/gorsel/dt-gumus-patenler.jpg"
-  },
-  {
-   "id": "cab8ea9115b0",
-   "baslik": "İzmir Yeni Yıl Festivali",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Konak",
-   "mekan": "Kültürpark Kaskatlı Havuz",
-   "kategori": "Festival",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/893ec963-171d-4a76-aa9c-88af0a556ecb-tzgmo2n5.jpg"
-  },
-  {
-   "id": "2f184e9692be",
-   "baslik": "İzmir Tiyatro Günleri/Faldaki Cinayet",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Konak",
-   "mekan": "Elhamra Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-11/4fc81ddb-d16a-470c-a34f-ebd0499a64c3-bsbz5yb5.jpeg"
   },
   {
    "id": "bc9482e9edf0",
@@ -611,6 +547,22 @@
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
   },
   {
+   "id": "ee61fbfb0826",
+   "baslik": "''Halikarnas Balıkçısı Cevat Şakir Kabaağaçlı MERHABA'' Resim Sergisi",
+   "tarih": "2027-01-06",
+   "bitis": "2027-01-29",
+   "saat": null,
+   "ilce": "Konak",
+   "mekan": "Ahmed Adnan Saygun Sanat Merkezi Üst Kat Doğu Galeri",
+   "kategori": "Sergi",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-28/e689c4aa-068b-416f-bf31-9a82b03cca77-ikjooigw.jpeg"
+  },
+  {
    "id": "b5ab6b0a7b46",
    "baslik": "YENİDEN SİNEMATEK OCAK 2027 / “Vicdanın Sesi” - Başkanın Bütün Adamları",
    "tarih": "2027-01-07",
@@ -897,6 +849,38 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-kanatli-baykus",
    "gorsel": "veri/gorsel/dt-kirmizi-kanatli-baykus.jpg"
+  },
+  {
+   "id": "27e9e7c9fed9",
+   "baslik": "Pamira ve Ağustos Böceği",
+   "tarih": "2027-01-11",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/tr-tr/opera-bale/pamira-ve-agustos-bocegi-izmir-dob",
+   "gorsel": "veri/gorsel/dob-3-3349.webp"
+  },
+  {
+   "id": "73d60467e181",
+   "baslik": "İzBB Klasik Türk Müziği Korosu",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Konak",
+   "mekan": "Ahmed Adnan Saygun Sanat Merkezi Büyük Salon",
+   "kategori": "Geleneksel Müzik",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-28/09b93827-a14a-4778-9986-86ec008444a3-rgtiq43t.jpg"
   },
   {
    "id": "18044c49a68d",
@@ -1240,8 +1224,8 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 41,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 39,
+   "durum": "çalışıyor"
   },
   {
    "ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
@@ -1254,8 +1238,8 @@
    "ad": "Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
-   "etkinlik_sayisi": 7,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 8,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Bornova Belediyesi",
@@ -1332,7 +1316,7 @@
    "tur": "kultur",
    "url": "https://izmir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   }
  ]
 }

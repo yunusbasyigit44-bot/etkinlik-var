@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-27T12:50+03:00",
+ "guncelleme": "2026-12-28T13:49+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -37,22 +37,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://aku.edu.tr/etkinlikler",
    "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261203013659_aysegul_turedi_ozen_afis.jpeg"
-  },
-  {
-   "id": "ef4933b9a086",
-   "baslik": "5. Biyoinformatik Günleri",
-   "tarih": "2026-12-25",
-   "bitis": "2026-12-27",
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Erdal Akar Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Panel · Doğa Koruma Ve Bi̇yoi̇zlem Uygulama Ve Araştirma Merkezi̇",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261123131727_biyoinformatik-gunleri.jpg"
   }
  ],
  "kaynaklar": [
@@ -60,7 +44,7 @@
    "ad": "Afyon Kocatepe Üniversitesi",
    "tur": "universite",
    "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
@@ -96,7 +80,7 @@
    "tur": "kultur",
    "url": "https://afyon.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Belediye Şehir Tiyatrosu",
@@ -117,7 +101,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Dinar Belediyesi",

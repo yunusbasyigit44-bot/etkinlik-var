@@ -1,6 +1,6 @@
 {
  "il": "kutahya",
- "guncelleme": "2026-12-27T13:42+03:00",
+ "guncelleme": "2026-12-28T14:03+03:00",
  "ilceler": [
   "Merkez",
   "Altıntaş",
@@ -16,8 +16,32 @@
   "Şaphane",
   "Tavşanlı"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "48027da51608",
+   "baslik": "27 Mart Dünya Tiyatro Festivali Günü Başlıyor",
+   "tarih": "2027-03-27",
+   "bitis": null,
+   "saat": null,
+   "ilce": null,
+   "mekan": null,
+   "kategori": "Tiyatro",
+   "ucretsiz": null,
+   "ozet": null,
+   "kaynak_ad": "Kütahya İl Kültür ve Turizm Müdürlüğü",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://kutahya.ktb.gov.tr/TR-312390/27-mart-dunya-tiyatro-festivali-gunu-basliyor.html",
+   "gorsel": null
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Kütahya İl Kültür ve Turizm Müdürlüğü",
+   "tur": "kultur",
+   "url": "https://kutahya.ktb.gov.tr",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Belediye Şehir Tiyatrosu ve kültür merkezleri",
    "tur": "belediye",
@@ -66,13 +90,6 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "yıllık; resmî tarihleri henüz yayımlanmamış"
-  },
-  {
-   "ad": "Kütahya İl Kültür ve Turizm Müdürlüğü",
-   "tur": "kultur",
-   "url": "https://kutahya.ktb.gov.tr",
-   "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

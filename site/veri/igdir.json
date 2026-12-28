@@ -1,6 +1,6 @@
 {
  "il": "igdir",
- "guncelleme": "2026-12-27T14:18+03:00",
+ "guncelleme": "2026-12-28T14:13+03:00",
  "ilceler": [
   "Merkez",
   "Aralık",
@@ -61,7 +61,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -89,7 +89,7 @@
    "tur": "kultur",
    "url": "https://igdir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

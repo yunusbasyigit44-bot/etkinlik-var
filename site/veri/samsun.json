@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-27T13:55+03:00",
+ "guncelleme": "2026-12-28T14:07+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -164,6 +164,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/sihirbaz-oz-samsun-dob-",
    "gorsel": null
+  },
+  {
+   "id": "e5e6ea284e6f",
+   "baslik": "Sihirbaz Oz",
+   "tarih": "2027-01-21",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "İlkadım",
+   "mekan": "Samsun Devlet Opera ve Balesi · Zehra Yıldız Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/sihirbaz-oz-samsun-dob-",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -171,15 +187,15 @@
    "ad": "Samsun Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/6",
-   "etkinlik_sayisi": 7,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 8,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Ondokuz Mayıs Üniversitesi",
    "tur": "universite",
    "url": "https://www.omu.edu.tr/tr/etkinlikler",
    "etkinlik_sayisi": 2,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Canik, İlkadım, Atakum, Tekkeköy belediyeleri",
@@ -193,7 +209,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -242,7 +258,7 @@
    "tur": "kultur",
    "url": "https://samsun.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Samsun Kültür Yolu, Uluslararası Samsun Tiyatro, Bafra Balık…)",

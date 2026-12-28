@@ -1,6 +1,6 @@
 {
  "il": "istanbul",
- "guncelleme": "2026-12-27T13:29+03:00",
+ "guncelleme": "2026-12-28T14:00+03:00",
  "ilceler": [
   "Adalar",
   "Arnavutköy",
@@ -60,22 +60,6 @@
    "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/papazin-cayirindan-fenerbahce-stadina-1900-1935-de4d56dd-96dc-475a-ab25-cae7c09eeb49.jpg"
   },
   {
-   "id": "e3dc05967e28",
-   "baslik": "Kağıt Rölyef Yıl Sonu Sergisi",
-   "tarih": "2026-12-21",
-   "bitis": "2026-12-27",
-   "saat": "17:00",
-   "ilce": "Kadıköy",
-   "mekan": "Kozyatağı Kültür Merkezi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Feneryolu Halk Eğitim Merkezi Kağıt Rölyef Kursiyerleri",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/kagit-rolyef-yil-sonu-sergisi-21-27-12-26",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/kagit-rolyef-yil-sonu-sergisi-53fb8929-5791-451b-9aca-2781ad710a89.jpg"
-  },
-  {
    "id": "866c42303e02",
    "baslik": "4 Kadın 4 Renk",
    "tarih": "2026-12-24",
@@ -106,214 +90,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/persona-25-31-12-26",
    "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/persona-4977e593-e094-4308-adae-f411d8008a0d.jpg"
-  },
-  {
-   "id": "79631d443d89",
-   "baslik": "27 Aralık Çizgi Roman Günü",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Kadıköy",
-   "mekan": "Barış Manço Kültür Merkezi",
-   "kategori": "Edebiyat",
-   "ucretsiz": true,
-   "ozet": "Çizgi roman sadece çizgilerden ve sanıldığı gibi vurdulu kırdılı “basit” hikâyelerden ibaret değil. En başında okura görsel okuma becerisi kazandıran, adalet duygusunu pekiştiren, macera peşinde koşarken aciz ve zalimi a…",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/27-aralik-cizgi-roman-gunu-27-12-26",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/27-aralik-cizgi-roman-gunu-dbe578cd-4e0d-41f8-8594-42f426dcfb5e.jpg"
-  },
-  {
-   "id": "837a7f2277c3",
-   "baslik": "Küçük Prens",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Kadıköy",
-   "mekan": "Kadıköy Belediyesi Süreyya Operası",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/kucuk-prens-istanbul-dob",
-   "gorsel": "veri/gorsel/dob-2-3354.webp"
-  },
-  {
-   "id": "0c9b53bb1434",
-   "baslik": "Ketçaplı Spagetti",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Kağıthane",
-   "mekan": "Kağıthane Sadabad Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/ketcapli-spagetti",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
-  },
-  {
-   "id": "e2b9bc0ecf43",
-   "baslik": "Masal",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Üsküdar",
-   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/masal",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fd4a810b6d064e90af2843e4f7db807e.jpg"
-  },
-  {
-   "id": "528120817e41",
-   "baslik": "Kar Küresi Müzikali",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Kadıköy",
-   "mekan": "Kozyatağı Kültür Merkezi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Noel tehlikede… Onu kurtarmaya hazır mısın? Konuşan elfler, sihirli bir kar küresi, Noel Baba ve birbirinden heyecanlı sürprizlerle dolu büyülü bir macera… Yılın en büyülü yolculuğunu kaçırma!",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/kar-kuresi-muzikali-27-12-26-13-00",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/kar-kuresi-muzikali-ab89cb12-0216-4f5d-88b7-0f5305f6a880.jpg"
-  },
-  {
-   "id": "0aa55afd338e",
-   "baslik": "Küçük Kara Balık",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Kadıköy",
-   "mekan": "Caddebostan Kültür Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Dünyayı görmeye meraklı küçük bir balığın özgürlüğe uzanan yolculuğunun anlatıldığı oyun; adalet, eşitlik, özgüven, cesaret ve benzeri kavramları çocuksu bir bakış açısı ile ele alıyor.",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/kucuk-kara-balik-27-12-26-13-00",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/kucuk-kara-balik-7056d6dc-8347-451e-9e6b-897249c61884.jpg"
-  },
-  {
-   "id": "48d41c6402b4",
-   "baslik": "Hudutların Kanunu",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Kadıköy",
-   "mekan": "Sinematek/Sinema Evi",
-   "kategori": "Sinema",
-   "ucretsiz": true,
-   "ozet": "1967 Altın Portakal’da Yılmaz Güney’e En İyi Erkek Oyuncu ödülünü kazandıran film, Lütfi Ö. Akad’ın toplumsal gerçekleri yalın ve doğrudan bir sinema diliyle aktarma çabasının dönüm noktalarından biri...",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/hudutlarin-kanunu-27-12-26",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/hudutlarin-kanunu-ea0f4c20-483d-46df-a717-4ea2278fe765.jpg"
-  },
-  {
-   "id": "079aaa1c4a2d",
-   "baslik": "Karşılaşmalarda Bugün: Sorumlu Bir Yapay Zeka Mümkün Mü?",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Kadıköy",
-   "mekan": "Tarih, Edebiyat ve Sanat Kütüphanesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Adil bir yapay zekâ yalnızca doğru sonuçlar üreten değil; kararlarını açıklayabilen, hatalarını kabul edebilen, denetlenebilen ve gerektiğinde hesap verebilen bir sistem olmalıdır. Konuşmacılar: Dr. Öğr. Üyesi Seniye Til…",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/karsilasmalarda-bugun-sorumlu-bir-yapay-zeka-mumkun-mu-27-12-26",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/karsilasmalarda-bugun-sorumlu-bir-yapay-zeka-mumkun-mu-4ca9cc5a-fb8a-45f1-b3cc-54467b66b4bd.jpg"
-  },
-  {
-   "id": "0162e9dccb50",
-   "baslik": "Park",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Şişli",
-   "mekan": "Mecidiyeköy Büyük Sahne",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/park-1",
-   "gorsel": "veri/gorsel/dt-park-1.jpg"
-  },
-  {
-   "id": "12f30d44c1f0",
-   "baslik": "Son Ada'nın Çocukları",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Beyoğlu",
-   "mekan": "Mskm Halit Akçatepe Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/son-adanin-cocuklari",
-   "gorsel": "veri/gorsel/dt-son-adanin-cocuklari.webp"
-  },
-  {
-   "id": "376361464ef8",
-   "baslik": "Küçük Kara Balık",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Kadıköy",
-   "mekan": "Caddebostan Kültür Merkezi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Dünyayı görmeye meraklı küçük bir balığın özgürlüğe uzanan yolculuğunun anlatıldığı oyun; adalet, eşitlik, özgüven, cesaret ve benzeri kavramları çocuksu bir bakış açısı ile ele alıyor.",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/kucuk-kara-balik-27-12-26-15-00",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/kucuk-kara-balik-6e56374c-95bd-4542-9f00-4fec1bde1cce.jpg"
-  },
-  {
-   "id": "101f882fbc93",
-   "baslik": "Ketçaplı Spagetti",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Kağıthane",
-   "mekan": "Kağıthane Sadabad Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/ketcapli-spagetti",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
-  },
-  {
-   "id": "951856fd88aa",
-   "baslik": "Masal",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Üsküdar",
-   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/masal",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fd4a810b6d064e90af2843e4f7db807e.jpg"
   },
   {
    "id": "044f2eef60d6",
@@ -348,6 +124,38 @@
    "gorsel": "veri/gorsel/dob-2-3365.webp"
   },
   {
+   "id": "3c43bb134c33",
+   "baslik": "Sadettin Kaynak Besteleriyle Yüzyılın Şarkıları Konseri",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Kadıköy",
+   "mekan": "Caddebostan Kültür Merkezi",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "Caddebostan Gönüllüleri 100. Yıl Cumhuriyet TSM Korosu",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/sadettin-kaynak-besteleriyle-yuzyilin-sarkilari-konseri-28-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/sadettin-kaynak-besteleriyle-yuzyilin-sarkilari-konseri-80255259-4895-492c-be44-5e99ac43fcf7.jpg"
+  },
+  {
+   "id": "9f02512b73c0",
+   "baslik": "En Son Neyi Unuttuğumu Hatırlamıyorum",
+   "tarih": "2026-12-28",
+   "bitis": null,
+   "saat": "20:30",
+   "ilce": "Kadıköy",
+   "mekan": "Alan Kadıköy",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": "En Son Neyi Unuttuğumu Hatırlamıyorum, yaklaşık otuz yıl önce Tiyatro Araştırma Laboratuvarı tarafından arşivlenen Troya İçinde Vurdular Beni’den yola çıkan farklı bir koreografik araştırma. En son neyi unuttuğunuzu hatı…",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/en-son-neyi-unuttugumu-hatirlamiyorum-28-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/en-son-neyi-unuttugumu-hatirlamiyorum-74c1a48c-3b26-4852-b220-197446163eff.jpg"
+  },
+  {
    "id": "0189660b5b73",
    "baslik": "Muallak",
    "tarih": "2026-12-29",
@@ -364,8 +172,24 @@
    "gorsel": "veri/gorsel/dt-muallak.jpg"
   },
   {
-   "id": "476b4f7805ee",
-   "baslik": "Aslında Kaşık Yok",
+   "id": "cd484c3b4c68",
+   "baslik": "Resmî Tarih",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Kadıköy",
+   "mekan": "Sinematek/Sinema Evi",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": "Arjantin’e demokrasinin geri gelmesinin ardından çekilen ve Yabancı Dilde En İyi Film Oscar’ı kazanan film, diktatörlüğün suçlarını doğrudan beyaz perdeye aktaran, Arjantin’in yakın geçmişiyle yüzleşmesini temsil eden il…",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/resmi-tarih-29-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/resmi-tarih-2e007458-f362-4838-98b8-d9088883414b.jpg"
+  },
+  {
+   "id": "5b225fe2e347",
+   "baslik": "Şerefe!",
    "tarih": "2026-12-29",
    "bitis": null,
    "saat": "20:00",
@@ -376,8 +200,24 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/aslinda-kasik-yok",
-   "gorsel": "veri/gorsel/dt-aslinda-kasik-yok.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/serefe",
+   "gorsel": "veri/gorsel/dt-serefe.webp"
+  },
+  {
+   "id": "e44c07e49b7c",
+   "baslik": "Matematik Mühendisliği Bölüm Semineri",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "14:30",
+   "ilce": "Sarıyer",
+   "mekan": "İstanbul Teknik Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "On the delayed Camassa-Holm equation",
+   "kaynak_ad": "İstanbul Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlik.itu.edu.tr/EtkinlikDetay.aspx?etkinlik=2683",
+   "gorsel": "https://etkinlik.itu.edu.tr/uploads/etkinlik/0d479d3e-42ae-4fcc-bda1-80fe43c3750b.png"
   },
   {
    "id": "101c920a8d91",
@@ -444,6 +284,22 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
   },
   {
+   "id": "27136f384d8b",
+   "baslik": "Fındıkkıran",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "17:00",
+   "ilce": "Kadıköy",
+   "mekan": "Süreyya Operası",
+   "kategori": "Opera & Bale",
+   "ucretsiz": true,
+   "ozet": "Pek çok bale topluluğu tarafından yılbaşında sahnelenmesi geleneksel hâle gelmiş Fındıkkıran balesi, Çaykovski'nin ölümsüz müziğiyle bu kez İstanbul Genç Bale Topluluğu tarafından sahneye taşınıyor.",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/findikkiran-30-12-26-17-00",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/findikkiran-315bb57a-a339-42e7-9e1d-b9947c2c4cef.jpg"
+  },
+  {
    "id": "469fbb29680a",
    "baslik": "Muallak",
    "tarih": "2026-12-30",
@@ -476,22 +332,6 @@
    "gorsel": "veri/gorsel/dob-2-186.webp"
   },
   {
-   "id": "05ea67828266",
-   "baslik": "Bir Ziyaret",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ümraniye",
-   "mekan": "Ümraniye Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/bir-ziyaret",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/1027693928c54d9985a2593faf5f388e.jpg"
-  },
-  {
    "id": "474939f3acc3",
    "baslik": "Fosforlu Cevriye",
    "tarih": "2026-12-30",
@@ -506,22 +346,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/fosforlu-cevriye",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5170919c6719466492c9d98e90ccc523.jpg"
-  },
-  {
-   "id": "50d703cd6c42",
-   "baslik": "Gölge",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Üsküdar",
-   "mekan": "Üsküdar Kerem Yılmazer Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/golge",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/62b0290f799b45189052da486daec49c.jpg"
   },
   {
    "id": "60ed22c8f40f",
@@ -572,8 +396,88 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
   },
   {
-   "id": "c836e42ba311",
-   "baslik": "Aslında Kaşık Yok",
+   "id": "05ea67828266",
+   "baslik": "Bir Ziyaret",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Ümraniye",
+   "mekan": "Ümraniye Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/bir-ziyaret",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/1027693928c54d9985a2593faf5f388e.jpg"
+  },
+  {
+   "id": "50d703cd6c42",
+   "baslik": "Gölge",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Üsküdar",
+   "mekan": "Üsküdar Kerem Yılmazer Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/golge",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/62b0290f799b45189052da486daec49c.jpg"
+  },
+  {
+   "id": "621a731e5b19",
+   "baslik": "Dünya Müzikleriyle 2027’ye Merhaba",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Kadıköy",
+   "mekan": "Yeldeğirmeni Sanat",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": "GSM Ensemble, yeni yılın heyecanını Yeldeğirmeni Sanat sahnesine taşıyor! Dünya müziklerinden oluşan bir seçki sunacak olan topluluk, seyirciyi kültürler arasında müzikal bir yolculuğa davet ediyor. Ücretsiz",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/dunya-muzikleriyle-2027ye-merhaba-30-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/dunya-muzikleriyle-2027ye-merhaba-7e2cb5ad-5b42-4061-9e56-ba94e1f73dc3.jpg"
+  },
+  {
+   "id": "ebf3a81e030f",
+   "baslik": "Mercan Selçuk Dans Topluluğu Dans Gala Gecesi",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Kadıköy",
+   "mekan": "Kozyatağı Kültür Merkezi",
+   "kategori": "Dans",
+   "ucretsiz": true,
+   "ozet": "Mercan Selçuk Dans Topluluğu'nun \"Bir\", \"Uyanış\" ve \"Babamın Şarkıları\" eserlerinden seçmeler ile oluşan bir dans gecesi.",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/mercan-selcuk-dans-toplulugu-dans-gala-gecesi-30-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/mercan-selcuk-dans-toplulugu-dans-gala-gecesi-aed2702e-2d86-48ab-acb0-4d1eadc94eb1.jpg"
+  },
+  {
+   "id": "c702bbfe6008",
+   "baslik": "Yersiz Yurtsuz",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Kadıköy",
+   "mekan": "Sinematek/Sinema Evi",
+   "kategori": "Sinema",
+   "ucretsiz": true,
+   "ozet": "Kendine bir yuva aramayan, her türlü bağdan azade yersiz yurtsuz bir kadının varoluş mücadelesini konu alan film, En İyi Film ve En İyi Kadın Oyuncu César ödüllerinin yanı sıra Venedik Film Festivali’nde Altın Aslan kaza…",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/yersiz-yurtsuz-30-12-26",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/yersiz-yurtsuz-1d4c6985-91e1-4116-9d63-009854c07558.jpg"
+  },
+  {
+   "id": "67bdf67c1d33",
+   "baslik": "Şerefe!",
    "tarih": "2026-12-30",
    "bitis": null,
    "saat": "20:00",
@@ -584,24 +488,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/aslinda-kasik-yok",
-   "gorsel": "veri/gorsel/dt-aslinda-kasik-yok.webp"
-  },
-  {
-   "id": "f549675f5f58",
-   "baslik": "Bir Ziyaret",
-   "tarih": "2027-01-02",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Ümraniye",
-   "mekan": "Ümraniye Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/bir-ziyaret",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/1027693928c54d9985a2593faf5f388e.jpg"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/serefe",
+   "gorsel": "veri/gorsel/dt-serefe.webp"
   },
   {
    "id": "031a837dd129",
@@ -618,22 +506,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/fosforlu-cevriye",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5170919c6719466492c9d98e90ccc523.jpg"
-  },
-  {
-   "id": "7cbdfa336f82",
-   "baslik": "Gölge",
-   "tarih": "2027-01-02",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Üsküdar",
-   "mekan": "Üsküdar Kerem Yılmazer Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/golge",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/62b0290f799b45189052da486daec49c.jpg"
   },
   {
    "id": "5a01e073c313",
@@ -684,8 +556,40 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
   },
   {
-   "id": "bb18e238c050",
-   "baslik": "Aslında Kaşık Yok",
+   "id": "f549675f5f58",
+   "baslik": "Bir Ziyaret",
+   "tarih": "2027-01-02",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Ümraniye",
+   "mekan": "Ümraniye Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/bir-ziyaret",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/1027693928c54d9985a2593faf5f388e.jpg"
+  },
+  {
+   "id": "7cbdfa336f82",
+   "baslik": "Gölge",
+   "tarih": "2027-01-02",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Üsküdar",
+   "mekan": "Üsküdar Kerem Yılmazer Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/golge",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/62b0290f799b45189052da486daec49c.jpg"
+  },
+  {
+   "id": "44f9324bd669",
+   "baslik": "Şerefe!",
    "tarih": "2027-01-02",
    "bitis": null,
    "saat": "15:00",
@@ -696,8 +600,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/aslinda-kasik-yok",
-   "gorsel": "veri/gorsel/dt-aslinda-kasik-yok.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/serefe",
+   "gorsel": "veri/gorsel/dt-serefe.webp"
   },
   {
    "id": "03f4c82e78df",
@@ -732,22 +636,6 @@
    "gorsel": "veri/gorsel/dob-2-186.webp"
   },
   {
-   "id": "21db75f0b3fb",
-   "baslik": "Bir Ziyaret",
-   "tarih": "2027-01-02",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ümraniye",
-   "mekan": "Ümraniye Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/bir-ziyaret",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/1027693928c54d9985a2593faf5f388e.jpg"
-  },
-  {
    "id": "cf56471a3442",
    "baslik": "Fosforlu Cevriye",
    "tarih": "2027-01-02",
@@ -762,22 +650,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/fosforlu-cevriye",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5170919c6719466492c9d98e90ccc523.jpg"
-  },
-  {
-   "id": "56547bfe91aa",
-   "baslik": "Gölge",
-   "tarih": "2027-01-02",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Üsküdar",
-   "mekan": "Üsküdar Kerem Yılmazer Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/golge",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/62b0290f799b45189052da486daec49c.jpg"
   },
   {
    "id": "14e6b11c514e",
@@ -828,8 +700,40 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
   },
   {
-   "id": "6778a807e320",
-   "baslik": "Aslında Kaşık Yok",
+   "id": "21db75f0b3fb",
+   "baslik": "Bir Ziyaret",
+   "tarih": "2027-01-02",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Ümraniye",
+   "mekan": "Ümraniye Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/bir-ziyaret",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/1027693928c54d9985a2593faf5f388e.jpg"
+  },
+  {
+   "id": "56547bfe91aa",
+   "baslik": "Gölge",
+   "tarih": "2027-01-02",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Üsküdar",
+   "mekan": "Üsküdar Kerem Yılmazer Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/golge",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/62b0290f799b45189052da486daec49c.jpg"
+  },
+  {
+   "id": "96f584ce5ab7",
+   "baslik": "Şerefe!",
    "tarih": "2027-01-02",
    "bitis": null,
    "saat": "20:00",
@@ -840,8 +744,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/aslinda-kasik-yok",
-   "gorsel": "veri/gorsel/dt-aslinda-kasik-yok.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/serefe",
+   "gorsel": "veri/gorsel/dt-serefe.webp"
   },
   {
    "id": "f1a720885cf4",
@@ -908,8 +812,8 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fd4a810b6d064e90af2843e4f7db807e.jpg"
   },
   {
-   "id": "3b2c6451eeec",
-   "baslik": "Aslında Kaşık Yok",
+   "id": "1f7f95e7ea73",
+   "baslik": "Şerefe!",
    "tarih": "2027-01-03",
    "bitis": null,
    "saat": "20:00",
@@ -920,8 +824,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/aslinda-kasik-yok",
-   "gorsel": "veri/gorsel/dt-aslinda-kasik-yok.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/serefe",
+   "gorsel": "veri/gorsel/dt-serefe.webp"
   },
   {
    "id": "2ded36be1c96",
@@ -1036,6 +940,22 @@
    "gorsel": "veri/gorsel/dt-tehlikeli-saplanti.webp"
   },
   {
+   "id": "f01e190693a4",
+   "baslik": "Afife",
+   "tarih": "2027-01-07",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Beyoğlu",
+   "mekan": "AKM Türk Telekom Opera Salonu",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/afife-idob-akm",
+   "gorsel": "veri/gorsel/dob-2-1126.webp"
+  },
+  {
    "id": "dc3b211c75b7",
    "baslik": "İnsandan Kaçan",
    "tarih": "2027-01-07",
@@ -1100,6 +1020,22 @@
    "gorsel": "veri/gorsel/dt-tehlikeli-saplanti.webp"
   },
   {
+   "id": "e4c624361e74",
+   "baslik": "Tehlikeli Oyun-deli Dumrul",
+   "tarih": "2027-01-08",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Kadıköy",
+   "mekan": "Kadıköy Belediyesi Süreyya Operası",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/tehlikeli-oyun-deli-dumrul-istanbul-dob",
+   "gorsel": "veri/gorsel/dob-2-3225.webp"
+  },
+  {
    "id": "1c025c324358",
    "baslik": "İnsandan Kaçan",
    "tarih": "2027-01-08",
@@ -1148,22 +1084,6 @@
    "gorsel": "veri/gorsel/dt-misafir-.webp"
   },
   {
-   "id": "04ea19275bc9",
-   "baslik": "Masal Yolu",
-   "tarih": "2027-01-09",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Beyoğlu",
-   "mekan": "AKM Tiyatro Salonu",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/masal-yolu",
-   "gorsel": "veri/gorsel/dt-masal-yolu.jpg"
-  },
-  {
    "id": "b82f95772c60",
    "baslik": "İnsandan Kaçan",
    "tarih": "2027-01-09",
@@ -1194,6 +1114,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
    "gorsel": "veri/gorsel/dt-frankenstein-32-kisim-tekmili-birden.jpg"
+  },
+  {
+   "id": "04ea19275bc9",
+   "baslik": "Masal Yolu",
+   "tarih": "2027-01-09",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Beyoğlu",
+   "mekan": "AKM Tiyatro Salonu",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/masal-yolu",
+   "gorsel": "veri/gorsel/dt-masal-yolu.jpg"
   },
   {
    "id": "5e1cac2623bd",
@@ -1548,22 +1484,6 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
   },
   {
-   "id": "26b2a1ec0b4e",
-   "baslik": "Kontrabas",
-   "tarih": "2027-01-15",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Beyoğlu",
-   "mekan": "AKM Tiyatro Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kontrabas-1",
-   "gorsel": "veri/gorsel/dt-kontrabas-1.jpg"
-  },
-  {
    "id": "5facced3d334",
    "baslik": "Nereye",
    "tarih": "2027-01-15",
@@ -1578,6 +1498,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nereye",
    "gorsel": "veri/gorsel/dt-nereye.jpg"
+  },
+  {
+   "id": "26b2a1ec0b4e",
+   "baslik": "Kontrabas",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Beyoğlu",
+   "mekan": "AKM Tiyatro Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kontrabas-1",
+   "gorsel": "veri/gorsel/dt-kontrabas-1.jpg"
   },
   {
    "id": "614ebe3bc144",
@@ -1644,22 +1580,6 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
   },
   {
-   "id": "1e4e5b6ac982",
-   "baslik": "Oh Ne Âlâ Memleket",
-   "tarih": "2027-01-16",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Beyoğlu",
-   "mekan": "AKM Tiyatro Salonu",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/oh-ne-ala-memleket",
-   "gorsel": "veri/gorsel/dt-oh-ne-ala-memleket.webp"
-  },
-  {
    "id": "86d965e19ccb",
    "baslik": "Nereye",
    "tarih": "2027-01-16",
@@ -1674,6 +1594,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/nereye",
    "gorsel": "veri/gorsel/dt-nereye.jpg"
+  },
+  {
+   "id": "1e4e5b6ac982",
+   "baslik": "Oh Ne Âlâ Memleket",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Beyoğlu",
+   "mekan": "AKM Tiyatro Salonu",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/oh-ne-ala-memleket",
+   "gorsel": "veri/gorsel/dt-oh-ne-ala-memleket.webp"
   },
   {
    "id": "3e6fe9e06fd8",
@@ -1916,22 +1852,6 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/1027693928c54d9985a2593faf5f388e.jpg"
   },
   {
-   "id": "4b633dd06915",
-   "baslik": "Bir Ziyaret",
-   "tarih": "2027-01-27",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Şişli",
-   "mekan": "Harbiye Muhsin Ertuğrul Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/bir-ziyaret",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/1027693928c54d9985a2593faf5f388e.jpg"
-  },
-  {
    "id": "44eeb8dc4727",
    "baslik": "İstila",
    "tarih": "2027-01-27",
@@ -1948,9 +1868,9 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
-   "id": "87e5ace78e3d",
+   "id": "4b633dd06915",
    "baslik": "Bir Ziyaret",
-   "tarih": "2027-01-28",
+   "tarih": "2027-01-27",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Şişli",
@@ -1980,9 +1900,9 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
-   "id": "42d73fc8f697",
+   "id": "87e5ace78e3d",
    "baslik": "Bir Ziyaret",
-   "tarih": "2027-01-29",
+   "tarih": "2027-01-28",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Şişli",
@@ -2012,11 +1932,11 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
-   "id": "0a351e2513c5",
+   "id": "42d73fc8f697",
    "baslik": "Bir Ziyaret",
-   "tarih": "2027-01-30",
+   "tarih": "2027-01-29",
    "bitis": null,
-   "saat": "15:00",
+   "saat": "20:00",
    "ilce": "Şişli",
    "mekan": "Harbiye Muhsin Ertuğrul Sahnesi",
    "kategori": "Tiyatro",
@@ -2044,11 +1964,11 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
   },
   {
-   "id": "1f58f2cd6ee1",
+   "id": "0a351e2513c5",
    "baslik": "Bir Ziyaret",
    "tarih": "2027-01-30",
    "bitis": null,
-   "saat": "20:00",
+   "saat": "15:00",
    "ilce": "Şişli",
    "mekan": "Harbiye Muhsin Ertuğrul Sahnesi",
    "kategori": "Tiyatro",
@@ -2074,6 +1994,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/5661147969ce4f15993c34789796f37f.jpg"
+  },
+  {
+   "id": "1f58f2cd6ee1",
+   "baslik": "Bir Ziyaret",
+   "tarih": "2027-01-30",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Şişli",
+   "mekan": "Harbiye Muhsin Ertuğrul Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/bir-ziyaret",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/1027693928c54d9985a2593faf5f388e.jpg"
   },
   {
    "id": "2f60e7fd3dd2",
@@ -2113,15 +2049,15 @@
    "ad": "İBB Şehir Tiyatroları",
    "tur": "belediye",
    "url": "https://sehirtiyatrolari.ibb.istanbul",
-   "etkinlik_sayisi": 60,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 56,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 52,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 50,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Kadıköy Belediyesi Kültür Sanat",
@@ -2134,8 +2070,15 @@
    "ad": "Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
-   "etkinlik_sayisi": 7,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 8,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "İstanbul Teknik Üniversitesi",
+   "tur": "universite",
+   "url": "https://etkinlik.itu.edu.tr",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Beyoğlu Belediyesi",
@@ -2194,13 +2137,6 @@
    "durum": "yıllık; bilet sitelerinde — resmî tarihleri henüz yayımlanmamış"
   },
   {
-   "ad": "İstanbul Teknik Üniversitesi",
-   "tur": "universite",
-   "url": "https://etkinlik.itu.edu.tr",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
-  },
-  {
    "ad": "İstanbul Valiliği ve ilçe kaymakamlıkları",
    "tur": "valilik",
    "url": "https://istanbul.gov.tr",
@@ -2212,7 +2148,7 @@
    "tur": "kultur",
    "url": "https://istanbul.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   }
  ]
 }

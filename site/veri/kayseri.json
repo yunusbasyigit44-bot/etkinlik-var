@@ -1,6 +1,6 @@
 {
  "il": "kayseri",
- "guncelleme": "2026-12-27T13:36+03:00",
+ "guncelleme": "2026-12-28T14:02+03:00",
  "ilceler": [
   "Akkışla",
   "Bünyan",
@@ -20,22 +20,6 @@
   "Yeşilhisar"
  ],
  "etkinlikler": [
-  {
-   "id": "b22e17d67239",
-   "baslik": "Ağustos Parkı",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Melikgazi",
-   "mekan": "Kayseri DT Fuaye",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/agustos-parki",
-   "gorsel": "veri/gorsel/dt-agustos-parki.jpg"
-  },
   {
    "id": "fe946f83cab7",
    "baslik": "Üniversite Öğrencilerimizden Karma Sergi",
@@ -330,8 +314,8 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 16,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 15,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Erciyes Üniversitesi",
@@ -345,7 +329,7 @@
    "tur": "kultur",
    "url": "https://kayseri.ktb.gov.tr",
    "etkinlik_sayisi": 1,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Abdullah Gül Üniversitesi",

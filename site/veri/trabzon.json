@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-27T14:04+03:00",
+ "guncelleme": "2026-12-28T14:10+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -22,54 +22,6 @@
   "Yomra"
  ],
  "etkinlikler": [
-  {
-   "id": "fcbc83599046",
-   "baslik": "Eldivenlerimi Kim Aldı?",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
-   "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
-  },
-  {
-   "id": "dab78d7e5474",
-   "baslik": "Eldivenlerimi Kim Aldı?",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
-   "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
-  },
-  {
-   "id": "b2050e05f12c",
-   "baslik": "Güzel Gülüşün Sırrı: Estetik ve Protetik Diş Tedavileri",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Ortahisar",
-   "mekan": "Radyo/TV",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/guzel-gulusun-sirri-estetik-ve-protetik-dis-tedavileri",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_b6a2e5f96bab.jpg"
-  },
   {
    "id": "a3310906da7c",
    "baslik": "Mehmet Âkif Ersoy, Vefatının 90. Yılında Trabzon Üniversitesinde Düzenlenecek Panelle Anılacak",
@@ -444,8 +396,8 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 22,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 20,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Trabzon Üniversitesi",
@@ -458,7 +410,7 @@
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -508,7 +460,7 @@
    "tur": "kultur",
    "url": "https://trabzon.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Uluslararası Trabzon Film Festivali, Kadırga Yaylası Şenlikleri, Sera Gölü…)",

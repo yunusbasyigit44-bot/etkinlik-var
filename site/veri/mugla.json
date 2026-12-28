@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-27T13:46+03:00",
+ "guncelleme": "2026-12-28T14:05+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -32,38 +32,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2852/Sergi-%E2%80%9CBodrum_Mavisi%E2%80%9D_Karma_Sergi",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
-  },
-  {
-   "id": "d0068f61edc5",
-   "baslik": "Yılbaşı Pazarı",
-   "tarih": "2026-12-26",
-   "bitis": "2026-12-27",
-   "saat": "10:00",
-   "ilce": "Bodrum",
-   "mekan": "Yahşi Limanı Önündeki Alanda (Erdal Çerçi Meydanı)",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2867/Yilbasi_Pazari-Yilbasi_Pazari",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
-  {
-   "id": "d4292aa1b0e9",
-   "baslik": "Kadınlar Hentbol Süper Ligi Maçı Yalıkavakspor-Manisa B.B.",
-   "tarih": "2026-12-27",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Bodrum",
-   "mekan": "B.B Binnaz Karakaya Spor Salonu",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2829/Mac-Kadinlar_Hentbol_Super_Ligi_Maci_Yalikavakspor-Manisa_BB",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
   },
   {
    "id": "5e62ad812602",
@@ -167,7 +135,7 @@
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 6,
    "durum": "çalışıyor"
   },
   {
@@ -175,7 +143,7 @@
    "tur": "universite",
    "url": "https://www.mu.edu.tr",
    "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Bodrum Sarı Yaz, Ölüdeniz Hava Oyunları, Marmaris Uluslararası Yat Festivali…",
@@ -189,7 +157,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Fethiye Belediyesi",
@@ -245,7 +213,7 @@
    "tur": "kultur",
    "url": "https://mugla.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

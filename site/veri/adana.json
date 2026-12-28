@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-27T12:47+03:00",
+ "guncelleme": "2026-12-28T13:47+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -20,20 +20,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "4af8aed50312",
-   "baslik": "Eğiticilerin Eğitimi Programı",
-   "tarih": "2026-12-22",
-   "bitis": "2026-12-27",
-   "saat": null,
+   "id": "b67f0cebaf73",
+   "baslik": "ATÜ 2026 Ödül Töreni",
+   "tarih": "2026-12-25",
+   "bitis": "2026-12-31",
+   "saat": "17:00",
    "ilce": "Sarıçam",
-   "mekan": "Online",
-   "kategori": "Atölye",
+   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
+   "kategori": "Anma / Tören",
    "ucretsiz": true,
-   "ozet": "Eğitim",
+   "ozet": "Etkinlik",
    "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/181220261703_K_379_9de1f8ac-1a1b-4cba-9f9d-a67189acd20b.jpeg"
+   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/281220261054_K_134_8441af40-e31c-4dc6-a82e-37356ed0d393.png"
   },
   {
    "id": "f7b9c8f6bb91",
@@ -698,7 +698,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 20,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Adana Büyükşehir Şehir Tiyatrosu",
@@ -747,7 +747,7 @@
    "tur": "kultur",
    "url": "https://adana.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Altın Koza Film Festivali",

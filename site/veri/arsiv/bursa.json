@@ -1,5 +1,37 @@
 [
  {
+  "id": "f94f673a2c44",
+  "baslik": "Barış Adası",
+  "tarih": "2026-12-27",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Osmangazi",
+  "mekan": "Ahmet Vefik Paşa Sahnesi",
+  "kategori": "Çocuk",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/baris-adasi",
+  "gorsel": null
+ },
+ {
+  "id": "3e0b2b1b4bf8",
+  "baslik": "Nilüfer Yeni Yıl Festivali",
+  "tarih": "2026-12-27",
+  "bitis": null,
+  "saat": "15:00",
+  "ilce": "Nilüfer",
+  "mekan": "Nilüfer",
+  "kategori": "Festival",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Nilüfer Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivali8WGK2",
+  "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5230.jpg"
+ },
+ {
   "id": "aad94dc94a14",
   "baslik": "Nilüfer Yeni Yıl Festivali",
   "tarih": "2026-12-26",
