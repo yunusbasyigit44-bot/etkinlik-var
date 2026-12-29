@@ -1,6 +1,6 @@
 {
  "il": "gaziantep",
- "guncelleme": "2026-12-28T13:57+03:00",
+ "guncelleme": "2026-12-29T13:33+03:00",
  "ilceler": [
   "Şahinbey",
   "Şehitkamil",
@@ -12,19 +12,36 @@
   "Oğuzeli",
   "Yavuzeli"
  ],
- "etkinlikler": [],
- "kaynaklar": [
+ "etkinlikler": [
   {
-   "ad": "Devlet Tiyatroları",
-   "tur": "kultur",
-   "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
-  },
+   "id": "3bbfe56816d2",
+   "baslik": "GBB Şehir Tiyatrosu 'SÖMESTİR TATİLİ ÇOÇUK TİYATRO' Şenliği.",
+   "tarih": "2027-01-25",
+   "bitis": "2027-01-30",
+   "saat": null,
+   "ilce": "Şahinbey",
+   "mekan": "Gaziantep Büyükşehir Belediyesi Şehir Tiyatrosu",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": "Şenlik",
+   "kaynak_ad": "Gaziantep Büyükşehir Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler/gbb-sehir-tiyatrosu-somestir-tatili-cocuk-tiyatro-senligi-1544",
+   "gorsel": "https://dosya.gaziantep.bel.tr/uploads/new/2026/12/a391e491-c9fc-43cb-8a9e-a3ba93555040_original.jpg"
+  }
+ ],
+ "kaynaklar": [
   {
    "ad": "Gaziantep Büyükşehir Belediyesi",
    "tur": "belediye",
    "url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Devlet Tiyatroları",
+   "tur": "kultur",
+   "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },

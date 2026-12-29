@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-28T13:47+03:00",
+ "guncelleme": "2026-12-29T13:23+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -34,22 +34,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.atu.edu.tr",
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/281220261054_K_134_8441af40-e31c-4dc6-a82e-37356ed0d393.png"
-  },
-  {
-   "id": "f7b9c8f6bb91",
-   "baslik": "Stres Yönetimi Eğitimi",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Sarıçam",
-   "mekan": "İİSBF Konferans Salonu",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Eğitim",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/221220261606_K_278_ad2721bc-add0-4c4b-9961-ccb945b27534.png"
   },
   {
    "id": "16c5016b9638",
@@ -690,6 +674,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791805830_47d3f205c8da2f0947a7.jpeg"
+  },
+  {
+   "id": "a3f1ef8626c0",
+   "baslik": "18. Çukurova Uluslararası Bilimsel Araştırmalar Kongresi",
+   "tarih": "2027-02-26",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Sarıçam",
+   "mekan": "Çukurova Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çukurova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.cu.edu.tr/haber-detay/18-cukurova-uluslararasi-bilimsel-arastirmalar-kongresi/",
+   "gorsel": "https://www.cu.edu.tr/media/ve4pgnpl/bilimsel.jpeg"
   }
  ],
  "kaynaklar": [
@@ -711,14 +711,14 @@
    "ad": "Adana Alparslan Türkeş BTÜ",
    "tur": "universite",
    "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {
    "ad": "Çukurova Üniversitesi",
    "tur": "universite",
    "url": "https://www.cu.edu.tr",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {

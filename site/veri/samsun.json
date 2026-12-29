@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-28T14:07+03:00",
+ "guncelleme": "2026-12-29T13:42+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,22 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "607d6059800a",
-   "baslik": "Yeni Yıl Konseri",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "İlkadım",
-   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-samdob",
-   "gorsel": "veri/gorsel/dob-samsun-659.webp"
-  },
   {
    "id": "4d2e0f008540",
    "baslik": "2026-2027 Eğitim Öğretim Yılı Güz Yarıyılı Dekan-Öğrenci Buluşması",
@@ -179,6 +163,22 @@
    "kaynak_ad": "Samsun Devlet Opera ve Balesi",
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/sihirbaz-oz-samsun-dob-",
+   "gorsel": null
+  },
+  {
+   "id": "6fd2b2a5d28b",
+   "baslik": "Fındıkkıran",
+   "tarih": "2027-01-21",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "İlkadım",
+   "mekan": "Samsun Devlet Opera ve Balesi · Aydın Gün Salonu",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Samsun Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-samsun-dob",
    "gorsel": null
   }
  ],

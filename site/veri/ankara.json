@@ -1,6 +1,6 @@
 {
  "il": "ankara",
- "guncelleme": "2026-12-28T13:51+03:00",
+ "guncelleme": "2026-12-29T13:26+03:00",
  "ilceler": [
   "Akyurt",
   "Altındağ",
@@ -29,54 +29,6 @@
   "Yenimahalle"
  ],
  "etkinlikler": [
-  {
-   "id": "e591000aae35",
-   "baslik": "Le Nozze Dı Fıgaro ''Figaro’nun Düğünü''",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Çankaya",
-   "mekan": "Opera Sahnesi",
-   "kategori": "Opera & Bale",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://www.operabale.gov.tr/directorates/ankara-opera-ve-balesi-1",
-   "gorsel": "veri/gorsel/dob-1-3373.webp"
-  },
-  {
-   "id": "017628518290",
-   "baslik": "Enver Gökçe Ödül Töreni",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Çankaya",
-   "mekan": "Çankaya Belediyesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankaya Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.cankaya.bel.tr/kultur-sanat/enver-gokce-odul-toreni",
-   "gorsel": "https://www.cankaya.bel.tr/uploads/images/enver-goce_1798436045_q5baAdrY.webp"
-  },
-  {
-   "id": "838203776aae",
-   "baslik": "Çekici Olan Öncelikli mi? Yüz Çekiciliğinin Görsel Dikkatteki Rolü",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Çankaya",
-   "mekan": "Hacettepe Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Hacettepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlikler.hacettepe.edu.tr/tr/cekici_olan_oncelikli_mi_yuz_c-3506",
-   "gorsel": "https://fs.hacettepe.edu.tr/etkinlik/2026/12-aralik/LS_3_vitrin.png"
-  },
   {
    "id": "b896d712fa27",
    "baslik": "Müze Konseri",
@@ -158,8 +110,8 @@
    "gorsel": "veri/gorsel/dt-izafiyet.jpg"
   },
   {
-   "id": "6e387a1c6286",
-   "baslik": "Dosya: Kelebek",
+   "id": "68f67ad5dd75",
+   "baslik": "Lena, Leyla ve Diğerleri",
    "tarih": "2026-12-29",
    "bitis": null,
    "saat": "20:00",
@@ -170,8 +122,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-   "gorsel": "veri/gorsel/dt-dosya-kelebek-2.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+   "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
   },
   {
    "id": "cbe7c83fd03b",
@@ -270,8 +222,8 @@
    "gorsel": "veri/gorsel/dt-izafiyet.jpg"
   },
   {
-   "id": "189cef15f10f",
-   "baslik": "Dosya: Kelebek",
+   "id": "1bd834c3ab4a",
+   "baslik": "Lena, Leyla ve Diğerleri",
    "tarih": "2026-12-30",
    "bitis": null,
    "saat": "20:00",
@@ -282,8 +234,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-   "gorsel": "veri/gorsel/dt-dosya-kelebek-2.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+   "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
   },
   {
    "id": "c27c6474270b",
@@ -366,8 +318,8 @@
    "gorsel": "veri/gorsel/dt-izafiyet.jpg"
   },
   {
-   "id": "6b474e2fdd6a",
-   "baslik": "Dosya: Kelebek",
+   "id": "ca6e7f6539f3",
+   "baslik": "Lena, Leyla ve Diğerleri",
    "tarih": "2027-01-02",
    "bitis": null,
    "saat": "15:00",
@@ -378,8 +330,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-   "gorsel": "veri/gorsel/dt-dosya-kelebek-2.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+   "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
   },
   {
    "id": "ff847dd9f39c",
@@ -446,8 +398,8 @@
    "gorsel": "veri/gorsel/dt-izafiyet.jpg"
   },
   {
-   "id": "ee9a7d40b42c",
-   "baslik": "Dosya: Kelebek",
+   "id": "f4804873452e",
+   "baslik": "Lena, Leyla ve Diğerleri",
    "tarih": "2027-01-02",
    "bitis": null,
    "saat": "20:00",
@@ -458,8 +410,8 @@
    "ozet": "Devlet Tiyatroları",
    "kaynak_ad": "Devlet Tiyatroları",
    "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-   "gorsel": "veri/gorsel/dt-dosya-kelebek-2.webp"
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+   "gorsel": "veri/gorsel/dt-lena-leyla-ve-digerleri.jpg"
   },
   {
    "id": "5f046cc5d329",
@@ -492,6 +444,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-adob",
    "gorsel": "veri/gorsel/dob-1-538.webp"
+  },
+  {
+   "id": "685034444a80",
+   "baslik": "Kürk Mantolu Madonna",
+   "tarih": "2027-01-04",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Çankaya",
+   "mekan": "Çankaya Belediyesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Çankaya Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.cankaya.bel.tr/kultur-sanat/kurk-mantolu-madonna-2",
+   "gorsel": "https://www.cankaya.bel.tr/uploads/images/kurkmantolumadonna_1798186608_SUTvcz2s.webp"
   },
   {
    "id": "9a8398cc837a",
@@ -1198,6 +1166,22 @@
    "gorsel": "veri/gorsel/dt-cephede-piknik.jpg"
   },
   {
+   "id": "c23028a6bd7a",
+   "baslik": "Fındıkkıran",
+   "tarih": "2027-01-09",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Çankaya",
+   "mekan": "Atatürk Sanat Merkezi Çankaya Kırmızı Salon",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-adob",
+   "gorsel": null
+  },
+  {
    "id": "acc0d53a97f0",
    "baslik": "Edmond",
    "tarih": "2027-01-09",
@@ -1724,6 +1708,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/don-kisot",
    "gorsel": "veri/gorsel/dt-don-kisot.webp"
+  },
+  {
+   "id": "f7757f3ce4a7",
+   "baslik": "Prof. Dr. Abdurrahman Tanyolaç Genç Mühendisler Yaratıcı Girişimcilik Projeleri Yarışması",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": "13:30",
+   "ilce": "Çankaya",
+   "mekan": "Hacettepe Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Hacettepe Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://etkinlikler.hacettepe.edu.tr/tr/prof_dr_abdurrahman_tanyolac_g-3548",
+   "gorsel": "https://fs.hacettepe.edu.tr/etkinlik/2027/01_ocak/genc_muhendis_vitrin.jpg"
   },
   {
    "id": "6dc7238328e8",

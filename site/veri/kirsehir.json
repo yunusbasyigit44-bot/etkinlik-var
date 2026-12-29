@@ -1,6 +1,6 @@
 {
  "il": "kirsehir",
- "guncelleme": "2026-12-28T14:02+03:00",
+ "guncelleme": "2026-12-29T13:37+03:00",
  "ilceler": [
   "Merkez",
   "Akçakent",
@@ -10,48 +10,8 @@
   "Kaman",
   "Mucur"
  ],
- "etkinlikler": [
-  {
-   "id": "e60528f518ca",
-   "baslik": "Kırşehir Belediyesi Yılbaşı Pazarı Açılıyor",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "17:30",
-   "ilce": "Merkez",
-   "mekan": "Kırşehir Belediyesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-yilbasi-pazari-aciliyor",
-   "gorsel": null
-  },
-  {
-   "id": "b691dca02ae6",
-   "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"Biz Aşık Değiliz\"",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Kırşehir Belediyesi",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırşehir Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-biz-asik-degiliz",
-   "gorsel": null
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Kırşehir Belediyesi",
-   "tur": "belediye",
-   "url": "https://www.kirsehir.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 2,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -72,6 +32,13 @@
    "url": "https://www.ahievran.edu.tr",
    "etkinlik_sayisi": 0,
    "durum": "okunabilir etkinlik takvimi bulunamadı"
+  },
+  {
+   "ad": "Kırşehir Belediyesi",
+   "tur": "belediye",
+   "url": "https://www.kirsehir.bel.tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Kırşehir Valiliği ve ilçe kaymakamlıkları",

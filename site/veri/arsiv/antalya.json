@@ -1,5 +1,21 @@
 [
  {
+  "id": "fcad69b68a9a",
+  "baslik": "Yılbaşı Konseri",
+  "tarih": "2026-12-28",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Muratpaşa",
+  "mekan": "Antalya Haşim İşçan Kültür Merkezi",
+  "kategori": "Konser",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/yilbasi-konseri-antalya-dob",
+  "gorsel": null
+ },
+ {
   "id": "d90454dc6d91",
   "baslik": "Kırmızı Cüce",
   "tarih": "2026-12-27",

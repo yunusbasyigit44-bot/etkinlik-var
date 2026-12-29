@@ -1,6 +1,6 @@
 {
  "il": "kahramanmaras",
- "guncelleme": "2026-12-28T14:04+03:00",
+ "guncelleme": "2026-12-29T13:39+03:00",
  "ilceler": [
   "Afşin",
   "Andırın",
@@ -62,6 +62,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=169",
    "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612281150153356.jpg"
+  },
+  {
+   "id": "8cd27d660136",
+   "baslik": "Sevgi mi? Kontrol mü? Kadına Yönelik Şiddet",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Onikişubat",
+   "mekan": "Hayati Vasfi Taşyürek Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": "KSÜ Afşin Sağlık Yüksekokulu",
+   "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=170",
+   "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612281441159965.jpg"
   }
  ],
  "kaynaklar": [
@@ -69,7 +85,7 @@
    "ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "tur": "universite",
    "url": "https://www.ksu.edu.tr/",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

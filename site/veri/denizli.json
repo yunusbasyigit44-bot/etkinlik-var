@@ -1,6 +1,6 @@
 {
  "il": "denizli",
- "guncelleme": "2026-12-28T13:54+03:00",
+ "guncelleme": "2026-12-29T13:29+03:00",
  "ilceler": [
   "Pamukkale",
   "Merkezefendi",
@@ -24,22 +24,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "c58d526706f9",
-   "baslik": "Ulaşım Festivali Denizli'de",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Pamukkale",
-   "mekan": "PAÜ Prof. Dr. Hüseyin Yılmaz Kongre ve Kültür Merkezi",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Pamukkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.pau.edu.tr/pau/tr/etkinlik/ulasim-festicali-denizlide",
-   "gorsel": "https://cdn.pau.edu.tr/BIYS/siteler/pau/editor/01112021/denizli_fest.jpg"
-  },
-  {
    "id": "ac21e75450bd",
    "baslik": "Turizm Fakültesi 9. Kariyer Zirvesi",
    "tarih": "2027-03-17",
@@ -61,7 +45,7 @@
    "ad": "Pamukkale Üniversitesi",
    "tur": "universite",
    "url": "https://www.pau.edu.tr/pau/tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

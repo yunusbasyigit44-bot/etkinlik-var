@@ -1,6 +1,6 @@
 {
  "il": "yalova",
- "guncelleme": "2026-12-28T14:13+03:00",
+ "guncelleme": "2026-12-29T13:47+03:00",
  "ilceler": [
   "Merkez",
   "Altınova",
@@ -9,8 +9,32 @@
   "Çınarcık",
   "Termal"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "d3fdf401759e",
+   "baslik": "Sağlık Akademisi: Yanıklarda İlk Yardım Eğitimi",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "12:15",
+   "ilce": "Merkez",
+   "mekan": "Merkez Öğrenci Yemekhanesi",
+   "kategori": "Sağlık",
+   "ucretsiz": true,
+   "ozet": "Eğitim",
+   "kaynak_ad": "Yalova Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.yalova.edu.tr/Page/Etkinlik/saglik-akademisi-yaniklarda-ilk-yardim-egitimi",
+   "gorsel": "https://www.yalova.edu.tr/Uploads/www/Etkinlikler/Kucuk/WhatsApp%20Image%202026-12-28%20at%2014.45.02.jpeg"
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Yalova Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.yalova.edu.tr/tr/Etkinlik",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -45,13 +69,6 @@
    "url": "https://www.yalova.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
-  },
-  {
-   "ad": "Yalova Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.yalova.edu.tr/tr/Etkinlik",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yalova İl Kültür ve Turizm Müdürlüğü",

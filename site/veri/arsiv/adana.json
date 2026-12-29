@@ -1,5 +1,21 @@
 [
  {
+  "id": "f7b9c8f6bb91",
+  "baslik": "Stres Yönetimi Eğitimi",
+  "tarih": "2026-12-28",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Sarıçam",
+  "mekan": "İİSBF Konferans Salonu",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Eğitim",
+  "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.atu.edu.tr",
+  "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/221220261606_K_278_ad2721bc-add0-4c4b-9961-ccb945b27534.png"
+ },
+ {
   "id": "c9971ec4ea78",
   "baslik": "Müfettiş",
   "tarih": "2026-12-26",

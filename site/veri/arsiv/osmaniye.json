@@ -1,5 +1,21 @@
 [
  {
+  "id": "c42296123fe1",
+  "baslik": "Rektör İdari Personel Buluşması",
+  "tarih": "2026-12-28",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Osmaniye Korkut Ata Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2119-rektor-idari-personel-bulusmasi",
+  "gorsel": null
+ },
+ {
   "id": "8e8665c77bd6",
   "baslik": "Kampüsün Işığı",
   "tarih": "2026-12-25",

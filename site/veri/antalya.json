@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-28T13:51+03:00",
+ "guncelleme": "2026-12-29T13:26+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,22 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "fcad69b68a9a",
-   "baslik": "Yılbaşı Konseri",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Muratpaşa",
-   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
-   "kategori": "Konser",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/yilbasi-konseri-antalya-dob",
-   "gorsel": "veri/gorsel/dob-5-3247.webp"
-  },
   {
    "id": "b2f50bbb9130",
    "baslik": "Üç Kedi Bir Dilek",
@@ -456,6 +440,22 @@
    "gorsel": "veri/gorsel/dt-karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi.webp"
   },
   {
+   "id": "a9cae2efab17",
+   "baslik": "Fındıkkıran",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Muratpaşa",
+   "mekan": "Antalya Haşim İşçan Kültür Merkezi",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-antdob",
+   "gorsel": "veri/gorsel/dob-5-280.jpg"
+  },
+  {
    "id": "9c0374a132b1",
    "baslik": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
    "tarih": "2027-01-14",
@@ -550,6 +550,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
    "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
+  },
+  {
+   "id": "d2f0b7a9768c",
+   "baslik": "Ufuk Avrupa Programı – Marie Skłodowska-Curie Aksiyonları (MSCA) 2027 Çağrıları Bilgilendirme Etkinliği",
+   "tarih": "2027-01-26",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Konyaaltı",
+   "mekan": "Akdeniz Üniversitesi, Microsoft Teams Platformu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Akdeniz Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/ufuk_avrupa_programi_%E2%80%93_marie_sk%C5%82odowskacurie_aksiyonlari_msca_2027_cagrilari_bilgilendirme_etkinligi_-5942",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -571,7 +587,7 @@
    "ad": "Akdeniz Üniversitesi",
    "tur": "universite",
    "url": "https://www.akdeniz.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-28T14:08+03:00",
+ "guncelleme": "2026-12-29T13:42+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -28,6 +28,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sinop.edu.tr/etkinlik/rektorluk-kupasi/",
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/rektorlukkupasi.png"
+  },
+  {
+   "id": "dfdbf2193fde",
+   "baslik": "TÜBİTAK 1002 Proje Yazma Eğitimi",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Bilimsel Etkinlikler",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/tubitak-1002-proje-yazma-egitimi/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/tubitak.webp"
   },
   {
    "id": "fbf93dc76dcc",
@@ -67,7 +83,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

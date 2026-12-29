@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-28T13:58+03:00",
+ "guncelleme": "2026-12-29T13:34+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -17,22 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "b565f669adc9",
-   "baslik": "Mersin Üniversitesi Akademik Oda Orkestrası Yeni Yıl Konseri",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Yenişehir",
-   "mekan": "Nevit Kodallı Konser Salonu",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser",
-   "kaynak_ad": "Mersin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/mersin-universitesi-akademik-oda-orkestrasi-yeni-yil-konseri-n-10002465",
-   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/2a4b0a02-6818-4291-a6b5-a319c351e722/076e6a60-d309-43ad-bd83-a9cd4826e01a/28af56ca-b9e5-4657-a9de-b1af353b9861/960-5069aee54b1926f0fe4568bb7b69dd9411ed076457e457325de61328ca77f272.webp"
-  },
   {
    "id": "84e65331b3b6",
    "baslik": "Yeni Yıl Konseri",
@@ -174,7 +158,7 @@
    "ad": "Mersin Üniversitesi",
    "tur": "universite",
    "url": "https://www.mersin.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {

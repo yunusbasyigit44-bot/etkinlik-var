@@ -1,6 +1,6 @@
 {
  "il": "osmaniye",
- "guncelleme": "2026-12-28T14:14+03:00",
+ "guncelleme": "2026-12-29T13:48+03:00",
  "ilceler": [
   "Merkez",
   "Bahçe",
@@ -44,19 +44,19 @@
    "gorsel": null
   },
   {
-   "id": "c42296123fe1",
-   "baslik": "Rektör İdari Personel Buluşması",
-   "tarih": "2026-12-28",
+   "id": "7ca4466d012f",
+   "baslik": "Kurumsal Akreditasyon Ödül Töreni",
+   "tarih": "2026-12-30",
    "bitis": null,
    "saat": null,
    "ilce": "Merkez",
    "mekan": "Osmaniye Korkut Ata Üniversitesi",
-   "kategori": "Söyleşi",
+   "kategori": "Anma / Tören",
    "ucretsiz": true,
    "ozet": null,
    "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
    "kaynak_tur": "universite",
-   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2119-rektor-idari-personel-bulusmasi",
+   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2121-kurumsal-akreditasyon-odul-toreni",
    "gorsel": null
   }
  ],

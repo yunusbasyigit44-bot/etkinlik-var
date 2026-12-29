@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-28T13:58+03:00",
+ "guncelleme": "2026-12-29T13:33+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -17,54 +17,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "5ea70cd3ccf4",
-   "baslik": "Yeni Yıl Konseri (Film Müzikleri)",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Isparta Uygulamalı Bilimler Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Isparta Uygulamalı Bilimler Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.iste.edu.tr/etkinlik-merkezi/2026/12/28/973",
-   "gorsel": "https://www.iste.edu.tr/gallery/_etkinlik_thumb/973_event_1798103055.jpeg"
-  },
-  {
-   "id": "5eb0eb8e1136",
-   "baslik": "Fakülte Yönetimi ile İdari Personel Yıl Sonu Değerlendirmesi",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Mimarlık Fakültesi Toplantı Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=78608825-DFD4-9233-BD18-3A25B9454976"
-  },
-  {
-   "id": "aa28530483a0",
-   "baslik": "RİT TEKNOFEST: Literatür ve Benzer Sistemlerin İncelenmesi",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Topluluk Atölyesi (Batı Spor Salonu Eski Kantini)",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": "Workshop",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=507CF2B7-EFFB-9D09-7D25-3A258B9F5CF4"
-  },
   {
    "id": "98447fe7fe15",
    "baslik": "Bir Tebessümle Başlayan İyilik Buluşması - Kalpten Kalbe Bir Merhaba",
@@ -128,6 +80,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
    "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=4E02E8B6-60C7-5AB3-033E-3A25BE5418FA"
+  },
+  {
+   "id": "127ff70bfd71",
+   "baslik": "Bir Tebessümle Başlayan İyilik Buluşması - Küçük Bir Ziyaret, Yeni Bir Başlangıç",
+   "tarih": "2027-01-18",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Süleyman Demirel Üniversitesi Araştırma ve Uygulama Hastanesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Sosyal Sorumluluk",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=64349C0B-E10B-3CFB-2F69-3A25BE52F640"
+  },
+  {
+   "id": "ba5c37ed31dc",
+   "baslik": "Bir Tebessümle Başlayan İyilik Buluşması - Sevgiyle Yeşeren Yarınlar",
+   "tarih": "2027-01-22",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Süleyman Demirel Üniversitesi Araştırma ve Uygulama Hastanesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Sosyal Sorumluluk",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=92C4814F-BF31-90CF-7EF1-3A25BE51E805"
   }
  ],
  "kaynaklar": [
@@ -136,13 +120,6 @@
    "tur": "universite",
    "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
    "etkinlik_sayisi": 6,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.iste.edu.tr/etkinlik-merkezi",
-   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -172,6 +149,13 @@
    "url": "https://isparta.bel.tr/sosyal-ve-kulturel-etkinlikler",
    "etkinlik_sayisi": 0,
    "durum": "sayfa genel bilgi içeriyor; tarihli etkinlik takvimi yok"
+  },
+  {
+   "ad": "Isparta Uygulamalı Bilimler Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.iste.edu.tr/etkinlik-merkezi",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Isparta Valiliği ve ilçe kaymakamlıkları",

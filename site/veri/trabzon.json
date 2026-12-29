@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-28T14:10+03:00",
+ "guncelleme": "2026-12-29T13:45+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -23,22 +23,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "a3310906da7c",
-   "baslik": "Mehmet Âkif Ersoy, Vefatının 90. Yılında Trabzon Üniversitesinde Düzenlenecek Panelle Anılacak",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Ortahisar",
-   "mekan": "Mahmut Goloğlu Kültür Merkezi Tüm akademik ve idari personelimiz ile öğrencileri",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Trabzon Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3725",
-   "gorsel": "https://www.trabzon.edu.tr/storage/2026/12/16/67c2ad13-15e6-4b72-bfcf-714564eba83e.jpeg"
-  },
-  {
    "id": "fb092474ba89",
    "baslik": "Eldivenlerimi Kim Aldı?",
    "tarih": "2026-12-29",
@@ -55,22 +39,6 @@
    "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
   },
   {
-   "id": "3faa2d73e543",
-   "baslik": "Zayıflama İğnelerinin Akılcı Kullanımı",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Ortahisar",
-   "mekan": "Radyo/TV",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/zayiflama-ignelerinin-akilci-kullanimi",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_c25aac9a6197.jpg"
-  },
-  {
    "id": "e624cea1b775",
    "baslik": "Eldivenlerimi Kim Aldı?",
    "tarih": "2026-12-29",
@@ -85,6 +53,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
    "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
+  },
+  {
+   "id": "d7c3fa6afbe0",
+   "baslik": "There Was Poetry - A Chronicle of British Literature III",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Ortahisar",
+   "mekan": "KTÜ AKM",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/batidilleri/etkinlik/there-was-poetry-a-chronicle-of-british-literature-iii",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/batidilleri_b86e1f5a73b2.jpg"
   },
   {
    "id": "a0a0eb39f7ff",
@@ -149,6 +133,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
    "gorsel": "veri/gorsel/dt-julius-caesar.webp"
+  },
+  {
+   "id": "f6d05eb03129",
+   "baslik": "Temel Bilimden Teknolojiye: KTÜ Fizik Bölümü ve Araştırma Alanları",
+   "tarih": "2027-01-04",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/temel-bilimden-teknolojiye-ktu-fizik-bolumu-ve-arastirma-alanlari",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_7a5921ef9543.jpg"
   },
   {
    "id": "3bd4848c31a8",
@@ -400,17 +400,17 @@
    "durum": "çalışıyor"
   },
   {
-   "ad": "Trabzon Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.trabzon.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 4,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Trabzon Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.trabzon.edu.tr/etkinlik/",
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

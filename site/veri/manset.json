@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-28",
+ "guncelleme": "2026-12-29",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,56 +9,48 @@
    "elle": true
   },
   {
-   "id": "e591000aae35",
-   "not": "Ankara'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "044f2eef60d6",
+   "id": "27136f384d8b",
    "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "0726853c7ef6",
-   "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
-  },
-  {
-   "id": "4cf0725832d7",
+   "id": "bea358fb3956",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "4911565566ca",
+   "id": "03296d6c1823",
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "6ac0d1e803cf",
+   "id": "3adc6b483b56",
    "not": "Bursa'da festival havası."
   },
   {
-   "id": "b565f669adc9",
-   "not": "Mersin'de canlı müzik keyfi."
-  },
-  {
-   "id": "c58d526706f9",
-   "not": "Denizli'de festival havası."
+   "id": "6c39ef07d375",
+   "not": "Kahramanmaraş'ta canlı müzik keyfi."
   },
   {
    "id": "764431520459",
    "not": "Konya'da geleneksel ezgiler."
   },
   {
-   "id": "97d390d77140",
-   "not": "İzmir'de festival havası."
+   "id": "14b1c5c681d1",
+   "not": "İzmir'de opera ve bale sahnesinden bir akşam."
+  },
+  {
+   "id": "2581419d8e6e",
+   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
   },
   {
    "id": "d76879f68fb7",
    "not": "Adana'da perde açılıyor."
   },
   {
-   "id": "c055cbb7301e",
-   "not": "Konya'da perde açılıyor."
+   "id": "cd484c3b4c68",
+   "not": "İstanbul'da perde açılıyor."
   },
   {
-   "id": "607d6059800a",
-   "not": "Samsun'da perde açılıyor."
+   "id": "c055cbb7301e",
+   "not": "Konya'da perde açılıyor."
   },
   {
    "id": "a2f4afb549c1",
@@ -67,6 +59,14 @@
   {
    "id": "edb0e6a5c78e",
    "not": "Afyonkarahisar'da gezip görülecek bir sergi."
+  },
+  {
+   "id": "fe946f83cab7",
+   "not": "Kayseri'de gezip görülecek bir sergi."
+  },
+  {
+   "id": "fb092474ba89",
+   "not": "Trabzon'da çocuklarla gidilecek bir etkinlik."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "il": "hakkari",
- "guncelleme": "2026-12-28T13:58+03:00",
+ "guncelleme": "2026-12-29T13:33+03:00",
  "ilceler": [
   "Merkez",
   "Çukurca",
@@ -8,32 +8,8 @@
   "Şemdinli",
   "Yüksekova"
  ],
- "etkinlikler": [
-  {
-   "id": "73a7b3e36f10",
-   "baslik": "\"Öğrencinin Gözünden Yeni Yıl Konsepti İle Dilek Duvarı\" Etkinliği",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Zeynelbey Yerleşkesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": "Öğrenci",
-   "kaynak_ad": "Hakkari Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.hakkari.edu.tr/etkinlik/586/ogrencinin-gozunden-yeni-yil-konsepti-ile-dilek-duvari-etkinligi",
-   "gorsel": "https://hubis.hakkari.edu.tr/media/event/586/cover/thumb/481a515cca45431fa91c2df45824cb3c.webp"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Hakkari Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.hakkari.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -61,6 +37,13 @@
    "url": "https://www.hakkari.gov.tr",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari; etkinlik yok"
+  },
+  {
+   "ad": "Hakkari Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.hakkari.edu.tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Hakkari İl Kültür ve Turizm Müdürlüğü",

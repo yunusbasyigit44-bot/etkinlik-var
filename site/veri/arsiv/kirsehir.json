@@ -1,5 +1,37 @@
 [
  {
+  "id": "e60528f518ca",
+  "baslik": "Kırşehir Belediyesi Yılbaşı Pazarı Açılıyor",
+  "tarih": "2026-12-28",
+  "bitis": null,
+  "saat": "17:30",
+  "ilce": "Merkez",
+  "mekan": "Kırşehir Belediyesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Kırşehir Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-yilbasi-pazari-aciliyor",
+  "gorsel": null
+ },
+ {
+  "id": "b691dca02ae6",
+  "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"Biz Aşık Değiliz\"",
+  "tarih": "2026-12-28",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Kırşehir Belediyesi",
+  "kategori": "Geleneksel Müzik",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Kırşehir Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.kirsehir.bel.tr/etkinlikler/kirsehir-belediyesi-4-tiyatro-festivali-biz-asik-degiliz",
+  "gorsel": null
+ },
+ {
   "id": "2a6faefb16a1",
   "baslik": "Kırşehir Belediyesi 4. Tiyatro Festivali \"Hisse-i Şaiya\"",
   "tarih": "2026-12-26",

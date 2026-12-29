@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-28T14:06+03:00",
+ "guncelleme": "2026-12-29T13:40+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -10,6 +10,70 @@
   "Varto"
  ],
  "etkinlikler": [
+  {
+   "id": "333ed86c9ce1",
+   "baslik": "Sosyal Medya,Kuşaklar ve Evlilik",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/sosyal-medyakusaklar-ve-evlilik-9935",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798529575.jpg"
+  },
+  {
+   "id": "92f96c92c5b6",
+   "baslik": "Rektörümüz Cevaplıyor",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/rektorumuz-cevapliyor-9933",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798465265.jpg"
+  },
+  {
+   "id": "29cbe39d3c2d",
+   "baslik": "Kurum Ziyaretleri",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/kurum-ziyaretleri-9932",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798465205.jpg"
+  },
+  {
+   "id": "d97bbb7e83a3",
+   "baslik": "Yapay Zeka Destekli Akademik Yazım ve Araştırma",
+   "tarih": "2026-12-29",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Bilim & Teknoloji",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/yapay-zeka-destekli-akademik-yazim-ve-arastirma-9936",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798529959.jpg"
+  },
   {
    "id": "8f6797a11e14",
    "baslik": "Matematikten Öğrenen Makinelere: Derin Öğrenmede Türevin Rolü",
@@ -25,6 +89,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.alparslan.edu.tr/page/event/matematikten-ogrenen-makinelere-derin-ogrenmede-turevin-rolu-9904",
    "gorsel": "https://www.alparslan.edu.tr/images/event/1798012630.jpg"
+  },
+  {
+   "id": "8c16890749a2",
+   "baslik": "Alevi-Bektaşiliği Sivil Din üzerinden Okumak",
+   "tarih": "2026-12-30",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Muş Alparslan Üniversitesi",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Muş Alparslan Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.alparslan.edu.tr/page/event/alevi-bektasiligi-sivil-din-uzerinden-okumak-9934",
+   "gorsel": "https://www.alparslan.edu.tr/images/event/1798529478.jpg"
   },
   {
    "id": "31672fe36402",
@@ -64,7 +144,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {

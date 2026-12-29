@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-28T13:52+03:00",
+ "guncelleme": "2026-12-29T13:27+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -25,68 +25,20 @@
  ],
  "etkinlikler": [
   {
-   "id": "513ac7dff111",
-   "baslik": "Fakültemiz Projeleri Lansman Günü",
-   "tarih": "2026-12-28",
+   "id": "0595ba366554",
+   "baslik": "Rektörlük Kupası Salon Futbolu Müsabakaları",
+   "tarih": "2026-12-30",
    "bitis": null,
-   "saat": "05:00",
+   "saat": "12:00",
    "ilce": "Altıeylül",
-   "mekan": "BUBFA Lobi",
-   "kategori": "Diğer",
+   "mekan": "Burhan Erdayı Spor Salonu",
+   "kategori": "Spor",
    "ucretsiz": true,
-   "ozet": "Burhaniye Uygulamali Bilimler Fakültesi",
+   "ozet": "Sağlik Kültür Ve Spor Daire Başkanliği",
    "kaynak_ad": "Balıkesir Üniversitesi",
    "kaynak_tur": "universite",
    "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Lansman_1798204745.jpeg"
-  },
-  {
-   "id": "970d8e7facbe",
-   "baslik": "Kimyanın Genç Sesleri Araştırma Semineri Sunumları",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "09:30",
-   "ilce": "Altıeylül",
-   "mekan": "FEF",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Fef-Ki̇mya Bölümü",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Kimyan%C4%B1n_gen%C3%A7_sesleri-28.12.2026_1797933424.jpeg"
-  },
-  {
-   "id": "ebce0228b792",
-   "baslik": "Atölyeden Kürsüye",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Altıeylül",
-   "mekan": "Güzel Sanatlar Fakültesi Sanat Tarihi Salonu",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": "Güzel Sanatlar Fakültesi̇",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_at%C3%B6lyeden_k%C3%BCrs%C3%BCye__1798200253.jpeg"
-  },
-  {
-   "id": "1d96f7262740",
-   "baslik": "Vefatının 35. Yılında Gönenli Mehmet Efendi Paneli",
-   "tarih": "2026-12-28",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Altıeylül",
-   "mekan": "İlahiyat Fakültesi Hasan Basri Çantay Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "İlahiyat Fakültesi",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_Vefat%C4%B1n%C4%B1n_35._Y%C4%B1l%C4%B1nda_G%C3%B6nenli_Mehmet_Efendi_Paneli_1798177750.jpeg"
+   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-28_at_14.59.49_1798459475.jpeg"
   },
   {
    "id": "7a4b8d4bc093",
@@ -142,7 +94,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

@@ -1,5 +1,37 @@
 [
  {
+  "id": "bbe5146fbdd2",
+  "baslik": "Seramik Boyama",
+  "tarih": "2026-12-28",
+  "bitis": null,
+  "saat": "12:00",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4243",
+  "gorsel": null
+ },
+ {
+  "id": "33f0be72237e",
+  "baslik": "Vefatinin 90. Yilinda Mehmet Akif Ersoy'u Anlamak",
+  "tarih": "2026-12-28",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4242",
+  "gorsel": null
+ },
+ {
   "id": "b8802b3ce501",
   "baslik": "Hemsirelikte Etkili Anlatim ve Egitim Becerileri",
   "tarih": "2026-12-25",

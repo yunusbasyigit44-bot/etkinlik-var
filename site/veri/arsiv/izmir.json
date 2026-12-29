@@ -1,5 +1,37 @@
 [
  {
+  "id": "bc9482e9edf0",
+  "baslik": "Aziz Vukolos'ta Akustik Günler",
+  "tarih": "2026-12-28",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Konak",
+  "mekan": "Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)",
+  "kategori": "Konser",
+  "ucretsiz": null,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-23/31f44ebe-0c90-4661-8f48-b303f7e18683-gel23rdq.jpg"
+ },
+ {
+  "id": "5b7a1d225ee2",
+  "baslik": "Aassm 18. Yıl & Yeni Yıl Konseri “Luz Casal”",
+  "tarih": "2026-12-28",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Konak",
+  "mekan": "Ahmed Adnan Saygun Sanat Merkezi Büyük Salon",
+  "kategori": "Konser",
+  "ucretsiz": false,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-18/188df83c-03ae-428e-9698-25044fe319a3-opczx0xm.jpg"
+ },
+ {
   "id": "b9f6417ff5a6",
   "baslik": "Otobüs Durağında Üç Bencil",
   "tarih": "2026-12-27",
@@ -2046,6 +2078,22 @@
   "kaynak_tur": "kultur",
   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yalancinin-resmi",
   "gorsel": null
+ },
+ {
+  "id": "7cecc6b65b29",
+  "baslik": "3. Uluslararası Seramiğin Genç İzleri Seramik Yarışması Sergisi",
+  "tarih": "2026-12-04",
+  "bitis": "2026-12-28",
+  "saat": null,
+  "ilce": "Konak",
+  "mekan": "Ahmed Adnan Saygun Sanat Merkezi Üst Kat Doğu Galeri",
+  "kategori": "Sergi",
+  "ucretsiz": null,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-30/0a6ede05-be1f-4f07-a6d5-1d79ba31a3fd-tqfkgpxz.jpeg"
  },
  {
   "id": "46b2d8ec60d9",
