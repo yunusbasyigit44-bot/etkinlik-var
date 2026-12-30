@@ -1,5 +1,37 @@
 [
  {
+  "id": "4d2e0f008540",
+  "baslik": "2026-2027 Eğitim Öğretim Yılı Güz Yarıyılı Dekan-Öğrenci Buluşması",
+  "tarih": "2026-12-29",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Atakum",
+  "mekan": "Ondokuz Mayıs Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Söyleşi",
+  "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/2026-2027-egitim-ogretim-yili-guz-yariyili-dekan-ogrenci",
+  "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/chatgpt_gorseli_23_ara_2026_16_10_28.jpg"
+ },
+ {
+  "id": "5abe1f90e74f",
+  "baslik": "2026 Q1 Yayın Teşvik Ödül Töreni",
+  "tarih": "2026-12-29",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Atakum",
+  "mekan": "Ondokuz Mayıs Üniversitesi",
+  "kategori": "Anma / Tören",
+  "ucretsiz": true,
+  "ozet": "Tören",
+  "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/toren/2026-q1-yayin-tesvik-odul-toreni",
+  "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/q1_yayin_tesvik_odul_toreni_-sm-2026.jpg"
+ },
+ {
   "id": "607d6059800a",
   "baslik": "Yeni Yıl Konseri",
   "tarih": "2026-12-28",

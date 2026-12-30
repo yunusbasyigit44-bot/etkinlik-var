@@ -1,6 +1,6 @@
 {
  "il": "tekirdag",
- "guncelleme": "2026-12-29T13:44+03:00",
+ "guncelleme": "2026-12-30T14:27+03:00",
  "ilceler": [
   "Süleymanpaşa",
   "Çerkezköy",
@@ -15,22 +15,6 @@
   "Şarköy"
  ],
  "etkinlikler": [
-  {
-   "id": "8f440935238c",
-   "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "08:30",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Ziraat Konferans Salonu",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-ders/s/69407",
-   "gorsel": null
-  },
   {
    "id": "397e785c3c68",
    "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
@@ -176,54 +160,6 @@
    "gorsel": null
   },
   {
-   "id": "4b45c3a230ff",
-   "baslik": "İŞKUR Eğitim Programı",
-   "tarih": "2027-01-10",
-   "bitis": null,
-   "saat": "08:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Rektörlük Konf. Salonu",
-   "kategori": "Kariyer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/iskur-egitim-programi/s/73621",
-   "gorsel": null
-  },
-  {
-   "id": "9564ad7205f9",
-   "baslik": "Gıda Mühendisliği Bölümü \"Gıda İnovasyon Kümelenmesi Bilgilendirme Günü\"",
-   "tarih": "2027-01-10",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Rektörlük Konf. Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/gida-muhendisligi-bolumu-gida-inovasyon-kumelenmesi-bilgilendirme-gunu/s/73034",
-   "gorsel": null
-  },
-  {
-   "id": "9def25bd2a42",
-   "baslik": "İstekmun 2027",
-   "tarih": "2027-01-10",
-   "bitis": null,
-   "saat": "09:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Rektörlük Konf. Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/istekmun-2027/s/71865",
-   "gorsel": null
-  },
-  {
    "id": "a0b7da0db7db",
    "baslik": "Avrupa Tıp Öğrencileri Birliği (EMSA) \"Acil Müdahale ve Cerrahi Kongresi\"",
    "tarih": "2027-01-10",
@@ -238,6 +174,54 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://bhi.nku.edu.tr/haberler/avrupa-tip-ogrencileri-birligi-emsa-acil-mudahale-ve-cerrahi-kongresi/s/73652",
    "gorsel": null
+  },
+  {
+   "id": "dd6c8338fd8d",
+   "baslik": "İŞKUR Eğitim Programı",
+   "tarih": "2027-01-11",
+   "bitis": null,
+   "saat": "08:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Rektörlük Konf. Salonu",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/iskur-egitim-programi/s/73621",
+   "gorsel": null
+  },
+  {
+   "id": "9fef7118c19d",
+   "baslik": "Gıda Mühendisliği Bölümü \"Gıda İnovasyon Kümelenmesi Bilgilendirme Günü\"",
+   "tarih": "2027-01-11",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Rektörlük Konf. Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/gida-muhendisligi-bolumu-gida-inovasyon-kumelenmesi-bilgilendirme-gunu/s/73034",
+   "gorsel": null
+  },
+  {
+   "id": "17bad3fdda16",
+   "baslik": "İstekmun 2027",
+   "tarih": "2027-01-11",
+   "bitis": null,
+   "saat": "09:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Rektörlük Konf. Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/istekmun-2027/s/71865",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -245,7 +229,7 @@
    "ad": "Tekirdağ Namık Kemal Üniversitesi",
    "tur": "universite",
    "url": "https://bhi.nku.edu.tr/etkinlik",
-   "etkinlik_sayisi": 16,
+   "etkinlik_sayisi": 15,
    "durum": "çalışıyor"
   },
   {
@@ -253,7 +237,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -295,7 +279,7 @@
    "tur": "kultur",
    "url": "https://tekirdag.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Yıllık festivaller (Tekirdağ Kiraz, Şarköy, Rakı Festivali…)",

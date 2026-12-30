@@ -1,6 +1,6 @@
 {
  "il": "karaman",
- "guncelleme": "2026-12-29T13:46+03:00",
+ "guncelleme": "2026-12-30T14:38+03:00",
  "ilceler": [
   "Merkez",
   "Ayrancı",
@@ -10,54 +10,6 @@
   "Sarıveliler"
  ],
  "etkinlikler": [
-  {
-   "id": "ece32f5ec7e3",
-   "baslik": "Tiyatro Gösterimi",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4225",
-   "gorsel": null
-  },
-  {
-   "id": "7a7df84533a9",
-   "baslik": "Yapay Zeka & Görüntü Isleme: Modelden Buluta (AWS)",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Bilim & Teknoloji",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4244",
-   "gorsel": null
-  },
-  {
-   "id": "a9f23cb2a9a7",
-   "baslik": "Mum Boyama Etkinligi",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4245",
-   "gorsel": null
-  },
   {
    "id": "144f6c57e3a5",
    "baslik": "Iskur Egitimi",
@@ -112,7 +64,7 @@
    "ad": "Karamanoğlu Mehmetbey Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.kmu.edu.tr/index.aspx",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {
@@ -120,7 +72,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -148,7 +100,7 @@
    "tur": "kultur",
    "url": "https://karaman.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

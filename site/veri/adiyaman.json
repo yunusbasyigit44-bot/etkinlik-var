@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-12-29T13:23+03:00",
+ "guncelleme": "2026-12-30T13:17+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -13,22 +13,6 @@
   "Tut"
  ],
  "etkinlikler": [
-  {
-   "id": "ddd31234d9b8",
-   "baslik": "Deprem Sonrası Değerler ve Sosyal Sermaye Araştırması Proje Kapanış Çalıştayı",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "Merkez",
-   "mekan": "Mustafa V. Koç Konferans Salonu",
-   "kategori": "Akademik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/29/deprem-sonrasi-degerler-ve-sosyal-sermaye-arastirmasi-proje-kapanis-calistayi",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/29/deprem-sonrasi-degerler-ve-sosyal-sermaye-arastirmasi-proje-kapa/thumb/22%20deprem%20sonras%C4%B1%20%C3%A7al%C4%B1%C5%9Ftay%20son.jpg"
-  },
   {
    "id": "ccce06672ebb",
    "baslik": "Adıyaman Bilim Söyleşileri",
@@ -67,7 +51,7 @@
    "ad": "Adıyaman Üniversitesi",
    "tur": "universite",
    "url": "https://adiyaman.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {
@@ -96,14 +80,14 @@
    "tur": "kultur",
    "url": "https://adiyaman.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

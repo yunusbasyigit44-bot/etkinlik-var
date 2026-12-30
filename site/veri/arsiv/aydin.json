@@ -1,5 +1,37 @@
 [
  {
+  "id": "30788be4e921",
+  "baslik": "Öğrenci Oryantasyonu",
+  "tarih": "2026-12-29",
+  "bitis": null,
+  "saat": "13:15",
+  "ilce": "Efeler",
+  "mekan": "Atatürk Kongre Merkezi İsa Bey Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "Oryantasyon",
+  "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://haber.adu.edu.tr/etkinlik/ogrenci-oryantasyonu-2000148963",
+  "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261224121242-0H7A71CT0RV3X85KR131-000015205368084077196422.jpeg"
+ },
+ {
+  "id": "c38a4f795375",
+  "baslik": "Antrenörlük Bilimi ve Sanatı Bilimsel Bilgiden Saha Uygulamalarına",
+  "tarih": "2026-12-29",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Efeler",
+  "mekan": "Atatürk Kongre Merkezi İsa Bey Salonu",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Panel",
+  "kaynak_ad": "Aydın Adnan Menderes Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://haber.adu.edu.tr/etkinlik/antrenorluk-bilimi-ve-sanati-bilimsel-bilgiden-saha-uygulamalarina-2000148942",
+  "gorsel": "https://haber.adu.edu.tr/webfolders/etkinlik/kapak/20261223115539-BILIMIVESANATSONHALI-000003451571364110093109.png"
+ },
+ {
   "id": "0ae2dd0825d3",
   "baslik": "Geleneksel Türk Okçuluğu Tanıtım ve Uygulama Etkinliği",
   "tarih": "2026-12-28",

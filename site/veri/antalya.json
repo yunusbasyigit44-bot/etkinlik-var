@@ -1,6 +1,6 @@
 {
  "il": "antalya",
- "guncelleme": "2026-12-29T13:26+03:00",
+ "guncelleme": "2026-12-30T13:25+03:00",
  "ilceler": [
   "Akseki",
   "Aksu",
@@ -23,38 +23,6 @@
   "Serik"
  ],
  "etkinlikler": [
-  {
-   "id": "b2f50bbb9130",
-   "baslik": "Üç Kedi Bir Dilek",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Muratpaşa",
-   "mekan": "H.i.k.m. Sanat Galerisi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
-   "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
-  },
-  {
-   "id": "c2b28150dddd",
-   "baslik": "Üç Kedi Bir Dilek",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Muratpaşa",
-   "mekan": "H.i.k.m. Sanat Galerisi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
-   "gorsel": "veri/gorsel/dt-uc-kedi-bir-dilek.webp"
-  },
   {
    "id": "bb069e22ac1b",
    "baslik": "Kuşlar",
@@ -573,15 +541,15 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 24,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 22,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Akdeniz Üniversitesi",
@@ -644,7 +612,7 @@
    "tur": "kultur",
    "url": "https://antalya.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",

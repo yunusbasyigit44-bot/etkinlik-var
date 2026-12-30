@@ -1,6 +1,6 @@
 {
  "il": "kirikkale",
- "guncelleme": "2026-12-29T13:46+03:00",
+ "guncelleme": "2026-12-30T14:39+03:00",
  "ilceler": [
   "Merkez",
   "Bahşılı",
@@ -13,22 +13,6 @@
   "Yahşihan"
  ],
  "etkinlikler": [
-  {
-   "id": "abc7c095c7ad",
-   "baslik": "Sınav Haftası Boyunca Öğrencilerimize Çorba İkramı",
-   "tarih": "2027-01-01",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Yahşihan",
-   "mekan": "Kırıkkale Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Kırıkkale Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10179",
-   "gorsel": null
-  },
   {
    "id": "36bde5dc730e",
    "baslik": "Sınav Haftası Boyunca Öğrencilerimize Çorba İkramı",
@@ -172,6 +156,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10188",
    "gorsel": null
+  },
+  {
+   "id": "174987e31f99",
+   "baslik": "Kalite ve Akreditasyon Çalıştayı",
+   "tarih": "2027-01-19",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Yahşihan",
+   "mekan": "Kırıkkale Üniversitesi",
+   "kategori": "Akademik",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Kırıkkale Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.kku.edu.tr/Anasayfa/Etkinlik/Index/10190",
+   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -194,7 +194,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -222,7 +222,7 @@
    "tur": "kultur",
    "url": "https://kirikkale.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

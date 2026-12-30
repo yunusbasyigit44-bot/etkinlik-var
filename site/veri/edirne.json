@@ -1,6 +1,6 @@
 {
  "il": "edirne",
- "guncelleme": "2026-12-29T13:30+03:00",
+ "guncelleme": "2026-12-30T13:41+03:00",
  "ilceler": [
   "Merkez",
   "Enez",
@@ -68,7 +68,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 3,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "8 ilçe kaymakamlığı ve belediyeleri (Keşan, Uzunköprü…)",
@@ -96,7 +96,7 @@
    "tur": "kultur",
    "url": "https://edirne.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "105bc7fcebb5",
+  "baslik": "Cezaevinden Çalışma Hayatına / Konferans",
+  "tarih": "2026-12-29",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Merkez",
+  "mekan": "Hukuk Fakültesi Mavi Salon",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "KONFERANS",
+  "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://ebyu.edu.tr/etkinlik/cezaevinden-calisma-hayatina-konferans/",
+  "gorsel": null
+ },
+ {
   "id": "b46af6fd3c05",
   "baslik": "Üniversite Sanayi İşbirliği TÜBİTAK TEYDEB Destek Programı",
   "tarih": "2026-12-23",

@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-29T13:36+03:00",
+ "guncelleme": "2026-12-30T13:59+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -193,86 +193,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-08/875240de-09e6-4fba-8ab4-2a3ff7aa5c79-5jkitzrg.jpeg"
-  },
-  {
-   "id": "6201c6b52b93",
-   "baslik": "İzmir Yeni Yıl Festivali",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "17:30",
-   "ilce": "Konak",
-   "mekan": "Kültürpark Kaskatlı Havuz",
-   "kategori": "Festival",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-28/7bd35ef4-0a60-4117-b007-5430df04c6ad-epiikvmh.jpg"
-  },
-  {
-   "id": "3b792c36fae9",
-   "baslik": "İzBB Renkli Sesler Çocuk Korosu",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Konak",
-   "mekan": "Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)",
-   "kategori": "Çocuk",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-24/8a3da7e4-bd22-4b75-95bc-a96b994c5766-vojgpky5.jpg"
-  },
-  {
-   "id": "080accaa7a7d",
-   "baslik": "Kanlı Nigar",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
-   "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
-  },
-  {
-   "id": "715f7632de69",
-   "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
-   "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
-  },
-  {
-   "id": "84e65331b3b6",
-   "baslik": "Yeni Yıl Konseri",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
-   "kategori": "Konser",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-izdob",
-   "gorsel": "veri/gorsel/dob-3-104.webp"
   },
   {
    "id": "b1fbff3f8b3a",
@@ -528,7 +448,7 @@
    "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-26/b071b306-420c-46a7-9701-66fe58ae4e91-u4zvfv3k.jpeg"
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-30/99918543-5a9c-4d6c-b501-256cf28bad89-r2dl2vmn.jpg"
   },
   {
    "id": "6d5315b47b6b",
@@ -1288,22 +1208,22 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 39,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 37,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "tur": "belediye",
    "url": "https://kultursanat.izmir.bel.tr/",
-   "etkinlik_sayisi": 31,
+   "etkinlik_sayisi": 29,
    "durum": "çalışıyor"
   },
   {
    "ad": "Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
-   "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 7,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Bornova Belediyesi",
@@ -1380,7 +1300,7 @@
    "tur": "kultur",
    "url": "https://izmir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   }
  ]
 }

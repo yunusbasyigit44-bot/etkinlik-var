@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-29T13:42+03:00",
+ "guncelleme": "2026-12-30T14:21+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -21,38 +21,6 @@
   "Yakakent"
  ],
  "etkinlikler": [
-  {
-   "id": "4d2e0f008540",
-   "baslik": "2026-2027 Eğitim Öğretim Yılı Güz Yarıyılı Dekan-Öğrenci Buluşması",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Söyleşi",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/soylesi/2026-2027-egitim-ogretim-yili-guz-yariyili-dekan-ogrenci",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/chatgpt_gorseli_23_ara_2026_16_10_28.jpg"
-  },
-  {
-   "id": "5abe1f90e74f",
-   "baslik": "2026 Q1 Yayın Teşvik Ödül Töreni",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Atakum",
-   "mekan": "Ondokuz Mayıs Üniversitesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": "Tören",
-   "kaynak_ad": "Ondokuz Mayıs Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.omu.edu.tr/tr/icerik/omu-etkinlik-takvimi/toren/2026-q1-yayin-tesvik-odul-toreni",
-   "gorsel": "https://www.omu.edu.tr/sites/default/files/styles/etkinlik-afis/public/q1_yayin_tesvik_odul_toreni_-sm-2026.jpg"
-  },
   {
    "id": "5274b330ae6c",
    "baslik": "Hanım Olan Hizmetçi",
@@ -188,14 +156,7 @@
    "tur": "kultur",
    "url": "https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/6",
    "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Ondokuz Mayıs Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.omu.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 2,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Canik, İlkadım, Atakum, Tekkeköy belediyeleri",
@@ -209,7 +170,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -217,6 +178,13 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi yok"
+  },
+  {
+   "ad": "Ondokuz Mayıs Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.omu.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",
@@ -258,7 +226,7 @@
    "tur": "kultur",
    "url": "https://samsun.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Yıllık festivaller (Samsun Kültür Yolu, Uluslararası Samsun Tiyatro, Bafra Balık…)",

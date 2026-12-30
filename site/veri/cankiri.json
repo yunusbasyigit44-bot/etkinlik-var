@@ -1,6 +1,6 @@
 {
  "il": "cankiri",
- "guncelleme": "2026-12-29T13:29+03:00",
+ "guncelleme": "2026-12-30T13:36+03:00",
  "ilceler": [
   "Merkez",
   "Atkaracalar",
@@ -16,22 +16,6 @@
   "Yapraklı"
  ],
  "etkinlikler": [
-  {
-   "id": "439855f26eef",
-   "baslik": "UZEM'den EndNote Kaynak Yönetim Aracı Webinarı",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Çankırı Karatekin Üniversitesi",
-   "kategori": "Atölye",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Çankırı Karatekin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.karatekin.edu.tr/etkinlik/uzem-den-endnote-kaynak-yonetim-araci-webinari--8792",
-   "gorsel": "https://medya.karatekin.edu.tr/users/semihkuter/etkinlik/20261118_055358_cf35d5a89fbc4e7e855525e808a4cb9c.png"
-  },
   {
    "id": "b35f277b3417",
    "baslik": "Hemşirelik Eğitiminde Program Değerlendirme",
@@ -70,7 +54,7 @@
    "ad": "Çankırı Karatekin Üniversitesi",
    "tur": "universite",
    "url": "https://www.karatekin.edu.tr/tum-etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
@@ -78,7 +62,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",
@@ -134,7 +118,7 @@
    "tur": "kultur",
    "url": "https://cankiri.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   }
  ]
 }

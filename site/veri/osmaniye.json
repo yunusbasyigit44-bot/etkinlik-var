@@ -1,6 +1,6 @@
 {
  "il": "osmaniye",
- "guncelleme": "2026-12-29T13:48+03:00",
+ "guncelleme": "2026-12-30T14:49+03:00",
  "ilceler": [
   "Merkez",
   "Bahçe",
@@ -73,7 +73,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -108,7 +108,7 @@
    "tur": "kultur",
    "url": "https://osmaniye.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

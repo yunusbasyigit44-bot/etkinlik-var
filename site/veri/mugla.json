@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-29T13:39+03:00",
+ "guncelleme": "2026-12-30T14:13+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -34,22 +34,6 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
   },
   {
-   "id": "3d0961a33ff5",
-   "baslik": "Yoga ve Pilates Etkinliği",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "10:30",
-   "ilce": "Bodrum",
-   "mekan": "B.B Binnaz Karakaya Spor Salonu",
-   "kategori": "Sağlık",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2866/Yoga-Yoga_ve_Pilates_Etkinligi",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
-  },
-  {
    "id": "faf9f83bb2e8",
    "baslik": "2027 Bodrum Belediyesi Yeni Yıl Konseri-Göksel",
    "tarih": "2026-12-31",
@@ -64,6 +48,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2862/Konser-2027_Bodrum_Belediyesi_Yeni_Yil_Konseri-Goksel",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2862_1797506165.1578.jpeg"
+  },
+  {
+   "id": "f07c0664c187",
+   "baslik": "Mehmet Melengeç Pedasa da Yanan Çoban Ateşi İmza Günü",
+   "tarih": "2027-01-03",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Bodrum",
+   "mekan": "Ağaçlı Kafe Bitez Köy içi",
+   "kategori": "Edebiyat",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2870/Imza_Gunu-Mehmet_Melengec_Pedasa_da_Yanan_Coban_Atesi_Imza_Gunu",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2870_1798547450.0481.jpg"
   },
   {
    "id": "a82b898af680",
@@ -134,7 +134,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Fethiye Belediyesi",
@@ -197,7 +197,7 @@
    "tur": "kultur",
    "url": "https://mugla.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

@@ -1,6 +1,6 @@
 {
  "il": "istanbul",
- "guncelleme": "2026-12-29T13:35+03:00",
+ "guncelleme": "2026-12-30T13:56+03:00",
  "ilceler": [
   "Adalar",
   "Arnavutköy",
@@ -92,54 +92,6 @@
    "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/persona-4977e593-e094-4308-adae-f411d8008a0d.jpg"
   },
   {
-   "id": "0189660b5b73",
-   "baslik": "Muallak",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Şişli",
-   "mekan": "Mecidiyeköy Stüdyo Sahne",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/muallak",
-   "gorsel": "veri/gorsel/dt-muallak.jpg"
-  },
-  {
-   "id": "cd484c3b4c68",
-   "baslik": "Resmî Tarih",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Kadıköy",
-   "mekan": "Sinematek/Sinema Evi",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": "Arjantin’e demokrasinin geri gelmesinin ardından çekilen ve Yabancı Dilde En İyi Film Oscar’ı kazanan film, diktatörlüğün suçlarını doğrudan beyaz perdeye aktaran, Arjantin’in yakın geçmişiyle yüzleşmesini temsil eden il…",
-   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/resmi-tarih-29-12-26",
-   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/resmi-tarih-2e007458-f362-4838-98b8-d9088883414b.jpg"
-  },
-  {
-   "id": "5b225fe2e347",
-   "baslik": "Şerefe!",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Şişli",
-   "mekan": "Mecidiyeköy Büyük Sahne",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/serefe",
-   "gorsel": "veri/gorsel/dt-serefe.webp"
-  },
-  {
    "id": "e44c07e49b7c",
    "baslik": "Matematik Mühendisliği Bölüm Semineri",
    "tarih": "2026-12-30",
@@ -202,22 +154,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kahvaltiya-kalsana",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fb20a79f563f4b6a8e12a6a437be3a8d.jpg"
-  },
-  {
-   "id": "5bb0bb106287",
-   "baslik": "Yaşamak mı Yoksa Ölmek mi",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Üsküdar",
-   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yasamak-mi-yoksa-olmek-mi",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
   },
   {
    "id": "27136f384d8b",
@@ -314,22 +250,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kahvaltiya-kalsana",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fb20a79f563f4b6a8e12a6a437be3a8d.jpg"
-  },
-  {
-   "id": "2a2b71d4e1e8",
-   "baslik": "Yaşamak mı Yoksa Ölmek mi",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Üsküdar",
-   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yasamak-mi-yoksa-olmek-mi",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
   },
   {
    "id": "05ea67828266",
@@ -476,6 +396,22 @@
    "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/mmxxvii-f313a563-02ef-457e-b9ef-fa87402bbfbe.jpg"
   },
   {
+   "id": "4080fa9e8968",
+   "baslik": "Üstünde Ne Vardı?",
+   "tarih": "2027-01-02",
+   "bitis": "2027-01-15",
+   "saat": "11:00",
+   "ilce": "Kadıköy",
+   "mekan": "Barış Manço Kültür Merkezi",
+   "kategori": "Sergi",
+   "ucretsiz": true,
+   "ozet": "Cinsel şiddet sonrasında mağdura yöneltilen suçlayıcı ve sorgulayıcı yaklaşımların görünür kılınmasını, sorgulanmasını amaçlayan ve mağdurların deneyimlerini merkeze alan, kamusal bir farkındalık sergisidir.",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/ustunde-ne-vardi-2-15-1-27",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/ustunde-ne-vardi-fb809733-5a88-45b5-81a4-faf1998a9bec.jpg"
+  },
+  {
    "id": "031a837dd129",
    "baslik": "Fosforlu Cevriye",
    "tarih": "2027-01-02",
@@ -522,22 +458,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kahvaltiya-kalsana",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fb20a79f563f4b6a8e12a6a437be3a8d.jpg"
-  },
-  {
-   "id": "2b3334218f36",
-   "baslik": "Yaşamak mı Yoksa Ölmek mi",
-   "tarih": "2027-01-02",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Üsküdar",
-   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yasamak-mi-yoksa-olmek-mi",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
   },
   {
    "id": "f549675f5f58",
@@ -668,22 +588,6 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fb20a79f563f4b6a8e12a6a437be3a8d.jpg"
   },
   {
-   "id": "20557a5cc477",
-   "baslik": "Yaşamak mı Yoksa Ölmek mi",
-   "tarih": "2027-01-02",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Üsküdar",
-   "mekan": "Üsküdar Musahipzade Celal Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yasamak-mi-yoksa-olmek-mi",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
-  },
-  {
    "id": "21db75f0b3fb",
    "baslik": "Bir Ziyaret",
    "tarih": "2027-01-02",
@@ -764,6 +668,22 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fd4a810b6d064e90af2843e4f7db807e.jpg"
   },
   {
+   "id": "ab1c39a2e6ed",
+   "baslik": "Sesler Ülkesi",
+   "tarih": "2027-01-03",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Ümraniye",
+   "mekan": "Ümraniye Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sesler-ulkesi",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/8c9a70a8e1684ec49d05473be464f01e.jpg"
+  },
+  {
    "id": "45e439072e2f",
    "baslik": "Ketçaplı Spagetti",
    "tarih": "2027-01-03",
@@ -794,6 +714,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/masal",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fd4a810b6d064e90af2843e4f7db807e.jpg"
+  },
+  {
+   "id": "564183c2b9fc",
+   "baslik": "Sesler Ülkesi",
+   "tarih": "2027-01-03",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Ümraniye",
+   "mekan": "Ümraniye Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sesler-ulkesi",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/8c9a70a8e1684ec49d05473be464f01e.jpg"
   },
   {
    "id": "1f7f95e7ea73",
@@ -1212,6 +1148,22 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
   },
   {
+   "id": "77db2e720876",
+   "baslik": "Sesler Ülkesi",
+   "tarih": "2027-01-10",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Kağıthane",
+   "mekan": "Kağıthane Sadabad Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sesler-ulkesi",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/8c9a70a8e1684ec49d05473be464f01e.jpg"
+  },
+  {
    "id": "349c7e67c144",
    "baslik": "İnsandan Kaçan",
    "tarih": "2027-01-10",
@@ -1242,6 +1194,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/ketcapli-spagetti",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
+  },
+  {
+   "id": "d190fe2936a9",
+   "baslik": "Sesler Ülkesi",
+   "tarih": "2027-01-10",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Kağıthane",
+   "mekan": "Kağıthane Sadabad Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sesler-ulkesi",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/8c9a70a8e1684ec49d05473be464f01e.jpg"
   },
   {
    "id": "9b3fc4fcd589",
@@ -1324,22 +1292,6 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fb20a79f563f4b6a8e12a6a437be3a8d.jpg"
   },
   {
-   "id": "f7ad1d5e9007",
-   "baslik": "Yaşamak mı Yoksa Ölmek mi",
-   "tarih": "2027-01-13",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ümraniye",
-   "mekan": "Ümraniye Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yasamak-mi-yoksa-olmek-mi",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
-  },
-  {
    "id": "7312e9dc25b0",
    "baslik": "Nereye",
    "tarih": "2027-01-13",
@@ -1386,22 +1338,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kahvaltiya-kalsana",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fb20a79f563f4b6a8e12a6a437be3a8d.jpg"
-  },
-  {
-   "id": "64ebee4ff71d",
-   "baslik": "Yaşamak mı Yoksa Ölmek mi",
-   "tarih": "2027-01-14",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ümraniye",
-   "mekan": "Ümraniye Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yasamak-mi-yoksa-olmek-mi",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
   },
   {
    "id": "61eadc39d784",
@@ -1484,22 +1420,6 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fb20a79f563f4b6a8e12a6a437be3a8d.jpg"
   },
   {
-   "id": "17842a2f8cbc",
-   "baslik": "Yaşamak mı Yoksa Ölmek mi",
-   "tarih": "2027-01-15",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ümraniye",
-   "mekan": "Ümraniye Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yasamak-mi-yoksa-olmek-mi",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
-  },
-  {
    "id": "5facced3d334",
    "baslik": "Nereye",
    "tarih": "2027-01-15",
@@ -1578,22 +1498,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kahvaltiya-kalsana",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fb20a79f563f4b6a8e12a6a437be3a8d.jpg"
-  },
-  {
-   "id": "2ab99a2cd0a6",
-   "baslik": "Yaşamak mı Yoksa Ölmek mi",
-   "tarih": "2027-01-16",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Ümraniye",
-   "mekan": "Ümraniye Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yasamak-mi-yoksa-olmek-mi",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
   },
   {
    "id": "86d965e19ccb",
@@ -1692,22 +1596,6 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/fb20a79f563f4b6a8e12a6a437be3a8d.jpg"
   },
   {
-   "id": "5bef76b3da85",
-   "baslik": "Yaşamak mı Yoksa Ölmek mi",
-   "tarih": "2027-01-16",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Ümraniye",
-   "mekan": "Ümraniye Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "İBB Şehir Tiyatroları · Yetişkin Oyunu",
-   "kaynak_ad": "İBB Şehir Tiyatroları",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yasamak-mi-yoksa-olmek-mi",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/dd79c1c0295840918550446673fa80a0.jpg"
-  },
-  {
    "id": "2a8522c3352f",
    "baslik": "Nereye",
    "tarih": "2027-01-16",
@@ -1772,6 +1660,22 @@
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
   },
   {
+   "id": "7810e79e0fbe",
+   "baslik": "Sesler Ülkesi",
+   "tarih": "2027-01-17",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Kağıthane",
+   "mekan": "Kağıthane Sadabad Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sesler-ulkesi",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/8c9a70a8e1684ec49d05473be464f01e.jpg"
+  },
+  {
    "id": "47d65528f15d",
    "baslik": "Park",
    "tarih": "2027-01-17",
@@ -1802,6 +1706,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/ketcapli-spagetti",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/69d8d7d927ae4c40bc7c42c538a45a2a.jpg"
+  },
+  {
+   "id": "1884fa8448f7",
+   "baslik": "Sesler Ülkesi",
+   "tarih": "2027-01-17",
+   "bitis": null,
+   "saat": "16:00",
+   "ilce": "Kağıthane",
+   "mekan": "Kağıthane Sadabad Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "İBB Şehir Tiyatroları · Çocuk Oyunu",
+   "kaynak_ad": "İBB Şehir Tiyatroları",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sesler-ulkesi",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/IBB/TheatrePlay/8c9a70a8e1684ec49d05473be464f01e.jpg"
   },
   {
    "id": "63fffc6e1562",
@@ -2065,15 +1985,15 @@
    "ad": "İBB Şehir Tiyatroları",
    "tur": "belediye",
    "url": "https://sehirtiyatrolari.ibb.istanbul",
-   "etkinlik_sayisi": 56,
+   "etkinlik_sayisi": 53,
    "durum": "çalışıyor"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 50,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 48,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Kadıköy Belediyesi Kültür Sanat",
@@ -2087,13 +2007,13 @@
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
    "etkinlik_sayisi": 8,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "İstanbul Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.itu.edu.tr",
-   "etkinlik_sayisi": 1,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {
@@ -2164,7 +2084,7 @@
    "tur": "kultur",
    "url": "https://istanbul.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   }
  ]
 }

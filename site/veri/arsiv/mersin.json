@@ -1,5 +1,21 @@
 [
  {
+  "id": "84e65331b3b6",
+  "baslik": "Yeni Yıl Konseri",
+  "tarih": "2026-12-29",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Yenişehir",
+  "mekan": "Mersin Opera Büyük Sahne",
+  "kategori": "Konser",
+  "ucretsiz": false,
+  "ozet": "Devlet Opera ve Balesi",
+  "kaynak_ad": "Devlet Opera ve Balesi",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-mersin-dob",
+  "gorsel": null
+ },
+ {
   "id": "b565f669adc9",
   "baslik": "Mersin Üniversitesi Akademik Oda Orkestrası Yeni Yıl Konseri",
   "tarih": "2026-12-28",

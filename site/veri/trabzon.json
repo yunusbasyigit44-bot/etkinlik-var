@@ -1,6 +1,6 @@
 {
  "il": "trabzon",
- "guncelleme": "2026-12-29T13:45+03:00",
+ "guncelleme": "2026-12-30T14:30+03:00",
  "ilceler": [
   "Ortahisar",
   "Akçaabat",
@@ -23,70 +23,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "fb092474ba89",
-   "baslik": "Eldivenlerimi Kim Aldı?",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
-   "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
-  },
-  {
-   "id": "e624cea1b775",
-   "baslik": "Eldivenlerimi Kim Aldı?",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Ortahisar",
-   "mekan": "Haluk Ongan Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
-   "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
-  },
-  {
-   "id": "d7c3fa6afbe0",
-   "baslik": "There Was Poetry - A Chronicle of British Literature III",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Ortahisar",
-   "mekan": "KTÜ AKM",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.ktu.edu.tr/batidilleri/etkinlik/there-was-poetry-a-chronicle-of-british-literature-iii",
-   "gorsel": "https://www.ktu.edu.tr/slayt/etk/batidilleri_b86e1f5a73b2.jpg"
-  },
-  {
-   "id": "a0a0eb39f7ff",
-   "baslik": "Karadeniz’in Yeniden Jeopolitik Konumlanması: Güç Dengeleri, Deniz Güvenliği ve Avrasya’nın Değişen Stratejik Dinamikleri Webinarı",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "16:00",
-   "ilce": "Ortahisar",
-   "mekan": "Trabzon Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Trabzon Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3758",
-   "gorsel": "https://www.trabzon.edu.tr/storage/2026/12/25/6bb1ddb2-fc7a-449b-91b9-9328c7095fa3.jpeg"
-  },
-  {
    "id": "bfb69c13b5c2",
    "baslik": "Eldivenlerimi Kim Aldı?",
    "tarih": "2026-12-30",
@@ -101,6 +37,70 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
    "gorsel": "veri/gorsel/dt-eldivenlerimi-kim-aldi.jpg"
+  },
+  {
+   "id": "7e1503101aaa",
+   "baslik": "Aile Sohbetleri",
+   "tarih": "2026-12-31",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/aile-sohbetleri-5V",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_703fba1d331a.jpeg"
+  },
+  {
+   "id": "666a92594f4a",
+   "baslik": "Açık Ders Etkinliği I \"Modernleşme ve Din: İran Örneği\"",
+   "tarih": "2026-12-31",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Ortahisar",
+   "mekan": "Prof. Dr. Hikmet Öksüz Konferans Salonu",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/sosyoloji/etkinlik/acik-ders-etkinligi-i-modernlesme-ve-din-iran-ornegi",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/sosyoloji_1a112e3f7a35.jpg"
+  },
+  {
+   "id": "2727ecd6a7dd",
+   "baslik": "Bir Soru, Büyük Bir Hakikat: Nebe Suresinin İlk On Ayeti",
+   "tarih": "2026-12-31",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Ortahisar",
+   "mekan": "Radyo/TV",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/bir-soru-buyuk-bir-hakikat-nebe-suresinin-ilk-on-ayeti",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_5866f7568dba.jpg"
+  },
+  {
+   "id": "d820c438e21b",
+   "baslik": "Mavinin Derinliklerinde: Denizlerimizin Bugünü ve Geleceği",
+   "tarih": "2027-01-01",
+   "bitis": null,
+   "saat": "09:30",
+   "ilce": "Ortahisar",
+   "mekan": "KTÜ TV",
+   "kategori": "Diğer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.ktu.edu.tr/ark/etkinlik/mavinin-derinliklerinde-denizlerimizin-bugunu-ve-gelecegi",
+   "gorsel": "https://www.ktu.edu.tr/slayt/etk/ark_805e8c69def1.png"
   },
   {
    "id": "9731b7d9f8be",
@@ -389,6 +389,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
    "gorsel": "veri/gorsel/dt-siradan-kasabasi.webp"
+  },
+  {
+   "id": "97ff1550b447",
+   "baslik": "Mavi-Yeşil Dönüşüm Festivali",
+   "tarih": "2027-03-21",
+   "bitis": "2027-03-26",
+   "saat": "10:00",
+   "ilce": "Ortahisar",
+   "mekan": "Mahmut Goloğlu Kültür Merkezi",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Trabzon Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.trabzon.edu.tr/Etkinlik/3173",
+   "gorsel": "https://www.trabzon.edu.tr/storage/2026/3/13/9c3ba5a1-c1a4-45e5-a87e-26352911d3dd.png"
   }
  ],
  "kaynaklar": [
@@ -396,21 +412,21 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 20,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 18,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Karadeniz Teknik Üniversitesi",
    "tur": "universite",
    "url": "https://www.ktu.edu.tr",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {
    "ad": "Trabzon Üniversitesi",
    "tur": "universite",
    "url": "https://www.trabzon.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -460,7 +476,7 @@
    "tur": "kultur",
    "url": "https://trabzon.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Yıllık festivaller (Uluslararası Trabzon Film Festivali, Kadırga Yaylası Şenlikleri, Sera Gölü…)",

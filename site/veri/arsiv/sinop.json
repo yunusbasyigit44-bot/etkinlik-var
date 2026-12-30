@@ -1,5 +1,21 @@
 [
  {
+  "id": "dfdbf2193fde",
+  "baslik": "TÜBİTAK 1002 Proje Yazma Eğitimi",
+  "tarih": "2026-12-29",
+  "bitis": null,
+  "saat": "09:00",
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Atölye",
+  "ucretsiz": true,
+  "ozet": "Bilimsel Etkinlikler",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/tubitak-1002-proje-yazma-egitimi/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/tubitak.webp"
+ },
+ {
   "id": "5c8740b0fea0",
   "baslik": "Düşünce ve Tecrübe Buluşmaları: Hukuk, Demokrasi ve İnsan Hakları (Üniversite Buluşması)",
   "tarih": "2026-12-25",

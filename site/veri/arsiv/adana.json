@@ -1,5 +1,37 @@
 [
  {
+  "id": "b885a2bbf290",
+  "baslik": "Şekerpare",
+  "tarih": "2026-12-29",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Seyhan",
+  "mekan": "Ramazanoğlu Kültür Merkezi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları Adana",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
+  "gorsel": null
+ },
+ {
+  "id": "d76879f68fb7",
+  "baslik": "Karanlıkta Komedi",
+  "tarih": "2026-12-29",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Seyhan",
+  "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
+  "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
+ },
+ {
   "id": "f7b9c8f6bb91",
   "baslik": "Stres Yönetimi Eğitimi",
   "tarih": "2026-12-28",
@@ -14,6 +46,22 @@
   "kaynak_tur": "universite",
   "kaynak_url": "https://www.atu.edu.tr",
   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/221220261606_K_278_ad2721bc-add0-4c4b-9961-ccb945b27534.png"
+ },
+ {
+  "id": "16c5016b9638",
+  "baslik": "Türkiye'nin Yeni Yüzyılı",
+  "tarih": "2026-12-28",
+  "bitis": "2026-12-29",
+  "saat": "16:30",
+  "ilce": "Sarıçam",
+  "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": "Konferans",
+  "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.atu.edu.tr",
+  "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/221220261447_K_g_1_1eee67a4-c48e-4a7d-a53a-9fe7f3b407b0.jpeg"
  },
  {
   "id": "c9971ec4ea78",

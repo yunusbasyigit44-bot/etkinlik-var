@@ -1,5 +1,21 @@
 [
  {
+  "id": "8f440935238c",
+  "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
+  "tarih": "2026-12-29",
+  "bitis": null,
+  "saat": "08:30",
+  "ilce": "Süleymanpaşa",
+  "mekan": "Ziraat Konferans Salonu",
+  "kategori": "Geleneksel Müzik",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-ders/s/69407",
+  "gorsel": null
+ },
+ {
   "id": "713f8e965869",
   "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
   "tarih": "2026-12-28",

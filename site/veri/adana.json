@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-29T13:23+03:00",
+ "guncelleme": "2026-12-30T13:16+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -34,54 +34,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.atu.edu.tr",
    "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/281220261054_K_134_8441af40-e31c-4dc6-a82e-37356ed0d393.png"
-  },
-  {
-   "id": "16c5016b9638",
-   "baslik": "Türkiye'nin Yeni Yüzyılı",
-   "tarih": "2026-12-28",
-   "bitis": "2026-12-29",
-   "saat": "16:30",
-   "ilce": "Sarıçam",
-   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Konferans",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/221220261447_K_g_1_1eee67a4-c48e-4a7d-a53a-9fe7f3b407b0.jpeg"
-  },
-  {
-   "id": "b885a2bbf290",
-   "baslik": "Şekerpare",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Ramazanoğlu Kültür Merkezi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları Adana",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
-   "gorsel": "veri/gorsel/dt-sekerpare.jpg"
-  },
-  {
-   "id": "d76879f68fb7",
-   "baslik": "Karanlıkta Komedi",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Seyhan",
-   "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adana Büyükşehir Şehir Tiyatrosu",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
-   "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791887084_d8b3132659f6c55e1dc9.jpeg"
   },
   {
    "id": "34d99fbeaec6",
@@ -697,21 +649,14 @@
    "ad": "Devlet Tiyatroları Adana",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 20,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 19,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Adana Büyükşehir Şehir Tiyatrosu",
    "tur": "belediye",
    "url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 16,
-   "durum": "çalışıyor"
-  },
-  {
-   "ad": "Adana Alparslan Türkeş BTÜ",
-   "tur": "universite",
-   "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 15,
    "durum": "çalışıyor"
   },
   {
@@ -719,6 +664,13 @@
    "tur": "universite",
    "url": "https://www.cu.edu.tr",
    "etkinlik_sayisi": 3,
+   "durum": "çalışıyor"
+  },
+  {
+   "ad": "Adana Alparslan Türkeş BTÜ",
+   "tur": "universite",
+   "url": "https://www.atu.edu.tr",
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {
@@ -747,7 +699,7 @@
    "tur": "kultur",
    "url": "https://adana.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Altın Koza Film Festivali",

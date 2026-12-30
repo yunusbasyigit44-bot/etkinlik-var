@@ -1,6 +1,6 @@
 {
  "il": "kutahya",
- "guncelleme": "2026-12-29T13:38+03:00",
+ "guncelleme": "2026-12-30T14:08+03:00",
  "ilceler": [
   "Merkez",
   "Altıntaş",
@@ -40,7 +40,7 @@
    "tur": "kultur",
    "url": "https://kutahya.ktb.gov.tr",
    "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Belediye Şehir Tiyatrosu ve kültür merkezleri",

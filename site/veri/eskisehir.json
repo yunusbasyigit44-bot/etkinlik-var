@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-29T13:32+03:00",
+ "guncelleme": "2026-12-30T13:47+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -49,86 +49,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/uluslararasi-ogrenci-kulubu-oryantasyon-etkinlikleri-1797836646",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc67d385dc.png"
-  },
-  {
-   "id": "bb64c3dbab96",
-   "baslik": "İstanbul Gezisi",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "00:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Doğa & Gezi",
-   "ucretsiz": true,
-   "ozet": "Geziler ve Turlar",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/istanbul-gezisi-1795768845",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc5492b5d0.png"
-  },
-  {
-   "id": "983fa527fb7c",
-   "baslik": "Çocuk Haklarını Savunan Projeler",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Sergiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/cocuk-haklarini-savunan-projeler-1796984516",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb6a123d40.jpg"
-  },
-  {
-   "id": "bea358fb3956",
-   "baslik": "Semih Tercan & Serla Balkarlı \"Viyola & Piyano Resitali",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/semih-tercan-and-serla-balkarli-viyola-and-piyano-resitali-1798093646",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2cb6afb20a1.jpg"
-  },
-  {
-   "id": "03296d6c1823",
-   "baslik": "Yaylı&Piyano Anasanat Dalı Oda Müziği Konseri",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-1-1795159534",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bd257ed281.jpg"
-  },
-  {
-   "id": "8e7affc54f1a",
-   "baslik": "Anadolu'nun Türküsü Yeni Yıl Konseri",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/ogrenci-turk-halk-muzigi-konseri-1790075082",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb742da25f.jpeg"
   },
   {
    "id": "807526262368",
@@ -403,6 +323,22 @@
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b32183271bde.jpg"
   },
   {
+   "id": "356670b9f626",
+   "baslik": "Akademik Dergi Ekosistemini Anlamak: Genç Araştırmacılar için Yol Haritası",
+   "tarih": "2027-01-27",
+   "bitis": null,
+   "saat": "13:00",
+   "ilce": "Tepebaşı",
+   "mekan": "Anadolu Üniversitesi",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Seminerler",
+   "kaynak_ad": "Anadolu Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/akademik-dergi-ekosistemini-anlamak-genc-arastirmacilar-icin-yol-haritasi-1798552453",
+   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b33bb6527a87.jpg"
+  },
+  {
    "id": "38bab792e2f3",
    "baslik": "Editörün Masasından Hakemin Önüne: Dergi Seçiminden Yapay Zeka Beyanına Yayın Sürecinin İncelikleri",
    "tarih": "2027-02-17",
@@ -552,7 +488,7 @@
    "ad": "Anadolu Üniversitesi",
    "tur": "universite",
    "url": "https://www.anadolu.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 33,
+   "etkinlik_sayisi": 29,
    "durum": "çalışıyor"
   },
   {
@@ -560,7 +496,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Eskişehir Büyükşehir Belediyesi",
@@ -595,7 +531,7 @@
    "tur": "kultur",
    "url": "https://eskisehir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Eskişehir Şehir Tiyatroları",

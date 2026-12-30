@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-12-29T13:28+03:00",
+ "guncelleme": "2026-12-30T13:34+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -102,41 +102,9 @@
    "gorsel": null
   },
   {
-   "id": "83da21ebd4d6",
-   "baslik": "Bencil Dev",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
-   "gorsel": "veri/gorsel/dt-bencil-dev.jpg"
-  },
-  {
-   "id": "6f79ea3818e3",
-   "baslik": "Bencil Dev",
-   "tarih": "2026-12-29",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Osmangazi",
-   "mekan": "Ahmet Vefik Paşa Sahnesi",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
-   "gorsel": "veri/gorsel/dt-bencil-dev.jpg"
-  },
-  {
-   "id": "3adc6b483b56",
+   "id": "0979ce6e1d70",
    "baslik": "Nilüfer Yeni Yıl Festivali",
-   "tarih": "2026-12-29",
+   "tarih": "2026-12-30",
    "bitis": null,
    "saat": "19:00",
    "ilce": "Nilüfer",
@@ -146,8 +114,8 @@
    "ozet": null,
    "kaynak_ad": "Nilüfer Belediyesi",
    "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivali78OQT",
-   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5232.jpg"
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliFQOSL",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5238.jpg"
   },
   {
    "id": "160495df68bf",
@@ -164,6 +132,38 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11958/%C3%BCniversite-tan%C4%B1t%C4%B1m-program%C4%B1",
    "gorsel": null
+  },
+  {
+   "id": "070191fda5c4",
+   "baslik": "Nilüfer Yeni Yıl Festivali",
+   "tarih": "2026-12-31",
+   "bitis": null,
+   "saat": "21:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliVAIND",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5239.jpg"
+  },
+  {
+   "id": "7632ae2d9616",
+   "baslik": "Nilüfer Yeni Yıl Festivali",
+   "tarih": "2026-12-31",
+   "bitis": null,
+   "saat": "22:00",
+   "ilce": "Nilüfer",
+   "mekan": "Nilüfer",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Nilüfer Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliOQRP4",
+   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5240.jpg"
   },
   {
    "id": "177eb71c63ce",
@@ -747,8 +747,8 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 26,
-   "durum": "çalışıyor"
+   "etkinlik_sayisi": 24,
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Bursa Teknik Üniversitesi",
@@ -758,18 +758,18 @@
    "durum": "çalışıyor"
   },
   {
+   "ad": "Nilüfer Belediyesi",
+   "tur": "belediye",
+   "url": "https://www.nilufer.bel.tr/etkinlikler",
+   "etkinlik_sayisi": 6,
+   "durum": "çalışıyor"
+  },
+  {
    "ad": "Bursa Büyükşehir Belediyesi (kültür-sanat, sergiler)",
    "tur": "belediye",
    "url": "https://www.bursa.bel.tr",
    "etkinlik_sayisi": 5,
    "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
-  {
-   "ad": "Nilüfer Belediyesi",
-   "tur": "belediye",
-   "url": "https://www.nilufer.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 4,
-   "durum": "çalışıyor"
   },
   {
    "ad": "Bursa Büyükşehir Şehir Tiyatrosu",
@@ -804,7 +804,7 @@
    "tur": "kultur",
    "url": "https://bursa.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gemlik, Mudanya, İnegöl, İznik belediyeleri",

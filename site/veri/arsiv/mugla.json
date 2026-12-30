@@ -1,5 +1,21 @@
 [
  {
+  "id": "3d0961a33ff5",
+  "baslik": "Yoga ve Pilates Etkinliği",
+  "tarih": "2026-12-29",
+  "bitis": null,
+  "saat": "10:30",
+  "ilce": "Bodrum",
+  "mekan": "B.B Binnaz Karakaya Spor Salonu",
+  "kategori": "Sağlık",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bodrum Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2866/Yoga-Yoga_ve_Pilates_Etkinligi",
+  "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg"
+ },
+ {
   "id": "5e62ad812602",
   "baslik": "İş Süreçlerinde Verimli ve Sorumlu Yapay Zekâ Kullanımı",
   "tarih": "2026-12-28",

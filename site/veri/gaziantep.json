@@ -1,6 +1,6 @@
 {
  "il": "gaziantep",
- "guncelleme": "2026-12-29T13:33+03:00",
+ "guncelleme": "2026-12-30T13:48+03:00",
  "ilceler": [
   "Şahinbey",
   "Şehitkamil",
@@ -26,7 +26,7 @@
    "ozet": "Şenlik",
    "kaynak_ad": "Gaziantep Büyükşehir Belediyesi",
    "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler/gbb-sehir-tiyatrosu-somestir-tatili-cocuk-tiyatro-senligi-1544",
+   "kaynak_url": "https://gaziantep.bel.tr/tr/basin/etkinlikler/gbb-sehir-tiyatrosu-somestir-tatili-cocuk-tiyatro-senligi-1544",
    "gorsel": "https://dosya.gaziantep.bel.tr/uploads/new/2026/12/a391e491-c9fc-43cb-8a9e-a3ba93555040_original.jpg"
   }
  ],
@@ -43,7 +43,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gaziantep Valiliği ve 9 ilçe kaymakamlığı",
@@ -64,7 +64,7 @@
    "tur": "kultur",
    "url": "https://gaziantep.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ad": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
