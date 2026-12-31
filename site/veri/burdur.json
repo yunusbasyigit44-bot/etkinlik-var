@@ -1,6 +1,6 @@
 {
  "il": "burdur",
- "guncelleme": "2026-12-30T13:32+03:00",
+ "guncelleme": "2026-12-31T13:12+03:00",
  "ilceler": [
   "Merkez",
   "Ağlasun",
@@ -14,48 +14,8 @@
   "Tefenni",
   "Yeşilova"
  ],
- "etkinlikler": [
-  {
-   "id": "f5a23933b881",
-   "baslik": "Mecazdan Hakikate Sûfiyâne Şarkılar",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "11:00",
-   "ilce": "Merkez",
-   "mekan": "Diş Hekimliği Fakültesi Konferans Salonu",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13865/1/mecazdan-hakikate-sfiyne-sarkilar",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13865/4_13865_2026-12-24-14-20-48-319417_thumb.webp"
-  },
-  {
-   "id": "9a7fe2973140",
-   "baslik": "Tiyatro Gösterisi",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "İİBF Konferans Salonu",
-   "kategori": "Tiyatro",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mehmetakif.edu.tr/content/13914/1/tiyatro-gosterisi",
-   "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13914/4_13914_2026-12-28-16-48-46-515671_thumb.webp"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.mehmetakif.edu.tr/",
-   "etkinlik_sayisi": 2,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "10 ilçe kaymakamlığı",
    "tur": "kaymakamlik",
@@ -78,6 +38,13 @@
    "durum": "konser/tiyatro duyuruları var ama tarih sadece afişin görselinde; otomatik okunmuyor"
   },
   {
+   "ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.mehmetakif.edu.tr/",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+  },
+  {
    "ad": "Burdur Valiliği",
    "tur": "valilik",
    "url": "https://www.burdur.gov.tr",
@@ -89,14 +56,14 @@
    "tur": "kultur",
    "url": "https://burdur.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

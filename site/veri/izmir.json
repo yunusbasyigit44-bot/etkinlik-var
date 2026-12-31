@@ -1,6 +1,6 @@
 {
  "il": "izmir",
- "guncelleme": "2026-12-30T13:59+03:00",
+ "guncelleme": "2026-12-31T13:21+03:00",
  "ilceler": [
   "Aliağa",
   "Balçova",
@@ -131,22 +131,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-24/5f787e4f-c93d-4172-96b3-f31732979b04-wyeaqqrc.jpeg"
   },
   {
-   "id": "97d390d77140",
-   "baslik": "Yeni Yıl Festivali Sahne Programı",
-   "tarih": "2026-12-04",
-   "bitis": "2026-12-31",
-   "saat": "17:30",
-   "ilce": "Konak",
-   "mekan": "Kültürpark",
-   "kategori": "Festival",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-01/c5814d46-d914-46b6-8471-56706dcc075f-pd0mh0ri.jpg"
-  },
-  {
    "id": "6c02d6a8e260",
    "baslik": "Yeniden Sinematek / Sergi: Elhamra 100 Yaşında 1926 – 2026",
    "tarih": "2026-12-10",
@@ -193,70 +177,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-08/875240de-09e6-4fba-8ab4-2a3ff7aa5c79-5jkitzrg.jpeg"
-  },
-  {
-   "id": "b1fbff3f8b3a",
-   "baslik": "İzmir Yeni Yıl Festivali",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "17:30",
-   "ilce": "Konak",
-   "mekan": "Kültürpark Kaskatlı Havuz",
-   "kategori": "Festival",
-   "ucretsiz": null,
-   "ozet": null,
-   "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-28/24743a88-a2ae-455a-9ca6-288a03f84eef-a1cystfn.jpg"
-  },
-  {
-   "id": "9f8ca515264f",
-   "baslik": "Kanlı Nigar",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
-   "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
-  },
-  {
-   "id": "b2259c351ec1",
-   "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
-   "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
-  },
-  {
-   "id": "ebc5e6a2c164",
-   "baslik": "Yeni Yıl Konseri",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
-   "kategori": "Konser",
-   "ucretsiz": false,
-   "ozet": "Devlet Opera ve Balesi",
-   "kaynak_ad": "Devlet Opera ve Balesi",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://biletinial.com/opera-bale/yeni-yil-konseri-izdob",
-   "gorsel": "veri/gorsel/dob-3-104.webp"
   },
   {
    "id": "af4aa156607c",
@@ -355,22 +275,6 @@
    "gorsel": "veri/gorsel/dob-3-252.webp"
   },
   {
-   "id": "ed3db77b9453",
-   "baslik": "Kafkas Tebeşir Dairesi",
-   "tarih": "2027-01-05",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
-   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
-  },
-  {
    "id": "b7756a2b6a35",
    "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
    "tarih": "2027-01-05",
@@ -385,6 +289,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
+  },
+  {
+   "id": "ed3db77b9453",
+   "baslik": "Kafkas Tebeşir Dairesi",
+   "tarih": "2027-01-05",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
   },
   {
    "id": "7560e72d9d84",
@@ -451,22 +371,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-30/99918543-5a9c-4d6c-b501-256cf28bad89-r2dl2vmn.jpg"
   },
   {
-   "id": "6d5315b47b6b",
-   "baslik": "Kafkas Tebeşir Dairesi",
-   "tarih": "2027-01-06",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
-   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
-  },
-  {
    "id": "57118d068661",
    "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
    "tarih": "2027-01-06",
@@ -481,6 +385,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
+  },
+  {
+   "id": "6d5315b47b6b",
+   "baslik": "Kafkas Tebeşir Dairesi",
+   "tarih": "2027-01-06",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
   },
   {
    "id": "ee61fbfb0826",
@@ -515,22 +435,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-23/f9528509-8226-43d5-b139-4cb9b4ae6230-0y1tlhlr.jpeg"
   },
   {
-   "id": "fd9c91db131b",
-   "baslik": "Kafkas Tebeşir Dairesi",
-   "tarih": "2027-01-07",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
-   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
-  },
-  {
    "id": "13fcdfcf3a32",
    "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
    "tarih": "2027-01-07",
@@ -545,6 +449,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
+  },
+  {
+   "id": "fd9c91db131b",
+   "baslik": "Kafkas Tebeşir Dairesi",
+   "tarih": "2027-01-07",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
   },
   {
    "id": "cf73da2e18ca",
@@ -563,22 +483,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-28/5f2bbdb7-63bc-401b-91cd-75d279616f12-l0g05rzx.jpeg"
   },
   {
-   "id": "2833c671f5a2",
-   "baslik": "Kafkas Tebeşir Dairesi",
-   "tarih": "2027-01-08",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
-   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
-  },
-  {
    "id": "108e892d9c02",
    "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
    "tarih": "2027-01-08",
@@ -593,6 +497,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
+  },
+  {
+   "id": "2833c671f5a2",
+   "baslik": "Kafkas Tebeşir Dairesi",
+   "tarih": "2027-01-08",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
   },
   {
    "id": "f60a667de3a1",
@@ -659,22 +579,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-23/6d2e6b44-070a-4cbb-b473-8855d79dc4b9-fjvpgf5f.jpeg"
   },
   {
-   "id": "5e4c03fbcc80",
-   "baslik": "Kafkas Tebeşir Dairesi",
-   "tarih": "2027-01-09",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
-   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
-  },
-  {
    "id": "5fca51854aee",
    "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
    "tarih": "2027-01-09",
@@ -689,6 +593,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
+  },
+  {
+   "id": "5e4c03fbcc80",
+   "baslik": "Kafkas Tebeşir Dairesi",
+   "tarih": "2027-01-09",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
   },
   {
    "id": "3c4627ccf4c3",
@@ -707,22 +627,6 @@
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-28/5f2bbdb7-63bc-401b-91cd-75d279616f12-l0g05rzx.jpeg"
   },
   {
-   "id": "f3c004e88a5a",
-   "baslik": "Kafkas Tebeşir Dairesi",
-   "tarih": "2027-01-09",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
-   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
-  },
-  {
    "id": "d856c3bb2a69",
    "baslik": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
    "tarih": "2027-01-09",
@@ -737,6 +641,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
    "gorsel": "veri/gorsel/dt-rustemoglu-cemalin-tuhaf-hikayesi.jpg"
+  },
+  {
+   "id": "f3c004e88a5a",
+   "baslik": "Kafkas Tebeşir Dairesi",
+   "tarih": "2027-01-09",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
   },
   {
    "id": "7fc3a5b55249",
@@ -835,6 +755,22 @@
    "gorsel": "veri/gorsel/dob-3-3349.webp"
   },
   {
+   "id": "8c6a39dfb202",
+   "baslik": "Pamira ve Ağustos Böceği",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/tr-tr/opera-bale/pamira-ve-agustos-bocegi-izmir-dob",
+   "gorsel": "veri/gorsel/dob-3-3349.webp"
+  },
+  {
    "id": "73d60467e181",
    "baslik": "İzBB Klasik Türk Müziği Korosu",
    "tarih": "2027-01-12",
@@ -849,6 +785,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-28/09b93827-a14a-4778-9986-86ec008444a3-rgtiq43t.jpg"
+  },
+  {
+   "id": "13d4379879ba",
+   "baslik": "Kanlı Nigar",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
+   "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
   },
   {
    "id": "18044c49a68d",
@@ -867,9 +819,25 @@
    "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
   },
   {
-   "id": "13d4379879ba",
-   "baslik": "Kanlı Nigar",
+   "id": "80a2a772c7dc",
+   "baslik": "Fındıkkıran",
    "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Bornova",
+   "mekan": "Bornova Kültür ve Sanat Merkezi Necdet Aydın Salonu",
+   "kategori": "Opera & Bale",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://biletinial.com/opera-bale/findikkiran-izdob",
+   "gorsel": "veri/gorsel/dob-3-103.jpg"
+  },
+  {
+   "id": "2c19b512a8ee",
+   "baslik": "Kanlı Nigar",
+   "tarih": "2027-01-13",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Bornova",
@@ -899,22 +867,6 @@
    "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
   },
   {
-   "id": "2c19b512a8ee",
-   "baslik": "Kanlı Nigar",
-   "tarih": "2027-01-13",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Bornova",
-   "mekan": "Bornova Kültür ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
-   "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
-  },
-  {
    "id": "b0782b314167",
    "baslik": "YENİDEN SİNEMATEK OCAK 2027 / “Vicdanın Sesi” - Demir Dev",
    "tarih": "2027-01-14",
@@ -929,22 +881,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-23/16c6b139-0a8b-4057-a3c7-2523584300cb-2ioc25jf.jpeg"
-  },
-  {
-   "id": "6b4e89a49ab8",
-   "baslik": "Kafkas Tebeşir Dairesi",
-   "tarih": "2027-01-14",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
-   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
   },
   {
    "id": "d783782df752",
@@ -963,9 +899,9 @@
    "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
   },
   {
-   "id": "fd56a14c38a8",
+   "id": "6b4e89a49ab8",
    "baslik": "Kafkas Tebeşir Dairesi",
-   "tarih": "2027-01-15",
+   "tarih": "2027-01-14",
    "bitis": null,
    "saat": "20:00",
    "ilce": "Karşıyaka",
@@ -995,6 +931,22 @@
    "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
   },
   {
+   "id": "fd56a14c38a8",
+   "baslik": "Kafkas Tebeşir Dairesi",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
+  },
+  {
    "id": "65ba3fc961ba",
    "baslik": "BEDRİ KARAYAĞMURLAR- Mekanın Çoğul Kurgusu Karma Sergi",
    "tarih": "2027-01-15",
@@ -1009,22 +961,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.izmir.bel.tr/",
    "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-29/a2b52201-5a19-41cd-86a6-9507cc28caba-aw2b0yq1.jpg"
-  },
-  {
-   "id": "dce5bdab2ce9",
-   "baslik": "Kafkas Tebeşir Dairesi",
-   "tarih": "2027-01-16",
-   "bitis": null,
-   "saat": "15:00",
-   "ilce": "Karşıyaka",
-   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
-   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
   },
   {
    "id": "131a9393f5a0",
@@ -1043,11 +979,11 @@
    "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
   },
   {
-   "id": "5051ef2e9688",
+   "id": "dce5bdab2ce9",
    "baslik": "Kafkas Tebeşir Dairesi",
    "tarih": "2027-01-16",
    "bitis": null,
-   "saat": "20:00",
+   "saat": "15:00",
    "ilce": "Karşıyaka",
    "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
    "kategori": "Tiyatro",
@@ -1073,6 +1009,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
    "gorsel": "veri/gorsel/dt-kanli-nigar.webp"
+  },
+  {
+   "id": "5051ef2e9688",
+   "baslik": "Kafkas Tebeşir Dairesi",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Karşıyaka",
+   "mekan": "Karşıyaka Ragıp Haykır Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+   "gorsel": "veri/gorsel/dt-kafkas-tebesir-dairesi.webp"
   },
   {
    "id": "89e10a111134",
@@ -1208,22 +1160,22 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 37,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 35,
+   "durum": "çalışıyor"
   },
   {
    "ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
    "tur": "belediye",
    "url": "https://kultursanat.izmir.bel.tr/",
-   "etkinlik_sayisi": 29,
+   "etkinlik_sayisi": 27,
    "durum": "çalışıyor"
   },
   {
    "ad": "Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
-   "etkinlik_sayisi": 7,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 8,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Bornova Belediyesi",
@@ -1300,7 +1252,7 @@
    "tur": "kultur",
    "url": "https://izmir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   }
  ]
 }

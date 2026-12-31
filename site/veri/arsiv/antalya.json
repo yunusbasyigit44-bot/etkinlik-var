@@ -1,5 +1,37 @@
 [
  {
+  "id": "bb069e22ac1b",
+  "baslik": "Kuşlar",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "20:00",
+  "ilce": "Muratpaşa",
+  "mekan": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+  "kategori": "Tiyatro",
+  "ucretsiz": false,
+  "ozet": "Devlet Tiyatroları",
+  "kaynak_ad": "Devlet Tiyatroları",
+  "kaynak_tur": "kultur",
+  "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/kuslar",
+  "gorsel": null
+ },
+ {
+  "id": "d65acc62a5f3",
+  "baslik": "Spor Bilimleri Fakültesi \"Ben Mezunum Bana Sor\" Etkinliği",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Konyaaltı",
+  "mekan": "Akdeniz Üniversitesi, Spor Bilimleri Fakültesi, Prof. Dr. M. Kamil Özer Konferans Salonu",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Akdeniz Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.akdeniz.edu.tr/tr/etkinlik/spor_bilimleri_fakultesi_ben_mezunum_bana_sor_etkinligi-5910",
+  "gorsel": null
+ },
+ {
   "id": "b2f50bbb9130",
   "baslik": "Üç Kedi Bir Dilek",
   "tarih": "2026-12-29",

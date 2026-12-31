@@ -1,6 +1,6 @@
 {
  "il": "eskisehir",
- "guncelleme": "2026-12-30T13:47+03:00",
+ "guncelleme": "2026-12-31T13:17+03:00",
  "ilceler": [
   "Odunpazarı",
   "Tepebaşı",
@@ -49,22 +49,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/uluslararasi-ogrenci-kulubu-oryantasyon-etkinlikleri-1797836646",
    "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc67d385dc.png"
-  },
-  {
-   "id": "807526262368",
-   "baslik": "Yaylı&Piyano Anasanat Dalı Oda Müziği Konseri",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Tepebaşı",
-   "mekan": "Anadolu Üniversitesi",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": "Konser ve Dinletiler",
-   "kaynak_ad": "Anadolu Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-2-1795159477",
-   "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bd29067996.jpg"
   },
   {
    "id": "8e37e4252f22",
@@ -488,7 +472,7 @@
    "ad": "Anadolu Üniversitesi",
    "tur": "universite",
    "url": "https://www.anadolu.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 29,
+   "etkinlik_sayisi": 28,
    "durum": "çalışıyor"
   },
   {
@@ -496,7 +480,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Eskişehir Büyükşehir Belediyesi",
@@ -531,7 +515,7 @@
    "tur": "kultur",
    "url": "https://eskisehir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Eskişehir Şehir Tiyatroları",

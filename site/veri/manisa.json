@@ -1,6 +1,6 @@
 {
  "il": "manisa",
- "guncelleme": "2026-12-30T14:10+03:00",
+ "guncelleme": "2026-12-31T13:24+03:00",
  "ilceler": [
   "Ahmetli",
   "Akhisar",
@@ -20,32 +20,8 @@
   "Turgutlu",
   "Yunusemre"
  ],
- "etkinlikler": [
-  {
-   "id": "31ca313cc1bf",
-   "baslik": "Buselik Faslı",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "13:30",
-   "ilce": "Yunusemre",
-   "mekan": "MCBÜ Sinema Salonu",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/buselik-fasli#baslangic",
-   "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261223161449820-3RD8R.jpg"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Manisa Celal Bayar Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.mcbu.edu.tr",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Akhisar, Turgutlu, Salihli, Soma belediyeleri",
    "tur": "belediye",
@@ -68,6 +44,13 @@
    "durum": "hata: <urlopen error timed out>"
   },
   {
+   "ad": "Manisa Celal Bayar Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.mcbu.edu.tr",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+  },
+  {
    "ad": "Manisa Mesir Macunu Festivali (Mart), Uluslararası Spil Festivali…",
    "tur": "diger",
    "url": null,
@@ -86,7 +69,7 @@
    "tur": "kultur",
    "url": "https://manisa.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

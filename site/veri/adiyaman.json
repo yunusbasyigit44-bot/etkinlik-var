@@ -1,6 +1,6 @@
 {
  "il": "adiyaman",
- "guncelleme": "2026-12-30T13:17+03:00",
+ "guncelleme": "2026-12-31T13:08+03:00",
  "ilceler": [
   "Merkez",
   "Besni",
@@ -13,22 +13,6 @@
   "Tut"
  ],
  "etkinlikler": [
-  {
-   "id": "ccce06672ebb",
-   "baslik": "Adıyaman Bilim Söyleşileri",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "10:00",
-   "ilce": "Merkez",
-   "mekan": "Adıyaman Fen Lisesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Adıyaman Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/30/adiyaman-bilim-soylesileri",
-   "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/30/adiyaman-bilim-soylesileri/thumb/whatsapp%20%C4%B1mage%202026-12-25%20at%2015.51.30.jpeg"
-  },
   {
    "id": "325c424740b4",
    "baslik": "Tarım Öğretiminin 181. Yılı Kutlaması",
@@ -51,7 +35,7 @@
    "ad": "Adıyaman Üniversitesi",
    "tur": "universite",
    "url": "https://adiyaman.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -80,14 +64,14 @@
    "tur": "kultur",
    "url": "https://adiyaman.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "807526262368",
+  "baslik": "Yaylı&Piyano Anasanat Dalı Oda Müziği Konseri",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "18:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Konser ve Dinletiler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-2-1795159477",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bd29067996.jpg"
+ },
+ {
   "id": "bb64c3dbab96",
   "baslik": "İstanbul Gezisi",
   "tarih": "2026-12-29",

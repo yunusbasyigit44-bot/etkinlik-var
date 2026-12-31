@@ -1,6 +1,6 @@
 {
  "il": "van",
- "guncelleme": "2026-12-30T14:34+03:00",
+ "guncelleme": "2026-12-31T13:31+03:00",
  "ilceler": [
   "İpekyolu",
   "Tuşba",
@@ -264,7 +264,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 15,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Büyükşehir Şehir Tiyatrosu",
@@ -320,7 +320,7 @@
    "tur": "kultur",
    "url": "https://van.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Van Kahvaltı Festivali, Akdamar Etkinlikleri, Van Gölü Kültür Şenliği…)",

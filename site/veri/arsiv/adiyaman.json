@@ -1,5 +1,21 @@
 [
  {
+  "id": "ccce06672ebb",
+  "baslik": "Adıyaman Bilim Söyleşileri",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Merkez",
+  "mekan": "Adıyaman Fen Lisesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Adıyaman Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://adiyaman.edu.tr/tr/etkinlikler/2026/12/30/adiyaman-bilim-soylesileri",
+  "gorsel": "https://static.adiyaman.edu.tr/files/1/tr/etkinlikler/2026/12/30/adiyaman-bilim-soylesileri/thumb/whatsapp%20%C4%B1mage%202026-12-25%20at%2015.51.30.jpeg"
+ },
+ {
   "id": "ddd31234d9b8",
   "baslik": "Deprem Sonrası Değerler ve Sosyal Sermaye Araştırması Proje Kapanış Çalıştayı",
   "tarih": "2026-12-29",

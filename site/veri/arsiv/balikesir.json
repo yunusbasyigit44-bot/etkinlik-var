@@ -1,5 +1,21 @@
 [
  {
+  "id": "0595ba366554",
+  "baslik": "Rektörlük Kupası Salon Futbolu Müsabakaları",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "12:00",
+  "ilce": "Altıeylül",
+  "mekan": "Burhan Erdayı Spor Salonu",
+  "kategori": "Spor",
+  "ucretsiz": true,
+  "ozet": "Sağlik Kültür Ve Spor Daire Başkanliği",
+  "kaynak_ad": "Balıkesir Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
+  "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-28_at_14.59.49_1798459475.jpeg"
+ },
+ {
   "id": "513ac7dff111",
   "baslik": "Fakültemiz Projeleri Lansman Günü",
   "tarih": "2026-12-28",

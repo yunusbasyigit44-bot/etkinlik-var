@@ -1,5 +1,37 @@
 [
  {
+  "id": "8cd27d660136",
+  "baslik": "Sevgi mi? Kontrol mü? Kadına Yönelik Şiddet",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "10:00",
+  "ilce": "Onikişubat",
+  "mekan": "Hayati Vasfi Taşyürek Konferans Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "KSÜ Afşin Sağlık Yüksekokulu",
+  "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=170",
+  "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612281441159965.jpg"
+ },
+ {
+  "id": "fb49bebdac35",
+  "baslik": "Yedi Kıta - Yedi Güzel Adam Şiir Dinletisi",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "15:00",
+  "ilce": "Onikişubat",
+  "mekan": "KSÜ Gençlik Otağı",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": "Kahramanmaraş Edebiyat İncelemeleri Uygulama ve Araştırma Merkezi",
+  "kaynak_ad": "Kahramanmaraş Sütçü İmam Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.ksu.edu.tr/default.aspx?EId=172",
+  "gorsel": "https://www.ksu.edu.tr/depo/etkinlik_resim/_site_duyuru_2612301122271818.jpg"
+ },
+ {
   "id": "907d11446401",
   "baslik": "Konferans \"Kariyer Planlaması ve Geleceğe Hazırlık\"",
   "tarih": "2026-12-29",

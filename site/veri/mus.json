@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-30T14:15+03:00",
+ "guncelleme": "2026-12-31T13:25+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -10,54 +10,6 @@
   "Varto"
  ],
  "etkinlikler": [
-  {
-   "id": "8f6797a11e14",
-   "baslik": "Matematikten Öğrenen Makinelere: Derin Öğrenmede Türevin Rolü",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/matematikten-ogrenen-makinelere-derin-ogrenmede-turevin-rolu-9904",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1798012630.jpg"
-  },
-  {
-   "id": "8c16890749a2",
-   "baslik": "Alevi-Bektaşiliği Sivil Din üzerinden Okumak",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/alevi-bektasiligi-sivil-din-uzerinden-okumak-9934",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1798529478.jpg"
-  },
-  {
-   "id": "31672fe36402",
-   "baslik": "Her Yönüyle Tüberküloz",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/her-yonuyle-tuberkuloz-9925",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1798204502.jpg"
-  },
   {
    "id": "1621705e8337",
    "baslik": "Mekke'nin Fethi ve Kudüs Gecesi",
@@ -80,7 +32,7 @@
    "ad": "Muş Alparslan Üniversitesi",
    "tur": "universite",
    "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -88,7 +40,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",
@@ -137,7 +89,7 @@
    "tur": "kultur",
    "url": "https://mus.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

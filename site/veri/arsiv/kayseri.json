@@ -1,5 +1,21 @@
 [
  {
+  "id": "97ce00361747",
+  "baslik": "Rektör Kulüp ve Topluluk Buluşması",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Melikgazi",
+  "mekan": "Erciyes Üniversitesi",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Erciyes Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/rektor-kulup-ve-topluluk-bulusmasi/10466",
+  "gorsel": "https://www.erciyes.edu.tr/images/Etkinlik/e1b7c924-88ed-47a6-b7fe-5b5a060bc05d.jpg"
+ },
+ {
   "id": "fe946f83cab7",
   "baslik": "Üniversite Öğrencilerimizden Karma Sergi",
   "tarih": "2026-12-29",

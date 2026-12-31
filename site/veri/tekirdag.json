@@ -1,6 +1,6 @@
 {
  "il": "tekirdag",
- "guncelleme": "2026-12-30T14:27+03:00",
+ "guncelleme": "2026-12-31T13:29+03:00",
  "ilceler": [
   "Süleymanpaşa",
   "Çerkezköy",
@@ -15,38 +15,6 @@
   "Şarköy"
  ],
  "etkinlikler": [
-  {
-   "id": "397e785c3c68",
-   "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "08:30",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Ziraat Konferans Salonu",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-ders/s/69417",
-   "gorsel": null
-  },
-  {
-   "id": "39f38df4b8f4",
-   "baslik": "Genç Yeşilay Topluluğu “Vision Board Hazırlama” Yer: Değirmenaltı Genç Ofis",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "17:00",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Tekirdağ Namık Kemal Üniversitesi",
-   "kategori": "Gençlik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/genc-yesilay-toplulugu-vision-board-hazirlama-yer-degirmenalti-genc-ofis/s/73613",
-   "gorsel": null
-  },
   {
    "id": "354c6b86f5b9",
    "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
@@ -192,9 +160,25 @@
    "gorsel": null
   },
   {
-   "id": "9fef7118c19d",
+   "id": "eb9f4042c956",
+   "baslik": "İŞKUR Eğitim Programı",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "08:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Rektörlük Konf. Salonu",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/iskur-egitim-programi/s/73621",
+   "gorsel": null
+  },
+  {
+   "id": "c3361eb50667",
    "baslik": "Gıda Mühendisliği Bölümü \"Gıda İnovasyon Kümelenmesi Bilgilendirme Günü\"",
-   "tarih": "2027-01-11",
+   "tarih": "2027-01-12",
    "bitis": null,
    "saat": "09:00",
    "ilce": "Süleymanpaşa",
@@ -208,9 +192,9 @@
    "gorsel": null
   },
   {
-   "id": "17bad3fdda16",
+   "id": "5cfca5ff952f",
    "baslik": "İstekmun 2027",
-   "tarih": "2027-01-11",
+   "tarih": "2027-01-12",
    "bitis": null,
    "saat": "09:00",
    "ilce": "Süleymanpaşa",
@@ -229,7 +213,7 @@
    "ad": "Tekirdağ Namık Kemal Üniversitesi",
    "tur": "universite",
    "url": "https://bhi.nku.edu.tr/etkinlik",
-   "etkinlik_sayisi": 15,
+   "etkinlik_sayisi": 13,
    "durum": "çalışıyor"
   },
   {
@@ -237,7 +221,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -279,7 +263,7 @@
    "tur": "kultur",
    "url": "https://tekirdag.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Yıllık festivaller (Tekirdağ Kiraz, Şarköy, Rakı Festivali…)",

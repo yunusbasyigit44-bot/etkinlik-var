@@ -1,5 +1,21 @@
 [
  {
+  "id": "0979ce6e1d70",
+  "baslik": "Nilüfer Yeni Yıl Festivali",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Nilüfer",
+  "mekan": "Nilüfer",
+  "kategori": "Festival",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Nilüfer Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliFQOSL",
+  "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5238.jpg"
+ },
+ {
   "id": "83da21ebd4d6",
   "baslik": "Bencil Dev",
   "tarih": "2026-12-29",

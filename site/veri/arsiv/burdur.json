@@ -1,5 +1,37 @@
 [
  {
+  "id": "f5a23933b881",
+  "baslik": "Mecazdan Hakikate Sûfiyâne Şarkılar",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "11:00",
+  "ilce": "Merkez",
+  "mekan": "Diş Hekimliği Fakültesi Konferans Salonu",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13865/1/mecazdan-hakikate-sfiyne-sarkilar",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13865/4_13865_2026-12-24-14-20-48-319417_thumb.webp"
+ },
+ {
+  "id": "9a7fe2973140",
+  "baslik": "Tiyatro Gösterisi",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Merkez",
+  "mekan": "İİBF Konferans Salonu",
+  "kategori": "Tiyatro",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mehmetakif.edu.tr/content/13914/1/tiyatro-gosterisi",
+  "gorsel": "https://depo.mehmetakif.edu.tr/storage/maku/contents/13914/4_13914_2026-12-28-16-48-46-515671_thumb.webp"
+ },
+ {
   "id": "ee140ece6e89",
   "baslik": "Vision Board Hayal et, Planla, Gerçekleştir",
   "tarih": "2026-12-29",

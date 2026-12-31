@@ -1,6 +1,6 @@
 {
  "il": "balikesir",
- "guncelleme": "2026-12-30T13:28+03:00",
+ "guncelleme": "2026-12-31T13:11+03:00",
  "ilceler": [
   "Altıeylül",
   "Karesi",
@@ -24,22 +24,6 @@
   "Susurluk"
  ],
  "etkinlikler": [
-  {
-   "id": "0595ba366554",
-   "baslik": "Rektörlük Kupası Salon Futbolu Müsabakaları",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "12:00",
-   "ilce": "Altıeylül",
-   "mekan": "Burhan Erdayı Spor Salonu",
-   "kategori": "Spor",
-   "ucretsiz": true,
-   "ozet": "Sağlik Kültür Ve Spor Daire Başkanliği",
-   "kaynak_ad": "Balıkesir Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.balikesir.edu.tr/",
-   "gorsel": "https://form-api.balikesir.edu.tr/uploads/file_WhatsApp_Image_2026-12-28_at_14.59.49_1798459475.jpeg"
-  },
   {
    "id": "7a4b8d4bc093",
    "baslik": "P1 Ticari Pilot Eğitimi",
@@ -94,7 +78,7 @@
    "ad": "Balıkesir Üniversitesi",
    "tur": "universite",
    "url": "https://etkinlik.balikesir.edu.tr/",
-   "etkinlik_sayisi": 4,
+   "etkinlik_sayisi": 3,
    "durum": "çalışıyor"
   },
   {
@@ -123,7 +107,7 @@
    "tur": "kultur",
    "url": "https://balikesir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Balıkesir Şehir Tiyatrosu, kültür merkezleri",
@@ -144,7 +128,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",

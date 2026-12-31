@@ -1,5 +1,37 @@
 [
  {
+  "id": "397e785c3c68",
+  "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "08:30",
+  "ilce": "Süleymanpaşa",
+  "mekan": "Ziraat Konferans Salonu",
+  "kategori": "Geleneksel Müzik",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-ders/s/69417",
+  "gorsel": null
+ },
+ {
+  "id": "39f38df4b8f4",
+  "baslik": "Genç Yeşilay Topluluğu “Vision Board Hazırlama” Yer: Değirmenaltı Genç Ofis",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "17:00",
+  "ilce": "Süleymanpaşa",
+  "mekan": "Tekirdağ Namık Kemal Üniversitesi",
+  "kategori": "Gençlik",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://bhi.nku.edu.tr/haberler/genc-yesilay-toplulugu-vision-board-hazirlama-yer-degirmenalti-genc-ofis/s/73613",
+  "gorsel": null
+ },
+ {
   "id": "8f440935238c",
   "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
   "tarih": "2026-12-29",

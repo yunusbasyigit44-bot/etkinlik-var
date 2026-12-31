@@ -1,6 +1,6 @@
 {
  "il": "gaziantep",
- "guncelleme": "2026-12-30T13:48+03:00",
+ "guncelleme": "2026-12-31T13:18+03:00",
  "ilceler": [
   "Şahinbey",
   "Şehitkamil",
@@ -36,14 +36,14 @@
    "tur": "belediye",
    "url": "https://www.gaziantep.bel.tr/tr/basin/etkinlikler",
    "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
+   "durum": "geçici sorun: önceki veri gösteriliyor"
   },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gaziantep Valiliği ve 9 ilçe kaymakamlığı",
@@ -64,7 +64,7 @@
    "tur": "kultur",
    "url": "https://gaziantep.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",

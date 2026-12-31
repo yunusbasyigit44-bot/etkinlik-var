@@ -1,6 +1,6 @@
 {
  "il": "erzincan",
- "guncelleme": "2026-12-30T13:43+03:00",
+ "guncelleme": "2026-12-31T13:15+03:00",
  "ilceler": [
   "Merkez",
   "Çayırlı",
@@ -13,22 +13,6 @@
   "Üzümlü"
  ],
  "etkinlikler": [
-  {
-   "id": "53ff4a9ed914",
-   "baslik": "Mehmet Akif ErsoyU Anlamak ve Anmak /Panel",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Merkez",
-   "mekan": "Eğitim Fakültesi Mavi Salon",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Panel",
-   "kaynak_ad": "Erzincan Binali Yıldırım Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://ebyu.edu.tr/etkinlik/mehmet-akif-ersoyu-anlamak-ve-anmak-panel/",
-   "gorsel": null
-  },
   {
    "id": "a8fade05ca8a",
    "baslik": "Meslek Ahlakı / Seminer",
@@ -51,7 +35,7 @@
    "ad": "Erzincan Binali Yıldırım Üniversitesi",
    "tur": "universite",
    "url": "https://ebyu.edu.tr/etkinlik/?ical=1",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -66,7 +50,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Erzincan Belediyesi",
@@ -87,7 +71,7 @@
    "tur": "kultur",
    "url": "https://erzincan.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü",

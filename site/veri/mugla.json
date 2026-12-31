@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-30T14:13+03:00",
+ "guncelleme": "2026-12-31T13:25+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -34,8 +34,8 @@
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
   },
   {
-   "id": "faf9f83bb2e8",
-   "baslik": "2027 Bodrum Belediyesi Yeni Yıl Konseri-Göksel",
+   "id": "4ad4b24dfbd0",
+   "baslik": "2027 Bodrum Belediyesi Yeni Yıl Konseri-Göksel (ERTELENMİŞTİR)",
    "tarih": "2026-12-31",
    "bitis": null,
    "saat": "22:30",
@@ -46,8 +46,40 @@
    "ozet": null,
    "kaynak_ad": "Bodrum Belediyesi",
    "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2862/Konser-2027_Bodrum_Belediyesi_Yeni_Yil_Konseri-Goksel",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2862_1797506165.1578.jpeg"
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2862/Konser-2027_Bodrum_Belediyesi_Yeni_Yil_Konseri-Goksel_%28ERTELENMISTIR%29",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2862_1798710530.6908.png"
+  },
+  {
+   "id": "1275cb2beb32",
+   "baslik": "19.Bodrum Mandalina Festivali",
+   "tarih": "2027-01-03",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Bodrum",
+   "mekan": "Bitez",
+   "kategori": "Festival",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2871/FEstival-19Bodrum_Mandalina_Festivali",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2871_1798705294.2704.png"
+  },
+  {
+   "id": "6b2b372f2b0b",
+   "baslik": "Büyük Bodrum Deve Güreşi",
+   "tarih": "2027-01-03",
+   "bitis": null,
+   "saat": "10:00",
+   "ilce": "Bodrum",
+   "mekan": "Bodrum Yeni Deve Güreşi Sahası / Ortakent Üniversite Caddesi",
+   "kategori": "Spor",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Bodrum Belediyesi",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2872/Deve_Guresi-Buyuk_Bodrum_Deve_Guresi",
+   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2872_1798705476.655.png"
   },
   {
    "id": "f07c0664c187",
@@ -119,7 +151,7 @@
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {
@@ -134,7 +166,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Fethiye Belediyesi",
@@ -197,7 +229,7 @@
    "tur": "kultur",
    "url": "https://mugla.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

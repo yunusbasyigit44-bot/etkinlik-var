@@ -1,6 +1,6 @@
 {
  "il": "nigde",
- "guncelleme": "2026-12-30T14:16+03:00",
+ "guncelleme": "2026-12-31T13:26+03:00",
  "ilceler": [
   "Merkez",
   "Altunhisar",
@@ -9,8 +9,32 @@
   "Çiftlik",
   "Ulukışla"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "9795975b0c2e",
+   "baslik": "Bu Terslikte Bir İş Var",
+   "tarih": "2027-01-09",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Merkez",
+   "mekan": "Niğde Belediyesi Kültür Merkezi",
+   "kategori": "Diğer",
+   "ucretsiz": false,
+   "ozet": null,
+   "kaynak_ad": "Niğde Belediyesi Kültür Online (tiyatro, gösteri)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kulturonline.nigde.bel.tr/etkinlikdetay.php?s=bu-terslikte-bir-var&q=192",
+   "gorsel": "https://kulturonline.nigde.bel.tr/upload/1798559258_567.jpg"
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Niğde Belediyesi Kültür Online (tiyatro, gösteri)",
+   "tur": "belediye",
+   "url": "https://kulturonline.nigde.bel.tr/etkinlikler.php",
+   "etkinlik_sayisi": 1,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Bor Belediyesi",
    "tur": "belediye",
@@ -23,7 +47,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -31,13 +55,6 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi yok"
-  },
-  {
-   "ad": "Niğde Belediyesi Kültür Online (tiyatro, gösteri)",
-   "tur": "belediye",
-   "url": "https://kulturonline.nigde.bel.tr/etkinlikler.php",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Niğde Belediyesi ana sitesi",
@@ -58,14 +75,14 @@
    "tur": "universite",
    "url": "https://www.ohu.edu.tr/etkinlikler",
    "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "durum": "hata: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "ad": "Niğde İl Kültür ve Turizm Müdürlüğü",
    "tur": "kultur",
    "url": "https://nigde.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

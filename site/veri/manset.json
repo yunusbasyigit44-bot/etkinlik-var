@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-30",
+ "guncelleme": "2026-12-31",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -9,7 +9,7 @@
    "elle": true
   },
   {
-   "id": "27136f384d8b",
+   "id": "d241aa5b7f22",
    "not": "İstanbul'da opera ve bale sahnesinden bir akşam."
   },
   {
@@ -17,52 +17,52 @@
    "not": "İzmir'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "f5a23933b881",
-   "not": "Burdur'da canlı müzik keyfi."
+   "id": "2581419d8e6e",
+   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "fb49bebdac35",
-   "not": "Kahramanmaraş'ta canlı müzik keyfi."
-  },
-  {
-   "id": "807526262368",
-   "not": "Eskişehir'de canlı müzik keyfi."
-  },
-  {
-   "id": "0979ce6e1d70",
+   "id": "070191fda5c4",
    "not": "Bursa'da festival havası."
   },
   {
-   "id": "2581419d8e6e",
-   "not": "Mersin'de opera ve bale sahnesinden bir akşam."
+   "id": "4ad4b24dfbd0",
+   "not": "Muğla'da canlı müzik keyfi."
   },
   {
    "id": "2a82778695ac",
    "not": "Konya'da geleneksel ezgiler."
   },
   {
-   "id": "9a7fe2973140",
-   "not": "Burdur'da perde açılıyor."
+   "id": "7a77f4de7b43",
+   "not": "Konya'da canlı müzik keyfi."
   },
   {
-   "id": "0d04763fec91",
-   "not": "Adana'da perde açılıyor."
+   "id": "1275cb2beb32",
+   "not": "Muğla'da festival havası."
   },
   {
-   "id": "ebf3a81e030f",
-   "not": "İstanbul'da ritim ve dans dolu bir gösteri."
-  },
-  {
-   "id": "9cb0506e2e83",
-   "not": "Ankara'da perde açılıyor."
+   "id": "f4bb29c869df",
+   "not": "İstanbul'da canlı müzik keyfi."
   },
   {
    "id": "82f9f9333f50",
    "not": "Eskişehir'de geleneksel ezgiler."
   },
   {
-   "id": "a2f4afb549c1",
-   "not": "Muğla'da gezip görülecek bir sergi."
+   "id": "fceff28a7f16",
+   "not": "Eskişehir'de geleneksel ezgiler."
+  },
+  {
+   "id": "8a0282a4e740",
+   "not": "Erzurum'da perde açılıyor."
+  },
+  {
+   "id": "dfa30c5fce69",
+   "not": "Sivas'ta perde açılıyor."
+  },
+  {
+   "id": "1826334c63a2",
+   "not": "Van'da perde açılıyor."
   },
   {
    "id": "edb0e6a5c78e",

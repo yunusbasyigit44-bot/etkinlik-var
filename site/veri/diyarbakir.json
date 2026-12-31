@@ -1,6 +1,6 @@
 {
  "il": "diyarbakir",
- "guncelleme": "2026-12-30T13:40+03:00",
+ "guncelleme": "2026-12-31T13:15+03:00",
  "ilceler": [
   "Bağlar",
   "Bismil",
@@ -21,38 +21,6 @@
   "Yenişehir"
  ],
  "etkinlikler": [
-  {
-   "id": "c43fbe15c231",
-   "baslik": "Gizli Bahçe'nin Bezelyesi",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "13:00",
-   "ilce": "Kayapınar",
-   "mekan": "Kayapınar Kültür Merkezi Fuaye",
-   "kategori": "Çocuk",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gizli-bahcenin-bezelyesi",
-   "gorsel": "veri/gorsel/dt-gizli-bahcenin-bezelyesi.webp"
-  },
-  {
-   "id": "52c003a8b850",
-   "baslik": "Gün Eksilmesin Penceremden",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "20:00",
-   "ilce": "Yenişehir",
-   "mekan": "Oda Tiyatrosu Sahnesi",
-   "kategori": "Tiyatro",
-   "ucretsiz": false,
-   "ozet": "Devlet Tiyatroları",
-   "kaynak_ad": "Devlet Tiyatroları",
-   "kaynak_tur": "kultur",
-   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
-   "gorsel": "veri/gorsel/dt-gun-eksilmesin-penceremden.jpg"
-  },
   {
    "id": "30fc927c1a62",
    "baslik": "Nalınlar",
@@ -363,8 +331,8 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 21,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 19,
+   "durum": "çalışıyor"
   },
   {
    "ad": "16 ilçe kaymakamlığı",
@@ -406,7 +374,7 @@
    "tur": "kultur",
    "url": "https://diyarbakir.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",

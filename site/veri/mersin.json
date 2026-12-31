@@ -1,6 +1,6 @@
 {
  "il": "mersin",
- "guncelleme": "2026-12-30T13:53+03:00",
+ "guncelleme": "2026-12-31T13:18+03:00",
  "ilceler": [
   "Akdeniz",
   "Anamur",
@@ -18,22 +18,6 @@
  ],
  "etkinlikler": [
   {
-   "id": "29cd1a1f643c",
-   "baslik": "Mersin’in Kurtuluşunun 105. Yılı Konferansı: Millî Mücadelede Güney Cephesi ve Mersin’in Kurtuluşu",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Akdeniz",
-   "mekan": "Prof. Dr. Uğur Oral Kültür Merkezi B Salonu",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Konferans",
-   "kaynak_ad": "Mersin Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/mersinin-kurtulusunun-105-yili-konferansi-milli-mucadelede-guney-cephesi-ve-mersinin-kurtulusu-n-10002512",
-   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/19ae06dd-7b92-4b97-af47-d4814ceb75c0/ff6a4ade-550e-4f99-b5c6-dd0e433c115a/515a887f-affd-4803-a587-897864a72f38/1280-ce954a82955779a15b708e5c5aab87c976a89e371f53557dfaff8313044bcea4.webp"
-  },
-  {
    "id": "2581419d8e6e",
    "baslik": "Akdeniz’de Uyanış 1922",
    "tarih": "2027-01-03",
@@ -48,6 +32,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/akdenizde-uyanis-3-ocak-1922-mersin-dob",
    "gorsel": "veri/gorsel/dob-4-3265.webp"
+  },
+  {
+   "id": "3bdb069aaa2d",
+   "baslik": "Konferans: GPU’lardan Kuantum Bilgisayarlara Donanım Güvenliği",
+   "tarih": "2027-01-04",
+   "bitis": null,
+   "saat": "10:30",
+   "ilce": "Akdeniz",
+   "mekan": "Prof. Dr. Uğur Oral Kültür Merkezi B Salonu",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Konferans",
+   "kaynak_ad": "Mersin Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.mersin.edu.tr/tr/etkinlikler/konferans-gpulardan-kuantum-bilgisayarlara-donanim-guvenligi-n-10002958",
+   "gorsel": "https://cdn.mersin.edu.tr/public/renditions/51a37cb6-b223-4f7a-a44d-64945119294a/a9928d7b-25bc-4f8e-91d0-427f66a56acc/ec41eb4a-7b87-4164-b5b6-9408ab35982a/1280-058022bbdc53f10575218242563487ecf05b3aee8fca9bb6319b1ff3b3fcbf51.webp"
   },
   {
    "id": "011515b901f1",
@@ -128,6 +128,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/kucuk-bir-mucize-mersin-dob",
    "gorsel": "veri/gorsel/dob-4-3428.webp"
+  },
+  {
+   "id": "fd6724f3dbce",
+   "baslik": "Konser",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Yenişehir",
+   "mekan": "Mersin Deniz Müzesi",
+   "kategori": "Konser",
+   "ucretsiz": false,
+   "ozet": "Devlet Opera ve Balesi",
+   "kaynak_ad": "Devlet Opera ve Balesi",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://www.operabale.gov.tr/directorates/mersin-opera-ve-balesi-4",
+   "gorsel": "veri/gorsel/dob-4-2270.webp"
   }
  ],
  "kaynaklar": [
@@ -135,8 +151,8 @@
    "ad": "Devlet Opera ve Balesi",
    "tur": "kultur",
    "url": "https://www.operabale.gov.tr",
-   "etkinlik_sayisi": 6,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "etkinlik_sayisi": 7,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Mersin Üniversitesi",
@@ -192,7 +208,7 @@
    "tur": "kultur",
    "url": "https://mersin.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

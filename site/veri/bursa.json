@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2026-12-30T13:34+03:00",
+ "guncelleme": "2026-12-31T13:12+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -100,22 +100,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bakarsan-cumhuriyeti-gorursun",
    "gorsel": null
-  },
-  {
-   "id": "0979ce6e1d70",
-   "baslik": "Nilüfer Yeni Yıl Festivali",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Nilüfer",
-   "mekan": "Nilüfer",
-   "kategori": "Festival",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Nilüfer Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliFQOSL",
-   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5238.jpg"
   },
   {
    "id": "160495df68bf",
@@ -748,7 +732,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 24,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Bursa Teknik Üniversitesi",
@@ -758,18 +742,18 @@
    "durum": "çalışıyor"
   },
   {
-   "ad": "Nilüfer Belediyesi",
-   "tur": "belediye",
-   "url": "https://www.nilufer.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 6,
-   "durum": "çalışıyor"
-  },
-  {
    "ad": "Bursa Büyükşehir Belediyesi (kültür-sanat, sergiler)",
    "tur": "belediye",
    "url": "https://www.bursa.bel.tr",
    "etkinlik_sayisi": 5,
    "durum": "geçici sorun: önceki veri gösteriliyor"
+  },
+  {
+   "ad": "Nilüfer Belediyesi",
+   "tur": "belediye",
+   "url": "https://www.nilufer.bel.tr/etkinlikler",
+   "etkinlik_sayisi": 5,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Bursa Büyükşehir Şehir Tiyatrosu",
@@ -804,7 +788,7 @@
    "tur": "kultur",
    "url": "https://bursa.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gemlik, Mudanya, İnegöl, İznik belediyeleri",

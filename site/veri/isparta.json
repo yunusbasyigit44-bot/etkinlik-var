@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2026-12-30T13:51+03:00",
+ "guncelleme": "2026-12-31T13:18+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -17,6 +17,38 @@
   "Yenişehir"
  ],
  "etkinlikler": [
+  {
+   "id": "c8c07421a6c9",
+   "baslik": "Nöroşirürji Ameliyat Gözlem",
+   "tarih": "2026-12-31",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "SDÜ Hastanesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Eğitim Programı",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=7B18C3AB-6C7D-8098-B505-3A25DD9199FB"
+  },
+  {
+   "id": "290da73115c3",
+   "baslik": "SDÜMAK Yönetimi Ekip İçi Motivasyon, 2026 Değerlendirme ve Moral Gecesi",
+   "tarih": "2026-12-31",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Atatürk Spor Salonu SDÜMAK Kulüp Odası",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": "Söyleşi",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=7057544C-F8BA-0FC7-B7EB-3A25DD193429"
+  },
   {
    "id": "98447fe7fe15",
    "baslik": "Bir Tebessümle Başlayan İyilik Buluşması - Kalpten Kalbe Bir Merhaba",
@@ -112,22 +144,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
    "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=92C4814F-BF31-90CF-7EF1-3A25BE51E805"
-  },
-  {
-   "id": "0a7a66746801",
-   "baslik": "Bir Tebessümle Başlayan İyilik Buluşması - Minik Kalplere Moral, Yüzlere Tebessüm",
-   "tarih": "2027-01-25",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Süleyman Demirel Üniversitesi Araştırma ve Uygulama Hastanesi",
-   "kategori": "Çocuk",
-   "ucretsiz": true,
-   "ozet": "Sosyal Sorumluluk",
-   "kaynak_ad": "Süleyman Demirel Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=55508A89-54D8-5591-23DA-3A25BE50CAF3"
   }
  ],
  "kaynaklar": [
@@ -135,7 +151,7 @@
    "ad": "Süleyman Demirel Üniversitesi",
    "tur": "universite",
    "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "etkinlik_sayisi": 7,
+   "etkinlik_sayisi": 8,
    "durum": "çalışıyor"
   },
   {
@@ -185,7 +201,7 @@
    "tur": "kultur",
    "url": "https://isparta.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

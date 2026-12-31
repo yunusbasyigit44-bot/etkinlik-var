@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-30T14:46+03:00",
+ "guncelleme": "2026-12-31T13:33+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -10,22 +10,6 @@
   "Yenice"
  ],
  "etkinlikler": [
-  {
-   "id": "6202d7159539",
-   "baslik": "Üç Aylar Sohbetleri(Hanımefendilere Yönelik)",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/30-12-2026-uc-aylar-sohbetlerihanimefendilere-yonelik-etkinlik-1143",
-   "gorsel": null
-  },
   {
    "id": "7f846366bec5",
    "baslik": "Üç Aylar Sohbetleri(Beyefendilere Yönelik)",
@@ -112,7 +96,7 @@
    "ad": "Karabük Üniversitesi",
    "tur": "universite",
    "url": "https://takvim.karabuk.edu.tr/",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 5,
    "durum": "çalışıyor"
   },
   {
@@ -120,7 +104,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -148,7 +132,7 @@
    "tur": "kultur",
    "url": "https://karabuk.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

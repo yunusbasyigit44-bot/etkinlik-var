@@ -1,5 +1,21 @@
 [
  {
+  "id": "31ca313cc1bf",
+  "baslik": "Buselik Faslı",
+  "tarih": "2026-12-30",
+  "bitis": null,
+  "saat": "13:30",
+  "ilce": "Yunusemre",
+  "mekan": "MCBÜ Sinema Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Manisa Celal Bayar Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.mcbu.edu.tr/Etkinlik/buselik-fasli#baslangic",
+  "gorsel": "https://www.mcbu.edu.tr/WebSiteContent/1/EventImage/EventImage-20261223161449820-3RD8R.jpg"
+ },
+ {
   "id": "a373e48a3d59",
   "baslik": "Enerji Sektörüne Yönelik Kapasite Geliştirme Programı",
   "tarih": "2026-12-25",

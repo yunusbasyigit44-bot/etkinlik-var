@@ -1,6 +1,6 @@
 {
  "il": "osmaniye",
- "guncelleme": "2026-12-30T14:49+03:00",
+ "guncelleme": "2026-12-31T13:33+03:00",
  "ilceler": [
   "Merkez",
   "Bahçe",
@@ -42,22 +42,6 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2120-lev-tolstoy-uluslararasi-posta-sanati-projesi-sergisi",
    "gorsel": null
-  },
-  {
-   "id": "7ca4466d012f",
-   "baslik": "Kurumsal Akreditasyon Ödül Töreni",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Osmaniye Korkut Ata Üniversitesi",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2121-kurumsal-akreditasyon-odul-toreni",
-   "gorsel": null
   }
  ],
  "kaynaklar": [
@@ -65,7 +49,7 @@
    "ad": "Osmaniye Korkut Ata Üniversitesi",
    "tur": "universite",
    "url": "https://www.osmaniye.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {
@@ -73,7 +57,7 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",
@@ -108,7 +92,7 @@
    "tur": "kultur",
    "url": "https://osmaniye.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "STK'lar, öğrenci kulüpleri, kafeler",

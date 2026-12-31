@@ -1,6 +1,6 @@
 {
  "il": "kayseri",
- "guncelleme": "2026-12-30T14:03+03:00",
+ "guncelleme": "2026-12-31T13:22+03:00",
  "ilceler": [
   "Akkışla",
   "Bünyan",
@@ -20,22 +20,6 @@
   "Yeşilhisar"
  ],
  "etkinlikler": [
-  {
-   "id": "97ce00361747",
-   "baslik": "Rektör Kulüp ve Topluluk Buluşması",
-   "tarih": "2026-12-30",
-   "bitis": null,
-   "saat": "14:00",
-   "ilce": "Melikgazi",
-   "mekan": "Erciyes Üniversitesi",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Erciyes Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/rektor-kulup-ve-topluluk-bulusmasi/10466",
-   "gorsel": "https://www.erciyes.edu.tr/images/Etkinlik/e1b7c924-88ed-47a6-b7fe-5b5a060bc05d.jpg"
-  },
   {
    "id": "42ff8d76b15a",
    "baslik": "Yanlış Pencere",
@@ -299,13 +283,6 @@
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
    "etkinlik_sayisi": 15,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
-  {
-   "ad": "Erciyes Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.erciyes.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
@@ -313,7 +290,7 @@
    "tur": "kultur",
    "url": "https://kayseri.ktb.gov.tr",
    "etkinlik_sayisi": 1,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
+   "durum": "çalışıyor"
   },
   {
    "ad": "Abdullah Gül Üniversitesi",
@@ -321,6 +298,13 @@
    "url": "https://www.agu.edu.tr",
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi bulunamadı"
+  },
+  {
+   "ad": "Erciyes Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.erciyes.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Kayseri Büyükşehir Belediyesi",
