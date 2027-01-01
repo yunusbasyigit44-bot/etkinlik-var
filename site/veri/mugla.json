@@ -1,6 +1,6 @@
 {
  "il": "mugla",
- "guncelleme": "2026-12-31T13:25+03:00",
+ "guncelleme": "2027-01-01T13:54+03:00",
  "ilceler": [
   "Bodrum",
   "Dalaman",
@@ -32,22 +32,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2852/Sergi-%E2%80%9CBodrum_Mavisi%E2%80%9D_Karma_Sergi",
    "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2852_1796026663.5924.jpeg"
-  },
-  {
-   "id": "4ad4b24dfbd0",
-   "baslik": "2027 Bodrum Belediyesi Yeni Yıl Konseri-Göksel (ERTELENMİŞTİR)",
-   "tarih": "2026-12-31",
-   "bitis": null,
-   "saat": "22:30",
-   "ilce": "Bodrum",
-   "mekan": "Bodrum Belediye Meydanı",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Bodrum Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2862/Konser-2027_Bodrum_Belediyesi_Yeni_Yil_Konseri-Goksel_%28ERTELENMISTIR%29",
-   "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2862_1798710530.6908.png"
   },
   {
    "id": "1275cb2beb32",
@@ -151,7 +135,7 @@
    "ad": "Bodrum Belediyesi",
    "tur": "belediye",
    "url": "https://www.bodrum.bel.tr/etkinlik_takvimi",
-   "etkinlik_sayisi": 8,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

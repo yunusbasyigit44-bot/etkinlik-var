@@ -1,6 +1,6 @@
 {
  "il": "adana",
- "guncelleme": "2026-12-31T13:08+03:00",
+ "guncelleme": "2027-01-01T13:38+03:00",
  "ilceler": [
   "Aladağ",
   "Ceyhan",
@@ -19,22 +19,6 @@
   "Yüreğir"
  ],
  "etkinlikler": [
-  {
-   "id": "b67f0cebaf73",
-   "baslik": "ATÜ 2026 Ödül Töreni",
-   "tarih": "2026-12-25",
-   "bitis": "2026-12-31",
-   "saat": "17:00",
-   "ilce": "Sarıçam",
-   "mekan": "Prof. Dr. Aziz Sancar Konferans Salonu",
-   "kategori": "Anma / Tören",
-   "ucretsiz": true,
-   "ozet": "Etkinlik",
-   "kaynak_ad": "Adana Alparslan Türkeş BTÜ",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.atu.edu.tr",
-   "gorsel": "https://www.atu.edu.tr/Upload/Dosyalar/Etkinlik/Resim/2026/12/281220261054_K_134_8441af40-e31c-4dc6-a82e-37356ed0d393.png"
-  },
   {
    "id": "3b91ab7685fd",
    "baslik": "Şekerpare",
@@ -484,6 +468,38 @@
    "gorsel": "https://www.cu.edu.tr/media/mpzpbuy4/rhapsody.jpeg"
   },
   {
+   "id": "e9428342555d",
+   "baslik": "Umudunu Yitirmeyen Sığırcık",
+   "tarih": "2027-01-20",
+   "bitis": null,
+   "saat": "11:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Fuaye Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/umudunu-yitirmeyen-sigircik",
+   "gorsel": "veri/gorsel/dt-umudunu-yitirmeyen-sigircik.webp"
+  },
+  {
+   "id": "822c80123814",
+   "baslik": "Umudunu Yitirmeyen Sığırcık",
+   "tarih": "2027-01-20",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Fuaye Sahnesi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/umudunu-yitirmeyen-sigircik",
+   "gorsel": "veri/gorsel/dt-umudunu-yitirmeyen-sigircik.webp"
+  },
+  {
    "id": "dcf9ea24edaf",
    "baslik": "39 Basamak",
    "tarih": "2027-01-20",
@@ -498,6 +514,38 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791805830_47d3f205c8da2f0947a7.jpeg"
+  },
+  {
+   "id": "72dd1a1ef0ff",
+   "baslik": "Bernarda Alba'nın Evi",
+   "tarih": "2027-01-21",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bernarda-albanin-evi",
+   "gorsel": "veri/gorsel/dt-bernarda-albanin-evi.jpg"
+  },
+  {
+   "id": "c51f586875ed",
+   "baslik": "Bernarda Alba'nın Evi",
+   "tarih": "2027-01-22",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bernarda-albanin-evi",
+   "gorsel": "veri/gorsel/dt-bernarda-albanin-evi.jpg"
   },
   {
    "id": "c22d7fd877f9",
@@ -516,6 +564,38 @@
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/gecmem_gerek.jpg"
   },
   {
+   "id": "1a9398312b3f",
+   "baslik": "Bernarda Alba'nın Evi",
+   "tarih": "2027-01-23",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bernarda-albanin-evi",
+   "gorsel": "veri/gorsel/dt-bernarda-albanin-evi.jpg"
+  },
+  {
+   "id": "14688e36c6f8",
+   "baslik": "Bernarda Alba'nın Evi",
+   "tarih": "2027-01-23",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/bernarda-albanin-evi",
+   "gorsel": "veri/gorsel/dt-bernarda-albanin-evi.jpg"
+  },
+  {
    "id": "dd036a9f9f00",
    "baslik": "39 Basamak",
    "tarih": "2027-01-23",
@@ -530,6 +610,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791805830_47d3f205c8da2f0947a7.jpeg"
+  },
+  {
+   "id": "f7d27d421deb",
+   "baslik": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "tarih": "2027-01-26",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+   "gorsel": "veri/gorsel/dt-fareli-koyun-kavalcisi-peynir-kasabasinda.webp"
   },
   {
    "id": "f13645994bd7",
@@ -548,6 +644,22 @@
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791805830_47d3f205c8da2f0947a7.jpeg"
   },
   {
+   "id": "22159c825442",
+   "baslik": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "tarih": "2027-01-27",
+   "bitis": null,
+   "saat": "14:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+   "gorsel": "veri/gorsel/dt-fareli-koyun-kavalcisi-peynir-kasabasinda.webp"
+  },
+  {
    "id": "f36e9a0967d5",
    "baslik": "39 Basamak",
    "tarih": "2027-01-27",
@@ -564,6 +676,38 @@
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/1791805830_47d3f205c8da2f0947a7.jpeg"
   },
   {
+   "id": "5d438cdfe0a5",
+   "baslik": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "tarih": "2027-01-28",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+   "gorsel": "veri/gorsel/dt-fareli-koyun-kavalcisi-peynir-kasabasinda.webp"
+  },
+  {
+   "id": "d1d80042c0a1",
+   "baslik": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "tarih": "2027-01-29",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+   "gorsel": "veri/gorsel/dt-fareli-koyun-kavalcisi-peynir-kasabasinda.webp"
+  },
+  {
    "id": "050bedca63cc",
    "baslik": "Geçmem Gerek",
    "tarih": "2027-01-30",
@@ -578,6 +722,38 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://sehirtiyatrosu.adana.bel.tr/etkinlikler",
    "gorsel": "https://sehirtiyatrosu.adana.bel.tr/uploads/afis/gecmem_gerek.jpg"
+  },
+  {
+   "id": "169c2a883e8c",
+   "baslik": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "tarih": "2027-01-30",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+   "gorsel": "veri/gorsel/dt-fareli-koyun-kavalcisi-peynir-kasabasinda.webp"
+  },
+  {
+   "id": "507ce1f23fdd",
+   "baslik": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "tarih": "2027-01-30",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Seyhan",
+   "mekan": "Ramazanoğlu Kültür Merkezi",
+   "kategori": "Çocuk",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları Adana",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+   "gorsel": "veri/gorsel/dt-fareli-koyun-kavalcisi-peynir-kasabasinda.webp"
   },
   {
    "id": "ef0c58926e8d",
@@ -617,7 +793,7 @@
    "ad": "Devlet Tiyatroları Adana",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 18,
+   "etkinlik_sayisi": 30,
    "durum": "çalışıyor"
   },
   {
@@ -631,7 +807,7 @@
    "ad": "Adana Alparslan Türkeş BTÜ",
    "tur": "universite",
    "url": "https://www.atu.edu.tr",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

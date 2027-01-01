@@ -1,5 +1,37 @@
 [
  {
+  "id": "2a82778695ac",
+  "baslik": "Bando ve Mehteran Takımı",
+  "tarih": "2026-12-31",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Selçuklu",
+  "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+  "kategori": "Geleneksel Müzik",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanatkonya.com/etkinlikler/bando-ve-mehteran-takimi/1023",
+  "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/eAyBilmjccQ296naROtXR3SHNgU-hwjQ.jpeg"
+ },
+ {
+  "id": "98968831eb3c",
+  "baslik": "Konya Okulu - Prof. Dr. Ömer Özpınar",
+  "tarih": "2026-12-31",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Selçuklu",
+  "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+  "kategori": "Söyleşi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-omer-ozpinar/1212",
+  "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/D0JfVX30v_QV6zHMCiLrLbEeJJUhCC60.jpeg"
+ },
+ {
   "id": "3dd0804638a9",
   "baslik": "Boğaç Han",
   "tarih": "2026-12-30",

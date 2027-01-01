@@ -1,6 +1,6 @@
 {
  "il": "samsun",
- "guncelleme": "2026-12-31T13:27+03:00",
+ "guncelleme": "2027-01-01T13:56+03:00",
  "ilceler": [
   "Atakum",
   "Canik",
@@ -102,6 +102,22 @@
    "gorsel": "veri/gorsel/dob-samsun-3402.webp"
   },
   {
+   "id": "74a1584fd838",
+   "baslik": "Komşu Köyün Delisi",
+   "tarih": "2027-01-19",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "İlkadım",
+   "mekan": "Aydın Gün Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+   "gorsel": "veri/gorsel/dt-komsu-koyun-delisi.jpg"
+  },
+  {
    "id": "7cf605b63466",
    "baslik": "Sihirbaz Oz",
    "tarih": "2027-01-20",
@@ -116,6 +132,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://biletinial.com/opera-bale/sihirbaz-oz-samsun-dob-",
    "gorsel": null
+  },
+  {
+   "id": "2c7b6161a51c",
+   "baslik": "Komşu Köyün Delisi",
+   "tarih": "2027-01-20",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "İlkadım",
+   "mekan": "Aydın Gün Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+   "gorsel": "veri/gorsel/dt-komsu-koyun-delisi.jpg"
   },
   {
    "id": "e5e6ea284e6f",
@@ -159,18 +191,18 @@
    "durum": "çalışıyor"
   },
   {
+   "ad": "Devlet Tiyatroları",
+   "tur": "kultur",
+   "url": "https://devtiyatro.gov.tr",
+   "etkinlik_sayisi": 2,
+   "durum": "çalışıyor"
+  },
+  {
    "ad": "Canik, İlkadım, Atakum, Tekkeköy belediyeleri",
    "tur": "belediye",
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi okunmuyor (sonraki tur)"
-  },
-  {
-   "ad": "Devlet Tiyatroları",
-   "tur": "kultur",
-   "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",

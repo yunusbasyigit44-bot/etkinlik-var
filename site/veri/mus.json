@@ -1,6 +1,6 @@
 {
  "il": "mus",
- "guncelleme": "2026-12-31T13:25+03:00",
+ "guncelleme": "2027-01-01T13:55+03:00",
  "ilceler": [
   "Merkez",
   "Bulanık",
@@ -9,32 +9,8 @@
   "Malazgirt",
   "Varto"
  ],
- "etkinlikler": [
-  {
-   "id": "1621705e8337",
-   "baslik": "Mekke'nin Fethi ve Kudüs Gecesi",
-   "tarih": "2026-12-31",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Muş Alparslan Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Muş Alparslan Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.alparslan.edu.tr/page/event/mekkenin-fethi-ve-kudus-gecesi-9906",
-   "gorsel": "https://www.alparslan.edu.tr/images/event/1798028293.jpg"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Muş Alparslan Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.alparslan.edu.tr/tr/page/event",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -62,6 +38,13 @@
    "url": null,
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi bulunamadı"
+  },
+  {
+   "ad": "Muş Alparslan Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.alparslan.edu.tr/tr/page/event",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Muş Alparslan Üniversitesi Etkinlik Takvimi (etakvim)",

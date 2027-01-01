@@ -1088,6 +1088,22 @@
   "gorsel": null
  },
  {
+  "id": "db0a9c671e27",
+  "baslik": "‘UNALIGNED’ Karma Sergi",
+  "tarih": "2026-12-18",
+  "bitis": "2026-12-31",
+  "saat": null,
+  "ilce": null,
+  "mekan": "Tarihi Bıçakçı Han",
+  "kategori": "Sergi",
+  "ucretsiz": null,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-10/ec7a1506-f101-4fd1-b446-f760595bed7b-zjeho5of.jpeg"
+ },
+ {
   "id": "65171be2fa53",
   "baslik": "İzmir Yeni Yıl Festivali",
   "tarih": "2026-12-17",
@@ -2384,6 +2400,22 @@
   "gorsel": null
  },
  {
+  "id": "5f6c64e5c93a",
+  "baslik": "“YÜZEYİN ÖTESİ | BEYOND THE SURFACE” Resim Sergisi",
+  "tarih": "2026-12-02",
+  "bitis": "2026-12-31",
+  "saat": null,
+  "ilce": "Konak",
+  "mekan": "Ahmed Adnan Saygun Sanat Merkezi Alt Kat Galeri",
+  "kategori": "Sergi",
+  "ucretsiz": null,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-24/5f787e4f-c93d-4172-96b3-f31732979b04-wyeaqqrc.jpeg"
+ },
+ {
   "id": "d306b6d3d791",
   "baslik": "Kurtlar Sofrası",
   "tarih": "2026-12-01",
@@ -2846,6 +2878,22 @@
   "kaynak_tur": "kultur",
   "kaynak_url": "https://biletinial.com/opera-bale/giselle-izmir-dob",
   "gorsel": null
+ },
+ {
+  "id": "037fcba5b110",
+  "baslik": "Efes'ten Mimas'a Giden Yol Ⅰ Meryem Ana'dan Kolophan'a Fotoğraf Sergisi",
+  "tarih": "2026-11-26",
+  "bitis": "2026-12-31",
+  "saat": null,
+  "ilce": "Konak",
+  "mekan": "Ahmed Adnan Saygun Sanat Merkezi Giriş Kat Doğu Galeri",
+  "kategori": "Sergi",
+  "ucretsiz": null,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-05/4f798846-aac7-4db9-86ee-6bdf0c4ad256-3lnys3y5.jpeg"
  },
  {
   "id": "6f5d3db3b595",
@@ -4768,6 +4816,22 @@
   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-09-08/bcbe8a0a-110c-4caf-a251-5eea67096865-wjjhi2mc.jpeg"
  },
  {
+  "id": "236a23a3e38b",
+  "baslik": "Kültürpark 90 Yaşında",
+  "tarih": "2026-09-05",
+  "bitis": "2026-12-31",
+  "saat": null,
+  "ilce": "Konak",
+  "mekan": "Pakistan Pavyonu",
+  "kategori": "Sergi",
+  "ucretsiz": null,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-08-25/b7afd7e6-30d4-4017-9a59-090af8e5f672-v4h5rtwi.jpeg"
+ },
+ {
   "id": "47ebfceec752",
   "baslik": "Rüya Beni'ne Uyanış",
   "tarih": "2026-09-02",
@@ -4798,5 +4862,37 @@
   "kaynak_tur": "belediye",
   "kaynak_url": "https://kultursanat.izmir.bel.tr/",
   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-07-29/78da84ce-6730-40a5-b0a5-d005f53a8342-e42vxc1e.jpeg"
+ },
+ {
+  "id": "e54d394169c6",
+  "baslik": "İki Akıntı Arasında",
+  "tarih": "2026-07-17",
+  "bitis": "2026-12-31",
+  "saat": null,
+  "ilce": "Karşıyaka",
+  "mekan": "Karşıyaka İskele Galeri",
+  "kategori": "Sergi",
+  "ucretsiz": null,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-07-29/78da84ce-6730-40a5-b0a5-d005f53a8342-e42vxc1e.jpeg"
+ },
+ {
+  "id": "664374bc2292",
+  "baslik": "İzmir Mutfak Müzesi Açılışa Doğru Sergisi",
+  "tarih": "2026-04-02",
+  "bitis": "2026-12-31",
+  "saat": null,
+  "ilce": "Konak",
+  "mekan": "Kültürpark Eski Göl Gazinosu",
+  "kategori": "Sergi",
+  "ucretsiz": null,
+  "ozet": null,
+  "kaynak_ad": "İzmir Büyükşehir Kültür Sanat (İzmir Sanat, Şehir Tiyatroları, AASSM, Elhamra)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.izmir.bel.tr/",
+  "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-09-04/12e29244-550e-4f28-bdf2-3851db07fca9-yiqiqiro.jpg"
  }
 ]

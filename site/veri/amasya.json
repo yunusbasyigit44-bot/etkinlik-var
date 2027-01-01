@@ -1,6 +1,6 @@
 {
  "il": "amasya",
- "guncelleme": "2026-12-31T13:09+03:00",
+ "guncelleme": "2027-01-01T13:39+03:00",
  "ilceler": [
   "Merkez",
   "Göynücek",
@@ -59,7 +59,7 @@
    "tur": "kultur",
    "url": "https://amasya.ktb.gov.tr",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error [Errno -5] No address associated with hostname>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Devlet Tiyatroları",

@@ -1,6 +1,6 @@
 {
  "il": "sinop",
- "guncelleme": "2026-12-31T13:28+03:00",
+ "guncelleme": "2027-01-01T13:57+03:00",
  "ilceler": [
   "Merkez",
   "Ayancık",
@@ -46,6 +46,22 @@
    "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/herkessussabizsusmayiz.jpg"
   },
   {
+   "id": "eaa9cf77b813",
+   "baslik": "Rehber Hemşire Eğitim Programı (YÖK Onaylı)",
+   "tarih": "2027-01-12",
+   "bitis": null,
+   "saat": "08:30",
+   "ilce": "Merkez",
+   "mekan": "Sinop Üniversitesi",
+   "kategori": "Atölye",
+   "ucretsiz": true,
+   "ozet": "Susem",
+   "kaynak_ad": "Sinop Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sinop.edu.tr/etkinlik/rehber-hemsire-egitim-programi/",
+   "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/susem.jpeg"
+  },
+  {
    "id": "a8d605349bc0",
    "baslik": "ASES XIV.Uluslararası Bilimsel Araştırmalar Kongresi",
    "tarih": "2027-03-25",
@@ -67,7 +83,7 @@
    "ad": "Sinop Üniversitesi",
    "tur": "universite",
    "url": "https://www.sinop.edu.tr/etkinlik/",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

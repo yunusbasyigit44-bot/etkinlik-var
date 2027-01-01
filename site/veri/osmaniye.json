@@ -1,6 +1,6 @@
 {
  "il": "osmaniye",
- "guncelleme": "2026-12-31T13:33+03:00",
+ "guncelleme": "2027-01-01T14:02+03:00",
  "ilceler": [
   "Merkez",
   "Bahçe",
@@ -10,48 +10,8 @@
   "Sumbas",
   "Toprakkale"
  ],
- "etkinlikler": [
-  {
-   "id": "4731602e27ee",
-   "baslik": "The Urban Narratives International Invited Poster Exhibition",
-   "tarih": "2026-12-14",
-   "bitis": "2026-12-31",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Osmaniye Korkut Ata Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2114-the-urban-narratives-international-invited-poster-exhibition",
-   "gorsel": null
-  },
-  {
-   "id": "58c6df17832e",
-   "baslik": "Lev Tolstoy Uluslararası Posta Sanatı Projesi Sergisi",
-   "tarih": "2026-12-28",
-   "bitis": "2026-12-31",
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Osmaniye Korkut Ata Üniversitesi",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Osmaniye Korkut Ata Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.osmaniye.edu.tr/tr/etkinlikler/2120-lev-tolstoy-uluslararasi-posta-sanati-projesi-sergisi",
-   "gorsel": null
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Osmaniye Korkut Ata Üniversitesi",
-   "tur": "universite",
-   "url": "https://www.osmaniye.edu.tr/tr/etkinlikler",
-   "etkinlik_sayisi": 2,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -79,6 +39,13 @@
    "url": "https://www.osmaniye.bel.tr",
    "etkinlik_sayisi": 0,
    "durum": "etkinlik takvimi sayfası 2019'dan beri boş; duyurular idari"
+  },
+  {
+   "ad": "Osmaniye Korkut Ata Üniversitesi",
+   "tur": "universite",
+   "url": "https://www.osmaniye.edu.tr/tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Osmaniye Valiliği ve ilçe kaymakamlıkları",

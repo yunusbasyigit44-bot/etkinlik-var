@@ -1,5 +1,21 @@
 [
  {
+  "id": "8e37e4252f22",
+  "baslik": "Kariyer Günü",
+  "tarih": "2026-12-31",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Kariyer",
+  "ucretsiz": true,
+  "ozet": "Seminerler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/kariyer-gunu-1797837018",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc60e6788f.png"
+ },
+ {
   "id": "807526262368",
   "baslik": "Yaylı&Piyano Anasanat Dalı Oda Müziği Konseri",
   "tarih": "2026-12-30",
@@ -3086,5 +3102,21 @@
   "kaynak_tur": "belediye",
   "kaynak_url": "https://www.biletinial.com/eskisehir-sehir-tiyatrolari",
   "gorsel": null
+ },
+ {
+  "id": "6f85dac51929",
+  "baslik": "Dünya Gözüyle Yunus Emre",
+  "tarih": "2026-10-06",
+  "bitis": "2026-12-31",
+  "saat": "09:00",
+  "ilce": "Tepebaşı",
+  "mekan": "Anadolu Üniversitesi",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": "Sergiler",
+  "kaynak_ad": "Anadolu Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.anadolu.edu.tr/etkinlikler/dunya-gozuyle-yunus-emre-1791186999",
+  "gorsel": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc64a60cb3.png"
  }
 ]

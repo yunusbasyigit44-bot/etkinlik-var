@@ -1,6 +1,6 @@
 {
  "il": "batman",
- "guncelleme": "2026-12-31T13:32+03:00",
+ "guncelleme": "2027-01-01T14:01+03:00",
  "ilceler": [
   "Merkez",
   "Beşiri",
@@ -41,6 +41,38 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/borderline",
    "gorsel": "veri/gorsel/dt-borderline.webp"
+  },
+  {
+   "id": "b01409a1af46",
+   "baslik": "Gün Eksilmesin Penceremden",
+   "tarih": "2027-01-18",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Merkez",
+   "mekan": "Batman DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+   "gorsel": "veri/gorsel/dt-gun-eksilmesin-penceremden.jpg"
+  },
+  {
+   "id": "2e21140637bb",
+   "baslik": "Gün Eksilmesin Penceremden",
+   "tarih": "2027-01-19",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Merkez",
+   "mekan": "Batman DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+   "gorsel": "veri/gorsel/dt-gun-eksilmesin-penceremden.jpg"
   }
  ],
  "kaynaklar": [
@@ -48,7 +80,7 @@
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

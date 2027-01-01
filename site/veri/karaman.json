@@ -1,6 +1,6 @@
 {
  "il": "karaman",
- "guncelleme": "2026-12-31T13:32+03:00",
+ "guncelleme": "2027-01-01T14:00+03:00",
  "ilceler": [
   "Merkez",
   "Ayrancı",
@@ -9,32 +9,8 @@
   "Kazımkarabekir",
   "Sarıveliler"
  ],
- "etkinlikler": [
-  {
-   "id": "a05cf7fb4714",
-   "baslik": "Mekke'nin Fethi Programi",
-   "tarih": "2026-12-31",
-   "bitis": null,
-   "saat": "19:00",
-   "ilce": "Merkez",
-   "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4227",
-   "gorsel": null
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Karamanoğlu Mehmetbey Üniversitesi",
-   "tur": "universite",
-   "url": "https://etkinlik.kmu.edu.tr/index.aspx",
-   "etkinlik_sayisi": 1,
-   "durum": "çalışıyor"
-  },
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
@@ -67,6 +43,13 @@
    "ad": "Karaman İl Kültür ve Turizm Müdürlüğü",
    "tur": "kultur",
    "url": "https://karaman.ktb.gov.tr",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+  },
+  {
+   "ad": "Karamanoğlu Mehmetbey Üniversitesi",
+   "tur": "universite",
+   "url": "https://etkinlik.kmu.edu.tr/index.aspx",
    "etkinlik_sayisi": 0,
    "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },

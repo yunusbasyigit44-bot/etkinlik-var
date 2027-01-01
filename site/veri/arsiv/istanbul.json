@@ -1216,6 +1216,22 @@
   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/evlilikte-ufak-tefek-cinayetler-2c7826d9-3e3d-46f0-b10a-d192321260d4.jpg"
  },
  {
+  "id": "c920ee4e1900",
+  "baslik": "Persona",
+  "tarih": "2026-12-25",
+  "bitis": "2026-12-31",
+  "saat": "11:00",
+  "ilce": "Kadıköy",
+  "mekan": "Caddebostan Kültür Merkezi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "Ülkü Oral Özdemir",
+  "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/persona-25-31-12-26",
+  "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/persona-4977e593-e094-4308-adae-f411d8008a0d.jpg"
+ },
+ {
   "id": "fbf90d694a77",
   "baslik": "Callback",
   "tarih": "2026-12-24",

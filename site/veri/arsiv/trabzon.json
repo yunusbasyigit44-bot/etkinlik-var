@@ -1,5 +1,37 @@
 [
  {
+  "id": "666a92594f4a",
+  "baslik": "Açık Ders Etkinliği I \"Modernleşme ve Din: İran Örneği\"",
+  "tarih": "2026-12-31",
+  "bitis": null,
+  "saat": "13:00",
+  "ilce": "Ortahisar",
+  "mekan": "Prof. Dr. Hikmet Öksüz Konferans Salonu",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.ktu.edu.tr/sosyoloji/etkinlik/acik-ders-etkinligi-i-modernlesme-ve-din-iran-ornegi",
+  "gorsel": "https://www.ktu.edu.tr/slayt/etk/sosyoloji_1a112e3f7a35.jpg"
+ },
+ {
+  "id": "2727ecd6a7dd",
+  "baslik": "Bir Soru, Büyük Bir Hakikat: Nebe Suresinin İlk On Ayeti",
+  "tarih": "2026-12-31",
+  "bitis": null,
+  "saat": "14:00",
+  "ilce": "Ortahisar",
+  "mekan": "Radyo/TV",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karadeniz Teknik Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.ktu.edu.tr/radyotv/etkinlik/bir-soru-buyuk-bir-hakikat-nebe-suresinin-ilk-on-ayeti",
+  "gorsel": "https://www.ktu.edu.tr/slayt/etk/radyotv_5866f7568dba.jpg"
+ },
+ {
   "id": "bfb69c13b5c2",
   "baslik": "Eldivenlerimi Kim Aldı?",
   "tarih": "2026-12-30",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "1621705e8337",
+  "baslik": "Mekke'nin Fethi ve Kudüs Gecesi",
+  "tarih": "2026-12-31",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Merkez",
+  "mekan": "Muş Alparslan Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Muş Alparslan Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.alparslan.edu.tr/page/event/mekkenin-fethi-ve-kudus-gecesi-9906",
+  "gorsel": "https://www.alparslan.edu.tr/images/event/1798028293.jpg"
+ },
+ {
   "id": "8f6797a11e14",
   "baslik": "Matematikten Öğrenen Makinelere: Derin Öğrenmede Türevin Rolü",
   "tarih": "2026-12-30",

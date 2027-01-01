@@ -1,6 +1,6 @@
 {
  "il": "karabuk",
- "guncelleme": "2026-12-31T13:33+03:00",
+ "guncelleme": "2027-01-01T14:01+03:00",
  "ilceler": [
   "Merkez",
   "Eflani",
@@ -10,22 +10,6 @@
   "Yenice"
  ],
  "etkinlikler": [
-  {
-   "id": "7f846366bec5",
-   "baslik": "Üç Aylar Sohbetleri(Beyefendilere Yönelik)",
-   "tarih": "2026-12-31",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Merkez",
-   "mekan": "Karabük Üniversitesi · Sağlık Kültür ve Spor Daire Başkanlığı",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": "Kültür ve Sanat Etkinlikleri",
-   "kaynak_ad": "Karabük Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://takvim.karabuk.edu.tr/31-12-2026-uc-aylar-sohbetleribeyefendilere-yonelik-etkinlik-1144",
-   "gorsel": null
-  },
   {
    "id": "302db0d500e8",
    "baslik": "Miraç Kandili Programı: Kur'an-ı Kerim Tilaveti",
@@ -96,7 +80,7 @@
    "ad": "Karabük Üniversitesi",
    "tur": "universite",
    "url": "https://takvim.karabuk.edu.tr/",
-   "etkinlik_sayisi": 5,
+   "etkinlik_sayisi": 4,
    "durum": "çalışıyor"
   },
   {

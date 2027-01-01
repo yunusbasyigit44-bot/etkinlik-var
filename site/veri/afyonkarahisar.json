@@ -1,6 +1,6 @@
 {
  "il": "afyonkarahisar",
- "guncelleme": "2026-12-31T13:08+03:00",
+ "guncelleme": "2027-01-01T13:39+03:00",
  "ilceler": [
   "Merkez",
   "Başmakçı",
@@ -21,38 +21,21 @@
   "Sultandağı",
   "Şuhut"
  ],
- "etkinlikler": [
-  {
-   "id": "edb0e6a5c78e",
-   "baslik": "Ayşegül Türedi Özenin Kişisel Sergisi",
-   "tarih": "2026-12-08",
-   "bitis": "2026-12-31",
-   "saat": "17:00",
-   "ilce": "Merkez",
-   "mekan": "M. Rıza Çerçel Kültür ve Sanat Merkezi Sergi Salonu",
-   "kategori": "Sergi",
-   "ucretsiz": true,
-   "ozet": "Kişisel Sergi · Güzel Sanatlar Fakültesi̇",
-   "kaynak_ad": "Afyon Kocatepe Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://aku.edu.tr/etkinlikler",
-   "gorsel": "https://etkinlik.aku.edu.tr/afisler/20261203013659_aysegul_turedi_ozen_afis.jpeg"
-  }
- ],
+ "etkinlikler": [],
  "kaynaklar": [
-  {
-   "ad": "Afyon Kocatepe Üniversitesi",
-   "tur": "universite",
-   "url": "https://aku.edu.tr/etkinlikler",
-   "etkinlik_sayisi": 1,
-   "durum": "geçici sorun: önceki veri gösteriliyor"
-  },
   {
    "ad": "17 ilçe kaymakamlığı",
    "tur": "kaymakamlik",
    "url": "https://www.sandikli.gov.tr/duyurular",
    "etkinlik_sayisi": 0,
    "durum": "duyurular idari (ihale vb.); etkinlik yok"
+  },
+  {
+   "ad": "Afyon Kocatepe Üniversitesi",
+   "tur": "universite",
+   "url": "https://aku.edu.tr/etkinlikler",
+   "etkinlik_sayisi": 0,
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Afyonkarahisar Belediyesi",

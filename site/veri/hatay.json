@@ -1,6 +1,6 @@
 {
  "il": "hatay",
- "guncelleme": "2026-12-31T13:18+03:00",
+ "guncelleme": "2027-01-01T13:48+03:00",
  "ilceler": [
   "Antakya",
   "Altınözü",
@@ -18,14 +18,63 @@
   "Samandağ",
   "Yayladağı"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "5aed4de62178",
+   "baslik": "Işıltılı Haşerat",
+   "tarih": "2027-01-21",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Antakya",
+   "mekan": "Hatay DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/isiltili-haserat",
+   "gorsel": "veri/gorsel/dt-isiltili-haserat.jpg"
+  },
+  {
+   "id": "be0d90c84f9d",
+   "baslik": "Işıltılı Haşerat",
+   "tarih": "2027-01-22",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Antakya",
+   "mekan": "Hatay DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/isiltili-haserat",
+   "gorsel": "veri/gorsel/dt-isiltili-haserat.jpg"
+  },
+  {
+   "id": "ac8d1b2b60de",
+   "baslik": "Işıltılı Haşerat",
+   "tarih": "2027-01-23",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Antakya",
+   "mekan": "Hatay DT Sahnesi",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/isiltili-haserat",
+   "gorsel": "veri/gorsel/dt-isiltili-haserat.jpg"
+  }
+ ],
  "kaynaklar": [
   {
    "ad": "Devlet Tiyatroları",
    "tur": "kultur",
    "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
+   "etkinlik_sayisi": 3,
+   "durum": "çalışıyor"
   },
   {
    "ad": "Gençlik ve Spor İl Müdürlüğü, İl MEB",

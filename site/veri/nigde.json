@@ -1,6 +1,6 @@
 {
  "il": "nigde",
- "guncelleme": "2026-12-31T13:26+03:00",
+ "guncelleme": "2027-01-01T13:55+03:00",
  "ilceler": [
   "Merkez",
   "Altunhisar",
@@ -75,7 +75,7 @@
    "tur": "universite",
    "url": "https://www.ohu.edu.tr/etkinlikler",
    "etkinlik_sayisi": 0,
-   "durum": "hata: <urlopen error [Errno 101] Network is unreachable>"
+   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Niğde İl Kültür ve Turizm Müdürlüğü",

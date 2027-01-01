@@ -1,6 +1,6 @@
 {
  "il": "ordu",
- "guncelleme": "2026-12-31T13:27+03:00",
+ "guncelleme": "2027-01-01T13:56+03:00",
  "ilceler": [
   "Altınordu",
   "Akkuş",
@@ -22,21 +22,102 @@
   "Ulubey",
   "Ünye"
  ],
- "etkinlikler": [],
+ "etkinlikler": [
+  {
+   "id": "52d49f678b26",
+   "baslik": "Töre",
+   "tarih": "2027-01-20",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Altınordu",
+   "mekan": "Ordu Kültür Sanat Merkezi (Ordu Devlet Tiyatrosu Sahnesi)",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
+   "gorsel": "veri/gorsel/dt-tore.webp"
+  },
+  {
+   "id": "291f7c672a8a",
+   "baslik": "Töre",
+   "tarih": "2027-01-21",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Altınordu",
+   "mekan": "Ordu Kültür Sanat Merkezi (Ordu Devlet Tiyatrosu Sahnesi)",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
+   "gorsel": "veri/gorsel/dt-tore.webp"
+  },
+  {
+   "id": "0d3f809e4ec4",
+   "baslik": "Töre",
+   "tarih": "2027-01-22",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Altınordu",
+   "mekan": "Ordu Kültür Sanat Merkezi (Ordu Devlet Tiyatrosu Sahnesi)",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
+   "gorsel": "veri/gorsel/dt-tore.webp"
+  },
+  {
+   "id": "a0dc0d923adb",
+   "baslik": "Töre",
+   "tarih": "2027-01-23",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Altınordu",
+   "mekan": "Ordu Kültür Sanat Merkezi (Ordu Devlet Tiyatrosu Sahnesi)",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
+   "gorsel": "veri/gorsel/dt-tore.webp"
+  },
+  {
+   "id": "f90d16cc2ce6",
+   "baslik": "Töre",
+   "tarih": "2027-01-23",
+   "bitis": null,
+   "saat": "20:00",
+   "ilce": "Altınordu",
+   "mekan": "Ordu Kültür Sanat Merkezi (Ordu Devlet Tiyatrosu Sahnesi)",
+   "kategori": "Tiyatro",
+   "ucretsiz": false,
+   "ozet": "Devlet Tiyatroları",
+   "kaynak_ad": "Devlet Tiyatroları",
+   "kaynak_tur": "kultur",
+   "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/tore",
+   "gorsel": "veri/gorsel/dt-tore.webp"
+  }
+ ],
  "kaynaklar": [
+  {
+   "ad": "Devlet Tiyatroları",
+   "tur": "kultur",
+   "url": "https://devtiyatro.gov.tr",
+   "etkinlik_sayisi": 5,
+   "durum": "çalışıyor"
+  },
   {
    "ad": "Altınordu Belediyesi",
    "tur": "belediye",
    "url": "https://www.altinordu.bel.tr",
    "etkinlik_sayisi": 0,
    "durum": "etkinlik sayfası haber bölümünde; düzenli takvim yok"
-  },
-  {
-   "ad": "Devlet Tiyatroları",
-   "tur": "kultur",
-   "url": "https://devtiyatro.gov.tr",
-   "etkinlik_sayisi": 0,
-   "durum": "çalışıyor (yaklaşan etkinlik yok)"
   },
   {
    "ad": "Fatsa Belediyesi",

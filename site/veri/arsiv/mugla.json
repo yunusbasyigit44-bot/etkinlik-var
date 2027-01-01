@@ -1,5 +1,21 @@
 [
  {
+  "id": "4ad4b24dfbd0",
+  "baslik": "2027 Bodrum Belediyesi Yeni Yıl Konseri-Göksel (ERTELENMİŞTİR)",
+  "tarih": "2026-12-31",
+  "bitis": null,
+  "saat": "22:30",
+  "ilce": "Bodrum",
+  "mekan": "Bodrum Belediye Meydanı",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bodrum Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bodrum.bel.tr/etkinlik.php?id=2862/Konser-2027_Bodrum_Belediyesi_Yeni_Yil_Konseri-Goksel_%28ERTELENMISTIR%29",
+  "gorsel": "https://www.bodrum.bel.tr/upload/etkinlik/th/2862_1798710530.6908.png"
+ },
+ {
   "id": "3d0961a33ff5",
   "baslik": "Yoga ve Pilates Etkinliği",
   "tarih": "2026-12-29",

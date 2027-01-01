@@ -1,6 +1,6 @@
 {
  "il": "tekirdag",
- "guncelleme": "2026-12-31T13:29+03:00",
+ "guncelleme": "2027-01-01T13:58+03:00",
  "ilceler": [
   "Süleymanpaşa",
   "Çerkezköy",
@@ -15,22 +15,6 @@
   "Şarköy"
  ],
  "etkinlikler": [
-  {
-   "id": "354c6b86f5b9",
-   "baslik": "Türk Müziği Devlet Konservatuvarı Ders",
-   "tarih": "2026-12-31",
-   "bitis": null,
-   "saat": "08:30",
-   "ilce": "Süleymanpaşa",
-   "mekan": "Ziraat Konferans Salonu",
-   "kategori": "Geleneksel Müzik",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://bhi.nku.edu.tr/haberler/turk-muzigi-devlet-konservatuvari-ders/s/69486",
-   "gorsel": null
-  },
   {
    "id": "4515b00c6ff0",
    "baslik": "İŞKUR Eğitim Programı",
@@ -176,9 +160,25 @@
    "gorsel": null
   },
   {
-   "id": "c3361eb50667",
+   "id": "1b22259a012f",
+   "baslik": "İŞKUR Eğitim Programı",
+   "tarih": "2027-01-13",
+   "bitis": null,
+   "saat": "08:00",
+   "ilce": "Süleymanpaşa",
+   "mekan": "Rektörlük Konf. Salonu",
+   "kategori": "Kariyer",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Tekirdağ Namık Kemal Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://bhi.nku.edu.tr/haberler/iskur-egitim-programi/s/73621",
+   "gorsel": null
+  },
+  {
+   "id": "1513d654a4fd",
    "baslik": "Gıda Mühendisliği Bölümü \"Gıda İnovasyon Kümelenmesi Bilgilendirme Günü\"",
-   "tarih": "2027-01-12",
+   "tarih": "2027-01-13",
    "bitis": null,
    "saat": "09:00",
    "ilce": "Süleymanpaşa",
@@ -192,9 +192,9 @@
    "gorsel": null
   },
   {
-   "id": "5cfca5ff952f",
+   "id": "b8d0753accfa",
    "baslik": "İstekmun 2027",
-   "tarih": "2027-01-12",
+   "tarih": "2027-01-13",
    "bitis": null,
    "saat": "09:00",
    "ilce": "Süleymanpaşa",
@@ -213,7 +213,7 @@
    "ad": "Tekirdağ Namık Kemal Üniversitesi",
    "tur": "universite",
    "url": "https://bhi.nku.edu.tr/etkinlik",
-   "etkinlik_sayisi": 13,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {

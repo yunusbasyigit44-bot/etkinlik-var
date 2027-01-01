@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2026-12-31",
+ "guncelleme": "2027-01-01",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -21,18 +21,6 @@
    "not": "Mersin'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "070191fda5c4",
-   "not": "Bursa'da festival havası."
-  },
-  {
-   "id": "4ad4b24dfbd0",
-   "not": "Muğla'da canlı müzik keyfi."
-  },
-  {
-   "id": "2a82778695ac",
-   "not": "Konya'da geleneksel ezgiler."
-  },
-  {
    "id": "7a77f4de7b43",
    "not": "Konya'da canlı müzik keyfi."
   },
@@ -45,11 +33,15 @@
    "not": "İstanbul'da canlı müzik keyfi."
   },
   {
-   "id": "82f9f9333f50",
-   "not": "Eskişehir'de geleneksel ezgiler."
+   "id": "1165b8e8fad8",
+   "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "fceff28a7f16",
+   "id": "e5a2edc47788",
+   "not": "Konya'da geleneksel ezgiler."
+  },
+  {
+   "id": "82f9f9333f50",
    "not": "Eskişehir'de geleneksel ezgiler."
   },
   {
@@ -65,8 +57,16 @@
    "not": "Van'da perde açılıyor."
   },
   {
-   "id": "edb0e6a5c78e",
-   "not": "Afyonkarahisar'da gezip görülecek bir sergi."
+   "id": "a2f4afb549c1",
+   "not": "Muğla'da gezip görülecek bir sergi."
+  },
+  {
+   "id": "177eb71c63ce",
+   "not": "Bursa'da beyaz perdede."
+  },
+  {
+   "id": "3a69bc3fbf7c",
+   "not": "Kocaeli'de çocuklarla gidilecek bir etkinlik."
   }
  ]
 }

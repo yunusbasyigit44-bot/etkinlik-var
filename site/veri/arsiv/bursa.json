@@ -1,5 +1,53 @@
 [
  {
+  "id": "160495df68bf",
+  "baslik": "Üniversite Tanıtım Programı",
+  "tarih": "2026-12-31",
+  "bitis": null,
+  "saat": "09:00",
+  "ilce": "Yıldırım",
+  "mekan": "Mimar Sinan Yerleşkesi Erguvan Salon (A Blok Zemin Kat)",
+  "kategori": "Gençlik",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bursa Teknik Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://btu.edu.tr/tr/etkinlik/detay/11958/%C3%BCniversite-tan%C4%B1t%C4%B1m-program%C4%B1",
+  "gorsel": null
+ },
+ {
+  "id": "070191fda5c4",
+  "baslik": "Nilüfer Yeni Yıl Festivali",
+  "tarih": "2026-12-31",
+  "bitis": null,
+  "saat": "21:00",
+  "ilce": "Nilüfer",
+  "mekan": "Nilüfer",
+  "kategori": "Festival",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Nilüfer Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliVAIND",
+  "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5239.jpg"
+ },
+ {
+  "id": "7632ae2d9616",
+  "baslik": "Nilüfer Yeni Yıl Festivali",
+  "tarih": "2026-12-31",
+  "bitis": null,
+  "saat": "22:00",
+  "ilce": "Nilüfer",
+  "mekan": "Nilüfer",
+  "kategori": "Festival",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Nilüfer Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliOQRP4",
+  "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5240.jpg"
+ },
+ {
   "id": "0979ce6e1d70",
   "baslik": "Nilüfer Yeni Yıl Festivali",
   "tarih": "2026-12-30",
@@ -3472,6 +3520,22 @@
   "gorsel": null
  },
  {
+  "id": "578a00472bda",
+  "baslik": "Bakarsan Cumhuriyeti Görürsün",
+  "tarih": "2026-10-29",
+  "bitis": "2026-12-31",
+  "saat": null,
+  "ilce": "Osmangazi",
+  "mekan": "Bursa Kent Müzesi",
+  "kategori": "Sergi",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bursa Büyükşehir Belediyesi (kültür-sanat, sergiler)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bakarsan-cumhuriyeti-gorursun",
+  "gorsel": null
+ },
+ {
   "id": "df66d6934e63",
   "baslik": "Bursa’nın Cumhuriyet Albümü: Bir Kentin Ortak Hafızası” fotoğraf sergisi",
   "tarih": "2026-10-28",
@@ -3533,6 +3597,22 @@
   "kaynak_ad": "Bursa Büyükşehir Belediyesi (kültür-sanat, sergiler)",
   "kaynak_tur": "belediye",
   "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bursa-oda-orkestrasi-sanatcilarini-ariyor",
+  "gorsel": null
+ },
+ {
+  "id": "c4221c5192ca",
+  "baslik": "Bursa'nın Fethi'nin 700. Yılı Etkinlik Programı",
+  "tarih": "2026-01-27",
+  "bitis": "2026-12-31",
+  "saat": null,
+  "ilce": "Osmangazi",
+  "mekan": "İlk Teleferik 20.YY",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Bursa Büyükşehir Belediyesi (kültür-sanat, sergiler)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bursanin-fethinin-700-yili-etkinlik-programi",
   "gorsel": null
  }
 ]

@@ -1,5 +1,21 @@
 [
  {
+  "id": "a05cf7fb4714",
+  "baslik": "Mekke'nin Fethi Programi",
+  "tarih": "2026-12-31",
+  "bitis": null,
+  "saat": "19:00",
+  "ilce": "Merkez",
+  "mekan": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Karamanoğlu Mehmetbey Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://etkinlik.kmu.edu.tr/event_view_popup.aspx?event_id=4227",
+  "gorsel": null
+ },
+ {
   "id": "144f6c57e3a5",
   "baslik": "Iskur Egitimi",
   "tarih": "2026-12-30",
