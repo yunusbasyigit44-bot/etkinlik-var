@@ -1,5 +1,21 @@
 [
  {
+  "id": "fbf93dc76dcc",
+  "baslik": "\"Herkes Sussa Biz Susmayız\" Filistin İçin Galata'dayız",
+  "tarih": "2027-01-01",
+  "bitis": null,
+  "saat": "08:30",
+  "ilce": "Merkez",
+  "mekan": "Sinop Üniversitesi",
+  "kategori": "Diğer",
+  "ucretsiz": true,
+  "ozet": "Bilgilendirme",
+  "kaynak_ad": "Sinop Üniversitesi",
+  "kaynak_tur": "universite",
+  "kaynak_url": "https://www.sinop.edu.tr/etkinlik/herkes-sussa-biz-susmayiz-filistin-icin-galatadayiz/",
+  "gorsel": "https://www.sinop.edu.tr/wp-content/uploads/2026/12/herkessussabizsusmayiz.jpg"
+ },
+ {
   "id": "dfdbf2193fde",
   "baslik": "TÜBİTAK 1002 Proje Yazma Eğitimi",
   "tarih": "2026-12-29",

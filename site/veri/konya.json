@@ -1,6 +1,6 @@
 {
  "il": "konya",
- "guncelleme": "2027-01-01T13:53+03:00",
+ "guncelleme": "2027-01-02T13:06+03:00",
  "ilceler": [
   "Akören",
   "Akşehir",
@@ -34,22 +34,6 @@
   "Yunak"
  ],
  "etkinlikler": [
-  {
-   "id": "7a77f4de7b43",
-   "baslik": "Mevlid-i Şerif Sohbetleri ve Musiki Dinletisi",
-   "tarih": "2027-01-01",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Konser",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/mevlid-i-serif-sohbetleri-ve-musiki-dinletisi/1260",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/5OrQICE4fnnwGHV_oucalNtjQpjdbUgZ.jpeg"
-  },
   {
    "id": "741016582e2b",
    "baslik": "Woyzeck",
@@ -99,22 +83,6 @@
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/UPcInuRhubyuG0PY38o_0_Ivtckfij2H.jpeg"
   },
   {
-   "id": "e657f255e404",
-   "baslik": "Konya Okulu - Ahmet Özkan",
-   "tarih": "2027-01-02",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-ahmet-ozkan/1214",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/rDq9Q0TPY6VfiNgCpIQW7D8nJ2a-fvLC.jpeg"
-  },
-  {
    "id": "f853630cbf4b",
    "baslik": "Şehir Konferansları - SEYDİŞEHİR",
    "tarih": "2027-01-02",
@@ -129,6 +97,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-seydisehir/1355",
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/taK9lP24CyfiDTa1KSVQZsYl6Crkha7m.jpeg"
+  },
+  {
+   "id": "e657f255e404",
+   "baslik": "Konya Okulu - Ahmet Özkan",
+   "tarih": "2027-01-02",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-ahmet-ozkan/1214",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/rDq9Q0TPY6VfiNgCpIQW7D8nJ2a-fvLC.jpeg"
   },
   {
    "id": "82b587d6807a",
@@ -147,22 +131,6 @@
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/mj4d49ryda9P0kZy7JrnuE9h9wY1jNzS.jpeg"
   },
   {
-   "id": "5be3fbd5b1ea",
-   "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
-   "tarih": "2027-01-04",
-   "bitis": null,
-   "saat": null,
-   "ilce": "Selçuklu",
-   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
-   "kategori": "Söyleşi",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ali-akpinar/1209",
-   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/yGQGIOJfI79AnIe5ZXoRLPI9Q5MHkGaB.jpeg"
-  },
-  {
    "id": "4629577bfb0b",
    "baslik": "Miraciye",
    "tarih": "2027-01-04",
@@ -177,6 +145,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanatkonya.com/etkinlikler/miraciye/1358",
    "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/6swaNER33ePAQUGlpCucUyr7mPx24b5r.jpeg"
+  },
+  {
+   "id": "5be3fbd5b1ea",
+   "baslik": "Konya Okulu - Prof. Dr. Ali Akpınar",
+   "tarih": "2027-01-04",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/konya-okulu-prof-dr-ali-akpinar/1209",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/yGQGIOJfI79AnIe5ZXoRLPI9Q5MHkGaB.jpeg"
   },
   {
    "id": "c8c134f10a18",
@@ -339,6 +323,38 @@
    "gorsel": "veri/gorsel/dt-yastik-adam.webp"
   },
   {
+   "id": "334c407c98ef",
+   "baslik": "V. Frank",
+   "tarih": "2027-01-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/v-frank/1227",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/5BvmfUD2Tgl5juAspvqagmHt_lcHRHk0.jpeg"
+  },
+  {
+   "id": "e66960c4ab44",
+   "baslik": "Tematik Film Okumaları",
+   "tarih": "2027-01-08",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Sinema",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/tematik-film-okumalari/1363",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/68wUsmdPS5QAUfg455yQdABptf5yjzsp.jpeg"
+  },
+  {
    "id": "609b12949ffd",
    "baslik": "Konya Okulu - Prof. Dr. İbrahim Işıtan",
    "tarih": "2027-01-08",
@@ -385,6 +401,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/yastik-adam",
    "gorsel": "veri/gorsel/dt-yastik-adam.webp"
+  },
+  {
+   "id": "1087e79f8d81",
+   "baslik": "Şehir Konferansları - Güneysınır",
+   "tarih": "2027-01-10",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-guneysinir/1360",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/sNY-FLVj0GrFopglCJcr1ylkzHHEDWqW.jpeg"
   },
   {
    "id": "d361439ed826",
@@ -451,6 +483,22 @@
    "gorsel": "veri/gorsel/dt-olumune-cinayet.jpg"
   },
   {
+   "id": "b5fa6e54e24c",
+   "baslik": "Kafesten Bir Kuş Uçtu",
+   "tarih": "2027-01-14",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/kafesten-bir-kus-uctu/1215",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/wcbyD2JrgJZ0D3-Xu8jC3m3JcLLf7HSU.jpeg"
+  },
+  {
    "id": "f1aa3fb8124d",
    "baslik": "Ölümüne Cinayet",
    "tarih": "2027-01-15",
@@ -465,6 +513,22 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/olumune-cinayet",
    "gorsel": "veri/gorsel/dt-olumune-cinayet.jpg"
+  },
+  {
+   "id": "bf8b5e203755",
+   "baslik": "Mevlid-i Şerif Sohbetleri ve Musiki Dinletisi",
+   "tarih": "2027-01-15",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Konser",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/mevlid-i-serif-sohbetleri-ve-musiki-dinletisi/1260",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/5OrQICE4fnnwGHV_oucalNtjQpjdbUgZ.jpeg"
   },
   {
    "id": "e1a46ee7d0a4",
@@ -497,6 +561,38 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/olumune-cinayet",
    "gorsel": "veri/gorsel/dt-olumune-cinayet.jpg"
+  },
+  {
+   "id": "27e4eb0b13fd",
+   "baslik": "Kültür Sanat Söyleşileri",
+   "tarih": "2027-01-16",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/kultur-sanat-soylesileri/1359",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/T5se1BNQh6n1_hKhw3mlDniAGIQXpIAe.jpeg"
+  },
+  {
+   "id": "e6afd0da807f",
+   "baslik": "Şehir Konferansları - Çumra",
+   "tarih": "2027-01-17",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-cumra/1361",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/z8HnR1V09vKUXMKR2D6dPv20dwWSvjdR.jpeg"
   },
   {
    "id": "095511bbb7ff",
@@ -563,6 +659,22 @@
    "gorsel": "veri/gorsel/dt-taj-mahal-muhafizlari.jpg"
   },
   {
+   "id": "ce42c2d36dff",
+   "baslik": "Yoldan Çıkan Oyun",
+   "tarih": "2027-01-21",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Tiyatro",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/yoldan-cikan-oyun/502",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/F9BYx8pQToOxTklsNf2L3tRjoZr38Zwd.jpeg"
+  },
+  {
    "id": "5cd5b109b656",
    "baslik": "Taj Mahal Muhafızları",
    "tarih": "2027-01-22",
@@ -609,6 +721,38 @@
    "kaynak_tur": "kultur",
    "kaynak_url": "https://devtiyatro.gov.tr/oyunlar/taj-mahal-muhafizlari",
    "gorsel": "veri/gorsel/dt-taj-mahal-muhafizlari.jpg"
+  },
+  {
+   "id": "21c6cfdcc462",
+   "baslik": "Darülmülk Kültür Söyleşileri",
+   "tarih": "2027-01-23",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/darulmulk-kultur-soylesileri/1362",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/3DPK0JBcMWQtZITgueI3As7PnzFTDrER.jpeg"
+  },
+  {
+   "id": "bd9545a9b94d",
+   "baslik": "Şehir Konferansları - Ereğli",
+   "tarih": "2027-01-24",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Selçuklu",
+   "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+   "kategori": "Söyleşi",
+   "ucretsiz": true,
+   "ozet": null,
+   "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanatkonya.com/etkinlikler/sehir-konferanslari-eregli/1364",
+   "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/3ts0AxRlG3qXEC0cnO1RO5-znIelD2fo.jpeg"
   },
   {
    "id": "dcbf9f518646",
@@ -703,7 +847,7 @@
    "ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
    "tur": "belediye",
    "url": "https://www.konya.bel.tr/etkinlik",
-   "etkinlik_sayisi": 14,
+   "etkinlik_sayisi": 23,
    "durum": "çalışıyor"
   },
   {

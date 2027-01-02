@@ -1,6 +1,6 @@
 {
  "il": "istanbul",
- "guncelleme": "2027-01-01T13:50+03:00",
+ "guncelleme": "2027-01-02T13:03+03:00",
  "ilceler": [
   "Adalar",
   "Arnavutköy",
@@ -490,6 +490,22 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/yalnizlar-rihtimi-3-1-27",
    "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/yalnizlar-rihtimi-237fadb3-c417-4485-967e-2daabc1bad09.jpg"
+  },
+  {
+   "id": "6263f7258d8f",
+   "baslik": "Keloğlan",
+   "tarih": "2027-01-03",
+   "bitis": null,
+   "saat": "15:00",
+   "ilce": "Kadıköy",
+   "mekan": "Barış Manço Kültür Merkezi",
+   "kategori": "Çocuk",
+   "ucretsiz": true,
+   "ozet": "Bir gece annesinden masal dinlerken kendisini bir anda gizemli Masallar Diyarı’nda bulan Keloğlan, tüm masal kahramanlarının Masal Hırsızı tarafından buraya hapsedildiğini öğrenir.",
+   "kaynak_ad": "Kadıköy Belediyesi Kültür Sanat",
+   "kaynak_tur": "belediye",
+   "kaynak_url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat/keloglan-3-1-27",
+   "gorsel": "https://kultursanat.kadikoy.bel.tr/documents/file/KBKS_Activity/keloglan-fb022fd9-dabf-4560-b879-cf2321ce21d0.jpg"
   },
   {
    "id": "37865afb38c8",
@@ -2383,7 +2399,7 @@
    "ad": "Kadıköy Belediyesi Kültür Sanat",
    "tur": "belediye",
    "url": "https://kultursanat.kadikoy.bel.tr/tr/kadikoyde-kultur-sanat",
-   "etkinlik_sayisi": 11,
+   "etkinlik_sayisi": 12,
    "durum": "çalışıyor"
   },
   {

@@ -1,5 +1,21 @@
 [
  {
+  "id": "7a77f4de7b43",
+  "baslik": "Mevlid-i Şerif Sohbetleri ve Musiki Dinletisi",
+  "tarih": "2027-01-01",
+  "bitis": null,
+  "saat": null,
+  "ilce": "Selçuklu",
+  "mekan": "Konya Büyükşehir Belediyesi Kültür Sanat",
+  "kategori": "Konser",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Konya Büyükşehir Belediyesi (Kültür Sanat Konya)",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://kultursanatkonya.com/etkinlikler/mevlid-i-serif-sohbetleri-ve-musiki-dinletisi/1260",
+  "gorsel": "https://sepet.konya.bel.tr/wwwkultursanatkonyacom/posters/5OrQICE4fnnwGHV_oucalNtjQpjdbUgZ.jpeg"
+ },
+ {
   "id": "2a82778695ac",
   "baslik": "Bando ve Mehteran Takımı",
   "tarih": "2026-12-31",

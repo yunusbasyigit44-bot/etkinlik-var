@@ -1,6 +1,6 @@
 {
  "aciklama": "Ana sayfa manşeti. toplayici/manset.py her gün yeniler: \"elle\": true olanlar etkinlik bitene kadar kalır (baslik = düzeltilmiş ad, not = manşet cümlesi), kalan yerler puanla seçilir.",
- "guncelleme": "2027-01-01",
+ "guncelleme": "2027-01-02",
  "secilenler": [
   {
    "id": "d7762ec713f9",
@@ -21,10 +21,6 @@
    "not": "Mersin'de opera ve bale sahnesinden bir akşam."
   },
   {
-   "id": "7a77f4de7b43",
-   "not": "Konya'da canlı müzik keyfi."
-  },
-  {
    "id": "1275cb2beb32",
    "not": "Muğla'da festival havası."
   },
@@ -37,12 +33,12 @@
    "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "e5a2edc47788",
-   "not": "Konya'da geleneksel ezgiler."
+   "id": "7da8db3d71df",
+   "not": "Eskişehir'de canlı müzik keyfi."
   },
   {
-   "id": "82f9f9333f50",
-   "not": "Eskişehir'de geleneksel ezgiler."
+   "id": "e5a2edc47788",
+   "not": "Konya'da geleneksel ezgiler."
   },
   {
    "id": "8a0282a4e740",
@@ -61,12 +57,16 @@
    "not": "Muğla'da gezip görülecek bir sergi."
   },
   {
-   "id": "177eb71c63ce",
+   "id": "b96653eaefb2",
    "not": "Bursa'da beyaz perdede."
   },
   {
    "id": "3a69bc3fbf7c",
    "not": "Kocaeli'de çocuklarla gidilecek bir etkinlik."
+  },
+  {
+   "id": "4065b42eae3d",
+   "not": "Bursa'da çocuklarla gidilecek bir etkinlik."
   }
  ]
 }

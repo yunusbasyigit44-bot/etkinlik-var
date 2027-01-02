@@ -1,6 +1,6 @@
 {
  "il": "isparta",
- "guncelleme": "2027-01-01T13:48+03:00",
+ "guncelleme": "2027-01-02T13:02+03:00",
  "ilceler": [
   "Merkez",
   "Aksu",
@@ -144,6 +144,22 @@
    "kaynak_tur": "universite",
    "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
    "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=92C4814F-BF31-90CF-7EF1-3A25BE51E805"
+  },
+  {
+   "id": "0a7a66746801",
+   "baslik": "Bir Tebessümle Başlayan İyilik Buluşması - Minik Kalplere Moral, Yüzlere Tebessüm",
+   "tarih": "2027-01-25",
+   "bitis": null,
+   "saat": null,
+   "ilce": "Merkez",
+   "mekan": "Süleyman Demirel Üniversitesi Araştırma ve Uygulama Hastanesi",
+   "kategori": "Çocuk",
+   "ucretsiz": true,
+   "ozet": "Sosyal Sorumluluk",
+   "kaynak_ad": "Süleyman Demirel Üniversitesi",
+   "kaynak_tur": "universite",
+   "kaynak_url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
+   "gorsel": "https://etkinlik.sdu.edu.tr/Yonetim/Etkinlikler/GetEtkinlikAfis?dokumanId=55508A89-54D8-5591-23DA-3A25BE50CAF3"
   }
  ],
  "kaynaklar": [
@@ -151,7 +167,7 @@
    "ad": "Süleyman Demirel Üniversitesi",
    "tur": "universite",
    "url": "https://www.sdu.edu.tr/Etkinlik/Arsiv",
-   "etkinlik_sayisi": 6,
+   "etkinlik_sayisi": 7,
    "durum": "çalışıyor"
   },
   {

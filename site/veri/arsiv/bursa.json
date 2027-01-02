@@ -1,5 +1,21 @@
 [
  {
+  "id": "177eb71c63ce",
+  "baslik": "Kazım: Yarım Kalan filmi, Konak Sinema’da!",
+  "tarih": "2027-01-01",
+  "bitis": null,
+  "saat": "18:00",
+  "ilce": "Nilüfer",
+  "mekan": "Nilüfer",
+  "kategori": "Sinema",
+  "ucretsiz": true,
+  "ozet": null,
+  "kaynak_ad": "Nilüfer Belediyesi",
+  "kaynak_tur": "belediye",
+  "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/kazim-yarim-kalan-filmi-konak-sinema-da08L9U",
+  "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5235.jpg"
+ },
+ {
   "id": "160495df68bf",
   "baslik": "Üniversite Tanıtım Programı",
   "tarih": "2026-12-31",

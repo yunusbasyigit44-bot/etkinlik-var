@@ -1,6 +1,6 @@
 {
  "il": "bursa",
- "guncelleme": "2027-01-01T13:43+03:00",
+ "guncelleme": "2027-01-02T12:56+03:00",
  "ilceler": [
   "Büyükorhan",
   "Gemlik",
@@ -68,22 +68,6 @@
    "kaynak_tur": "belediye",
    "kaynak_url": "https://www.bursa.bel.tr/etkinlik/bursa-felsefe-bulusmalari",
    "gorsel": null
-  },
-  {
-   "id": "177eb71c63ce",
-   "baslik": "Kazım: Yarım Kalan filmi, Konak Sinema’da!",
-   "tarih": "2027-01-01",
-   "bitis": null,
-   "saat": "18:00",
-   "ilce": "Nilüfer",
-   "mekan": "Nilüfer",
-   "kategori": "Sinema",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Nilüfer Belediyesi",
-   "kaynak_tur": "belediye",
-   "kaynak_url": "https://www.nilufer.bel.tr/etkinlik/kazim-yarim-kalan-filmi-konak-sinema-da08L9U",
-   "gorsel": "https://www.nilufer.bel.tr/i/etkinlik/5235.jpg"
   },
   {
    "id": "4065b42eae3d",
@@ -1008,7 +992,7 @@
    "ad": "Nilüfer Belediyesi",
    "tur": "belediye",
    "url": "https://www.nilufer.bel.tr/etkinlikler",
-   "etkinlik_sayisi": 3,
+   "etkinlik_sayisi": 2,
    "durum": "çalışıyor"
   },
   {

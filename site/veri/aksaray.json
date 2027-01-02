@@ -1,6 +1,6 @@
 {
  "il": "aksaray",
- "guncelleme": "2027-01-01T14:00+03:00",
+ "guncelleme": "2027-01-02T13:14+03:00",
  "ilceler": [
   "Merkez",
   "Ağaçören",
@@ -12,22 +12,6 @@
   "Sultanhanı"
  ],
  "etkinlikler": [
-  {
-   "id": "fbf93dc76dcc",
-   "baslik": "Herkes Sussa Biz Susmayız Filistin İçin Galata'dayız",
-   "tarih": "2027-01-01",
-   "bitis": null,
-   "saat": "08:30",
-   "ilce": "Merkez",
-   "mekan": "Galata Köprüsü",
-   "kategori": "Diğer",
-   "ucretsiz": true,
-   "ozet": null,
-   "kaynak_ad": "Aksaray Üniversitesi",
-   "kaynak_tur": "universite",
-   "kaynak_url": "https://www.aksaray.edu.tr/herkes-sussa-biz-susmayiz-filistin-icin-galata-dayiz",
-   "gorsel": null
-  },
   {
    "id": "920a60490a5c",
    "baslik": "Ulusal Staj Programı Başvuruları Uzatıldı",
@@ -50,7 +34,7 @@
    "ad": "Aksaray Üniversitesi",
    "tur": "universite",
    "url": "https://www.aksaray.edu.tr/Etkinlik-takvimi",
-   "etkinlik_sayisi": 2,
+   "etkinlik_sayisi": 1,
    "durum": "çalışıyor"
   },
   {
